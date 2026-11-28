@@ -147,13 +147,16 @@ struct AboutScreen: View {
                                   name: "\(source.title) · QuranEnc.com",
                                   licence: String(localized: "Free use with credit · version \(source.version)")))
         }
-        if !((try? store?.tafsirLanguages()) ?? []).isEmpty {
+        let tafsirLanguages = (try? store?.tafsirLanguages()) ?? []
+        if !tafsirLanguages.isEmpty {
             rows.append(SourceRow(id: "tafsir", what: String(localized: "Explanation"),
                                   name: "Al-Mukhtasar fi Tafsir al-Qur'an · QuranEnc.com",
-                                  licence: String(localized: "Free use with credit")))
+                                  licence: tafsirLanguages.contains("en")
+                                      ? String(localized: "Free use with credit · the English text is not yet versioned by QuranEnc")
+                                      : String(localized: "Free use with credit")))
         }
         rows.append(SourceRow(id: "asbab", what: String(localized: "Stories of revelation"),
-                              name: "al-Wahidi, Asbab al-Nuzul · as-Suyuti, Lubab an-Nuqul",
+                              name: "Sahih al-Bukhari · Sahih Muslim · sunnah.com",
                               licence: String(localized: "Only reports graded authentic are used")))
         rows.append(SourceRow(id: "hadith", what: String(localized: "Hadith"),
                               name: "Sahih al-Bukhari · Sahih Muslim",

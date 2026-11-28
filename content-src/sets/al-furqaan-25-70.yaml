@@ -1,6 +1,7 @@
 id: al-furqaan-25-70
 topics:
 - tawbah
+- why
 ayah: 25:70
 context:
   before:
@@ -9,6 +10,15 @@ context:
   after:
   - 25:71
   - 25:72
+story:
+  steps:
+  - text: 'Narrated Sa`id bin Jubair: Ibn Abza said to me, "Ask Ibn `Abbas regarding the Statement of Allah: ''And whoever murders a believer intentionally, his recompense is Hell.'' (4.69) And also His Statement: ''...nor kill such life as Allah has forbidden, except for a just cause .....except those who repent, believe, and do good deeds.'' " (25.68-70) So I asked Ibn `Abbas and he said, "When this (25.68-69) was revealed, the people of Mecca said, "We have invoked other gods with Allah, and we have murdered such lives which Allah has made sacred, and we have committed illegal sexual intercourse. So Allah revealed: ''Except those who repent, believe, and do good deeds and Allah is Oft-Forgiving, Most Merciful.'' (25.70)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4765'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: madinah
   approx: true

@@ -320,11 +320,14 @@ struct AyahScreen: View {
         }
     }
 
-    // MARK: 5. When it was revealed
+    // MARK: 5. Where and in what order it was revealed
 
     private func timing(_ when: RevelationInfo) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            sectionTitle("When it was revealed")
+            // The tiles show the place and the surah's place in the order of revelation,
+            // so the title says that rather than promising a date.
+            sectionTitle(when.order == nil ? LocalizedStringKey("Where it was revealed")
+                                           : LocalizedStringKey("Place and order of revelation"))
             let tiles = timingTiles(when)
             if !tiles.isEmpty {
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
@@ -381,7 +384,7 @@ struct AyahScreen: View {
             let formatter = NumberFormatter()
             formatter.numberStyle = .ordinal
             let ordinal = formatter.string(from: NSNumber(value: order)) ?? "\(order)"
-            tiles.append(TimingTile(id: "order", label: String(localized: "Order revealed"),
+            tiles.append(TimingTile(id: "order", label: String(localized: "Order of its surah"),
                                     value: String(localized: "\(ordinal) surah")))
         }
         if let period = when.periodText, !period.isEmpty {
@@ -495,6 +498,12 @@ struct AyahScreen: View {
                     Text(verbatim: excerpt.book)
                         .font(.caption)
                         .foregroundStyle(Palette.muted)
+                    // QuranEnc serves this text but has not yet published a version of it.
+                    if excerpt.location?.hasSuffix("unlisted") == true {
+                        Text("From QuranEnc, not yet versioned")
+                            .font(.caption)
+                            .foregroundStyle(Palette.muted)
+                    }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }

@@ -1,6 +1,7 @@
 id: al-a-raaf-7-31
 topics:
 - extravagance
+- why
 ayah: '7:31'
 context:
   before:
@@ -9,6 +10,15 @@ context:
   after:
   - '7:32'
   - '7:33'
+story:
+  steps:
+  - text: 'Ibn Abbas reported: During the pre-Islamic days women circumambulated the Ka''ba nakedly, and said: Who would provide cloth to cover the one who is circumambulating the Ka''ba so that she would cover her private parts? And then she would say: Today will be exposed the whole or the part and what is exposed I shall not make it lawful. It was in this connection that the verse was revealed:" Adorn yourself at every place of worship" (vii. 31).'
+    lang: en
+  refs:
+  - book: Sahih Muslim
+    number: '3028'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: makkah
   order: 39

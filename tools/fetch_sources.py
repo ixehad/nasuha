@@ -33,6 +33,10 @@ QURANENC_SURA = "https://quranenc.com/api/v1/translation/sura/{key}/{sura}"
 
 TRANSLATIONS = {"english_saheeh": "en", "bengali_zakaria": "bn"}
 MUKHTASAR = {"arabic_mokhtasar": "ar", "english_mokhtasar": "en", "bengali_mokhtasar": "bn"}
+# Served by QuranEnc's API but not yet on its published list, so it has no version.
+# It is taken unchanged and marked "unlisted" so the app can say so; switch to the
+# published release once QuranEnc lists it.
+UNLISTED_TAFSIR = {"english_mokhtasar": "Al-Mukhtasar fi Tafsir al-Qur'an (English)"}
 
 
 def get(url):
@@ -82,6 +86,9 @@ def fetch_quranenc(keys, kind):
     out.mkdir(parents=True, exist_ok=True)
     for key, lang in keys.items():
         info = catalogue.get(key) or site_info(key)
+        if not info and kind == "tafsir" and key in UNLISTED_TAFSIR:
+            info = {"title": UNLISTED_TAFSIR[key], "version": "unlisted",
+                    "last_update": time.strftime("%d/%m/%Y")}
         if not info:
             if kind == "tafsir":
                 # Not published on QuranEnc in this language: leave it out.

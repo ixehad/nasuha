@@ -1,6 +1,7 @@
 id: al-israa-17-110
 topics:
 - names-attributes
+- why
 ayah: 17:110
 context:
   before:
@@ -8,6 +9,15 @@ context:
   - 17:109
   after:
   - 17:111
+story:
+  steps:
+  - text: 'Narrated Ibn `Abbas: (regarding): ''Neither say your, prayer aloud, nor say it in a low tone.'' (17.110) This Verse was revealed while Allah''s Messenger (ﷺ) was hiding himself in Mecca. When he prayed with his companions, he used to raise his voice with the recitation of Qur''an, and if the pagans happened to hear him, they would abuse the Qur''an, the One who revealed it and the one who brought it. Therefore Allah said to His Prophet : ''Neither say your prayer aloud.'' (17.110) i.e. do not recite aloud lest the pagans should hear you, but follow a way between.'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4722'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: makkah
   order: 50

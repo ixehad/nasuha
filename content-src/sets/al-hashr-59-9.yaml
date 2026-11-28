@@ -2,6 +2,7 @@ id: al-hashr-59-9
 topics:
 - altruism
 - stinginess
+- why
 ayah: '59:9'
 context:
   before:
@@ -10,6 +11,15 @@ context:
   after:
   - '59:10'
   - '59:11'
+story:
+  steps:
+  - text: 'Narrated Abu Huraira: A man came to Allah''s Messenger (ﷺ) and said, "O Allah''s Messenger (ﷺ)! I am suffering from fatigue and hunger." The Prophet (ﷺ) sent (somebody) to his wives (to get something), but the messenger found nothing with them. Then Allah''s Messenger (ﷺ) said (to his companions). "Isn''t there anybody who can entertain this man tonight so that Allah may be merciful to him?" An Ansari man got up and said, "I (will, entertain him), O Allah''s Messenger (ﷺ)!" So he went to his wife and said to her, "This is the guest of Allah''s Messenger (ﷺ), so do not keep anything away from him." She said. "By Allah, I have nothing but the children''s food." He said, "When the children ask for their dinner, put them to bed and put out the light; we shall not take our meals tonight," She did so. In the morning the Ansari man went to Allah''s Messenger (ﷺ) who said, "Allah was pleased with (or He bestowed His Mercy) on so-and-so and his wife (because of their good deed)." Then Allah revealed: ''But give them preference over themselves even though they were in need of that.'' (59.9)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4889'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: madinah
   order: 101

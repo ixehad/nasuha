@@ -1,6 +1,7 @@
 id: an-nisaa-4-128
 topics:
 - reconciliation
+- why
 ayah: 4:128
 context:
   before:
@@ -9,6 +10,15 @@ context:
   after:
   - 4:129
   - 4:130
+story:
+  steps:
+  - text: 'Narrated `Aisha: Regarding the Verse:--"If a woman fears cruelty or desertion on her husband''s part." (4.128) It is about a man who has a woman (wife) and he does not like her and wants to divorce her but she says to him, "I make you free as regards myself." So this Verse was revealed in this connection.'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4601'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: madinah
   order: 92

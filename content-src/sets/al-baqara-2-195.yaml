@@ -1,6 +1,7 @@
 id: al-baqara-2-195
 topics:
 - excellence
+- why
 ayah: 2:195
 context:
   before:
@@ -9,6 +10,15 @@ context:
   after:
   - 2:196
   - 2:197
+story:
+  steps:
+  - text: 'Narrated Abu Wail: Hudhaifa said, "The Verse:-- "And spend (of your wealth) in the Cause of Allah and do not throw yourselves in destruction," (2.195) was revealed concerning spending in Allah''s Cause (i.e. Jihad).'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4516'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: madinah
   order: 87

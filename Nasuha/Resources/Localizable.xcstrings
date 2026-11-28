@@ -367,7 +367,7 @@
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "নাজিলের প্রেক্ষাপট"
+            "value": "একটি আয়াতের শানে নুযূল"
           }
         }
       }
@@ -2396,17 +2396,6 @@
         }
       }
     },
-    "Order revealed": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "নাজিলের ক্রম"
-          }
-        }
-      }
-    },
     "Out of respect, Arabic shows only inside the app": {
       "extractionState": "manual",
       "localizations": {
@@ -2985,7 +2974,7 @@
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "%@-এ নাজিল হয়েছে"
+            "value": "%@য় নাজিল হয়েছে"
           }
         }
       }
@@ -3304,7 +3293,7 @@
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "নাজিলের প্রেক্ষাপট"
+            "value": "শানে নুযূল"
           }
         }
       }
@@ -3524,7 +3513,7 @@
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "নাজিলের প্রেক্ষাপট"
+            "value": "শানে নুযূল"
           }
         }
       }
@@ -3535,7 +3524,7 @@
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "নাজিলের প্রেক্ষাপট: %@"
+            "value": "শানে নুযূল: %@"
           }
         }
       }
@@ -3844,17 +3833,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সব আয়াত পড়া হলে"
-          }
-        }
-      }
-    },
-    "When it was revealed": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "কখন নাজিল হয়েছে"
           }
         }
       }
@@ -5303,6 +5281,61 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সুপারিশ (শাফাআত)"
+          }
+        }
+      }
+    },
+    "Where it was revealed": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কোথায় নাজিল হয়েছে"
+          }
+        }
+      }
+    },
+    "Place and order of revelation": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নাজিলের স্থান ও ক্রম"
+          }
+        }
+      }
+    },
+    "Order of its surah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সূরার নাজিলের ক্রম"
+          }
+        }
+      }
+    },
+    "From QuranEnc, not yet versioned": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "QuranEnc থেকে, এখনো সংস্করণ নম্বর দেওয়া হয়নি"
+          }
+        }
+      }
+    },
+    "Free use with credit · the English text is not yet versioned by QuranEnc": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কৃতজ্ঞতাসহ ব্যবহারযোগ্য · ইংরেজি পাঠের সংস্করণ নম্বর QuranEnc এখনো দেয়নি"
           }
         }
       }

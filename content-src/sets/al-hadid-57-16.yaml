@@ -2,6 +2,7 @@ id: al-hadid-57-16
 topics:
 - hard-heart
 - khushu
+- why
 ayah: '57:16'
 context:
   before:
@@ -10,6 +11,15 @@ context:
   after:
   - '57:17'
   - '57:18'
+story:
+  steps:
+  - text: 'Ibn Mas''ud said: Since our acceptance of Islam and the revelation of this verse in which Allah has shown annoyance to us:" Has not the time yet come for the believers that their hearts should be humble for the remembrance of Allah?" (lvii. 16), there was a gap of four years.'
+    lang: en
+  refs:
+  - book: Sahih Muslim
+    number: '3027'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: madinah
   order: 94

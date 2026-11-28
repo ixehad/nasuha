@@ -7,7 +7,7 @@
 | Stories of revelation | Hadith from Sahih al-Bukhari and Sahih Muslim, English text and numbering as published on sunnah.com, word for word | Per source |
 | English translation | Saheeh International, via QuranEnc (quranenc.com) | QuranEnc terms. Version shown in the app. |
 | Bangla translation | Dr. Abu Bakr Muhammad Zakaria, via QuranEnc | QuranEnc terms. Version shown in the app. |
-| Tafsir | Al-Mukhtasar fi Tafsir al-Qur'an (via QuranEnc); excerpts from Tafsir Ibn Kathir and Tafsir as-Sa'di | Per source |
+| Tafsir | Al-Mukhtasar fi Tafsir al-Qur'an via QuranEnc, in Arabic, Bangla and English. The English text is served by QuranEnc but not yet on its published list, so it has no version; replace it with the published release when one appears. | QuranEnc terms |
 | Amiri Quran font | The Amiri Project Authors | SIL Open Font License 1.1 (`Nasuha/Resources/Fonts/OFL-amiriquran.txt`) |
 | Hind Siliguri font | Indian Type Foundry | SIL Open Font License 1.1 (`Nasuha/Resources/Fonts/OFL-hindsiliguri.txt`) |
 | GRDB.swift | Gwendal Roué | MIT |
