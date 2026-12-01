@@ -1,0 +1,30 @@
+id: maryam-19-64
+topics:
+- jibril
+- why
+ayah: 19:64
+context:
+  before:
+  - 19:62
+  - 19:63
+  after:
+  - 19:65
+  - 19:66
+story:
+  steps:
+  - text: 'Narrated Ibn `Abbas: The Prophet (ﷺ) said to Gabriel, "What prevents you from visiting us more often than you visit us now?" So there was revealed:-- ''And we (angels) descend not but by the command of your Lord. To Him belongs what is before us and what is behind us...''(19.64)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4731'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: makkah
+  order: 44
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 19:64

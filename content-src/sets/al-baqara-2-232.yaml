@@ -1,0 +1,30 @@
+id: al-baqara-2-232
+topics:
+- marriage
+- why
+ayah: 2:232
+context:
+  before:
+  - 2:230
+  - 2:231
+  after:
+  - 2:233
+  - 2:234
+story:
+  steps:
+  - text: 'Narrated Al-Hasan: The sister of Ma''qal bin Yasar was divorced by her husband who left her till she had fulfilled her term of ''Iddat (i.e. the period which should elapse before she can remarry) and then he wanted to remarry her but Maqal refused, so this Verse was revealed:-- "Do not prevent them from marrying their (former) husbands." (2.232)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4529'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:232

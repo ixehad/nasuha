@@ -1,0 +1,29 @@
+id: al-anfaal-8-33
+topics:
+- forbearance
+- why
+ayah: '8:33'
+context:
+  before:
+  - '8:31'
+  - '8:32'
+  after:
+  - '8:34'
+  - '8:35'
+story:
+  steps:
+  - text: 'Narrated Anas bin Malik: Abu Jahl said, "O Allah! If this (Qur''an) is indeed the Truth from You, then rain down on us a shower of stones from the sky or bring on us a painful torment." So Allah revealed:-- "But Allah would not punish them while you were amongst them, nor He will punish them while they seek (Allah''s) forgiveness..." (8.33) And why Allah should not punish them while they turn away (men) from Al- Masjid-al-Haram (the Sacred Mosque of Mecca)..." (8.33-34)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4648'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: makkah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '8:33'

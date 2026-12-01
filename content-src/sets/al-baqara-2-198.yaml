@@ -1,0 +1,31 @@
+id: al-baqara-2-198
+topics:
+- hajj
+- money
+- why
+ayah: 2:198
+context:
+  before:
+  - 2:196
+  - 2:197
+  after:
+  - 2:199
+  - 2:200
+story:
+  steps:
+  - text: 'Narrated Ibn `Abbas: `Ukaz, Mijanna and Dhul-Majaz were markets during the Pre-islamic Period. They (i.e. Muslims) considered it a sin to trade there during the Hajj time (i.e. season), so this Verse was revealed:-- "There is no harm for you if you seek of the Bounty of your Lord during the Hajj season." (2.198)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4519'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:198

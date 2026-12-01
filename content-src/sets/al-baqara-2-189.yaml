@@ -1,0 +1,30 @@
+id: al-baqara-2-189
+topics:
+- taqwa
+- why
+ayah: 2:189
+context:
+  before:
+  - 2:187
+  - 2:188
+  after:
+  - 2:190
+  - 2:191
+story:
+  steps:
+  - text: 'Narrated Al-Bara: In the Pre-lslamic Period when the people assumed Ihram, they would enter their houses from the back. So Allah revealed:-- "And it is not righteousness that you enter houses from the back, but the righteous man is he who fears Allah, obeys His Orders and keeps away from what He has forbidden. So enter houses through their doors." (2.189)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4512'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:189

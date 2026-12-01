@@ -1,0 +1,29 @@
+id: al-israa-17-57
+topics:
+- shirk
+- why
+ayah: '17:57'
+context:
+  before:
+  - '17:55'
+  - '17:56'
+  after:
+  - '17:58'
+  - '17:59'
+story:
+  steps:
+  - text: 'Narrated `Abdullah: Regarding the Verse: ''Those whom they call upon (worship) (like Jesus the Son of Mary or angels etc.) desire (for themselves) means of access, to their Lord....'' (17.57) (It was revealed regarding) some Jinns who used to be worshipped (by human beings). They later embraced Islam (while those people kept on worshipping them).'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4715'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '17:57'

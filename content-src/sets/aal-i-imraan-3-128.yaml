@@ -1,0 +1,30 @@
+id: aal-i-imraan-3-128
+topics:
+- authority-of-allah
+- why
+ayah: 3:128
+context:
+  before:
+  - 3:126
+  - 3:127
+  after:
+  - 3:129
+  - 3:130
+story:
+  steps:
+  - text: 'Narrated Salim''s father: That he heard Allah''s Messenger (ﷺ) on raising his head from the bowing in the last rak`a in the Fajr prayer, saying, "O Allah, curse such-and-such person and such-and-such person, and such-and-such person," after saying, "Allah hears him who sends his praises to Him, O our Lord, all praise is for you." So Allah revealed:--"Not for you (O Muhammad) (but for Allah) is the decision, verily they are indeed wrongdoers." (3.128)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4559'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:128

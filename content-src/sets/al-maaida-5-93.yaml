@@ -1,0 +1,30 @@
+id: al-maaida-5-93
+topics:
+- mercy
+- why
+ayah: 5:93
+context:
+  before:
+  - 5:91
+  - 5:92
+  after:
+  - 5:94
+  - 5:95
+story:
+  steps:
+  - text: 'Narrated Anas: The alcoholic drink which was spilled was Al-Fadikh. I used to offer alcoholic drinks to the people at the residence of Abu Talha. Then the order of prohibiting Alcoholic drinks was revealed, and the Prophet ordered somebody to announce that: Abu Talha said to me, "Go out and see what this voice (this announcement ) is." I went out and (on coming back) said, "This is somebody announcing that alcoholic beverages have been prohibited." Abu Talha said to me, "Go and spill it (i.e. the wine)," Then it (alcoholic drinks) was seen flowing through the streets of Medina. At that time the wine was Al-Fadikh. The people said, "Some people (Muslims) were killed (during the battle of Uhud) while wine was in their stomachs." So Allah revealed: "On those who believe and do good deeds there is no blame for what they ate (in the past)." (5.93)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4620'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 5:93

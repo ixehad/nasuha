@@ -1,0 +1,29 @@
+id: al-qamar-54-46
+topics:
+- akhirah
+- why
+ayah: '54:46'
+context:
+  before:
+  - '54:44'
+  - '54:45'
+  after:
+  - '54:47'
+  - '54:48'
+story:
+  steps:
+  - text: 'Narrated Yusuf bin Mahik: I was in the house of `Aisha, the mother of the Believers. She said, "This revelation: "Nay, but the Hour is their appointed time (for their full recompense); and the Hour will be more previous and most bitter." (54.46) was revealed to Muhammad at Mecca while I was a playfull little girl."'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4876'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '54:46'

@@ -1,0 +1,30 @@
+id: aal-i-imraan-3-77
+topics:
+- money
+- why
+ayah: 3:77
+context:
+  before:
+  - 3:75
+  - 3:76
+  after:
+  - 3:78
+  - 3:79
+story:
+  steps:
+  - text: 'Narrated `Abdullah bin Abu `Aufa: A man displayed some merchandise in the market and took an oath that he had been offered a certain price for it while in fact he had not, in order to cheat a man from the Muslims. So then was revealed:-- "Verily! Those who purchase a small gain at the cost of Allah''s Covenant and their oaths..."(3.77)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4551'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:77

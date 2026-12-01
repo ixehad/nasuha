@@ -1,0 +1,30 @@
+id: al-ahzaab-33-53
+topics:
+- character
+- why
+ayah: '33:53'
+context:
+  before:
+  - '33:51'
+  - '33:52'
+  after:
+  - '33:54'
+  - '33:55'
+story:
+  steps:
+  - text: 'Narrated Anas bin Malik: I of all the people know best this verse of Al-Hijab. When Allah''s Messenger (ﷺ) married Zainab bint Jahsh she was with him in the house and he prepared a meal and invited the people (to it). They sat down (after finishing their meal) and started chatting. So the Prophet (ﷺ) went out and then returned several times while they were still sitting and talking. So Allah revealed the Verse: ''O you who believe! Enter not the Prophet''s houses until leave is given to you for a meal, (and then) not (so early as) to wait for its preparation .....ask them from behind a screen.'' (33.53) So the screen was set up and the people went away.'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4792'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:53'

@@ -1,0 +1,30 @@
+id: al-maaida-5-101
+topics:
+- speaking-without-knowledge
+- why
+ayah: 5:101
+context:
+  before:
+  - 5:99
+  - 5:100
+  after:
+  - 5:102
+  - 5:103
+story:
+  steps:
+  - text: 'Narrated Ibn `Abbas: Some people were asking Allah''s Messenger (ﷺ) questions mockingly. A man would say, "Who is my father?" Another man whose she-camel had gone astray would say, "Where is my she-camel? "So Allah revealed this Verse in this connection: "O you who believe! Ask not about things which, if made plain to you, may cause you trouble." (5.101)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4622'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 5:101

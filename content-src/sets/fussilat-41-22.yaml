@@ -1,0 +1,30 @@
+id: fussilat-41-22
+topics:
+- knowledge-of-allah
+- why
+ayah: '41:22'
+context:
+  before:
+  - '41:20'
+  - '41:21'
+  after:
+  - '41:23'
+  - '41:24'
+story:
+  steps:
+  - text: 'Narrated Ibn Mas`ud: (regarding) the Verse: ''And you have not been screening against yourself lest your ears, and your eyes and your skins should testify against you..'' (41.22) While two persons from Quraish and their brotherin- law from Thaqif (or two persons from Thaqif and their brother-in-law from Quraish) were in a house, they said to each other, "Do you think that Allah hears our talks?" Some said, "He hears a portion thereof" Others said, "If He can hear a portion of it, He can hear all of it." Then the following Verse was revealed: ''And you have not been screening against yourself lest your ears, and your eyes and your skins should testify against you...'' (41.22)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4816'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: makkah
+  order: 61
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '41:22'

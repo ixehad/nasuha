@@ -1,0 +1,30 @@
+id: al-maaida-5-89
+topics:
+- keeping-promises
+- why
+ayah: 5:89
+context:
+  before:
+  - 5:87
+  - 5:88
+  after:
+  - 5:90
+  - 5:91
+story:
+  steps:
+  - text: 'Narrated `Aisha: This Verse: "Allah will not punish you for what is unintentional in your oaths." (5.89) was revealed about a man''s state men (during his talk), "No, by Allah," and "Yes, by Allah."'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4613'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 5:89

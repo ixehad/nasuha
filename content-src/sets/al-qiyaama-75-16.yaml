@@ -1,0 +1,30 @@
+id: al-qiyaama-75-16
+topics:
+- revelation
+- why
+ayah: '75:16'
+context:
+  before:
+  - '75:14'
+  - '75:15'
+  after:
+  - '75:17'
+  - '75:18'
+story:
+  steps:
+  - text: 'Narrated Ibn `Abbas: The Prophet (ﷺ) used to move his tongue when the divine Inspiration was being revealed to him. (Sufyan, a subnarrator, demonstrated (how the Prophet (ﷺ) used to move his lips) and added. "In order to memorize it." So Allah revealed: "Move not your tongue concerning (the Qur''an) to make haste therewith." (75.16)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4927'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: makkah
+  order: 31
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '75:16'

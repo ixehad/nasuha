@@ -1,0 +1,30 @@
+id: aal-i-imraan-3-122
+topics:
+- seerah
+- why
+ayah: 3:122
+context:
+  before:
+  - 3:120
+  - 3:121
+  after:
+  - 3:123
+  - 3:124
+story:
+  steps:
+  - text: 'Narrated Jabir bin `Abdullah: The Verse:--"When two parties from among you were about to lose heart, but Allah was their Protector," (3.122) was revealed concerning us, and we were the two parties, i.e. Banu Haritha and Banu Salama, and we do not wish (that it had not been revealed) or I would not have been pleased (if it had not been revealed), for Allah says:--"...Allah was their Protector."'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4558'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:122

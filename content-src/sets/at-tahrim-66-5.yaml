@@ -1,0 +1,30 @@
+id: at-tahrim-66-5
+topics:
+- seerah
+- why
+ayah: '66:5'
+context:
+  before:
+  - '66:3'
+  - '66:4'
+  after:
+  - '66:6'
+  - '66:7'
+story:
+  steps:
+  - text: 'Narrated `Umar: The wives of the Prophet (ﷺ) out of their jealousy, backed each other against the Prophet, so I said to them, "It may be, if he divorced you all, that Allah will give him, instead of you wives better than you." So this Verse was revealed. (66.5)'
+    lang: en
+  refs:
+  - book: Sahih al-Bukhari
+    number: '4916'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 107
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '66:5'
