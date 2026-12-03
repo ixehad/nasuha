@@ -1,0 +1,30 @@
+id: al-baqara-2-115
+topics:
+- salah
+- why
+ayah: 2:115
+context:
+  before:
+  - 2:113
+  - 2:114
+  after:
+  - 2:116
+  - 2:117
+story:
+  steps:
+  - text: 'Ibn ''Umar reported that the Messenger of Allah (ﷺ) used to say prayer on his camel while coming from Mecca to Medina, in whatever direction his face had turned; and its was (in this context) that this verse was revealed: " So whether you turn thither is Allah''s face" (ii. 115).'
+    lang: en
+  refs:
+  - book: Sahih Muslim
+    number: 700c
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:115

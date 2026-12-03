@@ -1,0 +1,31 @@
+id: al-an-aam-6-52
+topics:
+- humility
+- seerah
+- why
+ayah: '6:52'
+context:
+  before:
+  - '6:50'
+  - '6:51'
+  after:
+  - '6:53'
+  - '6:54'
+story:
+  steps:
+  - text: 'Sa''d reported: This verse was revealed in relation to six persons and I and Ibn Mas''ud were amongst them. The polytheists said to him (the Holy Prophet): Do not keep such persons near you. It was upon this that (this verse was revealed):" Drive not away those who call upon their Lord morning and evening desiring only His pleasure" (vi. 52).'
+    lang: en
+  refs:
+  - book: Sahih Muslim
+    number: 2413a
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '6:52'

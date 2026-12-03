@@ -1,6 +1,7 @@
 id: al-qamar-54-49
 topics:
 - divine-decree
+- why
 ayah: '54:49'
 context:
   before:
@@ -9,6 +10,15 @@ context:
   after:
   - '54:50'
   - '54:51'
+story:
+  steps:
+  - text: 'Abu Huraira reported that the polytheists of the Quraish came to have an argument with Allah''s Messenger (ﷺ) in regard to Destiny and then this verse was revealed: " On the day when they are dragged into the Fire upon their faces, taste the touch of Fire. Surely, We have created everything according to a measure" (liv. 48).'
+    lang: en
+  refs:
+  - book: Sahih Muslim
+    number: 2657a
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: makkah
   order: 37

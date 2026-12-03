@@ -1,0 +1,30 @@
+id: al-baqara-2-144
+topics:
+- salah
+- why
+ayah: 2:144
+context:
+  before:
+  - 2:142
+  - 2:143
+  after:
+  - 2:145
+  - 2:146
+story:
+  steps:
+  - text: 'Anas reported: The Messenger of Allah (ﷺ) used to pray towards Bait-ul-Maqdis, that it was revealed (to him):" Indeed We see the turning of the face to heaven, wherefore We shall assuredly cause thee to turn towards Qibla which shall please thee. So turn thy face towards the sacred Mosque (Ka''ba)" (ii. 144). A person from Banu Salama was going; (he found the people) in ruk''u (while) praying the dawn prayer and they had said one rak''ah. He said in a loud voice: Listen! the Qibla has been changed and they turned towards (the new) Qibla (Ka''ba) in that very state.'
+    lang: en
+  refs:
+  - book: Sahih Muslim
+    number: '527'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:144
