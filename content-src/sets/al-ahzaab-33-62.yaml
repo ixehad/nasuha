@@ -1,0 +1,20 @@
+id: al-ahzaab-33-62
+topics:
+- divine-ways
+ayah: 33:62
+context:
+  before:
+  - 33:60
+  - 33:61
+  after:
+  - 33:63
+  - 33:64
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 33:62

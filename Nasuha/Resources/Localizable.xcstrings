@@ -383,6 +383,17 @@
         }
       }
     },
+    "A ruler's kindness to people": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শাসকের কোমলতা"
+          }
+        }
+      }
+    },
     "A story of revelation": {
       "extractionState": "manual",
       "localizations": {
@@ -489,6 +500,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পরে"
+          }
+        }
+      }
+    },
+    "Age of responsibility": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "দায়িত্বের বয়স"
           }
         }
       }
@@ -1285,6 +1307,17 @@
         }
       }
     },
+    "Allah's ways with nations": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জাতিদের সাথে আল্লাহর নিয়ম"
+          }
+        }
+      }
+    },
     "Always in context": {
       "extractionState": "manual",
       "localizations": {
@@ -2065,6 +2098,17 @@
         }
       }
     },
+    "Checking news before acting": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "খবর যাচাই করা"
+          }
+        }
+      }
+    },
     "Children": {
       "extractionState": "manual",
       "localizations": {
@@ -2138,6 +2182,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "GitHub-এ কোড"
+          }
+        }
+      }
+    },
+    "Concessions and ease in the law": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিধানে ছাড় ও সহজতা"
+          }
+        }
+      }
+    },
+    "Consultation (Shura)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পরামর্শ (শূরা)"
           }
         }
       }
@@ -2384,6 +2450,17 @@
         }
       }
     },
+    "Duties Allah gives": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর দেওয়া দায়িত্ব"
+          }
+        }
+      }
+    },
     "Each prophet spoke his people's language": {
       "extractionState": "manual",
       "localizations": {
@@ -2556,6 +2633,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "ব্যাখ্যা"
+          }
+        }
+      }
+    },
+    "False testimony": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মিথ্যা সাক্ষ্য"
           }
         }
       }
@@ -3088,6 +3176,17 @@
         }
       }
     },
+    "Human dignity": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মানুষের মর্যাদা"
+          }
+        }
+      }
+    },
     "Hunting": {
       "extractionState": "manual",
       "localizations": {
@@ -3220,6 +3319,17 @@
         }
       }
     },
+    "Judging without guesswork": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অনুমানে বিচার না করা"
+          }
+        }
+      }
+    },
     "Jumu'ah (Friday)": {
       "extractionState": "manual",
       "localizations": {
@@ -3249,6 +3359,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "ন্যায়বিচার ও মানুষ"
+          }
+        }
+      }
+    },
+    "Justice and law": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ন্যায়বিচার ও বিধান"
           }
         }
       }
@@ -5695,6 +5816,17 @@
         }
       }
     },
+    "Suicide": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আত্মহত্যা"
+          }
+        }
+      }
+    },
     "Support Nasuha": {
       "extractionState": "manual",
       "localizations": {
@@ -5761,6 +5893,17 @@
         }
       }
     },
+    "Taking a life": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মানুষ হত্যা"
+          }
+        }
+      }
+    },
     "Tap Report a mistake. We fix it in the next update, in sha Allah.": {
       "extractionState": "manual",
       "localizations": {
@@ -5823,6 +5966,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কিয়ামত দিবসের ভয়াবহতা"
+          }
+        }
+      }
+    },
+    "Testimony": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সাক্ষ্য"
           }
         }
       }
@@ -6630,6 +6784,17 @@
         }
       }
     },
+    "The truth (Al-Haqq)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সত্য (আল-হক)"
+          }
+        }
+      }
+    },
     "The two sons of Adam": {
       "extractionState": "manual",
       "localizations": {
@@ -6714,6 +6879,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "এই বর্ণনাটি আপাতত শুধু %@ ভাষায় পাওয়া যাচ্ছে।"
+          }
+        }
+      }
+    },
+    "Those in authority": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "দায়িত্বশীলদের আনুগত্য"
           }
         }
       }

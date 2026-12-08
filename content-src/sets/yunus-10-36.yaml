@@ -1,0 +1,20 @@
+id: yunus-10-36
+topics:
+- no-conjecture
+ayah: '10:36'
+context:
+  before:
+  - '10:34'
+  - '10:35'
+  after:
+  - '10:37'
+  - '10:38'
+when:
+  place: makkah
+  order: 51
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '10:36'

@@ -1,0 +1,20 @@
+id: an-najm-53-28
+topics:
+- no-conjecture
+ayah: '53:28'
+context:
+  before:
+  - '53:26'
+  - '53:27'
+  after:
+  - '53:29'
+  - '53:30'
+when:
+  place: makkah
+  order: 23
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '53:28'

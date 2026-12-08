@@ -1,0 +1,20 @@
+id: faatir-35-43
+topics:
+- divine-ways
+ayah: '35:43'
+context:
+  before:
+  - '35:41'
+  - '35:42'
+  after:
+  - '35:44'
+  - '35:45'
+when:
+  place: makkah
+  order: 43
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '35:43'

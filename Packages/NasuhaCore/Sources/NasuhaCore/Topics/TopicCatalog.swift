@@ -523,6 +523,23 @@ public enum TopicCatalog {
             Topic(id: "foolish-wealth", label: "Wealth of those who can't manage it", isFeatured: false),
             Topic(id: "peoples-wealth", label: "Other people's wealth", isFeatured: false),
         ]),
+        TopicGroup(id: "justice-law", title: "Justice and law", note: nil, topics: [
+            Topic(id: "testimony", label: "Testimony", isFeatured: false),
+            Topic(id: "false-testimony", label: "False testimony", isFeatured: false),
+            Topic(id: "verify-news", label: "Checking news before acting", isFeatured: false),
+            Topic(id: "no-conjecture", label: "Judging without guesswork", isFeatured: false),
+            Topic(id: "truth", label: "The truth (Al-Haqq)", isFeatured: false),
+            Topic(id: "murder", label: "Taking a life", isFeatured: false),
+            Topic(id: "suicide", label: "Suicide", isFeatured: false),
+            Topic(id: "concessions", label: "Concessions and ease in the law", isFeatured: false),
+            Topic(id: "responsibility-age", label: "Age of responsibility", isFeatured: false),
+            Topic(id: "taklif", label: "Duties Allah gives", isFeatured: false),
+            Topic(id: "human-dignity", label: "Human dignity", isFeatured: false),
+            Topic(id: "divine-ways", label: "Allah's ways with nations", isFeatured: false),
+            Topic(id: "shura", label: "Consultation (Shura)", isFeatured: false),
+            Topic(id: "authority", label: "Those in authority", isFeatured: false),
+            Topic(id: "just-ruler", label: "A ruler's kindness to people", isFeatured: false),
+        ]),
     ]
 
     public static let all: [Topic] = groups.flatMap(\.topics)

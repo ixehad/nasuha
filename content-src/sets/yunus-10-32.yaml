@@ -1,0 +1,20 @@
+id: yunus-10-32
+topics:
+- truth
+ayah: '10:32'
+context:
+  before:
+  - '10:30'
+  - '10:31'
+  after:
+  - '10:33'
+  - '10:34'
+when:
+  place: makkah
+  order: 51
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '10:32'
