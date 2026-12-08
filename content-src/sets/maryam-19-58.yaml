@@ -1,0 +1,19 @@
+id: maryam-19-58
+topics:
+- sujud-tilawah
+ayah: '19:58'
+context:
+  before:
+  - '19:56'
+  - '19:57'
+  after:
+  - '19:59'
+  - 19:60
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '19:58'

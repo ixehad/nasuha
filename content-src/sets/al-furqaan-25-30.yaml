@@ -1,0 +1,20 @@
+id: al-furqaan-25-30
+topics:
+- abandoning-quran
+ayah: '25:30'
+context:
+  before:
+  - '25:28'
+  - '25:29'
+  after:
+  - '25:31'
+  - '25:32'
+when:
+  place: makkah
+  order: 42
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '25:30'

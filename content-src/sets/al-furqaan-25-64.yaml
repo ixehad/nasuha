@@ -1,0 +1,20 @@
+id: al-furqaan-25-64
+topics:
+- night-prayer
+ayah: 25:64
+context:
+  before:
+  - 25:62
+  - 25:63
+  after:
+  - 25:65
+  - 25:66
+when:
+  place: makkah
+  order: 42
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 25:64

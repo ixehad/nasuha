@@ -1,0 +1,20 @@
+id: al-baqara-2-150
+topics:
+- qibla
+ayah: 2:150
+context:
+  before:
+  - 2:148
+  - 2:149
+  after:
+  - 2:151
+  - 2:152
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:150

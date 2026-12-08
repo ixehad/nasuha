@@ -1,0 +1,20 @@
+id: an-nisaa-4-101
+topics:
+- travel-prayer
+ayah: 4:101
+context:
+  before:
+  - 4:99
+  - 4:100
+  after:
+  - 4:102
+  - 4:103
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 4:101

@@ -1,0 +1,19 @@
+id: al-israa-17-79
+topics:
+- night-prayer
+ayah: 17:79
+context:
+  before:
+  - 17:77
+  - 17:78
+  after:
+  - 17:80
+  - 17:81
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 17:79

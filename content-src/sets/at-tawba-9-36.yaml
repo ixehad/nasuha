@@ -1,0 +1,20 @@
+id: at-tawba-9-36
+topics:
+- sacred-months
+ayah: '9:36'
+context:
+  before:
+  - '9:34'
+  - '9:35'
+  after:
+  - '9:37'
+  - '9:38'
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '9:36'

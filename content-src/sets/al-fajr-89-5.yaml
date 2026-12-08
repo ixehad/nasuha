@@ -1,0 +1,20 @@
+id: al-fajr-89-5
+topics:
+- oath
+ayah: '89:5'
+context:
+  before:
+  - '89:3'
+  - '89:4'
+  after:
+  - '89:6'
+  - '89:7'
+when:
+  place: makkah
+  order: 10
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '89:5'

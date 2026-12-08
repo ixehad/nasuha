@@ -1,0 +1,20 @@
+id: at-tawba-9-104
+topics:
+- sadaqah
+ayah: 9:104
+context:
+  before:
+  - 9:102
+  - 9:103
+  after:
+  - 9:105
+  - 9:106
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 9:104

@@ -1,0 +1,20 @@
+id: al-hashr-59-21
+topics:
+- quran-greatness
+ayah: '59:21'
+context:
+  before:
+  - '59:19'
+  - '59:20'
+  after:
+  - '59:22'
+  - '59:23'
+when:
+  place: madinah
+  order: 101
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '59:21'

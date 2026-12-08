@@ -1,0 +1,20 @@
+id: al-baqara-2-270
+topics:
+- vows
+ayah: 2:270
+context:
+  before:
+  - 2:268
+  - 2:269
+  after:
+  - 2:271
+  - 2:272
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:270

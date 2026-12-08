@@ -1,0 +1,20 @@
+id: al-waaqia-56-76
+topics:
+- oath
+ayah: 56:76
+context:
+  before:
+  - 56:74
+  - 56:75
+  after:
+  - 56:77
+  - 56:78
+when:
+  place: makkah
+  order: 46
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 56:76

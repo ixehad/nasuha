@@ -1,0 +1,20 @@
+id: hud-11-3
+topics:
+- istighfar
+ayah: '11:3'
+context:
+  before:
+  - '11:1'
+  - '11:2'
+  after:
+  - '11:4'
+  - '11:5'
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '11:3'

@@ -1,0 +1,20 @@
+id: at-tawba-9-103
+topics:
+- zakat
+ayah: 9:103
+context:
+  before:
+  - 9:101
+  - 9:102
+  after:
+  - 9:104
+  - 9:105
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 9:103

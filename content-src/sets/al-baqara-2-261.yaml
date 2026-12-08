@@ -1,0 +1,20 @@
+id: al-baqara-2-261
+topics:
+- spending
+ayah: 2:261
+context:
+  before:
+  - 2:259
+  - 2:260
+  after:
+  - 2:262
+  - 2:263
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:261

@@ -1,0 +1,20 @@
+id: al-waaqia-56-77
+topics:
+- quran-greatness
+ayah: 56:77
+context:
+  before:
+  - 56:75
+  - 56:76
+  after:
+  - 56:78
+  - 56:79
+when:
+  place: makkah
+  order: 46
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 56:77

@@ -1,0 +1,18 @@
+id: al-hijr-15-99
+topics:
+- worship
+ayah: 15:99
+context:
+  before:
+  - 15:97
+  - 15:98
+  after: []
+when:
+  place: makkah
+  order: 54
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 15:99

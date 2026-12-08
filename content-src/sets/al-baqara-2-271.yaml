@@ -1,0 +1,20 @@
+id: al-baqara-2-271
+topics:
+- sadaqah
+ayah: 2:271
+context:
+  before:
+  - 2:269
+  - 2:270
+  after:
+  - 2:272
+  - 2:273
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:271

@@ -321,6 +321,17 @@
         }
       }
     },
+    "'Umrah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "উমরা"
+          }
+        }
+      }
+    },
     "+%lld days": {
       "extractionState": "manual",
       "localizations": {
@@ -379,6 +390,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "একটি আয়াতের শানে নুযূল"
+          }
+        }
+      }
+    },
+    "Abandoning the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআন পরিত্যাগ করা"
           }
         }
       }
@@ -841,6 +863,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আল-মালিক (অধিপতি)"
+          }
+        }
+      }
+    },
+    "Al-Masjid al-Haram": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মসজিদুল হারাম"
           }
         }
       }
@@ -1867,6 +1900,17 @@
         }
       }
     },
+    "Bowing and prostration": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "রুকু ও সিজদা"
+          }
+        }
+      }
+    },
     "CC BY 3.0, used unchanged": {
       "extractionState": "manual",
       "localizations": {
@@ -1933,6 +1977,17 @@
         }
       }
     },
+    "Charity without reminders or harm": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "খোঁটা ও কষ্ট ছাড়া দান"
+          }
+        }
+      }
+    },
     "Children": {
       "extractionState": "manual",
       "localizations": {
@@ -1951,6 +2006,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "অন্যভাবে বিষয় বেছে নিন"
+          }
+        }
+      }
+    },
+    "Clear and ambiguous ayahs": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মুহকাম ও মুতাশাবিহ আয়াত"
           }
         }
       }
@@ -2098,6 +2164,17 @@
         }
       }
     },
+    "Departing from 'Arafat": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আরাফাত থেকে প্রত্যাবর্তন"
+          }
+        }
+      }
+    },
     "Descriptions of Jannah": {
       "extractionState": "manual",
       "localizations": {
@@ -2116,6 +2193,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "যুলকারনাইন"
+          }
+        }
+      }
+    },
+    "Distorting the word of Allah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর বাণী বিকৃত করা"
           }
         }
       }
@@ -2813,6 +2901,17 @@
         }
       }
     },
+    "Judging by what Allah revealed": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর নাযিলকৃত বিধান অনুযায়ী বিচার"
+          }
+        }
+      }
+    },
     "Jumu'ah (Friday)": {
       "extractionState": "manual",
       "localizations": {
@@ -3018,6 +3117,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "শোনা"
+          }
+        }
+      }
+    },
+    "Listening to the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআন শোনা"
           }
         }
       }
@@ -3517,6 +3627,17 @@
         }
       }
     },
+    "Night prayer (Qiyam al-Layl)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "রাতের নামায (কিয়ামুল লাইল)"
+          }
+        }
+      }
+    },
     "No AI writes the content": {
       "extractionState": "manual",
       "localizations": {
@@ -3638,6 +3759,17 @@
         }
       }
     },
+    "Oaths in the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআনের শপথ"
+          }
+        }
+      }
+    },
     "Off": {
       "extractionState": "manual",
       "localizations": {
@@ -3744,6 +3876,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সম্মানের জন্য আরবি শুধু অ্যাপের ভেতরে দেখানো হয়"
+          }
+        }
+      }
+    },
+    "Parables in the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআনের উপমা"
           }
         }
       }
@@ -3946,6 +4089,17 @@
         }
       }
     },
+    "Prayer while travelling": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সফরে নামায"
+          }
+        }
+      }
+    },
     "Previous": {
       "extractionState": "manual",
       "localizations": {
@@ -4111,6 +4265,17 @@
         }
       }
     },
+    "Prostrations of recitation": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তিলাওয়াতের সিজদা"
+          }
+        }
+      }
+    },
     "Punishment (Adhab)": {
       "extractionState": "manual",
       "localizations": {
@@ -4129,6 +4294,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আত্মশুদ্ধি"
+          }
+        }
+      }
+    },
+    "Purity (Taharah)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পবিত্রতা (তাহারাত)"
           }
         }
       }
@@ -4287,6 +4463,17 @@
         }
       }
     },
+    "Recitation in prayer": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নামাযে কিরাআত"
+          }
+        }
+      }
+    },
     "Reciter": {
       "extractionState": "manual",
       "localizations": {
@@ -4298,6 +4485,17 @@
         }
       }
     },
+    "Reciting the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআন তিলাওয়াত"
+          }
+        }
+      }
+    },
     "References and sources": {
       "extractionState": "manual",
       "localizations": {
@@ -4305,6 +4503,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "তথ্যসূত্র ও উৎস"
+          }
+        }
+      }
+    },
+    "Remembrance of Allah (Dhikr)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর যিকির"
           }
         }
       }
@@ -4463,6 +4672,17 @@
         }
       }
     },
+    "Sadaqah (charity)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সাদাকা (দান)"
+          }
+        }
+      }
+    },
     "Salah & worship": {
       "extractionState": "manual",
       "localizations": {
@@ -4558,6 +4778,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সঠিক সময় নিয়ে আলেমদের মতভেদ আছে, তাই একটি পরিসর দেখানো হয়েছে।"
+          }
+        }
+      }
+    },
+    "Seeking forgiveness (Istighfar)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ক্ষমা প্রার্থনা (ইস্তিগফার)"
+          }
+        }
+      }
+    },
+    "Seeking refuge before reciting": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তিলাওয়াতের আগে আশ্রয় প্রার্থনা"
           }
         }
       }
@@ -4701,6 +4943,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আমরা যে উৎস ব্যবহার করি"
+          }
+        }
+      }
+    },
+    "Spending for Allah's sake": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর পথে ব্যয়"
           }
         }
       }
@@ -5189,6 +5442,17 @@
         }
       }
     },
+    "The greatness of the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআনের মাহাত্ম্য"
+          }
+        }
+      }
+    },
     "The Hereafter is better than this world": {
       "extractionState": "manual",
       "localizations": {
@@ -5200,6 +5464,28 @@
         }
       }
     },
+    "The Ka'bah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কা'বা"
+          }
+        }
+      }
+    },
+    "The masjid": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মসজিদ"
+          }
+        }
+      }
+    },
     "The mission of the Messenger ﷺ": {
       "extractionState": "manual",
       "localizations": {
@@ -5207,6 +5493,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "রাসূল ﷺ-এর দায়িত্ব"
+          }
+        }
+      }
+    },
+    "The months of Hajj": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হজ্জের মাসসমূহ"
           }
         }
       }
@@ -5475,6 +5772,17 @@
         }
       }
     },
+    "The Qibla": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কিবলা"
+          }
+        }
+      }
+    },
     "The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you.": {
       "extractionState": "manual",
       "localizations": {
@@ -5570,6 +5878,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "রোমানদের বিজয়"
+          }
+        }
+      }
+    },
+    "The sacred months": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সম্মানিত মাসসমূহ"
           }
         }
       }
@@ -5680,6 +5999,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মুহাম্মাদ ﷺ-এর উম্মত"
+          }
+        }
+      }
+    },
+    "The virtue of those who pray": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নামাযীদের মর্যাদা"
           }
         }
       }
@@ -5948,6 +6278,17 @@
         }
       }
     },
+    "Vows": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মানত"
+          }
+        }
+      }
+    },
     "We check everything with care, but we are human. If you find a mistake, tap Report a mistake and we will fix it, in sha Allah.": {
       "extractionState": "manual",
       "localizations": {
@@ -6087,6 +6428,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "দুশ্চিন্তা ও আল্লাহর উপর ভরসা"
+          }
+        }
+      }
+    },
+    "Worship ('Ibadah)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইবাদত"
+          }
+        }
+      }
+    },
+    "Worship and the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইবাদত ও কুরআন"
           }
         }
       }
@@ -6318,6 +6681,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নবী ﷺ-এর বয়স তখন প্রায় %@ (আনুমানিক)"
+          }
+        }
+      }
+    },
+    "Zakat": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "যাকাত"
           }
         }
       }

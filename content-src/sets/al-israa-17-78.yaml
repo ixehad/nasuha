@@ -1,0 +1,19 @@
+id: al-israa-17-78
+topics:
+- recitation-prayer
+ayah: 17:78
+context:
+  before:
+  - 17:76
+  - 17:77
+  after:
+  - 17:79
+  - 17:80
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 17:78

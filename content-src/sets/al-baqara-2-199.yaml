@@ -1,0 +1,20 @@
+id: al-baqara-2-199
+topics:
+- arafat
+ayah: 2:199
+context:
+  before:
+  - 2:197
+  - 2:198
+  after:
+  - 2:200
+  - 2:201
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:199

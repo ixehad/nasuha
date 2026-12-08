@@ -1,0 +1,20 @@
+id: al-baqara-2-21
+topics:
+- worship
+ayah: '2:21'
+context:
+  before:
+  - '2:19'
+  - '2:20'
+  after:
+  - '2:22'
+  - '2:23'
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '2:21'

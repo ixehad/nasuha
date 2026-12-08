@@ -1,0 +1,20 @@
+id: al-a-raaf-7-204
+topics:
+- listening
+ayah: 7:204
+context:
+  before:
+  - 7:202
+  - 7:203
+  after:
+  - 7:205
+  - 7:206
+when:
+  place: makkah
+  order: 39
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 7:204

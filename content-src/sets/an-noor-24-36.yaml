@@ -1,0 +1,20 @@
+id: an-noor-24-36
+topics:
+- masjid
+ayah: '24:36'
+context:
+  before:
+  - '24:34'
+  - '24:35'
+  after:
+  - '24:37'
+  - '24:38'
+when:
+  place: madinah
+  order: 102
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '24:36'

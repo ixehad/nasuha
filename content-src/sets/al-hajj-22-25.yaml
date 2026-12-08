@@ -1,0 +1,20 @@
+id: al-hajj-22-25
+topics:
+- masjid-al-haram
+ayah: '22:25'
+context:
+  before:
+  - '22:23'
+  - '22:24'
+  after:
+  - '22:26'
+  - '22:27'
+when:
+  place: madinah
+  order: 103
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '22:25'

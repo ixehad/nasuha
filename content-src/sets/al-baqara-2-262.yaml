@@ -1,0 +1,20 @@
+id: al-baqara-2-262
+topics:
+- no-reminders-charity
+ayah: 2:262
+context:
+  before:
+  - 2:260
+  - 2:261
+  after:
+  - 2:263
+  - 2:264
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:262

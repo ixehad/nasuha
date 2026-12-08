@@ -1,0 +1,20 @@
+id: al-inshiqaaq-84-21
+topics:
+- sujud-tilawah
+ayah: '84:21'
+context:
+  before:
+  - '84:19'
+  - '84:20'
+  after:
+  - '84:22'
+  - '84:23'
+when:
+  place: makkah
+  order: 83
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '84:21'

@@ -1,0 +1,20 @@
+id: at-tawba-9-18
+topics:
+- masjid
+ayah: '9:18'
+context:
+  before:
+  - '9:16'
+  - '9:17'
+  after:
+  - '9:19'
+  - '9:20'
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '9:18'

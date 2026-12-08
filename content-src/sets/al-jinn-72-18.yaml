@@ -1,0 +1,20 @@
+id: al-jinn-72-18
+topics:
+- masjid
+ayah: '72:18'
+context:
+  before:
+  - '72:16'
+  - '72:17'
+  after:
+  - '72:19'
+  - '72:20'
+when:
+  place: makkah
+  order: 40
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '72:18'
