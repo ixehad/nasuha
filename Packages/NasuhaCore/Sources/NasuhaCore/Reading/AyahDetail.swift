@@ -76,7 +76,10 @@ public struct AyahDetailLoader {
     }
 
     /// `extraTafsirLanguages` adds explanations in languages that have no chosen translation, such as Arabic.
-    public func load(setID: String, preferredTranslations: [String], extraTafsirLanguages: [String] = []) throws -> AyahDetail? {
+    /// `storyLanguage` is the app's language: a story is shown in it when the source has it,
+    /// otherwise in the first reading language it exists in.
+    public func load(setID: String, preferredTranslations: [String], extraTafsirLanguages: [String] = [],
+                     storyLanguage: String? = nil) throws -> AyahDetail? {
         guard let set = try store.ayahSet(id: setID), let ayah = try store.ayah(set.ayah) else { return nil }
         let sources = try resolveSources(preferred: preferredTranslations)
         let sourceKeys = sources.map(\.key)
@@ -113,7 +116,8 @@ public struct AyahDetailLoader {
         var oneLine: String?
         if let story = set.story {
             let available = story.steps.map(\.language)
-            let language = languages.first(where: available.contains) ?? available.first
+            let order = [storyLanguage].compactMap { $0 } + languages
+            let language = order.first(where: available.contains) ?? available.first
             steps = story.steps.filter { $0.language == language }
             if let line = story.oneLine, let lineLanguage = story.oneLineLanguage, languages.contains(lineLanguage) {
                 oneLine = line

@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated `Aishah: May Allah bestow His Mercy on the early emigrant women. When Allah revealed: "... and to draw their veils all over their Juyubihinna (i.e., their bodies, faces, necks and bosoms)..." (V.24:31) they tore their Murat (woolen dresses or waist-binding clothes or aprons etc.) and covered their heads and faces with those torn Muruts.'
     lang: en
+  - text: "‘আয়িশাহ (রাঃ) থেকে বর্ণিতঃ আল্লাহ্ তা‘আলা প্রাথমিক যুগের মুহাজির মহিলাদের উপর রহম করুন, যখন আল্লাহ্ তা‘আলা এ আয়াত “তাদের গ্রীবা ও বক্ষদেশ যেন ওড়না দ্বারা আবৃত করে” অবতীর্ণ করলেন, তখন তারা নিজ চাদর ছিঁড়ে তা দিয়ে মুখমণ্ডল ঢাকল। [৪৭৫৯] (আ.প্র. অনুচ্ছেদ, ই.ফা. অনুচ্ছেদ)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4758'

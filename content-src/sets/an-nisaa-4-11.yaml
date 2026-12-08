@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Jabir: The Prophet (ﷺ) and Abu Bakr came on foot to pay me a visit (during my illness) at Banu Salama''s (dwellings). The Prophet (ﷺ) found me unconscious, so he asked for water and performed the ablution from it and sprinkled some water over it. I came to my senses and said, "O Allah''s Messenger (ﷺ)! What do you order me to do as regards my wealth?" So there was revealed:-- "Allah commands you as regards your children''s (inheritance):" (4.11)'
     lang: en
+  - text: "ইবরাহীম ইবনে মুসা (রাহঃ) ......... জাবির (রাযিঃ) থেকে বর্ণিত। তিনি বলেন, নবী (ﷺ) এবং আবু বকর (রাযিঃ) বনী সালামা গোত্রে পদব্রজে আমার রোগ সম্পর্কে খোঁজ– খবর নিতে গিয়েছিলেন। অনন্তর নবী (ﷺ) আমাকে অচেতন অবস্থায় দেখতে পেলেন। কাজেই তিনি পানি আনালেন এবং ওযু করে ওযুর পানি আমার উপর ছিটিয়ে দিলেন। তখন আমি হুঁশ ফিরে পেলাম। তখন আমি বললাম, হে আল্লাহর রাসূল! আমার সম্পত্তিতে কি ব্যবস্থা গ্রহণ করতে আপনি আমাকে নির্দেশ দেবেন? তখন এ আয়াত নাযিল হলঃ يُوصِيكُمُ اللَّهُ فِي أَوْلاَدِكُمْ"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4577'

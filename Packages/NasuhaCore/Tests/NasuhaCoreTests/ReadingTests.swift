@@ -55,8 +55,17 @@ final class AyahDetailTests: XCTestCase {
     func testOneLineHiddenWhenNotInAReadingLanguage() throws {
         let detail = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"]))
         XCTAssertNil(detail.oneLine, "an English summary is not shown as if it were Bangla")
-        // The story itself is still shown, in the language the source has.
-        XCTAssertEqual(detail.storySteps.map(\.language), ["en", "en"])
+        XCTAssertEqual(detail.storySteps.map(\.text), ["FIXTURE STEP BN"])
+    }
+
+    func testStoryFollowsTheAppLanguage() throws {
+        let bangla = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_en"], storyLanguage: "bn"))
+        XCTAssertEqual(bangla.storySteps.map(\.text), ["FIXTURE STEP BN"])
+        let english = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"], storyLanguage: "en"))
+        XCTAssertEqual(english.storySteps.map(\.text), ["FIXTURE STEP 1", "FIXTURE STEP 2"])
+        // A language the source does not have falls back to the reading languages.
+        let arabic = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_en"], storyLanguage: "ar"))
+        XCTAssertEqual(arabic.storySteps.map(\.language), ["en", "en"])
     }
 
     func testSetWithoutStoryShowsNothing() throws {

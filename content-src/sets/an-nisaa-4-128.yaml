@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated `Aisha: Regarding the Verse:--"If a woman fears cruelty or desertion on her husband''s part." (4.128) It is about a man who has a woman (wife) and he does not like her and wants to divorce her but she says to him, "I make you free as regards myself." So this Verse was revealed in this connection.'
     lang: en
+  - text: "‘আয়িশাহ (রাঃ) থেকে বর্ণিতঃ وَإِنْ امْرَأَةٌ خَافَتْ مِنْ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا আয়াত সম্পর্কে তিনি বলেছেন যে, কোন ব্যক্তির বিবাহ বন্ধনে কোন মহিলা থাকে কিন্তু স্বামী তার প্রতি আকৃষ্ট নয় বরং তাকে আলাদা করে দিতে চায়, তখন স্ত্রী বলে আমার এই দাবী থেকে আমি তোমাকে অব্যাহতি দিচ্ছি, এ সম্পর্কে এ আয়াত অবতীর্ণ হল। [২৪৫০] (আ.প্র. ৪২৪০, ই.ফা. ৪২৪৩)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4601'

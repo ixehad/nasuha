@@ -12,6 +12,8 @@ story:
   steps:
   - text: 'Narrated `Abdullah bin Az-Zubair: A group of Bani Tamim came to the Prophet (and requested him to appoint a governor for them). Abu Bakr said, "Appoint Al-Qaqa bin Mabad." `Umar said, "Appoint Al-Aqra'' bin Habeas." On that Abu Bakr said (to `Umar). "You did not want but to oppose me!" `Umar replied "I did not intend to oppose you!" So both of them argued till their voices grew loud. So the following Verse was revealed: ''O you who believe! Be not forward......'' (49.1)'
     lang: en
+  - text: "ইব্‌নু আবূ মুলাইকাহ (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, “আবদুল্লাহ্ ইব্‌নু যুবায়র (রাঃ) তাদেরকে জানিয়েছেন যে, একবার বানী তামীম গোত্রের একদল লোক সাওয়ার হয়ে নবী (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর কাছে আসলেন। আবূ বাক্র সিদ্দীক (রাঃ) বললেন, কা’কা ইব্‌নু মাবাদ (রাঃ)-কে ‘আমীর বানানো হোক এবং ‘উমার (রাঃ) বললেন, আকরা ইব্‌নু হাবিস (রাঃ)-কে আমীর নিয়োগ করা হোক। তখন আবূ বাক্র সিদ্দীক (রাঃ) বললেন, আপনার ইচ্ছে হলো কেবল আমার বিরোধিতা করা। উত্তরে ‘উমার (রাঃ) বললেন, আমি আপনার বিরোধিতা করার ইচ্ছে করিনি। এ নিয়ে তাঁরা পরস্পর তর্ক-বিতর্ক করতে লাগলেন, এক পর্যায়ে তাদের আওয়াজ উঁচু হয়ে গেল। এ উপলক্ষে আল্লাহ্ অবতীর্ণ করলেন, “হে মু’মিনগণ! আল্লাহ্ ও তাঁর রসূলের সমক্ষে তোমরা কোন বিষয়ে অগ্রণী হয়ো না.....আয়াত শেষ। [৪৩৬৭] (আ.প্র. ৪৪৮০, ই.ফা. ৪৪৮৩)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4847'

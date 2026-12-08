@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated `Abdullah bin Abu `Aufa: A man displayed some merchandise in the market and took an oath that he had been offered a certain price for it while in fact he had not, in order to cheat a man from the Muslims. So then was revealed:-- "Verily! Those who purchase a small gain at the cost of Allah''s Covenant and their oaths..."(3.77)'
     lang: en
+  - text: "‘আবদুল্লাহ ইবনু আবূ আউফা (রাঃ) থেকে বর্ণিতঃ এক ব্যক্তি বিক্রি করার জন্য বাজারে কিছু জিনিস আনলো এবং কসম করে বলতে শুরু করলো যে, লোকে এ জিনিসের এতো এতো মূল্য দিচ্ছে। অথচ কেউ তা দেয়নি। এ মিথ্যা বলার উদ্দেশ্য হলো, মুসলিমরা যাতে তার এ কথা বিশ্বাস করে তার নিকট থেকে জিনিসটা ক্রয় করে। এর পরিপ্রেক্ষিতে এ আয়াত অবতীর্ণ হল ঃ “যারা আল্লাহ্‌র প্রতিকৃত প্রতিশ্র“তি ও কসম নগণ্য মূল্যে বিক্রি করে, আখিরাতে তাদের অংশে কিছুই অবশিষ্ট থাকলো না। ক্বিয়ামাতের দিন আল্লাহ তাদের সঙ্গে কথা বলবেন না, তাদের প্রতি তাকাবেন না এবং তাদেরকে পবিত্র করবেন না। আর তাদের জন্য প্রস্তুত রয়েছে কঠিন কষ্টদায়ক শাস্তি” (সূরাহ আলু ইমরান ৩/৭৭)। [২০৮৮] (আ.প্র. ৪১৯০, ই.ফা. ৪১৯১)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4551'

@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Ibn `Abbas: The Prophet (ﷺ) used to move his tongue when the divine Inspiration was being revealed to him. (Sufyan, a subnarrator, demonstrated (how the Prophet (ﷺ) used to move his lips) and added. "In order to memorize it." So Allah revealed: "Move not your tongue concerning (the Qur''an) to make haste therewith." (75.16)'
     lang: en
+  - text: "ইব্‌নু ‘আব্বাস (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, নবী (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর প্রতি যখন ওয়াহী অবতীর্ণ করা হত, তখন তিনি দ্রুত তাঁর জিহ্বা নাড়তেন। রাবী সুফ্ইয়ান বলেন, এভাবে করার পেছনে তাঁর উদ্দেশ্য ছিল ওয়াহী মুখস্থ করা। তারপর আল্লাহ্ অবতীর্ণ করলেন ঃ তাড়াতাড়ি ওয়াহী আয়ত্ত করার জন্য তুমি তোমার জিহ্বা সঞ্চালন করবে না। [৫] (আ.প্র. ৪৫৫৮, ই.ফা. ৪৫৬২)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4927'

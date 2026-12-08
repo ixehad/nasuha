@@ -13,6 +13,8 @@ story:
   steps:
   - text: 'Narrated Jabir bin `Abdullah: A caravan of merchandise arrived at Medina on a Friday while we were with the Prophet (ﷺ) All the people left (the Prophet (ﷺ) and headed for the caravan) except twelve persons. Then Allah revealed:-- ''But when they see some bargain or some amusement they disperse headlong to it.'' ..(62.11)'
     lang: en
+  - text: "জাবির ইব্‌নু ‘আবদুল্লাহ্ (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, একবার জুমু‘আহ্র দিন একটি বাণিজ্য দল আসল, আমরা নবী (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর সঙ্গে ছিলাম। বারজন লোক ছাড়া সকলেই সেদিকে ছুটে গেল। এ প্রসঙ্গে আল্লাহ্ অবতীর্ণ করলেন ঃ “এবং যখন তারা দেখল ব্যবসা ও কৌতুক, তখন তারা (তোমাকে দাঁড়ান অবস্থায় রেখে) তার দিকে ছুটে গেল” (সূরাহ আল-জুমু‘আহ ৬২/১১)। [৯৩৬] (আ.প্র. ৪৫৩১, ই.ফা. ৪৫৩৫)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4899'

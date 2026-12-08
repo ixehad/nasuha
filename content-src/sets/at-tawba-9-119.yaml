@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated `Abdullah bin Ka`b: I heard Ka`b bin Malik talking about the story of the battle of Tabuk when he remained behind, "By Allah, I do not know anyone whom Allah has helped for telling the truth more than me since I mentioned that truth to Allah''s Messenger (ﷺ) till today, I have never intended to tell a lie. And Allah revealed to His Apostle: "Verily! Allah has forgiven the Prophet, the Muhajirin............ and be with those who are true (in words and deeds)." (9.117-119) (See Hadith No. 702 Vol 5).'
     lang: en
+  - text: "‘আবদুল্লাহ ইবনু কা‘ব ইবনু মালিক (রহ.) থেকে বর্ণিতঃ যিনি কা‘ব ইবনু মালিক (দৃষ্টিহীন হওয়ার পরে)-এর পথপ্রদর্শক হিসেবে ছিলেন। তিনি (‘আবদুল্লাহ) বলেন, আমি কা‘ব ইবনু মালিক (রাঃ)-কে, তাবূক যুদ্ধে যারা পশ্চাতে থেকে গিয়েছিলেন তাদের ঘটনা বলতে শুনেছি, তিনি বলেছেন, আল্লাহ্‌র কসম! হয়ত আল্লাহ (রসূলুল্লাহর কাছে) সত্য কথা প্রকাশের কারণে, অন্য কাউকে এত বড় সুন্দর পরীক্ষা করেননি যতটুকু আমাকে পরীক্ষা করেছেন। যখন আমি রসূলুল্লাহ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর কাছে তাবূক যুদ্ধে না যাওয়ার সঠিক কারণ বর্ণনা করেছি তখন থেকে আজ পর্যন্ত মিথ্যা বলার ইচ্ছাও করিনি। শেষ পর্যন্ত আল্লাহ তা‘আলা রসূলুল্লাহ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর ওপর এ আয়াতটি নাযিল করেন لَقَدْ تَابَ اللهُ.... وَكُونُوا مَعَ الصَّادِقِينَ “আল্লাহ অনুগ্রহপরায়ণ হলেন নাবীর প্রতি এবং মুহাজির ও আনসারদের প্রতি ........... এবং সত্যবাদীদের অন্তর্ভুক্ত হও।” (সূরাহ বারাআত ৯/১১৭-১১৯) (আ.প্র. ৪৩১৭, ই.ফা. ৪৩১৮)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4678'

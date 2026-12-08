@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Salama: When the Divine Revelation: "For those who can fast, they had a choice either fast, or feed a poor for every day," (2.184) was revealed, it was permissible for one to give a ransom and give up fasting, till the Verse succeeding it was revealed and abrogated it.'
     lang: en
+  - text: "সালামাহ ইবনু আকওয়া‘ (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ এ আয়াত অবতীর্ণ হল এবং যারা সওম পালনের সামর্থ্য রাখে তারা একজন মিসকীনকে ফিদ্য়া স্বরূপ আহার্য দান করবে। তখন যে ইচ্ছা সওম ভঙ্গ করত এবং তার পরিবর্তে ফিদ্য়া প্রদান করত। এরপর পরবর্তী আয়াত অবতীর্ণ হয় এবং পূর্বোক্ত আয়াতের হুকুম রহিত করে দেয়। আবূ ‘আবদুল্লাহ (রহ.) বলেন, ইয়াযীদের পূর্বে বুকায়র মারা যান। [মুসলিম ১৩/২৫, হাঃ ১১৪৫] (আ.প্র. ৪১৪৯, ই.ফা. ৪১৫২)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4507'

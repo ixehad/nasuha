@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Ibn `Abbas: regarding the Divine Verse: "O you who believe! You are forbidden to inherit women against their will, and you should not treat them with harshness that you may take back part of the (Mahr) dower you have given them." (4.19) (Before this revelation) if a man died, his relatives used to have the right to inherit his wife, and one of them could marry her if he would, or they would give her in marriage if they wished, or, if they wished, they would not give her in marriage at all, and they would be more entitled to dispose her, than her own relatives. So the above Verse was revealed in this connection.'
     lang: en
+  - text: "ইবনু ‘আব্বাস (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, يَاأَيُّهَاالَّذِينَآمَنُوالاَيَحِلُّلَكُمْأَنْتَرِثُواالنِّسَاءَكَرْهًاوَلاَتَعْضُلُوهُنَّلِتَذْهَبُوابِبَعْضِمَاآتَيْتُمُوهُنَّ ইসলামের প্রথম যুগে অবস্থা এমন ছিল যে, কোন ব্যক্তি মারা গেলে তার অভিভাবকগণ তার স্ত্রীর মালিক হয়ে বসত। তারা ইচ্ছা করলে নিজেরা ঐ মহিলাকে বিয়ে করত। ইচ্ছা করলে অন্যের কাছে দিত। কিংবা তাকে মৃত্যু পর্যন্ত আটকে রাখত। কারও কাছে বিয়ে দিত না। মহিলার পরিবারের চেয়ে এরা অধিক হকদার হয়ে বসত। এরপর এ আয়াত অবতীর্ণ হল। [৬৯৪৮] (আ.প্র. ৪২১৮, ই.ফা. ৪২২১)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4579'

@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Anas bin Malik: Abu Jahl said, "O Allah! If this (Qur''an) is indeed the Truth from You, then rain down on us a shower of stones from the sky or bring on us a painful torment." So Allah revealed:-- "But Allah would not punish them while you were amongst them, nor He will punish them while they seek (Allah''s) forgiveness..." (8.33) And why Allah should not punish them while they turn away (men) from Al- Masjid-al-Haram (the Sacred Mosque of Mecca)..." (8.33-34)'
     lang: en
+  - text: "আনাস ইবনু মালিক (রাঃ) থেকে বর্ণিতঃ আবূ জাহ্ল বলেছিল, “হে আল্লাহ! এটা যদি তোমার পক্ষ থেকে সত্য হয়, তবে আমাদের উপর আকাশ হতে প্রস্তর বর্ষণ কর কিংবা আমাদেরকে মর্মন্তুদ শাস্তি দাও।” তখনই অবতীর্ণ হল وَمَا كَانَ اللهُ لِيُعَذِّبَهُمْ وَأَنْتَ فِيهِمْ وَمَا كَانَ اللهُ مُعَذِّبَهُمْ وَهُمْ يَسْتَغْفِرُونَ وَمَا لَهُمْ أَنْ لاَ يُعَذِّبَهُمْ اللهُ وَهُمْ يَصُدُّونَ عَنِ الْمَسْجِدِ الْحَرَامِ الْآيَةَ “আর আল্লাহ্ তো এরূপ নন যে, তিনি তাদের শাস্তি দেবেন অথচ আপনি তাদের মধ্যে থাকবেন এবং আল্লাহ্ এমনও নন যে, তিনি তাদের শাস্তি দেবেন অথচ তারা ক্ষমা প্রার্থনা করবে। আর তাদের এমন কী আছে যে জন্য আল্লাহ্ তাদের শাস্তি দেবেন না, অথচ তারা মাসজিদে হারামে যেতে বাধা প্রদান করে? আর তারা সে মাসজিদের তত্ত্বাবধায়কও নয়। তার তত্ত্বাবধায়ক তো মুত্তাকীরা ব্যতীত আর কেউ নয়। কিন্তু তাদের অধিকাংশই তা জানে না” (সূরাহ আনফাল ৮/৩৩-৩৪)। [৪৬৪৯; মুসলিম ৫০/৫, হাঃ ২৭৯৬] (আ.প্র. ৪২৮৭, ই.ফা. ৪২৮৯)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4648'

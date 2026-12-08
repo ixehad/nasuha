@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated `Abdullah bin `Umar: We used not to call Zaid bin Haritha the freed slave of Allah''s Messenger (ﷺ) except Zaid bin Muhammad till the Qu''anic Verse was revealed: "Call them (adopted sons) by (the names of) their fathers. That is more than just in the Sight of Allah." (33.5)'
     lang: en
+  - text: "‘আবদুল্লাহ্ ইব্‌নু ‘উমার (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, রসূলুল্লাহ্ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর আযাদকৃত গোলাম যায়দ ইব্‌নু হারিসাহ্কে আমরা “যায়দ ইব্‌নু মুহাম্মদ-ই” ডাকতাম, যে পর্যন্ত না এ আয়াত নাযিল হয়। তোমরা তাদের পিতৃপরিচয়ে ডাক, আল্লাহ্‌র দৃষ্টিতে এটিই অধিক ন্যায়সঙ্গত। [মুসলিম ৪৪/১০, হাঃ ২৪২৫, আহমাদ ৫৪৮০] (আ.প্র. ৪৪১৮, ই.ফা. ৪৪২০)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4782'

@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Yusuf bin Mahik: I was in the house of `Aisha, the mother of the Believers. She said, "This revelation: "Nay, but the Hour is their appointed time (for their full recompense); and the Hour will be more previous and most bitter." (54.46) was revealed to Muhammad at Mecca while I was a playfull little girl."'
     lang: en
+  - text: "‘আয়িশাহ (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, بَلْ السَّاعَةُ مَوْعِدُهُمْ وَالسَّاعَةُ أَدْهَى وَأَمَرُّ আয়াতটি মুহাম্মদ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর প্রতি মাক্কাহ্য় অবতীর্ণ হয়েছে। আমি তখন কিশোরী ছিলাম, খেলাধূলা করতাম। [৪৯৯৩] (আ.প্র. ৪৫০৯, ই.ফা. ৪৫১২)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4876'

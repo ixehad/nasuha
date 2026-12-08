@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Al-Hasan: The sister of Ma''qal bin Yasar was divorced by her husband who left her till she had fulfilled her term of ''Iddat (i.e. the period which should elapse before she can remarry) and then he wanted to remarry her but Maqal refused, so this Verse was revealed:-- "Do not prevent them from marrying their (former) husbands." (2.232)'
     lang: en
+  - text: "মা‘কিল ইবনু ইয়াসার (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, আমার এক বোনের বিয়ের পয়গাম আমার নিকট পেশ করা হয়। আবূ ‘আবদুল্লাহ (রহ.) বলেন যে, ইবরাহীম (রহ.) ইউনুস (রহ.) থেকে, তিনি হাসান বসরী (রহ.) থেকে এবং তিনি মা‘কির ইবনু ইয়াসার (রহ.) থেকে বর্ণনা করেছেন। আবূ মা‘মার (রহ.) ....... হাসান (রাঃ) হতে বর্ণিত যে, মা‘কিল ইবনু ইয়াসার (রাঃ)-এর বোনকে তার স্বামী তালাক দিয়ে আলাদা করে রাখে। যখন ইদ্দত কাল পূর্ণ হয় তখন তার স্বামী তাকে আবার পয়গাম পাঠায়। মা‘কিল (রাঃ) অমত করে পুনর্বিবাহে তখন এ আয়াত অবতীর্ণ হয়। فَلاَ تَعْضُلُوهُنَّ أَنْ يَنْكِحْنَ أَزْوَاجَهُنَّ “তখন যদি তারা পরস্পর সম্মত হয়ে নিজেদের স্বামীদের বিধিমত বিয়ে করতে চায় তাহলে তোমরা তাদের বাধা দিবে না” (সূরাহ আল-বাকারাহ ২/২৩২)। [৫১৩০, ৫৩৩০, ৫৩৩১] (আ.প্র. ৪১৬৯, ই.ফা. ৪১৭০)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4529'

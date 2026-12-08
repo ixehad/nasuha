@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Al-Bara: In the Pre-lslamic Period when the people assumed Ihram, they would enter their houses from the back. So Allah revealed:-- "And it is not righteousness that you enter houses from the back, but the righteous man is he who fears Allah, obeys His Orders and keeps away from what He has forbidden. So enter houses through their doors." (2.189)'
     lang: en
+  - text: "বারাআ (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, জাহিলী যুগে যখন লোকেরা ইহ্রাম বাঁধত, তারা পেছনের দরজা দিয়ে ঘরে প্রবেশ করত। তখন আল্লাহ তা‘আলা অবতীর্ণ করলেন “আর পেছনের দিক দিয়ে ঘরে প্রবেশ করাতে কোন পুণ্য নেই, বরং পুণ্য আছে কেউ তাকওয়া অবলম্বন করলে। সুতরাং তোমরা দরজা দিয়ে ঘরে প্রবেশ কর” (সূরাহ আল-বাকারাহ ২/১৮৯)। [১৮০৩] (আ.প্র. ৪১৫৫, ই.ফা. ৪১৫৭)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4512'

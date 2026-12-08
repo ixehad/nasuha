@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Ibn `Abbas: Some pagans who committed murders in great number and committed illegal sexual intercourse excessively, came to Muhammad and said, "O Muhammad! Whatever you say and invite people to, is good: but we wish if you could inform us whether we can make an expiration for our (past evil) deeds." So the Divine Verses came: ''Those who invoke not with Allah any other god, not kill such life as Allah has forbidden except for just cause, nor commit illegal sexual intercourse.'' (25.68) And there was also revealed:-- ''Say: O My slaves who have transgressed against their souls! Despair not of the Mercy of Allah.'' (39.53)'
     lang: en
+  - text: "ইব্‌নু ‘আব্বাস (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, মুশরিকদের কিছু লোক বহু হত্যা করে এবং বেশি বেশি ব্যভিচারে লিপ্ত হয়। তারপর তারা মুহাম্মদ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর কাছে এল এবং বলল, আপনি যা বলেন এবং আপনি যেদিকে আহ্বান করেন, তা অতি উত্তম। আমাদের যদি অবগত করতেন, আমরা যা করেছি, তার কাফ্ফারা কী? এর প্রেক্ষাপটে অবতীর্ণ হয় ‘এবং যারা আল্লাহ্‌র সঙ্গে অন্য কোন ইলাহ্কে ডাকে না, আল্লাহ্ যাকে হত্যা করা নিষেধ করেছেন, তাকে না-হক হত্যা করে না এবং ব্যভিচার করে না। আরো অবতীর্ণ হল ঃ “হে আমার বান্দাগণ! তোমরা যারা নিজেদের প্রতি অন্যায় করে ফেলেছ, আল্লাহ্‌র অনুগ্রহ থেকে নিরাশ হয়ো না।” [মুসলিম ১/৫৪, হাঃ ১২২] (আ.প্র. ৪৪৪৬, ই.ফা. ৪৪৪৭)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4810'

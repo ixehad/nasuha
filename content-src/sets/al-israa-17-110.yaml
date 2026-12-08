@@ -13,6 +13,8 @@ story:
   steps:
   - text: 'Narrated Ibn `Abbas: (regarding): ''Neither say your, prayer aloud, nor say it in a low tone.'' (17.110) This Verse was revealed while Allah''s Messenger (ﷺ) was hiding himself in Mecca. When he prayed with his companions, he used to raise his voice with the recitation of Qur''an, and if the pagans happened to hear him, they would abuse the Qur''an, the One who revealed it and the one who brought it. Therefore Allah said to His Prophet : ''Neither say your prayer aloud.'' (17.110) i.e. do not recite aloud lest the pagans should hear you, but follow a way between.'
     lang: en
+  - text: "ইব্‌নু ‘আব্বাস (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, ‘সালাতে স্বর উঁচু করবে না এবং অতিশয় নিচুও করবে না। এ আয়াতটি এমন সময় নাযিল হয়, যখন রসূলুল্লাহ্ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম) মাক্কাহ্য় অপ্রকাশ্যে অবস্থান করছিলেন। তিনি যখন তাঁর সাহাবাদের নিয়ে সলাত আদায় করতেন তখন তিনি উচ্চেঃস্বরে কুরআন পাঠ করতেন। মুশরিকরা তা শুনে কুরআনকে গালি দিত। আর গালি দিত যিনি তা অবতীর্ণ করেছেন তাঁকে (আল্লাহ্কে) এবং যিনি তা নিয়ে এসেছেন তাকে (জিব্রীল)। এজন্য আল্লাহ্ তা‘আলা তাঁর নবী (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-কে বলেছিলেন, “তুমি তোমার সলাতে উচ্চৈঃস্বরে কিরাআত পড়বে না, যাতে মুশরিকরা শুনে কুরআনকে গালি দেয় এবং তা এত নিচু স্বরেও পড়বে না, যাতে তোমার সহাবীরা শুনতে না পায়, বরং এ দুয়ের মধ্যবর্তী পথ অবলম্বন কর।” [৭৪৯০, ৭৫২৫, ৭৫৪৭; মুসলিম ৪/৩১, হাঃ ৪৪৬, আহমাদ ১৮৫৩] (আ.প্র. ৪৩৬১, ই.ফা. ৪৩৬৩)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4722'

@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Jabir bin `Abdullah: The Verse:--"When two parties from among you were about to lose heart, but Allah was their Protector," (3.122) was revealed concerning us, and we were the two parties, i.e. Banu Haritha and Banu Salama, and we do not wish (that it had not been revealed) or I would not have been pleased (if it had not been revealed), for Allah says:--"...Allah was their Protector."'
     lang: en
+  - text: "জাবির ইবনু ‘আবদুল্লাহ (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, إِذْ هَمَّتْ طَائِفَتَانِ مِنْكُمْ أَنْ تَفْشَلاَ وَاللهُ وَلِيُّهُمَا আয়াতটি আমাদের ব্যাপারেই অবতীর্ণ হয়েছে। তিনি বলেন, আমরা দু’দল বানী হারিসা আর বানী সালিমা। যেহেতু এ আয়াতে وَاللهُ وَلِيُّهُمَا “আল্লাহ উভয়ের অভিভাবক” উল্লেখ আছে, সেহেতু এটা অবতীর্ণ না হওয়া আমরা পছন্দ করতাম না। সুফ্ইয়ান (রহ.)-এর এক বর্ণনায় আছে وَمَا يَسُرُّنِي ‘আমাকে ভাল লাগেনি’। [৪০৫১] (আ.প্র. ৪১৯৭, ই.ফা. ৪১৯৯)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4558'

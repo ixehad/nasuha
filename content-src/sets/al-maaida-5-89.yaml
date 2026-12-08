@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated `Aisha: This Verse: "Allah will not punish you for what is unintentional in your oaths." (5.89) was revealed about a man''s state men (during his talk), "No, by Allah," and "Yes, by Allah."'
     lang: en
+  - text: "‘আয়িশাহ (রাঃ) থেকে বর্ণিতঃ لاَ يُؤَاخِذُكُمْ اللهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ আয়াতটি অবতীর্ণ হয়েছে মানুষের উদ্দেশ্যবিহীন উক্তিلاَ وَاللهِ না আল্লাহ্‌র শপথ, بَلَى وَاللهِ হ্যাঁ আল্লাহ্‌র শপথ ইত্যাদি উপলক্ষে। [৬৬৬৩] (আ.প্র. ৪২৫২, ই.ফা. ৪২৫৫)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4613'

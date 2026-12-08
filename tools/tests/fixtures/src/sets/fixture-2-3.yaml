@@ -7,6 +7,7 @@ story:
   steps:
     - { text: "FIXTURE STEP 1", lang: en }
     - { text: "FIXTURE STEP 2", lang: en }
+    - { text: "FIXTURE STEP BN", lang: bn }
   one_line: { text: "FIXTURE ONE LINE", lang: en }
   refs:
     - { book: "Sahih al-Bukhari", number: "0000", numbering: "sunnah.com", grade: "sahih" }

@@ -397,7 +397,8 @@ struct HomeScreen: View {
             return
         }
         card = try? AyahDetailLoader(store: store)
-            .load(setID: setID, preferredTranslations: settings.first?.readingTranslations ?? [])
+            .load(setID: setID, preferredTranslations: settings.first?.readingTranslations ?? [],
+                  storyLanguage: Bundle.main.preferredLocalizations.first)
     }
 
     private func checkNotifications() async {

@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Abu Sa`id Al-Khudri: During the lifetime of Allah''s Messenger (ﷺ), some men among the hypocrites used to remain behind him (i.e. did not accompany him) when he went out for a Ghazwa and they would be pleased to stay at home behind Allah''s Messenger (ﷺ) When Allah''s Messenger (ﷺ) returned (from the battle) they would put forward (false) excuses and take oaths, wishing to be praised for what they had not done. So there was revealed:-- "Think not that those who rejoice in what they have done, and love to be praised for what they have not done.." (3.188)'
     lang: en
+  - text: "আবূ সা‘ঈদ খুদরী (রাঃ) থেকে বর্ণিতঃ রসূলুল্লাহ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-এর যুগে তিনি যখন যুদ্ধে বের হতেন তখন কিছু সংখ্যক মুনাফিক ঘরে বসে থাকত এবং রসূলুল্লাহ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম) বেরিয়ে যাওয়ার পর বসে থাকতে পারায় আনন্দ প্রকাশ করত। এরপর রসূলুল্লাহ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম) ফিরে আসলে তাঁর কাছে শপথ করে ওজর পেশ করত এবং যে কাজ করেনি সে কাজের জন্য প্রশংসিত হতে পছন্দ করত। তখন এ আয়াত অবতীর্ণ হল ঃ لاَيَحْسِبَنَّالَّذِينَيَفْرَحُونَ ...... “তুমি কখনও মনে কর না যে, যারা নিজেদের কৃতকর্মের জন্য আনন্দিত হয় এবং নিজেরা যা করেনি তার জন্য প্রশংসিত হতে ভালবাসে, তারা আযাব থেকে পরিত্রাণ পাবে। তাদের জন্য রয়েছে যন্ত্রণাদায়ক শাস্তি” (সূরাহ আলু ইমরান ৩/১৮৮)। [মুসলিম ৫০/হাঃ ২৭৭৭] (আ.প্র. ৪২০৬, ই.ফা. ৪২০৮)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4567'

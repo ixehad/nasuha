@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated Salim''s father: That he heard Allah''s Messenger (ﷺ) on raising his head from the bowing in the last rak`a in the Fajr prayer, saying, "O Allah, curse such-and-such person and such-and-such person, and such-and-such person," after saying, "Allah hears him who sends his praises to Him, O our Lord, all praise is for you." So Allah revealed:--"Not for you (O Muhammad) (but for Allah) is the decision, verily they are indeed wrongdoers." (3.128)'
     lang: en
+  - text: "সালিম (রহ.) থেকে বর্ণিতঃ তার পিতা থেকে বর্ণনা করেন যে, তিনি রসূলুল্লাহ (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম) থেকে শুনেছেন যে, তিনি ফাজ্রের সলাতের শেষ রাকআতে রুকূ‘ থেকে মাথা তুলে ‘সামি‘আল্লাহু লিমান হামিদাহ্ (আল্লাহ তাঁর প্রশংসাকারীর প্রশংসা শোনেন। হে আমাদের প্রতিালক! তোমার জন্য সমস্ত প্রশংসা)’, ‘রব্বানা ওয়ালাকাল হাম্দ’ বলার পর এটা বলতেন ঃ হে আল্লাহ! অমুক, অমুক এবং অমুককে লানত করুন। তখন আল্লাহ এ আয়াত অবতীর্ণ করলেন ঃ لَيْسَ لَكَ مِنَ الأَمْرِ شَيْءٌ ..... فَإِنَّهُمْ ظَالِمُونَ “তিনি তাদের প্রতি ক্ষমাশীল হবেন অথবা তাদের শাস্তি দিবেন, এ বিষয়ে তোমার করণীয় কিছুই নেই। কারণ তারা যালিম।” ইসহাক ইবনু রাশিদ (রহ.) ইমাম যুহরী (রহ.) থেকে এটা বর্ণনা করেছেন। [৪০৬৯] (আ.প্র. ৪১৯৮, ই.ফা. ৪২০০)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4559'

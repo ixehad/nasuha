@@ -966,6 +966,16 @@
         }
       }
     },
+    "Bangla text: sunnah.com, translator not named": {
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বাংলা অনুবাদ: sunnah.com (অনুবাদকের নাম উল্লেখ নেই)"
+          }
+        }
+      }
+    },
     "Before": {
       "extractionState": "manual",
       "localizations": {
@@ -3547,6 +3557,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "এই আয়াতটি পাওয়া যাচ্ছে না।"
+          }
+        }
+      }
+    },
+    "This report is available in %@ only for now.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই বর্ণনাটি আপাতত শুধু %@ ভাষায় পাওয়া যাচ্ছে।"
           }
         }
       }

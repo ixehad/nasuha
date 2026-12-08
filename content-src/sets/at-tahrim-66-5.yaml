@@ -14,6 +14,8 @@ story:
   steps:
   - text: 'Narrated `Umar: The wives of the Prophet (ﷺ) out of their jealousy, backed each other against the Prophet, so I said to them, "It may be, if he divorced you all, that Allah will give him, instead of you wives better than you." So this Verse was revealed. (66.5)'
     lang: en
+  - text: "আনাস (রাঃ) থেকে বর্ণিতঃ তিনি বলেন, ‘উমার (রাঃ) বলেছেন, নবী (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম)-কে সতর্কতা দানের জন্য তাঁর সহধর্মিণীগণ একত্রিত হয়েছিলেন। আমি তাঁদেরকে বললাম, যদি নবী (সাল্লাল্লাহু ‘আলাইহি ওয়াসাল্লাম) তোমাদের সকলকে পরিত্যাগ করেন তবে তাঁর প্রতিপালক সম্ভবত তাঁকে দেবেন তোমাদের অপেক্ষা উৎকৃষ্টতর স্ত্রী। তখন এ আয়াতটি অবতীর্ণ হয়েছিল। [৪০২] (আ.প্র. ৪৫৪৭, ই.ফা. ৪৫৫১)"
+    lang: bn
   refs:
   - book: Sahih al-Bukhari
     number: '4916'

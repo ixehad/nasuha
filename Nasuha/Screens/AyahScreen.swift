@@ -75,7 +75,8 @@ struct AyahFlow: View {
         guard let store = content.store else { return }
         detail = try? AyahDetailLoader(store: store)
             .load(setID: setID, preferredTranslations: settings.first?.readingTranslations ?? [],
-                  extraTafsirLanguages: settings.first?.extraTafsirLanguages ?? [])
+                  extraTafsirLanguages: settings.first?.extraTafsirLanguages ?? [],
+                  storyLanguage: Bundle.main.preferredLocalizations.first)
     }
 }
 
@@ -279,6 +280,14 @@ struct AyahScreen: View {
     private var story: some View {
         VStack(alignment: .leading, spacing: 14) {
             sectionTitle("The story of its revelation")
+            // Stories are copied from their source and exist in fewer languages than the
+            // app, so say so when this one is not in the app's language.
+            if let storyLanguage = detail.storySteps.first?.language,
+               storyLanguage != (Bundle.main.preferredLocalizations.first ?? "en") {
+                Text("This report is available in \(Locale(identifier: Bundle.main.preferredLocalizations.first ?? "en").localizedString(forLanguageCode: storyLanguage) ?? LanguageName.autonym(storyLanguage)) only for now.")
+                    .font(.footnote)
+                    .foregroundStyle(Palette.muted)
+            }
             VStack(alignment: .leading, spacing: 0) {
                 ForEach(Array(detail.storySteps.enumerated()), id: \.offset) { index, step in
                     let isLast = index == detail.storySteps.count - 1
@@ -295,6 +304,7 @@ struct AyahScreen: View {
                         .accessibilityHidden(true)
                         Text(verbatim: step.text)
                             .font(step.language == "bn" ? Fonts.bangla(16, relativeTo: .callout) : .callout)
+                            .environment(\.locale, Locale(identifier: step.language))
                             .lineSpacing(3)
                             .foregroundStyle(Palette.ink)
                             .padding(.bottom, isLast ? 0 : 16)
@@ -302,6 +312,12 @@ struct AyahScreen: View {
                     }
                     .fixedSize(horizontal: false, vertical: true)
                 }
+            }
+            // The Bangla text of these reports is sunnah.com's, which does not name its translator.
+            if detail.storySteps.first?.language == "bn" {
+                Text("Bangla text: sunnah.com, translator not named")
+                    .font(.footnote)
+                    .foregroundStyle(Palette.muted)
             }
             if let oneLine = detail.oneLine {
                 VStack(alignment: .leading, spacing: 4) {
