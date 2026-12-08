@@ -1,0 +1,18 @@
+id: al-inshiqaaq-84-1
+topics:
+- end-of-universe
+ayah: '84:1'
+context:
+  before: []
+  after:
+  - '84:2'
+  - '84:3'
+when:
+  place: makkah
+  order: 83
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '84:1'

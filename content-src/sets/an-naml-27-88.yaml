@@ -1,0 +1,20 @@
+id: an-naml-27-88
+topics:
+- mountains
+ayah: 27:88
+context:
+  before:
+  - 27:86
+  - 27:87
+  after:
+  - 27:89
+  - 27:90
+when:
+  place: makkah
+  order: 48
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 27:88

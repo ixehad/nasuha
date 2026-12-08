@@ -1373,6 +1373,17 @@
         }
       }
     },
+    "Animals": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রাণী"
+          }
+        }
+      }
+    },
     "Anything right in this app is from Allah. Any mistake is from us. May Allah forgive us, and Allah knows best.": {
       "extractionState": "manual",
       "localizations": {
@@ -2215,6 +2226,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পোশাক"
+          }
+        }
+      }
+    },
+    "Clouds": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মেঘ"
           }
         }
       }
@@ -3242,6 +3264,17 @@
         }
       }
     },
+    "How creation began": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সৃষ্টির সূচনা"
+          }
+        }
+      }
+    },
     "How often": {
       "extractionState": "manual",
       "localizations": {
@@ -3392,6 +3425,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "উত্তরাধিকার"
+          }
+        }
+      }
+    },
+    "Iron": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "লোহা"
           }
         }
       }
@@ -4045,6 +4089,17 @@
         }
       }
     },
+    "Mountains": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পাহাড়"
+          }
+        }
+      }
+    },
     "Musa and al-Khidr": {
       "extractionState": "manual",
       "localizations": {
@@ -4272,6 +4327,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পরেরটি: আগামীকাল %@"
+          }
+        }
+      }
+    },
+    "Night and day": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "রাত ও দিন"
           }
         }
       }
@@ -4749,6 +4815,17 @@
         }
       }
     },
+    "Plants": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "উদ্ভিদ"
+          }
+        }
+      }
+    },
     "Play %@": {
       "extractionState": "manual",
       "localizations": {
@@ -5064,6 +5141,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কারূন"
+          }
+        }
+      }
+    },
+    "Rain": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বৃষ্টি"
           }
         }
       }
@@ -6300,6 +6388,17 @@
         }
       }
     },
+    "The end of the universe": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিশ্বজগতের সমাপ্তি"
+          }
+        }
+      }
+    },
     "The end of the wrongdoers": {
       "extractionState": "manual",
       "localizations": {
@@ -6824,6 +6923,50 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মীযান ও আমলনামা"
+          }
+        }
+      }
+    },
+    "The sea": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সমুদ্র"
+          }
+        }
+      }
+    },
+    "The sky": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আকাশ"
+          }
+        }
+      }
+    },
+    "The speech of animals": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রাণীদের কথা"
+          }
+        }
+      }
+    },
+    "The stars and the sky's order": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নক্ষত্র ও আকাশের শৃঙ্খলা"
           }
         }
       }
@@ -7429,6 +7572,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কেন আমরা এটি বানিয়েছি"
+          }
+        }
+      }
+    },
+    "Wind": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বাতাস"
           }
         }
       }

@@ -1,0 +1,20 @@
+id: ar-rahmaan-55-19
+topics:
+- sea
+ayah: '55:19'
+context:
+  before:
+  - '55:17'
+  - '55:18'
+  after:
+  - '55:20'
+  - '55:21'
+when:
+  place: madinah
+  order: 97
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '55:19'

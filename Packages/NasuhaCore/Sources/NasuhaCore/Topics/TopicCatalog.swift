@@ -555,6 +555,22 @@ public enum TopicCatalog {
             Topic(id: "poets", label: "Poetry and poets", isFeatured: false),
             Topic(id: "clothing", label: "Clothing", isFeatured: false),
         ]),
+        TopicGroup(id: "signs-creation", title: "Signs in creation", note: nil, topics: [
+            Topic(id: "start-of-creation", label: "How creation began", isFeatured: false),
+            Topic(id: "sky", label: "The sky", isFeatured: false),
+            Topic(id: "stars", label: "The stars and the sky's order", isFeatured: false),
+            Topic(id: "night-day", label: "Night and day", isFeatured: false),
+            Topic(id: "rain", label: "Rain", isFeatured: false),
+            Topic(id: "clouds", label: "Clouds", isFeatured: false),
+            Topic(id: "wind", label: "Wind", isFeatured: false),
+            Topic(id: "sea", label: "The sea", isFeatured: false),
+            Topic(id: "mountains", label: "Mountains", isFeatured: false),
+            Topic(id: "plants", label: "Plants", isFeatured: false),
+            Topic(id: "animals", label: "Animals", isFeatured: false),
+            Topic(id: "animal-speech", label: "The speech of animals", isFeatured: false),
+            Topic(id: "end-of-universe", label: "The end of the universe", isFeatured: false),
+            Topic(id: "iron", label: "Iron", isFeatured: false),
+        ]),
     ]
 
     public static let all: [Topic] = groups.flatMap(\.topics)

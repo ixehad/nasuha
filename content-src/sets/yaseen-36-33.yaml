@@ -1,0 +1,20 @@
+id: yaseen-36-33
+topics:
+- plants
+ayah: '36:33'
+context:
+  before:
+  - '36:31'
+  - '36:32'
+  after:
+  - '36:34'
+  - '36:35'
+when:
+  place: makkah
+  order: 41
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '36:33'

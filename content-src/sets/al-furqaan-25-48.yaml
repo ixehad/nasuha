@@ -1,0 +1,20 @@
+id: al-furqaan-25-48
+topics:
+- rain
+ayah: '25:48'
+context:
+  before:
+  - '25:46'
+  - '25:47'
+  after:
+  - '25:49'
+  - '25:50'
+when:
+  place: makkah
+  order: 42
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '25:48'

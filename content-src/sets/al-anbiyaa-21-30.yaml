@@ -1,0 +1,20 @@
+id: al-anbiyaa-21-30
+topics:
+- start-of-creation
+ayah: '21:30'
+context:
+  before:
+  - '21:28'
+  - '21:29'
+  after:
+  - '21:31'
+  - '21:32'
+when:
+  place: makkah
+  order: 73
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '21:30'

@@ -1,0 +1,20 @@
+id: an-nahl-16-14
+topics:
+- sea
+ayah: '16:14'
+context:
+  before:
+  - '16:12'
+  - '16:13'
+  after:
+  - '16:15'
+  - '16:16'
+when:
+  place: makkah
+  order: 70
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '16:14'

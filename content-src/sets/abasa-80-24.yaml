@@ -1,0 +1,20 @@
+id: abasa-80-24
+topics:
+- plants
+ayah: '80:24'
+context:
+  before:
+  - '80:22'
+  - '80:23'
+  after:
+  - '80:25'
+  - '80:26'
+when:
+  place: makkah
+  order: 24
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '80:24'

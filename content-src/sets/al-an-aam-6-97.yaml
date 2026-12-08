@@ -1,0 +1,20 @@
+id: al-an-aam-6-97
+topics:
+- stars
+ayah: 6:97
+context:
+  before:
+  - 6:95
+  - 6:96
+  after:
+  - 6:98
+  - 6:99
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:97

@@ -1,0 +1,20 @@
+id: yaseen-36-40
+topics:
+- stars
+ayah: '36:40'
+context:
+  before:
+  - '36:38'
+  - '36:39'
+  after:
+  - '36:41'
+  - '36:42'
+when:
+  place: makkah
+  order: 41
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '36:40'

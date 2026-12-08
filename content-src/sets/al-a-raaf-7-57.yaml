@@ -1,0 +1,20 @@
+id: al-a-raaf-7-57
+topics:
+- clouds
+ayah: '7:57'
+context:
+  before:
+  - '7:55'
+  - '7:56'
+  after:
+  - '7:58'
+  - '7:59'
+when:
+  place: makkah
+  order: 39
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '7:57'

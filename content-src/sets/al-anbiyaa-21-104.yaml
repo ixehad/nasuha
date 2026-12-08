@@ -1,0 +1,20 @@
+id: al-anbiyaa-21-104
+topics:
+- end-of-universe
+ayah: 21:104
+context:
+  before:
+  - 21:102
+  - 21:103
+  after:
+  - 21:105
+  - 21:106
+when:
+  place: makkah
+  order: 73
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 21:104

@@ -1,0 +1,20 @@
+id: adh-dhaariyat-51-47
+topics:
+- sky
+ayah: '51:47'
+context:
+  before:
+  - '51:45'
+  - '51:46'
+  after:
+  - '51:48'
+  - '51:49'
+when:
+  place: makkah
+  order: 67
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '51:47'

@@ -1,0 +1,20 @@
+id: al-an-aam-6-99
+topics:
+- plants
+ayah: 6:99
+context:
+  before:
+  - 6:97
+  - 6:98
+  after:
+  - 6:100
+  - 6:101
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:99

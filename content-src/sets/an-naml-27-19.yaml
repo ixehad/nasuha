@@ -1,0 +1,20 @@
+id: an-naml-27-19
+topics:
+- animal-speech
+ayah: '27:19'
+context:
+  before:
+  - '27:17'
+  - '27:18'
+  after:
+  - '27:20'
+  - '27:21'
+when:
+  place: makkah
+  order: 48
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '27:19'

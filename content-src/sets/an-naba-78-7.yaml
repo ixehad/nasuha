@@ -1,0 +1,20 @@
+id: an-naba-78-7
+topics:
+- mountains
+ayah: '78:7'
+context:
+  before:
+  - '78:5'
+  - '78:6'
+  after:
+  - '78:8'
+  - '78:9'
+when:
+  place: makkah
+  order: 80
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '78:7'

@@ -1,0 +1,20 @@
+id: an-nahl-16-68
+topics:
+- animals
+ayah: 16:68
+context:
+  before:
+  - 16:66
+  - 16:67
+  after:
+  - 16:69
+  - 16:70
+when:
+  place: makkah
+  order: 70
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 16:68
