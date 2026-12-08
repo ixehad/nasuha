@@ -1,0 +1,20 @@
+id: az-zukhruf-43-23
+topics:
+- blind-following
+ayah: '43:23'
+context:
+  before:
+  - '43:21'
+  - '43:22'
+  after:
+  - '43:24'
+  - '43:25'
+when:
+  place: makkah
+  order: 63
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '43:23'

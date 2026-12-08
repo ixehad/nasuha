@@ -1,0 +1,20 @@
+id: al-mumtahana-60-8
+topics:
+- tolerance
+ayah: '60:8'
+context:
+  before:
+  - '60:6'
+  - '60:7'
+  after:
+  - '60:9'
+  - '60:10'
+when:
+  place: madinah
+  order: 91
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '60:8'

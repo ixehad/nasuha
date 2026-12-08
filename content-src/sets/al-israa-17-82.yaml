@@ -1,0 +1,20 @@
+id: al-israa-17-82
+topics:
+- mental-health
+ayah: 17:82
+context:
+  before:
+  - 17:80
+  - 17:81
+  after:
+  - 17:83
+  - 17:84
+when:
+  place: makkah
+  order: 50
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 17:82

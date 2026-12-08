@@ -1,0 +1,20 @@
+id: al-hujuraat-49-7
+topics:
+- fisq
+ayah: '49:7'
+context:
+  before:
+  - '49:5'
+  - '49:6'
+  after:
+  - '49:8'
+  - '49:9'
+when:
+  place: madinah
+  order: 106
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '49:7'

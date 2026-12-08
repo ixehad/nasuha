@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-175
+topics:
+- cowardice
+ayah: 3:175
+context:
+  before:
+  - 3:173
+  - 3:174
+  after:
+  - 3:176
+  - 3:177
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:175

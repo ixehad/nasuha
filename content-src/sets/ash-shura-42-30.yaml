@@ -1,0 +1,20 @@
+id: ash-shura-42-30
+topics:
+- sins
+ayah: '42:30'
+context:
+  before:
+  - '42:28'
+  - '42:29'
+  after:
+  - '42:31'
+  - '42:32'
+when:
+  place: makkah
+  order: 62
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '42:30'

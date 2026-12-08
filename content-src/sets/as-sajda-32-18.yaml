@@ -1,0 +1,19 @@
+id: as-sajda-32-18
+topics:
+- fisq
+ayah: '32:18'
+context:
+  before:
+  - '32:16'
+  - '32:17'
+  after:
+  - '32:19'
+  - '32:20'
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '32:18'

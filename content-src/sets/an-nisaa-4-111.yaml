@@ -1,0 +1,20 @@
+id: an-nisaa-4-111
+topics:
+- sins
+ayah: 4:111
+context:
+  before:
+  - 4:109
+  - 4:110
+  after:
+  - 4:112
+  - 4:113
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 4:111

@@ -1,0 +1,19 @@
+id: an-najm-53-32
+topics:
+- major-sins
+ayah: '53:32'
+context:
+  before:
+  - '53:30'
+  - '53:31'
+  after:
+  - '53:33'
+  - '53:34'
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '53:32'

@@ -1,0 +1,20 @@
+id: adh-dhaariyat-51-24
+topics:
+- hospitality
+ayah: '51:24'
+context:
+  before:
+  - '51:22'
+  - '51:23'
+  after:
+  - '51:25'
+  - '51:26'
+when:
+  place: makkah
+  order: 67
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '51:24'

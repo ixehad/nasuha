@@ -1,0 +1,20 @@
+id: al-hashr-59-19
+topics:
+- fisq
+ayah: '59:19'
+context:
+  before:
+  - '59:17'
+  - '59:18'
+  after:
+  - '59:20'
+  - '59:21'
+when:
+  place: madinah
+  order: 101
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '59:19'

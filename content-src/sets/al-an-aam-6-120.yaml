@@ -1,0 +1,20 @@
+id: al-an-aam-6-120
+topics:
+- sins
+ayah: 6:120
+context:
+  before:
+  - 6:118
+  - 6:119
+  after:
+  - 6:121
+  - 6:122
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:120

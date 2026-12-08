@@ -1900,6 +1900,17 @@
         }
       }
     },
+    "Blind following": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অন্ধ অনুসরণ"
+          }
+        }
+      }
+    },
     "Bowing and prostration": {
       "extractionState": "manual",
       "localizations": {
@@ -2120,6 +2131,17 @@
         }
       }
     },
+    "Cowardice": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কাপুরুষতা"
+          }
+        }
+      }
+    },
     "Daily life": {
       "extractionState": "manual",
       "localizations": {
@@ -2197,6 +2219,17 @@
         }
       }
     },
+    "Disobedience (Fisq)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পাপাচার (ফিসক)"
+          }
+        }
+      }
+    },
     "Distorting the word of Allah": {
       "extractionState": "manual",
       "localizations": {
@@ -2204,6 +2237,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আল্লাহর বাণী বিকৃত করা"
+          }
+        }
+      }
+    },
+    "Do not despair": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হতাশ হয়ো না"
           }
         }
       }
@@ -2703,6 +2747,17 @@
         }
       }
     },
+    "Hatred and rancour": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিদ্বেষ ও শত্রুতা"
+          }
+        }
+      }
+    },
     "He begins and repeats creation": {
       "extractionState": "manual",
       "localizations": {
@@ -2776,6 +2831,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "হিজরি তারিখ"
+          }
+        }
+      }
+    },
+    "Honouring guests": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মেহমানের সম্মান"
           }
         }
       }
@@ -3260,6 +3326,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মদিনা"
+          }
+        }
+      }
+    },
+    "Major sins": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কবীরা গুনাহ"
           }
         }
       }
@@ -3935,6 +4012,17 @@
         }
       }
     },
+    "Peace of mind": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মনের প্রশান্তি"
+          }
+        }
+      }
+    },
     "People on the Day of Judgement": {
       "extractionState": "manual",
       "localizations": {
@@ -4507,6 +4595,17 @@
         }
       }
     },
+    "Regret and remorse": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অনুশোচনা"
+          }
+        }
+      }
+    },
     "Remembrance of Allah (Dhikr)": {
       "extractionState": "manual",
       "localizations": {
@@ -4804,6 +4903,17 @@
         }
       }
     },
+    "Selfishness": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "স্বার্থপরতা"
+          }
+        }
+      }
+    },
     "Set up in 30 seconds": {
       "extractionState": "manual",
       "localizations": {
@@ -4914,6 +5024,17 @@
         }
       }
     },
+    "Sins": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "গুনাহ"
+          }
+        }
+      }
+    },
     "Smaller": {
       "extractionState": "manual",
       "localizations": {
@@ -4954,6 +5075,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আল্লাহর পথে ব্যয়"
+          }
+        }
+      }
+    },
+    "Spying on others": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অন্যের দোষ খোঁজা"
           }
         }
       }
@@ -6164,6 +6296,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আজকের আয়াত · %@"
+          }
+        }
+      }
+    },
+    "Tolerance and peace": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সহনশীলতা ও শান্তি"
           }
         }
       }

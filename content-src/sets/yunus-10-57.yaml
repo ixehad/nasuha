@@ -1,0 +1,20 @@
+id: yunus-10-57
+topics:
+- mental-health
+ayah: '10:57'
+context:
+  before:
+  - '10:55'
+  - '10:56'
+  after:
+  - '10:58'
+  - '10:59'
+when:
+  place: makkah
+  order: 51
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '10:57'

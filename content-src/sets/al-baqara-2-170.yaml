@@ -1,0 +1,20 @@
+id: al-baqara-2-170
+topics:
+- blind-following
+ayah: 2:170
+context:
+  before:
+  - 2:168
+  - 2:169
+  after:
+  - 2:171
+  - 2:172
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:170
