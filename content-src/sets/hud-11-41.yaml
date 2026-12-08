@@ -1,0 +1,20 @@
+id: hud-11-41
+topics:
+- basmalah
+ayah: '11:41'
+context:
+  before:
+  - '11:39'
+  - '11:40'
+  after:
+  - '11:42'
+  - '11:43'
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '11:41'

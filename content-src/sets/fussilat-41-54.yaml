@@ -1,0 +1,18 @@
+id: fussilat-41-54
+topics:
+- al-muhit
+ayah: '41:54'
+context:
+  before:
+  - '41:52'
+  - '41:53'
+  after: []
+when:
+  place: makkah
+  order: 61
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '41:54'

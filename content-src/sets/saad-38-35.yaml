@@ -1,0 +1,20 @@
+id: saad-38-35
+topics:
+- al-wahhab
+ayah: '38:35'
+context:
+  before:
+  - '38:33'
+  - '38:34'
+  after:
+  - '38:36'
+  - '38:37'
+when:
+  place: makkah
+  order: 38
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '38:35'

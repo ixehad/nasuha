@@ -1,0 +1,20 @@
+id: ash-shura-42-9
+topics:
+- al-wali
+ayah: '42:9'
+context:
+  before:
+  - '42:7'
+  - '42:8'
+  after:
+  - '42:10'
+  - '42:11'
+when:
+  place: makkah
+  order: 62
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '42:9'

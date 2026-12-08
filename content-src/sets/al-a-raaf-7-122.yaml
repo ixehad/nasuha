@@ -1,0 +1,20 @@
+id: al-a-raaf-7-122
+topics:
+- rabb-musa-harun
+ayah: 7:122
+context:
+  before:
+  - 7:120
+  - 7:121
+  after:
+  - 7:123
+  - 7:124
+when:
+  place: makkah
+  order: 39
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 7:122

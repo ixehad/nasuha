@@ -1,0 +1,19 @@
+id: al-anfaal-8-30
+topics:
+- khayr-al-makirin
+ayah: '8:30'
+context:
+  before:
+  - '8:28'
+  - '8:29'
+  after:
+  - '8:31'
+  - '8:32'
+when:
+  place: makkah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '8:30'

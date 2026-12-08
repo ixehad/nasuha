@@ -1,0 +1,20 @@
+id: az-zukhruf-43-82
+topics:
+- rabb-as-samawat
+ayah: 43:82
+context:
+  before:
+  - 43:80
+  - 43:81
+  after:
+  - 43:83
+  - 43:84
+when:
+  place: makkah
+  order: 63
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 43:82

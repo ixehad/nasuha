@@ -1,0 +1,22 @@
+id: al-hadid-57-3
+topics:
+- al-awwal
+- al-batin
+- az-zahir
+ayah: '57:3'
+context:
+  before:
+  - '57:1'
+  - '57:2'
+  after:
+  - '57:4'
+  - '57:5'
+when:
+  place: madinah
+  order: 94
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '57:3'

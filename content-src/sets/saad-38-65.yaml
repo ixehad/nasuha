@@ -1,0 +1,20 @@
+id: saad-38-65
+topics:
+- al-qahhar
+ayah: 38:65
+context:
+  before:
+  - 38:63
+  - 38:64
+  after:
+  - 38:66
+  - 38:67
+when:
+  place: makkah
+  order: 38
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 38:65

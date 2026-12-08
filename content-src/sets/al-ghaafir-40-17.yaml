@@ -1,0 +1,20 @@
+id: al-ghaafir-40-17
+topics:
+- sari-al-hisab
+ayah: '40:17'
+context:
+  before:
+  - '40:15'
+  - '40:16'
+  after:
+  - '40:18'
+  - '40:19'
+when:
+  place: makkah
+  order: 60
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '40:17'

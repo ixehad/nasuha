@@ -1,0 +1,20 @@
+id: al-baqara-2-263
+topics:
+- al-halim
+ayah: 2:263
+context:
+  before:
+  - 2:261
+  - 2:262
+  after:
+  - 2:264
+  - 2:265
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:263

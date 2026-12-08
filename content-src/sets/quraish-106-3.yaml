@@ -1,0 +1,19 @@
+id: quraish-106-3
+topics:
+- lord-of-the-house
+ayah: '106:3'
+context:
+  before:
+  - '106:1'
+  - '106:2'
+  after:
+  - '106:4'
+when:
+  place: makkah
+  order: 29
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '106:3'

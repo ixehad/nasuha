@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-54
+topics:
+- khayr-al-makirin
+ayah: '3:54'
+context:
+  before:
+  - '3:52'
+  - '3:53'
+  after:
+  - '3:55'
+  - '3:56'
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '3:54'

@@ -1,0 +1,20 @@
+id: an-nisaa-4-70
+topics:
+- al-kafi
+ayah: 4:70
+context:
+  before:
+  - 4:68
+  - 4:69
+  after:
+  - 4:71
+  - 4:72
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 4:70

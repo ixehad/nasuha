@@ -1,0 +1,20 @@
+id: al-burooj-85-14
+topics:
+- al-wadud
+ayah: '85:14'
+context:
+  before:
+  - '85:12'
+  - '85:13'
+  after:
+  - '85:15'
+  - '85:16'
+when:
+  place: makkah
+  order: 27
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '85:14'

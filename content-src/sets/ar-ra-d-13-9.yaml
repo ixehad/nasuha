@@ -1,0 +1,21 @@
+id: ar-ra-d-13-9
+topics:
+- al-kabir
+- alim-al-ghayb
+ayah: '13:9'
+context:
+  before:
+  - '13:7'
+  - '13:8'
+  after:
+  - '13:10'
+  - '13:11'
+when:
+  place: madinah
+  order: 96
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '13:9'

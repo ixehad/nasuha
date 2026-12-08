@@ -1,0 +1,20 @@
+id: al-an-aam-6-103
+topics:
+- al-latif
+ayah: 6:103
+context:
+  before:
+  - 6:101
+  - 6:102
+  after:
+  - 6:104
+  - 6:105
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:103

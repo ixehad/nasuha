@@ -1,0 +1,20 @@
+id: al-muzzammil-73-9
+topics:
+- rabb-al-mashriq
+ayah: '73:9'
+context:
+  before:
+  - '73:7'
+  - '73:8'
+  after:
+  - '73:10'
+  - '73:11'
+when:
+  place: makkah
+  order: 3
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '73:9'

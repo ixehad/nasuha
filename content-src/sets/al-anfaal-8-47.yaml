@@ -1,0 +1,20 @@
+id: al-anfaal-8-47
+topics:
+- al-muhit
+ayah: '8:47'
+context:
+  before:
+  - '8:45'
+  - '8:46'
+  after:
+  - '8:48'
+  - '8:49'
+when:
+  place: madinah
+  order: 88
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '8:47'

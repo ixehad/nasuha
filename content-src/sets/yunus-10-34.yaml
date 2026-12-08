@@ -1,0 +1,20 @@
+id: yunus-10-34
+topics:
+- al-mubdi
+ayah: '10:34'
+context:
+  before:
+  - '10:32'
+  - '10:33'
+  after:
+  - '10:35'
+  - '10:36'
+when:
+  place: makkah
+  order: 51
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '10:34'

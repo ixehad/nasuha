@@ -1,0 +1,20 @@
+id: ash-shu-araa-26-48
+topics:
+- rabb-musa-harun
+ayah: '26:48'
+context:
+  before:
+  - '26:46'
+  - '26:47'
+  after:
+  - '26:49'
+  - '26:50'
+when:
+  place: makkah
+  order: 47
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '26:48'

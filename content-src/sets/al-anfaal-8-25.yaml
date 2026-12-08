@@ -1,0 +1,20 @@
+id: al-anfaal-8-25
+topics:
+- severe-punishment
+ayah: '8:25'
+context:
+  before:
+  - '8:23'
+  - '8:24'
+  after:
+  - '8:26'
+  - '8:27'
+when:
+  place: madinah
+  order: 88
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '8:25'

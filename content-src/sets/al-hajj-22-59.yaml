@@ -1,0 +1,20 @@
+id: al-hajj-22-59
+topics:
+- al-halim
+ayah: '22:59'
+context:
+  before:
+  - '22:57'
+  - '22:58'
+  after:
+  - 22:60
+  - 22:61
+when:
+  place: madinah
+  order: 103
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '22:59'

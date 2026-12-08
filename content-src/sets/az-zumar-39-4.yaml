@@ -1,0 +1,20 @@
+id: az-zumar-39-4
+topics:
+- al-qahhar
+ayah: '39:4'
+context:
+  before:
+  - '39:2'
+  - '39:3'
+  after:
+  - '39:5'
+  - '39:6'
+when:
+  place: makkah
+  order: 59
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '39:4'

@@ -1,0 +1,21 @@
+id: al-muminoon-23-116
+topics:
+- al-haqq
+- al-karim
+ayah: 23:116
+context:
+  before:
+  - 23:114
+  - 23:115
+  after:
+  - 23:117
+  - 23:118
+when:
+  place: makkah
+  order: 74
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 23:116

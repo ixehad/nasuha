@@ -1,0 +1,19 @@
+id: al-lail-92-20
+topics:
+- al-ala
+ayah: '92:20'
+context:
+  before:
+  - '92:18'
+  - '92:19'
+  after:
+  - '92:21'
+when:
+  place: makkah
+  order: 9
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '92:20'

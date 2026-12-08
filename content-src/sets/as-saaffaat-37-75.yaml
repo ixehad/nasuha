@@ -1,0 +1,20 @@
+id: as-saaffaat-37-75
+topics:
+- al-mujib
+ayah: 37:75
+context:
+  before:
+  - 37:73
+  - 37:74
+  after:
+  - 37:76
+  - 37:77
+when:
+  place: makkah
+  order: 56
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 37:75

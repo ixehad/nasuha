@@ -1,0 +1,20 @@
+id: saba-34-21
+topics:
+- al-hafiz
+ayah: '34:21'
+context:
+  before:
+  - '34:19'
+  - '34:20'
+  after:
+  - '34:22'
+  - '34:23'
+when:
+  place: makkah
+  order: 58
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '34:21'

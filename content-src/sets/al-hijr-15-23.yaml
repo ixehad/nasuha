@@ -1,0 +1,20 @@
+id: al-hijr-15-23
+topics:
+- al-warith
+ayah: '15:23'
+context:
+  before:
+  - '15:21'
+  - '15:22'
+  after:
+  - '15:24'
+  - '15:25'
+when:
+  place: makkah
+  order: 54
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '15:23'

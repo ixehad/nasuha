@@ -1,0 +1,20 @@
+id: ibrahim-14-47
+topics:
+- al-muntaqim
+ayah: '14:47'
+context:
+  before:
+  - '14:45'
+  - '14:46'
+  after:
+  - '14:48'
+  - '14:49'
+when:
+  place: makkah
+  order: 72
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '14:47'

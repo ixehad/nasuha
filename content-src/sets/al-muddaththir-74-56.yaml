@@ -1,0 +1,18 @@
+id: al-muddaththir-74-56
+topics:
+- ahl-at-taqwa
+ayah: '74:56'
+context:
+  before:
+  - '74:54'
+  - '74:55'
+  after: []
+when:
+  place: makkah
+  order: 4
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '74:56'

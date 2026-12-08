@@ -1,0 +1,20 @@
+id: ash-shura-42-28
+topics:
+- al-wali
+ayah: '42:28'
+context:
+  before:
+  - '42:26'
+  - '42:27'
+  after:
+  - '42:29'
+  - '42:30'
+when:
+  place: makkah
+  order: 62
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '42:28'

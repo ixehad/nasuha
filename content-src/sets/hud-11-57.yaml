@@ -1,0 +1,20 @@
+id: hud-11-57
+topics:
+- al-hafiz
+ayah: '11:57'
+context:
+  before:
+  - '11:55'
+  - '11:56'
+  after:
+  - '11:58'
+  - '11:59'
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '11:57'

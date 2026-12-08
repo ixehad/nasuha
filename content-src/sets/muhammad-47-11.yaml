@@ -1,0 +1,20 @@
+id: muhammad-47-11
+topics:
+- al-mawla
+ayah: '47:11'
+context:
+  before:
+  - '47:9'
+  - '47:10'
+  after:
+  - '47:12'
+  - '47:13'
+when:
+  place: madinah
+  order: 95
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '47:11'

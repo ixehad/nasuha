@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-9
+topics:
+- al-jami
+ayah: '3:9'
+context:
+  before:
+  - '3:7'
+  - '3:8'
+  after:
+  - '3:10'
+  - '3:11'
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '3:9'

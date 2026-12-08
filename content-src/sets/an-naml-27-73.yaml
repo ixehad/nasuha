@@ -1,0 +1,20 @@
+id: an-naml-27-73
+topics:
+- dhul-fadl
+ayah: 27:73
+context:
+  before:
+  - 27:71
+  - 27:72
+  after:
+  - 27:74
+  - 27:75
+when:
+  place: makkah
+  order: 48
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 27:73

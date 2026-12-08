@@ -1,0 +1,20 @@
+id: yunus-10-56
+topics:
+- al-muhyi
+ayah: '10:56'
+context:
+  before:
+  - '10:54'
+  - '10:55'
+  after:
+  - '10:57'
+  - '10:58'
+when:
+  place: makkah
+  order: 51
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '10:56'

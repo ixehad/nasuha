@@ -1,0 +1,20 @@
+id: al-hajj-22-74
+topics:
+- al-qawi
+ayah: 22:74
+context:
+  before:
+  - 22:72
+  - 22:73
+  after:
+  - 22:75
+  - 22:76
+when:
+  place: madinah
+  order: 103
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 22:74

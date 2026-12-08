@@ -1,0 +1,20 @@
+id: an-noor-24-35
+topics:
+- an-nur
+ayah: '24:35'
+context:
+  before:
+  - '24:33'
+  - '24:34'
+  after:
+  - '24:36'
+  - '24:37'
+when:
+  place: madinah
+  order: 102
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '24:35'

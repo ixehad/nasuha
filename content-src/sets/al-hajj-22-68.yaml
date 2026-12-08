@@ -1,0 +1,20 @@
+id: al-hajj-22-68
+topics:
+- allahu-alam
+ayah: 22:68
+context:
+  before:
+  - 22:66
+  - 22:67
+  after:
+  - 22:69
+  - 22:70
+when:
+  place: madinah
+  order: 103
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 22:68

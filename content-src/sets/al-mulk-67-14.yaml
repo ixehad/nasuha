@@ -1,0 +1,20 @@
+id: al-mulk-67-14
+topics:
+- al-latif
+ayah: '67:14'
+context:
+  before:
+  - '67:12'
+  - '67:13'
+  after:
+  - '67:15'
+  - '67:16'
+when:
+  place: makkah
+  order: 77
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '67:14'

@@ -1,0 +1,20 @@
+id: al-burooj-85-13
+topics:
+- al-mubdi
+ayah: '85:13'
+context:
+  before:
+  - '85:11'
+  - '85:12'
+  after:
+  - '85:14'
+  - '85:15'
+when:
+  place: makkah
+  order: 27
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '85:13'

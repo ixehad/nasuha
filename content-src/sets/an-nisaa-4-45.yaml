@@ -1,0 +1,21 @@
+id: an-nisaa-4-45
+topics:
+- al-kafi
+- an-nasir
+ayah: '4:45'
+context:
+  before:
+  - '4:43'
+  - '4:44'
+  after:
+  - '4:46'
+  - '4:47'
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '4:45'

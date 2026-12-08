@@ -1,0 +1,20 @@
+id: an-nisaa-4-85
+topics:
+- al-muqit
+ayah: 4:85
+context:
+  before:
+  - 4:83
+  - 4:84
+  after:
+  - 4:86
+  - 4:87
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 4:85

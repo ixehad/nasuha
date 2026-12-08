@@ -1,0 +1,18 @@
+id: ar-rahmaan-55-78
+topics:
+- dhul-jalal
+ayah: 55:78
+context:
+  before:
+  - 55:76
+  - 55:77
+  after: []
+when:
+  place: madinah
+  order: 97
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 55:78

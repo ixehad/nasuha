@@ -1,0 +1,20 @@
+id: al-baqara-2-202
+topics:
+- sari-al-hisab
+ayah: 2:202
+context:
+  before:
+  - 2:200
+  - 2:201
+  after:
+  - 2:203
+  - 2:204
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:202

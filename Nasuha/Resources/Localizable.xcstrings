@@ -460,6 +460,622 @@
         }
       }
     },
+    "Al-'Afuww (The Pardoner)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-আফুউ (ক্ষমাকারী)"
+          }
+        }
+      }
+    },
+    "Al-'Alim (The All-Knowing)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-আলীম (সর্বজ্ঞ)"
+          }
+        }
+      }
+    },
+    "Al-'Azim (The Magnificent)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-আযীম (মহান)"
+          }
+        }
+      }
+    },
+    "Al-'Aziz (The Almighty)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-আযীয (মহাপরাক্রমশালী)"
+          }
+        }
+      }
+    },
+    "Al-A'la (The Most High)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-আ'লা (সর্বোচ্চ)"
+          }
+        }
+      }
+    },
+    "Al-Awwal (The First)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-আউয়াল (সর্বপ্রথম)"
+          }
+        }
+      }
+    },
+    "Al-Bari' (The Maker)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-বারী (উদ্ভাবক)"
+          }
+        }
+      }
+    },
+    "Al-Barr (The Source of Goodness)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-বার্‌র (পরম কল্যাণময়)"
+          }
+        }
+      }
+    },
+    "Al-Basir (The All-Seeing)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-বাসীর (সর্বদ্রষ্টা)"
+          }
+        }
+      }
+    },
+    "Al-Batin (The Hidden)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-বাতিন (গোপন)"
+          }
+        }
+      }
+    },
+    "Al-Fattah (The Opener)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ফাত্তাহ (মীমাংসাকারী)"
+          }
+        }
+      }
+    },
+    "Al-Ghafur (The Forgiving)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-গাফূর (ক্ষমাশীল)"
+          }
+        }
+      }
+    },
+    "Al-Ghani (The Self-Sufficient)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-গানী (অভাবমুক্ত)"
+          }
+        }
+      }
+    },
+    "Al-Hadi (The Guide)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হাদী (পথপ্রদর্শক)"
+          }
+        }
+      }
+    },
+    "Al-Hafiz (The Preserver)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হাফীয (সংরক্ষণকারী)"
+          }
+        }
+      }
+    },
+    "Al-Hakim (The All-Wise)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হাকীম (প্রজ্ঞাময়)"
+          }
+        }
+      }
+    },
+    "Al-Halim (The Forbearing)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হালীম (পরম সহনশীল)"
+          }
+        }
+      }
+    },
+    "Al-Hamid (The Praiseworthy)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হামীদ (প্রশংসিত)"
+          }
+        }
+      }
+    },
+    "Al-Haqq (The Truth)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হাক্ক (পরম সত্য)"
+          }
+        }
+      }
+    },
+    "Al-Hasib (The Reckoner)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হাসীব (হিসাব গ্রহণকারী)"
+          }
+        }
+      }
+    },
+    "Al-Hayy (The Ever-Living)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-হাইয়্যু (চিরঞ্জীব)"
+          }
+        }
+      }
+    },
+    "Al-Ilah (The God)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ইলাহ (একমাত্র উপাস্য)"
+          }
+        }
+      }
+    },
+    "Al-Jabbar (The Compeller)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-জাব্বার (মহাপরাক্রমশালী)"
+          }
+        }
+      }
+    },
+    "Al-Jami' (The Gatherer)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-জামি' (একত্রকারী)"
+          }
+        }
+      }
+    },
+    "Al-Kabir (The Great)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কাবীর (সুমহান)"
+          }
+        }
+      }
+    },
+    "Al-Kafi (The Sufficient)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কাফী (যথেষ্ট)"
+          }
+        }
+      }
+    },
+    "Al-Karim (The Generous)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কারীম (মহানুভব)"
+          }
+        }
+      }
+    },
+    "Al-Khabir (The All-Aware)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-খাবীর (সর্বজ্ঞাত)"
+          }
+        }
+      }
+    },
+    "Al-Khaliq (The Creator)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-খালিক (সৃষ্টিকর্তা)"
+          }
+        }
+      }
+    },
+    "Al-Latif (The Subtle, The Kind)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-লাতীফ (সূক্ষ্মদর্শী, কোমল)"
+          }
+        }
+      }
+    },
+    "Al-Majid (The Glorious)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মাজীদ (মহিমান্বিত)"
+          }
+        }
+      }
+    },
+    "Al-Malik (The King)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মালিক (অধিপতি)"
+          }
+        }
+      }
+    },
+    "Al-Mawla (The Protector)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মাওলা (অভিভাবক)"
+          }
+        }
+      }
+    },
+    "Al-Mu'min (The Giver of Security)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মু'মিন (নিরাপত্তাদাতা)"
+          }
+        }
+      }
+    },
+    "Al-Mughni (The Enricher)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুগনী (অভাবমোচনকারী)"
+          }
+        }
+      }
+    },
+    "Al-Muhaymin (The Guardian)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুহাইমিন (রক্ষক)"
+          }
+        }
+      }
+    },
+    "Al-Muhit (The All-Encompassing)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুহীত (সর্বব্যাপী)"
+          }
+        }
+      }
+    },
+    "Al-Muhyi (The Giver of Life)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুহয়ী (জীবনদাতা)"
+          }
+        }
+      }
+    },
+    "Al-Mujib (The Responsive)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুজীব (সাড়াদানকারী)"
+          }
+        }
+      }
+    },
+    "Al-Muntaqim (The Avenger)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুনতাকিম (প্রতিশোধ গ্রহণকারী)"
+          }
+        }
+      }
+    },
+    "Al-Muqit (The Sustainer)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুকীত (রক্ষণাবেক্ষণকারী)"
+          }
+        }
+      }
+    },
+    "Al-Musawwir (The Fashioner)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুসাওয়ির (রূপদানকারী)"
+          }
+        }
+      }
+    },
+    "Al-Musta'an (The One whose help is sought)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুস্তাআন (যাঁর কাছে সাহায্য চাওয়া হয়)"
+          }
+        }
+      }
+    },
+    "Al-Mutakabbir (The Supreme)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-মুতাকাব্বির (সর্বশ্রেষ্ঠ)"
+          }
+        }
+      }
+    },
+    "Al-Qadir (The All-Powerful)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কাদীর (সর্বশক্তিমান)"
+          }
+        }
+      }
+    },
+    "Al-Qahhar (The Subduer)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কাহহার (প্রবল প্রতাপশালী)"
+          }
+        }
+      }
+    },
+    "Al-Qarib (The Near)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কারীব (নিকটবর্তী)"
+          }
+        }
+      }
+    },
+    "Al-Qawi (The Strong)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কাউয়ী (মহাশক্তিমান)"
+          }
+        }
+      }
+    },
+    "Al-Qayyum (The Self-Subsisting)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কাইয়্যূম (চিরস্থায়ী ধারক)"
+          }
+        }
+      }
+    },
+    "Al-Quddus (The Holy)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-কুদ্দুস (পবিত্র)"
+          }
+        }
+      }
+    },
+    "Al-Wadud (The Loving)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ওয়াদূদ (প্রেমময়)"
+          }
+        }
+      }
+    },
+    "Al-Wahhab (The Bestower)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ওয়াহহাব (মহাদাতা)"
+          }
+        }
+      }
+    },
+    "Al-Wakil (The Trustee)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ওয়াকীল (কর্মবিধায়ক)"
+          }
+        }
+      }
+    },
+    "Al-Wali (The Protecting Friend)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ওয়ালী (অভিভাবক বন্ধু)"
+          }
+        }
+      }
+    },
+    "Al-Warith (The Inheritor)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ওয়ারিস (উত্তরাধিকারী)"
+          }
+        }
+      }
+    },
+    "Al-Wasi' (The All-Encompassing)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল-ওয়াসি' (প্রাচুর্যময়)"
+          }
+        }
+      }
+    },
     "Alhamdulillah": {
       "extractionState": "manual",
       "localizations": {
@@ -515,6 +1131,28 @@
         }
       }
     },
+    "Allah is truthful": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহ সত্যবাদী"
+          }
+        }
+      }
+    },
+    "Allah knows best": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহই সবচেয়ে ভালো জানেন"
+          }
+        }
+      }
+    },
     "Always in context": {
       "extractionState": "manual",
       "localizations": {
@@ -533,6 +1171,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আপনার জন্য আশার একটি আয়াত"
+          }
+        }
+      }
+    },
+    "An-Nasir (The Helper)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আন-নাসীর (সাহায্যকারী)"
+          }
+        }
+      }
+    },
+    "An-Nur (The Light)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আন-নূর (আলো)"
           }
         }
       }
@@ -566,6 +1226,61 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "অ্যাপের ভাষা"
+          }
+        }
+      }
+    },
+    "Ar-Ra'uf (The Compassionate)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আর-রাউফ (পরম স্নেহশীল)"
+          }
+        }
+      }
+    },
+    "Ar-Rahim (The Most Merciful)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আর-রহীম (অসীম দয়ালু)"
+          }
+        }
+      }
+    },
+    "Ar-Rahman (The Most Gracious)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আর-রহমান (পরম করুণাময়)"
+          }
+        }
+      }
+    },
+    "Ar-Raqib (The Watchful)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আর-রাকীব (তত্ত্বাবধায়ক)"
+          }
+        }
+      }
+    },
+    "Ar-Razzaq (The Provider)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আর-রাযযাক (রিযিকদাতা)"
           }
         }
       }
@@ -621,6 +1336,61 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আরবি পাঠ ও অনুবাদ"
+          }
+        }
+      }
+    },
+    "As-Salam (The Source of Peace)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আস-সালাম (শান্তিদাতা)"
+          }
+        }
+      }
+    },
+    "As-Samad (The Eternal Refuge)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আস-সামাদ (অমুখাপেক্ষী)"
+          }
+        }
+      }
+    },
+    "As-Sami' (The All-Hearing)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আস-সামী' (সর্বশ্রোতা)"
+          }
+        }
+      }
+    },
+    "Ash-Shahid (The Witness)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আশ-শাহীদ (সাক্ষী)"
+          }
+        }
+      }
+    },
+    "Ash-Shakur (The Appreciative)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আশ-শাকূর (গুণগ্রাহী)"
           }
         }
       }
@@ -944,6 +1714,17 @@
         }
       }
     },
+    "Az-Zahir (The Manifest)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আয-যাহির (প্রকাশ্য)"
+          }
+        }
+      }
+    },
     "Back": {
       "extractionState": "manual",
       "localizations": {
@@ -983,6 +1764,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আগে"
+          }
+        }
+      }
+    },
+    "Bismillah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিসমিল্লাহ"
           }
         }
       }
@@ -1317,6 +2109,17 @@
         }
       }
     },
+    "Exalted in degrees": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সুউচ্চ মর্যাদার অধিকারী"
+          }
+        }
+      }
+    },
     "Explanation": {
       "extractionState": "manual",
       "localizations": {
@@ -1603,6 +2406,50 @@
         }
       }
     },
+    "He begins and repeats creation": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তিনি সৃষ্টির সূচনা করেন ও পুনরাবৃত্তি করেন"
+          }
+        }
+      }
+    },
+    "He does whatever He wills": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তিনি যা চান তা-ই করেন"
+          }
+        }
+      }
+    },
+    "He honours and humbles whom He wills": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তিনি যাকে ইচ্ছা সম্মান দেন ও লাঞ্ছিত করেন"
+          }
+        }
+      }
+    },
+    "He splits the grain and the date-stone": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তিনি শস্যদানা ও আঁটি বিদীর্ণকারী"
+          }
+        }
+      }
+    },
     "Hijri date": {
       "extractionState": "manual",
       "localizations": {
@@ -1779,6 +2626,17 @@
         }
       }
     },
+    "Knower of the unseen and the seen": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "গায়েব ও প্রকাশ্যের জ্ঞানী"
+          }
+        }
+      }
+    },
     "Language": {
       "extractionState": "manual",
       "localizations": {
@@ -1922,6 +2780,105 @@
         }
       }
     },
+    "Lord of Musa and Harun": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মূসা ও হারূনের রব"
+          }
+        }
+      }
+    },
+    "Lord of Sirius": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শি'রা নক্ষত্রের রব"
+          }
+        }
+      }
+    },
+    "Lord of the ascending stairways": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ঊর্ধ্বারোহণের সোপানসমূহের অধিকারী"
+          }
+        }
+      }
+    },
+    "Lord of the dawn": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ঊষার রব"
+          }
+        }
+      }
+    },
+    "Lord of the East and the West": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পূর্ব ও পশ্চিমের রব"
+          }
+        }
+      }
+    },
+    "Lord of the heavens and the earth": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আসমান ও যমীনের রব"
+          }
+        }
+      }
+    },
+    "Lord of the Throne": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আরশের রব"
+          }
+        }
+      }
+    },
+    "Lord of the worlds": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সৃষ্টিকুলের রব"
+          }
+        }
+      }
+    },
+    "Lord of this House": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই ঘরের রব"
+          }
+        }
+      }
+    },
     "Madani": {
       "extractionState": "manual",
       "localizations": {
@@ -1984,6 +2941,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "বিয়ে"
+          }
+        }
+      }
+    },
+    "Master of the Day of Judgement": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিচার দিবসের মালিক"
           }
         }
       }
@@ -2061,6 +3029,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নাম"
+          }
+        }
+      }
+    },
+    "Names of Allah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর নামসমূহ"
           }
         }
       }
@@ -2281,6 +3260,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "এটি ফতোয়া নয়"
+          }
+        }
+      }
+    },
+    "Nothing harms except by Allah's permission": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর অনুমতি ছাড়া কিছুই ক্ষতি করতে পারে না"
           }
         }
       }
@@ -3099,6 +4089,17 @@
         }
       }
     },
+    "Severe in punishment": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শাস্তিদানে কঠোর"
+          }
+        }
+      }
+    },
     "Share": {
       "extractionState": "manual",
       "localizations": {
@@ -3374,6 +4375,17 @@
         }
       }
     },
+    "Swift in reckoning": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "দ্রুত হিসাব গ্রহণকারী"
+          }
+        }
+      }
+    },
     "Tap Report a mistake. We fix it in the next update, in sha Allah.": {
       "extractionState": "manual",
       "localizations": {
@@ -3458,6 +4470,61 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আরবি পাঠ, অনুবাদ, তাফসির ও তিলাওয়াত তাদের স্বত্বাধিকারীদের, এবং \"আমাদের সম্পর্কে\" অংশে উল্লেখ করা লাইসেন্স অনুযায়ী ব্যবহৃত।"
+          }
+        }
+      }
+    },
+    "The best of planners": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শ্রেষ্ঠ কৌশলী"
+          }
+        }
+      }
+    },
+    "The best to send down": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শ্রেষ্ঠ অবতরণকারী"
+          }
+        }
+      }
+    },
+    "The Most Just of Judges": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিচারকদের শ্রেষ্ঠ বিচারক"
+          }
+        }
+      }
+    },
+    "The Possessor of great bounty": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মহা অনুগ্রহের অধিকারী"
+          }
+        }
+      }
+    },
+    "The Possessor of majesty and honour": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মহিমা ও সম্মানের অধিকারী"
           }
         }
       }
@@ -3909,6 +4976,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "দুশ্চিন্তা ও আল্লাহর উপর ভরসা"
+          }
+        }
+      }
+    },
+    "Worthy of being feared": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ভয় করার একমাত্র যোগ্য"
           }
         }
       }

@@ -1,0 +1,20 @@
+id: yusuf-12-64
+topics:
+- al-hafiz
+ayah: 12:64
+context:
+  before:
+  - 12:62
+  - 12:63
+  after:
+  - 12:65
+  - 12:66
+when:
+  place: makkah
+  order: 53
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 12:64

@@ -1,0 +1,20 @@
+id: yusuf-12-39
+topics:
+- al-qahhar
+ayah: '12:39'
+context:
+  before:
+  - '12:37'
+  - '12:38'
+  after:
+  - '12:40'
+  - '12:41'
+when:
+  place: makkah
+  order: 53
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '12:39'

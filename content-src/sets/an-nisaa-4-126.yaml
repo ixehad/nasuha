@@ -1,0 +1,20 @@
+id: an-nisaa-4-126
+topics:
+- al-muhit
+ayah: 4:126
+context:
+  before:
+  - 4:124
+  - 4:125
+  after:
+  - 4:127
+  - 4:128
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 4:126

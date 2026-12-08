@@ -1,0 +1,20 @@
+id: ash-shura-42-19
+topics:
+- al-latif
+ayah: '42:19'
+context:
+  before:
+  - '42:17'
+  - '42:18'
+  after:
+  - '42:20'
+  - '42:21'
+when:
+  place: makkah
+  order: 62
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '42:19'

@@ -1,0 +1,20 @@
+id: as-saaffaat-37-125
+topics:
+- al-khaliq
+ayah: 37:125
+context:
+  before:
+  - 37:123
+  - 37:124
+  after:
+  - 37:126
+  - 37:127
+when:
+  place: makkah
+  order: 56
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 37:125

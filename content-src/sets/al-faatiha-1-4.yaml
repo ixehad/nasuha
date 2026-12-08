@@ -1,0 +1,20 @@
+id: al-faatiha-1-4
+topics:
+- malik-yawm-ad-din
+ayah: '1:4'
+context:
+  before:
+  - '1:2'
+  - '1:3'
+  after:
+  - '1:5'
+  - '1:6'
+when:
+  place: makkah
+  order: 5
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '1:4'

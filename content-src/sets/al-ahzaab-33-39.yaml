@@ -1,0 +1,20 @@
+id: al-ahzaab-33-39
+topics:
+- al-hasib
+ayah: '33:39'
+context:
+  before:
+  - '33:37'
+  - '33:38'
+  after:
+  - '33:40'
+  - '33:41'
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:39'

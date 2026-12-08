@@ -1,0 +1,20 @@
+id: al-hajj-22-60
+topics:
+- al-afuww
+ayah: 22:60
+context:
+  before:
+  - '22:58'
+  - '22:59'
+  after:
+  - 22:61
+  - 22:62
+when:
+  place: madinah
+  order: 103
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 22:60

@@ -1,0 +1,20 @@
+id: ash-shu-araa-26-28
+topics:
+- rabb-al-mashriq
+ayah: '26:28'
+context:
+  before:
+  - '26:26'
+  - '26:27'
+  after:
+  - '26:29'
+  - '26:30'
+when:
+  place: makkah
+  order: 47
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '26:28'

@@ -1,0 +1,20 @@
+id: an-najm-53-49
+topics:
+- rabb-ash-shira
+ayah: '53:49'
+context:
+  before:
+  - '53:47'
+  - '53:48'
+  after:
+  - '53:50'
+  - '53:51'
+when:
+  place: makkah
+  order: 23
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '53:49'

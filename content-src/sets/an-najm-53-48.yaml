@@ -1,0 +1,20 @@
+id: an-najm-53-48
+topics:
+- al-mughni
+ayah: '53:48'
+context:
+  before:
+  - '53:46'
+  - '53:47'
+  after:
+  - '53:49'
+  - '53:50'
+when:
+  place: makkah
+  order: 23
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '53:48'

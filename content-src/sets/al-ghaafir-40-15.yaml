@@ -1,0 +1,20 @@
+id: al-ghaafir-40-15
+topics:
+- rafi-ad-darajat
+ayah: '40:15'
+context:
+  before:
+  - '40:13'
+  - '40:14'
+  after:
+  - '40:16'
+  - '40:17'
+when:
+  place: makkah
+  order: 60
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '40:15'

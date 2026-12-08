@@ -1,0 +1,20 @@
+id: al-an-aam-6-95
+topics:
+- falaq-al-habb
+ayah: 6:95
+context:
+  before:
+  - 6:93
+  - 6:94
+  after:
+  - 6:96
+  - 6:97
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:95

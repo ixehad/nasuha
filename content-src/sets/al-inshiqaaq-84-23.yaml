@@ -1,0 +1,20 @@
+id: al-inshiqaaq-84-23
+topics:
+- allahu-alam
+ayah: '84:23'
+context:
+  before:
+  - '84:21'
+  - '84:22'
+  after:
+  - '84:24'
+  - '84:25'
+when:
+  place: makkah
+  order: 83
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '84:23'

@@ -1,0 +1,20 @@
+id: al-muminoon-23-72
+topics:
+- ar-razzaq
+ayah: 23:72
+context:
+  before:
+  - 23:70
+  - 23:71
+  after:
+  - 23:73
+  - 23:74
+when:
+  place: makkah
+  order: 74
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 23:72

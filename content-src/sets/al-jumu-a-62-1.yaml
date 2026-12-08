@@ -1,0 +1,18 @@
+id: al-jumu-a-62-1
+topics:
+- al-quddus
+ayah: '62:1'
+context:
+  before: []
+  after:
+  - '62:2'
+  - '62:3'
+when:
+  place: madinah
+  order: 110
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '62:1'

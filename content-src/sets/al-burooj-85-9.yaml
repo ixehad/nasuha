@@ -1,0 +1,20 @@
+id: al-burooj-85-9
+topics:
+- ash-shahid
+ayah: '85:9'
+context:
+  before:
+  - '85:7'
+  - '85:8'
+  after:
+  - '85:10'
+  - '85:11'
+when:
+  place: makkah
+  order: 27
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '85:9'

@@ -1,0 +1,20 @@
+id: hud-11-45
+topics:
+- ahkam-al-hakimin
+ayah: '11:45'
+context:
+  before:
+  - '11:43'
+  - '11:44'
+  after:
+  - '11:46'
+  - '11:47'
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '11:45'

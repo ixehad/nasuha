@@ -1,0 +1,18 @@
+id: al-waaqia-56-96
+topics:
+- al-azim
+ayah: 56:96
+context:
+  before:
+  - 56:94
+  - 56:95
+  after: []
+when:
+  place: makkah
+  order: 46
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 56:96

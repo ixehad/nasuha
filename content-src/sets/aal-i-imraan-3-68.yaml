@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-68
+topics:
+- al-wali
+ayah: 3:68
+context:
+  before:
+  - 3:66
+  - 3:67
+  after:
+  - 3:69
+  - 3:70
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:68

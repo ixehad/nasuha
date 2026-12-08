@@ -1,0 +1,20 @@
+id: an-naml-27-26
+topics:
+- rabb-al-arsh
+ayah: '27:26'
+context:
+  before:
+  - '27:24'
+  - '27:25'
+  after:
+  - '27:27'
+  - '27:28'
+when:
+  place: makkah
+  order: 48
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '27:26'
