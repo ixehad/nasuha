@@ -1,0 +1,20 @@
+id: al-maaida-5-67
+topics:
+- protection-prophet
+ayah: 5:67
+context:
+  before:
+  - 5:65
+  - 5:66
+  after:
+  - 5:68
+  - 5:69
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 5:67

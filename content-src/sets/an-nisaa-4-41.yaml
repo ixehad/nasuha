@@ -1,0 +1,20 @@
+id: an-nisaa-4-41
+topics:
+- witness-nations
+ayah: '4:41'
+context:
+  before:
+  - '4:39'
+  - '4:40'
+  after:
+  - '4:42'
+  - '4:43'
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '4:41'

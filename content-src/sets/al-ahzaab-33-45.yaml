@@ -1,0 +1,20 @@
+id: al-ahzaab-33-45
+topics:
+- mission
+ayah: '33:45'
+context:
+  before:
+  - '33:43'
+  - '33:44'
+  after:
+  - '33:46'
+  - '33:47'
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:45'

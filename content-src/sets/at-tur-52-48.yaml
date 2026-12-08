@@ -1,0 +1,19 @@
+id: at-tur-52-48
+topics:
+- protection-prophet
+ayah: '52:48'
+context:
+  before:
+  - '52:46'
+  - '52:47'
+  after:
+  - '52:49'
+when:
+  place: makkah
+  order: 76
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '52:48'

@@ -1,0 +1,20 @@
+id: an-nahl-16-41
+topics:
+- hijrah
+ayah: '16:41'
+context:
+  before:
+  - '16:39'
+  - '16:40'
+  after:
+  - '16:42'
+  - '16:43'
+when:
+  place: makkah
+  order: 70
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '16:41'

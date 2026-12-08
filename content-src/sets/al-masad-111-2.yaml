@@ -1,0 +1,19 @@
+id: al-masad-111-2
+topics:
+- abu-lahab
+ayah: '111:2'
+context:
+  before:
+  - '111:1'
+  after:
+  - '111:3'
+  - '111:4'
+when:
+  place: makkah
+  order: 6
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '111:2'

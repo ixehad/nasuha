@@ -1,0 +1,20 @@
+id: yaseen-36-69
+topics:
+- not-a-poet
+ayah: 36:69
+context:
+  before:
+  - 36:67
+  - 36:68
+  after:
+  - 36:70
+  - 36:71
+when:
+  place: makkah
+  order: 41
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 36:69

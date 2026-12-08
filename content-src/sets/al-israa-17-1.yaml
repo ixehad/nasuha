@@ -1,0 +1,18 @@
+id: al-israa-17-1
+topics:
+- isra-miraj
+ayah: '17:1'
+context:
+  before: []
+  after:
+  - '17:2'
+  - '17:3'
+when:
+  place: makkah
+  order: 50
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '17:1'

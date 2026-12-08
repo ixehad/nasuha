@@ -1,0 +1,20 @@
+id: al-ahzaab-33-32
+topics:
+- ahl-al-bayt
+ayah: '33:32'
+context:
+  before:
+  - '33:30'
+  - '33:31'
+  after:
+  - '33:33'
+  - '33:34'
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:32'

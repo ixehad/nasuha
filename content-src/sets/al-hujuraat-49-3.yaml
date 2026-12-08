@@ -1,0 +1,20 @@
+id: al-hujuraat-49-3
+topics:
+- etiquette-prophet
+ayah: '49:3'
+context:
+  before:
+  - '49:1'
+  - '49:2'
+  after:
+  - '49:4'
+  - '49:5'
+when:
+  place: madinah
+  order: 106
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '49:3'

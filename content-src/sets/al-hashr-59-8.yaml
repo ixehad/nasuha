@@ -1,0 +1,20 @@
+id: al-hashr-59-8
+topics:
+- muhajirun-ansar
+ayah: '59:8'
+context:
+  before:
+  - '59:6'
+  - '59:7'
+  after:
+  - '59:9'
+  - '59:10'
+when:
+  place: madinah
+  order: 101
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '59:8'

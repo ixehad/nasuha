@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-123
+topics:
+- badr
+ayah: 3:123
+context:
+  before:
+  - 3:121
+  - 3:122
+  after:
+  - 3:124
+  - 3:125
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:123

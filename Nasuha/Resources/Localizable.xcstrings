@@ -416,6 +416,17 @@
         }
       }
     },
+    "Abu Lahab and his wife": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আবু লাহাব ও তার স্ত্রী"
+          }
+        }
+      }
+    },
     "Add your name": {
       "extractionState": "manual",
       "localizations": {
@@ -698,6 +709,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আল-ইলাহ (একমাত্র উপাস্য)"
+          }
+        }
+      }
+    },
+    "Al-Isra' and al-Mi'raj": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইসরা ও মি'রাজ"
           }
         }
       }
@@ -1131,6 +1153,17 @@
         }
       }
     },
+    "Allah consoles His Prophet ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহ তাঁর নবী ﷺ-কে সান্ত্বনা দেন"
+          }
+        }
+      }
+    },
     "Allah is truthful": {
       "extractionState": "manual",
       "localizations": {
@@ -1149,6 +1182,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আল্লাহই সবচেয়ে ভালো জানেন"
+          }
+        }
+      }
+    },
+    "Allah protects His Prophet ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহ তাঁর নবী ﷺ-কে রক্ষা করেন"
+          }
+        }
+      }
+    },
+    "Allah's gentle correction of the Prophet ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবী ﷺ-কে আল্লাহর কোমল সংশোধন"
           }
         }
       }
@@ -2164,6 +2219,17 @@
         }
       }
     },
+    "Following the Prophet ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবী ﷺ-এর অনুসরণ"
+          }
+        }
+      }
+    },
     "Follows along, ayah by ayah": {
       "extractionState": "manual",
       "localizations": {
@@ -2446,6 +2512,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "তিনি শস্যদানা ও আঁটি বিদীর্ণকারী"
+          }
+        }
+      }
+    },
+    "Hijrah (migration)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হিজরত"
           }
         }
       }
@@ -2919,6 +2996,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মাক্কি"
+          }
+        }
+      }
+    },
+    "Manners with the Messenger ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "রাসূল ﷺ-এর সাথে আদব"
           }
         }
       }
@@ -4474,6 +4562,50 @@
         }
       }
     },
+    "The Battle of Badr": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বদরের যুদ্ধ"
+          }
+        }
+      }
+    },
+    "The Battle of Hunayn": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হুনাইনের যুদ্ধ"
+          }
+        }
+      }
+    },
+    "The Battle of the Trench": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "খন্দকের যুদ্ধ"
+          }
+        }
+      }
+    },
+    "The Battle of Uhud": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "উহুদের যুদ্ধ"
+          }
+        }
+      }
+    },
     "The best of planners": {
       "extractionState": "manual",
       "localizations": {
@@ -4496,6 +4628,39 @@
         }
       }
     },
+    "The Conquest of Makkah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মক্কা বিজয়"
+          }
+        }
+      }
+    },
+    "The Expedition of Tabuk": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তাবুক অভিযান"
+          }
+        }
+      }
+    },
+    "The mission of the Messenger ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "রাসূল ﷺ-এর দায়িত্ব"
+          }
+        }
+      }
+    },
     "The Most Just of Judges": {
       "extractionState": "manual",
       "localizations": {
@@ -4503,6 +4668,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "বিচারকদের শ্রেষ্ঠ বিচারক"
+          }
+        }
+      }
+    },
+    "The Muhajirun and the Ansar": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মুহাজির ও আনসার"
           }
         }
       }
@@ -4525,6 +4701,72 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মহিমা ও সম্মানের অধিকারী"
+          }
+        }
+      }
+    },
+    "The Prophet ﷺ and his ummah as witnesses": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সাক্ষী হিসেবে নবী ﷺ ও তাঁর উম্মত"
+          }
+        }
+      }
+    },
+    "The Prophet ﷺ in the Torah and Injil": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তাওরাত ও ইঞ্জিলে নবী ﷺ"
+          }
+        }
+      }
+    },
+    "The Prophet ﷺ is not a poet": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবী ﷺ কবি নন"
+          }
+        }
+      }
+    },
+    "The Prophet ﷺ never lies": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবী ﷺ কখনো মিথ্যা বলেন না"
+          }
+        }
+      }
+    },
+    "The Prophet's household": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবী ﷺ-এর পরিবার"
+          }
+        }
+      }
+    },
+    "The Prophet's humility ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবী ﷺ-এর বিনয়"
           }
         }
       }
@@ -4584,6 +4826,17 @@
         }
       }
     },
+    "The status of the Prophet ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবী ﷺ-এর মর্যাদা"
+          }
+        }
+      }
+    },
     "The story of its revelation": {
       "extractionState": "manual",
       "localizations": {
@@ -4613,6 +4866,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সহায়তা সম্পন্ন হয়নি। আপনার কাছ থেকে কোনো টাকা কাটা হয়নি।"
+          }
+        }
+      }
+    },
+    "The Treaty of Hudaybiyyah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হুদাইবিয়ার সন্ধি"
+          }
+        }
+      }
+    },
+    "The ummah of Muhammad ﷺ": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মুহাম্মাদ ﷺ-এর উম্মত"
           }
         }
       }

@@ -1,0 +1,19 @@
+id: an-najm-53-2
+topics:
+- truthful-prophet
+ayah: '53:2'
+context:
+  before:
+  - '53:1'
+  after:
+  - '53:3'
+  - '53:4'
+when:
+  place: makkah
+  order: 23
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '53:2'

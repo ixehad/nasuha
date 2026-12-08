@@ -1,0 +1,20 @@
+id: al-ahzaab-33-25
+topics:
+- khandaq
+ayah: '33:25'
+context:
+  before:
+  - '33:23'
+  - '33:24'
+  after:
+  - '33:26'
+  - '33:27'
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:25'

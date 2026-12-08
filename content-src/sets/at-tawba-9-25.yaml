@@ -1,0 +1,20 @@
+id: at-tawba-9-25
+topics:
+- hunayn
+ayah: '9:25'
+context:
+  before:
+  - '9:23'
+  - '9:24'
+  after:
+  - '9:26'
+  - '9:27'
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '9:25'

@@ -1,0 +1,19 @@
+id: al-jumu-a-62-2
+topics:
+- mission
+ayah: '62:2'
+context:
+  before:
+  - '62:1'
+  after:
+  - '62:3'
+  - '62:4'
+when:
+  place: madinah
+  order: 110
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '62:2'

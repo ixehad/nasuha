@@ -1,0 +1,20 @@
+id: at-tawba-9-118
+topics:
+- tabuk
+ayah: 9:118
+context:
+  before:
+  - 9:116
+  - 9:117
+  after:
+  - 9:119
+  - 9:120
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 9:118

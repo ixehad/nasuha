@@ -1,0 +1,20 @@
+id: al-haaqqa-69-41
+topics:
+- not-a-poet
+ayah: '69:41'
+context:
+  before:
+  - '69:39'
+  - '69:40'
+  after:
+  - '69:42'
+  - '69:43'
+when:
+  place: makkah
+  order: 78
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '69:41'

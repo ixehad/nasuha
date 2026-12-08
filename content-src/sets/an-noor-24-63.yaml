@@ -1,0 +1,19 @@
+id: an-noor-24-63
+topics:
+- etiquette-prophet
+ayah: 24:63
+context:
+  before:
+  - 24:61
+  - 24:62
+  after:
+  - 24:64
+when:
+  place: madinah
+  order: 102
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 24:63

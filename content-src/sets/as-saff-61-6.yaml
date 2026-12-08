@@ -1,0 +1,20 @@
+id: as-saff-61-6
+topics:
+- in-torah-injil
+ayah: '61:6'
+context:
+  before:
+  - '61:4'
+  - '61:5'
+  after:
+  - '61:7'
+  - '61:8'
+when:
+  place: madinah
+  order: 109
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '61:6'
