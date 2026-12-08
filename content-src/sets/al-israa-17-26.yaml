@@ -1,0 +1,19 @@
+id: al-israa-17-26
+topics:
+- wayfarer
+ayah: '17:26'
+context:
+  before:
+  - '17:24'
+  - '17:25'
+  after:
+  - '17:27'
+  - '17:28'
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '17:26'

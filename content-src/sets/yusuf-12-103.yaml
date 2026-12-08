@@ -1,0 +1,20 @@
+id: yusuf-12-103
+topics:
+- most-people
+ayah: 12:103
+context:
+  before:
+  - 12:101
+  - 12:102
+  after:
+  - 12:104
+  - 12:105
+when:
+  place: makkah
+  order: 53
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 12:103

@@ -1,0 +1,20 @@
+id: hud-11-118
+topics:
+- diversity
+ayah: 11:118
+context:
+  before:
+  - 11:116
+  - 11:117
+  after:
+  - 11:119
+  - 11:120
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 11:118

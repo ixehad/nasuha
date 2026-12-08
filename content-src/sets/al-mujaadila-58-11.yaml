@@ -1,0 +1,20 @@
+id: al-mujaadila-58-11
+topics:
+- gatherings
+ayah: '58:11'
+context:
+  before:
+  - '58:9'
+  - '58:10'
+  after:
+  - '58:12'
+  - '58:13'
+when:
+  place: madinah
+  order: 105
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '58:11'

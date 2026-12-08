@@ -1,0 +1,20 @@
+id: al-anfaal-8-53
+topics:
+- change
+ayah: '8:53'
+context:
+  before:
+  - '8:51'
+  - '8:52'
+  after:
+  - '8:54'
+  - '8:55'
+when:
+  place: madinah
+  order: 88
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '8:53'

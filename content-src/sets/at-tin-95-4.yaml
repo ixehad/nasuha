@@ -1,0 +1,20 @@
+id: at-tin-95-4
+topics:
+- human-being
+ayah: '95:4'
+context:
+  before:
+  - '95:2'
+  - '95:3'
+  after:
+  - '95:5'
+  - '95:6'
+when:
+  place: makkah
+  order: 28
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '95:4'

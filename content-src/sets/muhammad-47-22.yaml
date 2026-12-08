@@ -1,0 +1,20 @@
+id: muhammad-47-22
+topics:
+- kinship-rights
+ayah: '47:22'
+context:
+  before:
+  - '47:20'
+  - '47:21'
+  after:
+  - '47:23'
+  - '47:24'
+when:
+  place: madinah
+  order: 95
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '47:22'

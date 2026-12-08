@@ -1,0 +1,20 @@
+id: as-sajda-32-7
+topics:
+- creation-of-man
+ayah: '32:7'
+context:
+  before:
+  - '32:5'
+  - '32:6'
+  after:
+  - '32:8'
+  - '32:9'
+when:
+  place: makkah
+  order: 75
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '32:7'

@@ -1,0 +1,20 @@
+id: al-an-aam-6-116
+topics:
+- most-people
+ayah: 6:116
+context:
+  before:
+  - 6:114
+  - 6:115
+  after:
+  - 6:117
+  - 6:118
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:116

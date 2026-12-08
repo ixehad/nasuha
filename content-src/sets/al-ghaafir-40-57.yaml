@@ -1,0 +1,19 @@
+id: al-ghaafir-40-57
+topics:
+- most-people
+ayah: '40:57'
+context:
+  before:
+  - '40:55'
+  - '40:56'
+  after:
+  - '40:58'
+  - '40:59'
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '40:57'

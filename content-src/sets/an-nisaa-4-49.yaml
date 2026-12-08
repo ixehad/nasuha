@@ -1,0 +1,20 @@
+id: an-nisaa-4-49
+topics:
+- self-praise
+ayah: '4:49'
+context:
+  before:
+  - '4:47'
+  - '4:48'
+  after:
+  - '4:50'
+  - '4:51'
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '4:49'

@@ -1,0 +1,20 @@
+id: ar-ra-d-13-21
+topics:
+- kinship-rights
+ayah: '13:21'
+context:
+  before:
+  - '13:19'
+  - '13:20'
+  after:
+  - '13:22'
+  - '13:23'
+when:
+  place: madinah
+  order: 96
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '13:21'

@@ -1,0 +1,20 @@
+id: faatir-35-39
+topics:
+- khilafah
+ayah: '35:39'
+context:
+  before:
+  - '35:37'
+  - '35:38'
+  after:
+  - '35:40'
+  - '35:41'
+when:
+  place: makkah
+  order: 43
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '35:39'

@@ -1,0 +1,20 @@
+id: at-takwir-81-9
+topics:
+- infanticide
+ayah: '81:9'
+context:
+  before:
+  - '81:7'
+  - '81:8'
+  after:
+  - '81:10'
+  - '81:11'
+when:
+  place: makkah
+  order: 7
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '81:9'

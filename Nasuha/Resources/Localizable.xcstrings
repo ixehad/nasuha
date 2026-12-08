@@ -471,6 +471,17 @@
         }
       }
     },
+    "Adoption": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পালক সন্তান"
+          }
+        }
+      }
+    },
     "After": {
       "extractionState": "manual",
       "localizations": {
@@ -1505,6 +1516,17 @@
         }
       }
     },
+    "Asking permission to enter": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রবেশের অনুমতি চাওয়া"
+          }
+        }
+      }
+    },
     "Assalamu alaikum": {
       "extractionState": "manual",
       "localizations": {
@@ -1867,6 +1889,17 @@
         }
       }
     },
+    "Bearing the trust (Amanah)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আমানত বহন"
+          }
+        }
+      }
+    },
     "Before": {
       "extractionState": "manual",
       "localizations": {
@@ -1951,6 +1984,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "বদলান"
+          }
+        }
+      }
+    },
+    "Change begins within": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পরিবর্তন শুরু হয় নিজের ভেতর থেকে"
           }
         }
       }
@@ -2241,6 +2285,28 @@
         }
       }
     },
+    "Divorce": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তালাক"
+          }
+        }
+      }
+    },
+    "Do not claim purity for yourselves": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নিজেকে পবিত্র দাবি কোরো না"
+          }
+        }
+      }
+    },
     "Do not despair": {
       "extractionState": "manual",
       "localizations": {
@@ -2457,6 +2523,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পরিবার ও বাবা-মা"
+          }
+        }
+      }
+    },
+    "Family and society": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পরিবার ও সমাজ"
           }
         }
       }
@@ -2692,6 +2769,17 @@
         }
       }
     },
+    "Greeting with salam": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সালাম দেওয়া"
+          }
+        }
+      }
+    },
     "Grief & loss": {
       "extractionState": "manual",
       "localizations": {
@@ -2813,6 +2901,17 @@
         }
       }
     },
+    "Hijab": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হিজাব"
+          }
+        }
+      }
+    },
     "Hijrah (migration)": {
       "extractionState": "manual",
       "localizations": {
@@ -2831,6 +2930,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "হিজরি তারিখ"
+          }
+        }
+      }
+    },
+    "Holding together and not dividing": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ঐক্যবদ্ধ থাকা, বিভক্ত না হওয়া"
           }
         }
       }
@@ -2956,6 +3066,17 @@
         }
       }
     },
+    "Inheritance": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "উত্তরাধিকার"
+          }
+        }
+      }
+    },
     "It stays on this phone. Leave it empty to remove it.": {
       "extractionState": "manual",
       "localizations": {
@@ -3029,6 +3150,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "বিষয় একই থাকবে, নতুন সময়ে আবার পড়ুন"
+          }
+        }
+      }
+    },
+    "Killing children": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সন্তান হত্যা"
           }
         }
       }
@@ -3297,6 +3429,17 @@
         }
       }
     },
+    "Loving praise": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রশংসার লোভ"
+          }
+        }
+      }
+    },
     "Luqman the wise": {
       "extractionState": "manual",
       "localizations": {
@@ -3330,6 +3473,17 @@
         }
       }
     },
+    "Mahr": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মোহর"
+          }
+        }
+      }
+    },
     "Major sins": {
       "extractionState": "manual",
       "localizations": {
@@ -3337,6 +3491,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কবীরা গুনাহ"
+          }
+        }
+      }
+    },
+    "Making a will (Wasiyyah)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ওসিয়ত"
           }
         }
       }
@@ -3359,6 +3524,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মাক্কি"
+          }
+        }
+      }
+    },
+    "Manners in gatherings": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মজলিসের আদব"
           }
         }
       }
@@ -3480,6 +3656,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "অর্থ ও সততা"
+          }
+        }
+      }
+    },
+    "Most people": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অধিকাংশ মানুষ"
           }
         }
       }
@@ -3634,6 +3821,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নাসূহা সব বয়সের জন্য নিরাপদ এবং শিশুসহ কারও কাছ থেকে কিছুই সংগ্রহ করে না।"
+          }
+        }
+      }
+    },
+    "Neighbours and companions": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রতিবেশী ও সঙ্গী"
           }
         }
       }
@@ -3946,6 +4144,17 @@
         }
       }
     },
+    "Orphans": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইয়াতীম"
+          }
+        }
+      }
+    },
     "Out of respect, Arabic shows only inside the app": {
       "extractionState": "manual",
       "localizations": {
@@ -4030,6 +4239,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কিয়ামত দিবসে মানুষের অবস্থা"
+          }
+        }
+      }
+    },
+    "Peoples, tribes and differences": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জাতি, গোত্র ও বৈচিত্র্য"
           }
         }
       }
@@ -4184,6 +4404,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সফরে নামায"
+          }
+        }
+      }
+    },
+    "Pregnancy and breastfeeding": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "গর্ভধারণ ও দুধপান"
           }
         }
       }
@@ -4606,6 +4837,17 @@
         }
       }
     },
+    "Remembering Allah in ease and hardship": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সুখে-দুঃখে আল্লাহকে স্মরণ"
+          }
+        }
+      }
+    },
     "Remembrance of Allah (Dhikr)": {
       "extractionState": "manual",
       "localizations": {
@@ -4756,6 +4998,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "%@য় নাজিল হয়েছে"
+          }
+        }
+      }
+    },
+    "Rights of relatives": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আত্মীয়ের হক"
           }
         }
       }
@@ -5090,6 +5343,17 @@
         }
       }
     },
+    "Stages of life": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জীবনের ধাপসমূহ"
+          }
+        }
+      }
+    },
     "Start again": {
       "extractionState": "manual",
       "localizations": {
@@ -5152,6 +5416,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "%2$lld ধাপের মধ্যে %1$lld"
+          }
+        }
+      }
+    },
+    "Stewardship on earth": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পৃথিবীতে প্রতিনিধিত্ব"
           }
         }
       }
@@ -5508,6 +5783,17 @@
         }
       }
     },
+    "The creation of man": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মানুষের সৃষ্টি"
+          }
+        }
+      }
+    },
     "The Day of Gathering": {
       "extractionState": "manual",
       "localizations": {
@@ -5592,6 +5878,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "দুনিয়ার চেয়ে আখিরাত উত্তম"
+          }
+        }
+      }
+    },
+    "The human being": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মানুষ"
           }
         }
       }
@@ -5790,6 +6087,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "তুব্বা সম্প্রদায়"
+          }
+        }
+      }
+    },
+    "The poor and the needy": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "গরিব ও অভাবী"
           }
         }
       }
@@ -6076,6 +6384,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সহায়তা সম্পন্ন হয়নি। আপনার কাছ থেকে কোনো টাকা কাটা হয়নি।"
+          }
+        }
+      }
+    },
+    "The traveller in need": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অভাবী মুসাফির"
           }
         }
       }
@@ -6516,6 +6835,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সব আয়াত পড়া হলে"
+          }
+        }
+      }
+    },
+    "When spouses and children are a test": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "স্ত্রী-সন্তান যখন পরীক্ষা"
           }
         }
       }

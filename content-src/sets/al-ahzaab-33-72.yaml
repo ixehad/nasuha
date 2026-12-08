@@ -1,0 +1,19 @@
+id: al-ahzaab-33-72
+topics:
+- trust-amanah
+ayah: 33:72
+context:
+  before:
+  - 33:70
+  - 33:71
+  after:
+  - 33:73
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 33:72

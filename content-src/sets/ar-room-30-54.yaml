@@ -1,0 +1,20 @@
+id: ar-room-30-54
+topics:
+- stages-of-life
+ayah: '30:54'
+context:
+  before:
+  - '30:52'
+  - '30:53'
+  after:
+  - '30:55'
+  - '30:56'
+when:
+  place: makkah
+  order: 84
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '30:54'

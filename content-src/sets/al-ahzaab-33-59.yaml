@@ -1,0 +1,20 @@
+id: al-ahzaab-33-59
+topics:
+- hijab
+ayah: '33:59'
+context:
+  before:
+  - '33:57'
+  - '33:58'
+  after:
+  - 33:60
+  - 33:61
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:59'

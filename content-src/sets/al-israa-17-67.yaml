@@ -1,0 +1,20 @@
+id: al-israa-17-67
+topics:
+- man-in-hardship
+ayah: 17:67
+context:
+  before:
+  - 17:65
+  - 17:66
+  after:
+  - 17:68
+  - 17:69
+when:
+  place: makkah
+  order: 50
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 17:67

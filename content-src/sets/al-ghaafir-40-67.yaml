@@ -1,0 +1,20 @@
+id: al-ghaafir-40-67
+topics:
+- stages-of-life
+ayah: 40:67
+context:
+  before:
+  - 40:65
+  - 40:66
+  after:
+  - 40:68
+  - 40:69
+when:
+  place: makkah
+  order: 60
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 40:67

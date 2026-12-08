@@ -1,0 +1,20 @@
+id: al-kahf-18-46
+topics:
+- children
+ayah: '18:46'
+context:
+  before:
+  - '18:44'
+  - '18:45'
+  after:
+  - '18:47'
+  - '18:48'
+when:
+  place: makkah
+  order: 69
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '18:46'

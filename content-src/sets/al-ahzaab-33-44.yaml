@@ -1,0 +1,20 @@
+id: al-ahzaab-33-44
+topics:
+- salam
+ayah: '33:44'
+context:
+  before:
+  - '33:42'
+  - '33:43'
+  after:
+  - '33:45'
+  - '33:46'
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:44'

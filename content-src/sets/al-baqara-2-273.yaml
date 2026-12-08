@@ -1,0 +1,20 @@
+id: al-baqara-2-273
+topics:
+- the-poor
+ayah: 2:273
+context:
+  before:
+  - 2:271
+  - 2:272
+  after:
+  - 2:274
+  - 2:275
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:273
