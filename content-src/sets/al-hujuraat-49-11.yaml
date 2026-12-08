@@ -2,6 +2,7 @@ id: al-hujuraat-49-11
 topics:
 - character
 - mockery
+- why
 ayah: '49:11'
 context:
   before:
@@ -10,6 +11,15 @@ context:
   after:
   - '49:12'
   - '49:13'
+story:
+  steps:
+  - text: 'Narrated Abu Jubairah bin Ad-Dahhak: "A man among us would be known by two or three names. He would be called by one that perhaps he disliked, so this Ayah was revealed: Nor insult with nicknames (49:11)."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3268'
+    numbering: sunnah.com
+    grade: sahih
 when:
   place: madinah
   order: 106

@@ -1,0 +1,31 @@
+id: al-ahzaab-33-35
+topics:
+- women
+- doing-good
+- why
+ayah: '33:35'
+context:
+  before:
+  - '33:33'
+  - '33:34'
+  after:
+  - '33:36'
+  - '33:37'
+story:
+  steps:
+  - text: 'Narrated Umm ''Umarah Al-Ansariyyah: that she came to the Prophet (ﷺ) and said: "I do not see but that everything is for the men, and I do not see anything being mentioned for the women." So this Ayah was revealed: ''Indeed the Muslim men and the Muslim women, the believing men and the believing women... (33:35)'''
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3211'
+    numbering: sunnah.com
+    grade: hasan
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:35'

@@ -1,0 +1,30 @@
+id: al-ankaboot-29-8
+topics:
+- family
+- shirk
+- why
+ayah: '29:8'
+context:
+  before:
+  - '29:6'
+  - '29:7'
+  after:
+  - '29:9'
+  - '29:10'
+story:
+  steps:
+  - text: 'Narrated Mus''ab bin Sa''d: that his father, Sa''d, said: "Four Ayat were revealed about me" and he mentioned the story. Umm Sa''d had said: "Did not Allah command you to honor (your parents). By Allah! I will not eat or drink anything until I die or you renounce (Islam)." He said: "So when they wanted to make her eat, they would force her mouth open. So this Ayah was revealed: And We have enjoined on man to be dutiful to his parents; but if they strive to make you associate (partners) with Me, of which you have no knowledge, then obey them not (29:8)."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3189'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '29:8'

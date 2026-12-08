@@ -1,0 +1,31 @@
+id: al-an-aam-6-121
+topics:
+- tawheed
+- submission
+- why
+ayah: 6:121
+context:
+  before:
+  - 6:119
+  - 6:120
+  after:
+  - 6:122
+  - 6:123
+story:
+  steps:
+  - text: 'Narrated ''Abdullah bin ''Abbas: "Some people came to the Prophet (ﷺ) and they said: ''O Messenger of Allah! Why is it that we can eat what we kill but we can not eat what Allah has killed?'' So Allah revealed: So eat of that on which Allah''s Name has been mentioned if you are indeed believers in His Ayat..." up to His saying: ...And if you obey them, then you would indeed be idolaters (6:121)."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3069'
+    numbering: sunnah.com
+    grade: hasan
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:121

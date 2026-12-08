@@ -1,0 +1,31 @@
+id: at-tawba-9-108
+topics:
+- sincerity
+- salah
+- why
+ayah: 9:108
+context:
+  before:
+  - 9:106
+  - 9:107
+  after:
+  - 9:109
+  - 9:110
+story:
+  steps:
+  - text: 'Narrated Abu Hurairah: that the Prophet (ﷺ) said: "This Ayah was revealed about the people of Quba: In it are men who love to purify themselves. And Allah loves those who make themselves pure (9:108)." He said: "They used water to perform Istinja so this Ayah was revealed about them."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3100'
+    numbering: sunnah.com
+    grade: hasan
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 9:108

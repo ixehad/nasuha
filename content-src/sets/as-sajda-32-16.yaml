@@ -1,0 +1,30 @@
+id: as-sajda-32-16
+topics:
+- salah
+- dua
+- why
+ayah: '32:16'
+context:
+  before:
+  - '32:14'
+  - '32:15'
+  after:
+  - '32:17'
+  - '32:18'
+story:
+  steps:
+  - text: 'Anas bin Malik said about this Ayah: Their sides forsake their beds (32:16) - "It was revealed about waiting for [this] Salat which you call Al-''Atamah."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3196'
+    numbering: sunnah.com
+    grade: hasan
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '32:16'

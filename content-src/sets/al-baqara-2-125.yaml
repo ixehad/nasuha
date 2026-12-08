@@ -1,0 +1,31 @@
+id: al-baqara-2-125
+topics:
+- salah
+- hajj
+- why
+ayah: 2:125
+context:
+  before:
+  - 2:123
+  - 2:124
+  after:
+  - 2:126
+  - 2:127
+story:
+  steps:
+  - text: 'Narrated Anas: that ''Umar bin Al-Khattab said: "O Messenger of Allah (ﷺ)! I wish that we could perform Salat behind the Maqam: So the following was revealed: And take you the Maqam of Ibrahim as a place of Salat. (2:125)."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '2959'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:125

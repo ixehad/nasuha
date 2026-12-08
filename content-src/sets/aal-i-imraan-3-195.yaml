@@ -1,0 +1,31 @@
+id: aal-i-imraan-3-195
+topics:
+- women
+- hope
+- why
+ayah: 3:195
+context:
+  before:
+  - 3:193
+  - 3:194
+  after:
+  - 3:196
+  - 3:197
+story:
+  steps:
+  - text: 'Narrated ''Amr bin Dinar: from a man among the children of Umm Salamah, from Umm Salamah that she said: "O Messenger of Allah! I have not heard Allah mentioning anything about women and emigration." So Allah, Blessed and Most High, revealed: "Never will I allow to be lost the work of any of you, be he male or female. You are members one of another (3:195)."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3023'
+    numbering: sunnah.com
+    grade: hasan
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:195

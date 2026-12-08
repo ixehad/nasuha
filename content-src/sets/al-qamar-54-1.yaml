@@ -1,0 +1,29 @@
+id: al-qamar-54-1
+topics:
+- signs
+- akhirah
+- why
+ayah: '54:1'
+context:
+  before: []
+  after:
+  - '54:2'
+  - '54:3'
+story:
+  steps:
+  - text: 'Narrated Anas: "The people of Makkah asked the Prophet (ﷺ) for a sign, so the moon was cleft asunder in Makkah two times (meaning two parts), so the following was revealed: ''The Hour has drawn near, and the moon has been cleft asunder, up to his saying: ''Magic, Mustamir (54:1 & 2)'' meaning ''Going away.''"'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3286'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: makkah
+  order: 37
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '54:1'

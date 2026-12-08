@@ -1,0 +1,30 @@
+id: al-maaida-5-87
+topics:
+- moderation
+- why
+ayah: 5:87
+context:
+  before:
+  - 5:85
+  - 5:86
+  after:
+  - 5:88
+  - 5:89
+story:
+  steps:
+  - text: 'Narrated ''Ikrimah: from Ibn ''Abbas: "A man came to the Prophet (ﷺ) and said: ''O Messenger of Allah! When I consume meat and I get around women, my desires get the best of me. So I made meat unlawful for myself.'' So Allah revealed: O you who believe! Make not unlawful the good things which Allah has made lawful to you, and transgress not. Verily Allah does not like the transgressors. And eat of the things which Allah has provided for you, lawful and good (5:87-88)."'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3054'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 5:87

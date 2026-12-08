@@ -1,0 +1,31 @@
+id: al-alaq-96-17
+topics:
+- arrogance
+- salah
+- why
+ayah: '96:17'
+context:
+  before:
+  - '96:15'
+  - '96:16'
+  after:
+  - '96:18'
+  - '96:19'
+story:
+  steps:
+  - text: 'Ibn Abbas narrated: “The Prophet was performing Salat when Abu Jahl came to him and said: ‘Have I not forbidden you from this? Have I not forbidden you from this? Have I not forbidden you from this?’ The Prophet turned and scolded him. So Abu Jahl said: ‘You know that no one has more to call for assistance than me.’ So Allah, Blessed is He and Most High, revealed: Then let him call upon his council. We will call out the guards of Hell.” So Ibn Abbas said: “By Allah, if he had called his council, then the guards of Hell would have seized him.”'
+    lang: en
+  refs:
+  - book: Jami' at-Tirmidhi
+    number: '3349'
+    numbering: sunnah.com
+    grade: sahih
+when:
+  place: makkah
+  order: 1
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '96:17'
