@@ -1,0 +1,20 @@
+id: al-hajj-22-75
+topics:
+- prophets-chosen
+ayah: 22:75
+context:
+  before:
+  - 22:73
+  - 22:74
+  after:
+  - 22:76
+  - 22:77
+when:
+  place: madinah
+  order: 103
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 22:75

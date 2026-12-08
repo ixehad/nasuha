@@ -1,0 +1,20 @@
+id: an-nahl-16-123
+topics:
+- ibrahim-not-jew-christian
+ayah: 16:123
+context:
+  before:
+  - 16:121
+  - 16:122
+  after:
+  - 16:124
+  - 16:125
+when:
+  place: makkah
+  order: 70
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 16:123

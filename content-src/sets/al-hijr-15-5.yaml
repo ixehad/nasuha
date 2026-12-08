@@ -1,0 +1,20 @@
+id: al-hijr-15-5
+topics:
+- end-of-nations
+ayah: '15:5'
+context:
+  before:
+  - '15:3'
+  - '15:4'
+  after:
+  - '15:6'
+  - '15:7'
+when:
+  place: makkah
+  order: 54
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '15:5'

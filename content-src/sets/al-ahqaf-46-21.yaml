@@ -1,0 +1,20 @@
+id: al-ahqaf-46-21
+topics:
+- ad
+ayah: '46:21'
+context:
+  before:
+  - '46:19'
+  - '46:20'
+  after:
+  - '46:22'
+  - '46:23'
+when:
+  place: makkah
+  order: 66
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '46:21'

@@ -1,0 +1,20 @@
+id: al-anbiyaa-21-96
+topics:
+- yajuj-majuj
+ayah: 21:96
+context:
+  before:
+  - 21:94
+  - 21:95
+  after:
+  - 21:97
+  - 21:98
+when:
+  place: makkah
+  order: 73
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 21:96

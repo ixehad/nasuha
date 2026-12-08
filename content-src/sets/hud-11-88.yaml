@@ -1,0 +1,20 @@
+id: hud-11-88
+topics:
+- madyan
+ayah: 11:88
+context:
+  before:
+  - 11:86
+  - 11:87
+  after:
+  - 11:89
+  - 11:90
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 11:88

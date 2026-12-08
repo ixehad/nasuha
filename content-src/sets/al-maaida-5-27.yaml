@@ -1,0 +1,20 @@
+id: al-maaida-5-27
+topics:
+- abel-cain
+ayah: '5:27'
+context:
+  before:
+  - '5:25'
+  - '5:26'
+  after:
+  - '5:28'
+  - '5:29'
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '5:27'

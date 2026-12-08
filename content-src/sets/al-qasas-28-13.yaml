@@ -1,0 +1,20 @@
+id: al-qasas-28-13
+topics:
+- musa-mother
+ayah: '28:13'
+context:
+  before:
+  - '28:11'
+  - '28:12'
+  after:
+  - '28:14'
+  - '28:15'
+when:
+  place: makkah
+  order: 49
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '28:13'

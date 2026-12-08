@@ -1,0 +1,19 @@
+id: ar-room-30-2
+topics:
+- romans
+ayah: '30:2'
+context:
+  before:
+  - '30:1'
+  after:
+  - '30:3'
+  - '30:4'
+when:
+  place: makkah
+  order: 84
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '30:2'

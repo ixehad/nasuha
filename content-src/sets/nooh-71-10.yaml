@@ -1,0 +1,20 @@
+id: nooh-71-10
+topics:
+- nuh
+ayah: '71:10'
+context:
+  before:
+  - '71:8'
+  - '71:9'
+  after:
+  - '71:11'
+  - '71:12'
+when:
+  place: makkah
+  order: 71
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '71:10'

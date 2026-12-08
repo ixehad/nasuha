@@ -1,0 +1,20 @@
+id: taa-haa-20-25
+topics:
+- musa
+ayah: '20:25'
+context:
+  before:
+  - '20:23'
+  - '20:24'
+  after:
+  - '20:26'
+  - '20:27'
+when:
+  place: makkah
+  order: 45
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '20:25'

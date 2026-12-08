@@ -1,0 +1,20 @@
+id: al-a-raaf-7-34
+topics:
+- end-of-nations
+ayah: '7:34'
+context:
+  before:
+  - '7:32'
+  - '7:33'
+  after:
+  - '7:35'
+  - '7:36'
+when:
+  place: makkah
+  order: 39
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '7:34'

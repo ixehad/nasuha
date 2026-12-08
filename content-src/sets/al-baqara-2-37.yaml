@@ -1,0 +1,20 @@
+id: al-baqara-2-37
+topics:
+- adam
+ayah: '2:37'
+context:
+  before:
+  - '2:35'
+  - '2:36'
+  after:
+  - '2:38'
+  - '2:39'
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '2:37'

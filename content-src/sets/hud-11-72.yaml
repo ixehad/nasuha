@@ -1,0 +1,20 @@
+id: hud-11-72
+topics:
+- sarah
+ayah: 11:72
+context:
+  before:
+  - 11:70
+  - 11:71
+  after:
+  - 11:73
+  - 11:74
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 11:72

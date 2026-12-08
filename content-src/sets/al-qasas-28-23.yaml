@@ -1,0 +1,20 @@
+id: al-qasas-28-23
+topics:
+- musa-two-women
+ayah: '28:23'
+context:
+  before:
+  - '28:21'
+  - '28:22'
+  after:
+  - '28:24'
+  - '28:25'
+when:
+  place: makkah
+  order: 49
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '28:23'

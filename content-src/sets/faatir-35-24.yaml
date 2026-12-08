@@ -1,0 +1,20 @@
+id: faatir-35-24
+topics:
+- every-nation-warner
+ayah: '35:24'
+context:
+  before:
+  - '35:22'
+  - '35:23'
+  after:
+  - '35:25'
+  - '35:26'
+when:
+  place: makkah
+  order: 43
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '35:24'

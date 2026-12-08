@@ -1,0 +1,20 @@
+id: al-baqara-2-135
+topics:
+- ibrahim-not-jew-christian
+ayah: 2:135
+context:
+  before:
+  - 2:133
+  - 2:134
+  after:
+  - 2:136
+  - 2:137
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:135

@@ -1,0 +1,20 @@
+id: at-tahrim-66-10
+topics:
+- wives-nuh-lut
+ayah: '66:10'
+context:
+  before:
+  - '66:8'
+  - '66:9'
+  after:
+  - '66:11'
+  - '66:12'
+when:
+  place: madinah
+  order: 107
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '66:10'

@@ -1,0 +1,20 @@
+id: al-baqara-2-30
+topics:
+- adam
+ayah: '2:30'
+context:
+  before:
+  - '2:28'
+  - '2:29'
+  after:
+  - '2:31'
+  - '2:32'
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '2:30'

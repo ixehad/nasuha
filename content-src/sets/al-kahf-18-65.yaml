@@ -1,0 +1,20 @@
+id: al-kahf-18-65
+topics:
+- khidr
+ayah: 18:65
+context:
+  before:
+  - 18:63
+  - 18:64
+  after:
+  - 18:66
+  - 18:67
+when:
+  place: makkah
+  order: 69
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 18:65

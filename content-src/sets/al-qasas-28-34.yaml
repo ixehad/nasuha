@@ -1,0 +1,20 @@
+id: al-qasas-28-34
+topics:
+- harun
+ayah: '28:34'
+context:
+  before:
+  - '28:32'
+  - '28:33'
+  after:
+  - '28:35'
+  - '28:36'
+when:
+  place: makkah
+  order: 49
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '28:34'

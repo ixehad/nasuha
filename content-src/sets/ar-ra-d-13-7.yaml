@@ -1,0 +1,20 @@
+id: ar-ra-d-13-7
+topics:
+- every-nation-warner
+ayah: '13:7'
+context:
+  before:
+  - '13:5'
+  - '13:6'
+  after:
+  - '13:8'
+  - '13:9'
+when:
+  place: madinah
+  order: 96
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '13:7'

@@ -1,0 +1,20 @@
+id: hud-11-29
+topics:
+- reward-from-allah
+ayah: '11:29'
+context:
+  before:
+  - '11:27'
+  - '11:28'
+  after:
+  - '11:30'
+  - '11:31'
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '11:29'

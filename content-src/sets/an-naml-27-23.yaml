@@ -1,0 +1,20 @@
+id: an-naml-27-23
+topics:
+- sheba
+ayah: '27:23'
+context:
+  before:
+  - '27:21'
+  - '27:22'
+  after:
+  - '27:24'
+  - '27:25'
+when:
+  place: makkah
+  order: 48
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '27:23'

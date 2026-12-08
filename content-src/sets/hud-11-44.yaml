@@ -1,0 +1,20 @@
+id: hud-11-44
+topics:
+- flood
+ayah: '11:44'
+context:
+  before:
+  - '11:42'
+  - '11:43'
+  after:
+  - '11:45'
+  - '11:46'
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '11:44'

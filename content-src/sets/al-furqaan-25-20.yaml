@@ -1,0 +1,20 @@
+id: al-furqaan-25-20
+topics:
+- prophets-human
+ayah: '25:20'
+context:
+  before:
+  - '25:18'
+  - '25:19'
+  after:
+  - '25:21'
+  - '25:22'
+when:
+  place: makkah
+  order: 42
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '25:20'

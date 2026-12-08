@@ -310,6 +310,17 @@
         }
       }
     },
+    "'Isa and the disciples": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ঈসা (আ.) ও হাওয়ারীগণ"
+          }
+        }
+      }
+    },
     "+%lld days": {
       "extractionState": "manual",
       "localizations": {
@@ -1149,6 +1160,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সব সেটিংস"
+          }
+        }
+      }
+    },
+    "Allah chose the prophets": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহ নবীদের মনোনীত করেছেন"
           }
         }
       }
@@ -2043,6 +2065,17 @@
         }
       }
     },
+    "Dhul-Qarnayn": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "যুলকারনাইন"
+          }
+        }
+      }
+    },
     "Done": {
       "extractionState": "manual",
       "localizations": {
@@ -2072,6 +2105,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কুরআনের দুআ"
+          }
+        }
+      }
+    },
+    "Each prophet spoke his people's language": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রত্যেক নবী তাঁর জাতির ভাষায় কথা বলেছেন"
           }
         }
       }
@@ -2153,6 +2197,28 @@
         }
       }
     },
+    "Every nation had a warner": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রত্যেক জাতির কাছে সতর্ককারী এসেছেন"
+          }
+        }
+      }
+    },
+    "Every nation has its term": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রত্যেক জাতির নির্দিষ্ট মেয়াদ"
+          }
+        }
+      }
+    },
     "Every story, translation and explanation comes from a named, well-known book.": {
       "extractionState": "manual",
       "localizations": {
@@ -2215,6 +2281,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সূরা খুঁজুন"
+          }
+        }
+      }
+    },
+    "Fir'awn": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ফির'আউন"
           }
         }
       }
@@ -2578,6 +2655,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পড়েছি"
+          }
+        }
+      }
+    },
+    "Ibrahim, a man of pure faith": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "একনিষ্ঠ ইবরাহীম (আ.)"
           }
         }
       }
@@ -2956,6 +3044,17 @@
         }
       }
     },
+    "Luqman the wise": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জ্ঞানী লুকমান"
+          }
+        }
+      }
+    },
     "Madani": {
       "extractionState": "manual",
       "localizations": {
@@ -3033,6 +3132,17 @@
         }
       }
     },
+    "Maryam": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মারইয়াম"
+          }
+        }
+      }
+    },
     "Master of the Day of Judgement": {
       "extractionState": "manual",
       "localizations": {
@@ -3106,6 +3216,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "অর্থ ও সততা"
+          }
+        }
+      }
+    },
+    "Musa and al-Khidr": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মূসা (আ.) ও খিযির"
+          }
+        }
+      }
+    },
+    "Musa and the two women of Madyan": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মূসা (আ.) ও মাদইয়ানের দুই নারী"
           }
         }
       }
@@ -3726,6 +3858,50 @@
         }
       }
     },
+    "Prophet Adam": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আদম (আ.)"
+          }
+        }
+      }
+    },
+    "Prophet Harun": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হারূন (আ.)"
+          }
+        }
+      }
+    },
+    "Prophet Ibrahim": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইবরাহীম (আ.)"
+          }
+        }
+      }
+    },
+    "Prophet Lut": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "লূত (আ.)"
+          }
+        }
+      }
+    },
     "Prophet Muhammad ﷺ": {
       "extractionState": "manual",
       "localizations": {
@@ -3733,6 +3909,50 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নবী মুহাম্মাদ ﷺ"
+          }
+        }
+      }
+    },
+    "Prophet Musa": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মূসা (আ.)"
+          }
+        }
+      }
+    },
+    "Prophet Nuh": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নূহ (আ.)"
+          }
+        }
+      }
+    },
+    "Prophet Ya'qub": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইয়াকূব (আ.)"
+          }
+        }
+      }
+    },
+    "Prophets and their stories": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবীগণ ও তাঁদের কাহিনি"
           }
         }
       }
@@ -3755,6 +3975,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আত্মশুদ্ধি"
+          }
+        }
+      }
+    },
+    "Qarun": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কারূন"
           }
         }
       }
@@ -4067,6 +4298,17 @@
         }
       }
     },
+    "Saba' and its queen": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সাবা ও তার রানী"
+          }
+        }
+      }
+    },
     "Salah & worship": {
       "extractionState": "manual",
       "localizations": {
@@ -4096,6 +4338,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নমুনা কনটেন্ট"
+          }
+        }
+      }
+    },
+    "Sarah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সারা"
           }
         }
       }
@@ -4562,6 +4815,17 @@
         }
       }
     },
+    "The Ark (at-Tabut)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তাবূত (সিন্দুক)"
+          }
+        }
+      }
+    },
     "The Battle of Badr": {
       "extractionState": "manual",
       "localizations": {
@@ -4639,6 +4903,17 @@
         }
       }
     },
+    "The covenant taken from the prophets": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবীদের কাছ থেকে নেওয়া অঙ্গীকার"
+          }
+        }
+      }
+    },
     "The Expedition of Tabuk": {
       "extractionState": "manual",
       "localizations": {
@@ -4646,6 +4921,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "তাবুক অভিযান"
+          }
+        }
+      }
+    },
+    "The family of 'Imran": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইমরানের পরিবার"
+          }
+        }
+      }
+    },
+    "The flood": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মহাপ্লাবন"
           }
         }
       }
@@ -4672,6 +4969,17 @@
         }
       }
     },
+    "The mother of Musa": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মূসা (আ.)-এর মা"
+          }
+        }
+      }
+    },
     "The Muhajirun and the Ansar": {
       "extractionState": "manual",
       "localizations": {
@@ -4679,6 +4987,116 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মুহাজির ও আনসার"
+          }
+        }
+      }
+    },
+    "The overturned cities": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "উল্টে দেওয়া জনপদ"
+          }
+        }
+      }
+    },
+    "The people of 'Ad": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আদ জাতি"
+          }
+        }
+      }
+    },
+    "The people of ar-Rass": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "রাস্সের অধিবাসীগণ"
+          }
+        }
+      }
+    },
+    "The people of Madyan": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মাদইয়ানবাসী"
+          }
+        }
+      }
+    },
+    "The people of Thamud": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সামূদ জাতি"
+          }
+        }
+      }
+    },
+    "The people of the cave": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "গুহার অধিবাসীগণ"
+          }
+        }
+      }
+    },
+    "The people of the elephant": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হস্তীবাহিনী"
+          }
+        }
+      }
+    },
+    "The people of the town": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জনপদের অধিবাসীগণ"
+          }
+        }
+      }
+    },
+    "The people of the trench": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "গর্তের অধিবাসীগণ"
+          }
+        }
+      }
+    },
+    "The people of Tubba'": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তুব্বা সম্প্রদায়"
           }
         }
       }
@@ -4771,6 +5189,28 @@
         }
       }
     },
+    "The prophets sought reward from Allah only": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবীগণ শুধু আল্লাহর কাছে প্রতিদান চেয়েছেন"
+          }
+        }
+      }
+    },
+    "The prophets were human": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবীগণ মানুষ ছিলেন"
+          }
+        }
+      }
+    },
     "The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you.": {
       "extractionState": "manual",
       "localizations": {
@@ -4822,6 +5262,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পুরো লেখাটি আমাদের ওয়েবসাইটেও আছে।"
+          }
+        }
+      }
+    },
+    "The Romans' victory": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "রোমানদের বিজয়"
           }
         }
       }
@@ -4881,6 +5332,28 @@
         }
       }
     },
+    "The trustworthiness of the prophets": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নবীদের বিশ্বস্ততা"
+          }
+        }
+      }
+    },
+    "The two sons of Adam": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আদম (আ.)-এর দুই ছেলে"
+          }
+        }
+      }
+    },
     "The ummah of Muhammad ﷺ": {
       "extractionState": "manual",
       "localizations": {
@@ -4888,6 +5361,39 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মুহাম্মাদ ﷺ-এর উম্মত"
+          }
+        }
+      }
+    },
+    "The wife of 'Imran": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইমরানের স্ত্রী"
+          }
+        }
+      }
+    },
+    "The wife of Fir'awn": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ফির'আউনের স্ত্রী"
+          }
+        }
+      }
+    },
+    "The wives of Nuh and Lut": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নূহ ও লূত (আ.)-এর স্ত্রী"
           }
         }
       }
@@ -4910,6 +5416,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "এই বর্ণনাটি আপাতত শুধু %@ ভাষায় পাওয়া যাচ্ছে।"
+          }
+        }
+      }
+    },
+    "Those who fled death": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মৃত্যুভয়ে যারা ঘর ছেড়েছিল"
           }
         }
       }
@@ -5262,6 +5779,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "ভয় করার একমাত্র যোগ্য"
+          }
+        }
+      }
+    },
+    "Ya'juj and Ma'juj": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইয়াজূজ ও মাজূজ"
           }
         }
       }

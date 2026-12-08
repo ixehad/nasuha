@@ -1,0 +1,20 @@
+id: ash-shams-91-13
+topics:
+- thamud
+ayah: '91:13'
+context:
+  before:
+  - '91:11'
+  - '91:12'
+  after:
+  - '91:14'
+  - '91:15'
+when:
+  place: makkah
+  order: 26
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '91:13'

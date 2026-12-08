@@ -1,0 +1,20 @@
+id: al-haaqqa-69-6
+topics:
+- ad
+ayah: '69:6'
+context:
+  before:
+  - '69:4'
+  - '69:5'
+  after:
+  - '69:7'
+  - '69:8'
+when:
+  place: makkah
+  order: 78
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '69:6'

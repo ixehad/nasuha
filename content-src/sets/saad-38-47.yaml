@@ -1,0 +1,20 @@
+id: saad-38-47
+topics:
+- prophets-chosen
+ayah: '38:47'
+context:
+  before:
+  - '38:45'
+  - '38:46'
+  after:
+  - '38:48'
+  - '38:49'
+when:
+  place: makkah
+  order: 38
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '38:47'

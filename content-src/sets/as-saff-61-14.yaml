@@ -1,0 +1,18 @@
+id: as-saff-61-14
+topics:
+- isa
+ayah: '61:14'
+context:
+  before:
+  - '61:12'
+  - '61:13'
+  after: []
+when:
+  place: madinah
+  order: 109
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '61:14'

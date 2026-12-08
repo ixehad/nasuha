@@ -1,0 +1,20 @@
+id: maryam-19-53
+topics:
+- harun
+ayah: '19:53'
+context:
+  before:
+  - '19:51'
+  - '19:52'
+  after:
+  - '19:54'
+  - '19:55'
+when:
+  place: makkah
+  order: 44
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '19:53'

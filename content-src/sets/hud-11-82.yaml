@@ -1,0 +1,20 @@
+id: hud-11-82
+topics:
+- overturned-cities
+ayah: 11:82
+context:
+  before:
+  - 11:80
+  - 11:81
+  after:
+  - 11:83
+  - 11:84
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 11:82

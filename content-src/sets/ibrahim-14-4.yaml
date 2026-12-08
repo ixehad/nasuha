@@ -1,0 +1,20 @@
+id: ibrahim-14-4
+topics:
+- prophets-languages
+ayah: '14:4'
+context:
+  before:
+  - '14:2'
+  - '14:3'
+  after:
+  - '14:5'
+  - '14:6'
+when:
+  place: makkah
+  order: 72
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '14:4'

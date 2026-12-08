@@ -1,0 +1,20 @@
+id: hud-11-25
+topics:
+- nuh
+ayah: '11:25'
+context:
+  before:
+  - '11:23'
+  - '11:24'
+  after:
+  - '11:26'
+  - '11:27'
+when:
+  place: makkah
+  order: 52
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '11:25'

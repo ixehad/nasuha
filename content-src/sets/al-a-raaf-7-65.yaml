@@ -1,0 +1,20 @@
+id: al-a-raaf-7-65
+topics:
+- ad
+ayah: 7:65
+context:
+  before:
+  - 7:63
+  - 7:64
+  after:
+  - 7:66
+  - 7:67
+when:
+  place: makkah
+  order: 39
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 7:65

@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-33
+topics:
+- imran-family
+ayah: '3:33'
+context:
+  before:
+  - '3:31'
+  - '3:32'
+  after:
+  - '3:34'
+  - '3:35'
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '3:33'

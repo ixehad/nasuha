@@ -1,0 +1,20 @@
+id: ash-shu-araa-26-78
+topics:
+- ibrahim
+ayah: 26:78
+context:
+  before:
+  - 26:76
+  - 26:77
+  after:
+  - 26:79
+  - 26:80
+when:
+  place: makkah
+  order: 47
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 26:78

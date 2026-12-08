@@ -1,0 +1,20 @@
+id: qaaf-50-12
+topics:
+- rass
+ayah: '50:12'
+context:
+  before:
+  - '50:10'
+  - '50:11'
+  after:
+  - '50:13'
+  - '50:14'
+when:
+  place: makkah
+  order: 34
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '50:12'

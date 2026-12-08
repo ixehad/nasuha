@@ -1,0 +1,20 @@
+id: al-ankaboot-29-14
+topics:
+- nuh
+ayah: '29:14'
+context:
+  before:
+  - '29:12'
+  - '29:13'
+  after:
+  - '29:15'
+  - '29:16'
+when:
+  place: makkah
+  order: 85
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '29:14'

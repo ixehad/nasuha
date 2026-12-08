@@ -1,0 +1,20 @@
+id: an-nahl-16-36
+topics:
+- every-nation-warner
+ayah: '16:36'
+context:
+  before:
+  - '16:34'
+  - '16:35'
+  after:
+  - '16:37'
+  - '16:38'
+when:
+  place: makkah
+  order: 70
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '16:36'

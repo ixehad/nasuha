@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-67
+topics:
+- ibrahim-not-jew-christian
+ayah: 3:67
+context:
+  before:
+  - 3:65
+  - 3:66
+  after:
+  - 3:68
+  - 3:69
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:67

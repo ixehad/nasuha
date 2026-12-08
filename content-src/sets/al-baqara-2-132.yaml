@@ -1,0 +1,20 @@
+id: al-baqara-2-132
+topics:
+- yaqub
+ayah: 2:132
+context:
+  before:
+  - 2:130
+  - 2:131
+  after:
+  - 2:133
+  - 2:134
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:132

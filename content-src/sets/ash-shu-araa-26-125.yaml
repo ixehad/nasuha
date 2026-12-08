@@ -1,0 +1,20 @@
+id: ash-shu-araa-26-125
+topics:
+- prophets-trust
+ayah: 26:125
+context:
+  before:
+  - 26:123
+  - 26:124
+  after:
+  - 26:126
+  - 26:127
+when:
+  place: makkah
+  order: 47
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 26:125

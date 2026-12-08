@@ -1,0 +1,18 @@
+id: al-fil-105-5
+topics:
+- elephant
+ayah: '105:5'
+context:
+  before:
+  - '105:3'
+  - '105:4'
+  after: []
+when:
+  place: makkah
+  order: 19
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '105:5'

@@ -1,0 +1,19 @@
+id: al-kahf-18-98
+topics:
+- dhul-qarnayn
+ayah: 18:98
+context:
+  before:
+  - 18:96
+  - 18:97
+  after:
+  - 18:99
+  - 18:100
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 18:98

@@ -1,0 +1,20 @@
+id: yunus-10-49
+topics:
+- end-of-nations
+ayah: '10:49'
+context:
+  before:
+  - '10:47'
+  - '10:48'
+  after:
+  - '10:50'
+  - '10:51'
+when:
+  place: makkah
+  order: 51
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '10:49'

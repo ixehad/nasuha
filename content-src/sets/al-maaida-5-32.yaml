@@ -1,0 +1,20 @@
+id: al-maaida-5-32
+topics:
+- abel-cain
+ayah: '5:32'
+context:
+  before:
+  - '5:30'
+  - '5:31'
+  after:
+  - '5:33'
+  - '5:34'
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '5:32'
