@@ -1,0 +1,18 @@
+id: al-infitaar-82-19
+topics:
+- day-of-judgement
+ayah: '82:19'
+context:
+  before:
+  - '82:17'
+  - '82:18'
+  after: []
+when:
+  place: makkah
+  order: 82
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '82:19'

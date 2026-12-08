@@ -1,0 +1,20 @@
+id: an-najm-53-38
+topics:
+- own-burden
+ayah: '53:38'
+context:
+  before:
+  - '53:36'
+  - '53:37'
+  after:
+  - '53:39'
+  - '53:40'
+when:
+  place: makkah
+  order: 23
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '53:38'

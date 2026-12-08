@@ -1,0 +1,20 @@
+id: abasa-80-38
+topics:
+- people-on-the-day
+ayah: '80:38'
+context:
+  before:
+  - '80:36'
+  - '80:37'
+  after:
+  - '80:39'
+  - '80:40'
+when:
+  place: makkah
+  order: 24
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '80:38'

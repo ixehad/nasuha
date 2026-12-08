@@ -1,0 +1,20 @@
+id: al-israa-17-15
+topics:
+- own-burden
+ayah: '17:15'
+context:
+  before:
+  - '17:13'
+  - '17:14'
+  after:
+  - '17:16'
+  - '17:17'
+when:
+  place: makkah
+  order: 50
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '17:15'

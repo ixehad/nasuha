@@ -1,0 +1,20 @@
+id: ar-room-30-27
+topics:
+- proofs-hereafter
+ayah: '30:27'
+context:
+  before:
+  - '30:25'
+  - '30:26'
+  after:
+  - '30:28'
+  - '30:29'
+when:
+  place: makkah
+  order: 84
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '30:27'

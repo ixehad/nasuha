@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-131
+topics:
+- hellfire
+ayah: 3:131
+context:
+  before:
+  - 3:129
+  - 3:130
+  after:
+  - 3:132
+  - 3:133
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:131

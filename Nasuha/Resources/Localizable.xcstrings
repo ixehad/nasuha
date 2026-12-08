@@ -1845,6 +1845,17 @@
         }
       }
     },
+    "Being mindful of the Hereafter": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আখিরাতের প্রস্তুতি"
+          }
+        }
+      }
+    },
     "Bismillah": {
       "extractionState": "manual",
       "localizations": {
@@ -2065,6 +2076,39 @@
         }
       }
     },
+    "Death": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মৃত্যু"
+          }
+        }
+      }
+    },
+    "Death and the Akhirah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মৃত্যু ও আখিরাত"
+          }
+        }
+      }
+    },
+    "Descriptions of Jannah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জান্নাতের বর্ণনা"
+          }
+        }
+      }
+    },
     "Dhul-Qarnayn": {
       "extractionState": "manual",
       "localizations": {
@@ -2120,6 +2164,17 @@
         }
       }
     },
+    "Each soul bears its own burden": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রত্যেকে নিজের বোঝা বহন করবে"
+          }
+        }
+      }
+    },
     "Edit": {
       "extractionState": "manual",
       "localizations": {
@@ -2127,6 +2182,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সম্পাদনা"
+          }
+        }
+      }
+    },
+    "Eternity": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "চিরস্থায়িত্ব"
           }
         }
       }
@@ -2589,6 +2655,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "তিনি শস্যদানা ও আঁটি বিদীর্ণকারী"
+          }
+        }
+      }
+    },
+    "Hellfire, a warning": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জাহান্নাম সম্পর্কে সতর্কবাণী"
           }
         }
       }
@@ -3264,6 +3341,39 @@
         }
       }
     },
+    "Names of Hellfire": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জাহান্নামের নামসমূহ"
+          }
+        }
+      }
+    },
+    "Names of Jannah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জান্নাতের নামসমূহ"
+          }
+        }
+      }
+    },
+    "Names of the Last Day": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কিয়ামত দিবসের নামসমূহ"
+          }
+        }
+      }
+    },
     "Nasuha": {
       "extractionState": "manual",
       "localizations": {
@@ -3447,6 +3557,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পরিবর্তন নেই"
+          }
+        }
+      }
+    },
+    "No family ties on that Day": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সেদিন আত্মীয়তার বন্ধন কাজে আসবে না"
           }
         }
       }
@@ -3671,6 +3792,17 @@
         }
       }
     },
+    "People on the Day of Judgement": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কিয়ামত দিবসে মানুষের অবস্থা"
+          }
+        }
+      }
+    },
     "Period": {
       "extractionState": "manual",
       "localizations": {
@@ -3858,6 +3990,17 @@
         }
       }
     },
+    "Proofs of the Hereafter": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আখিরাতের প্রমাণ"
+          }
+        }
+      }
+    },
     "Prophet Adam": {
       "extractionState": "manual",
       "localizations": {
@@ -3964,6 +4107,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নবীদের ঘটনা"
+          }
+        }
+      }
+    },
+    "Punishment (Adhab)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আযাব"
           }
         }
       }
@@ -4507,6 +4661,17 @@
         }
       }
     },
+    "Signs of the Hour": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কিয়ামতের আলামত"
+          }
+        }
+      }
+    },
     "Smaller": {
       "extractionState": "manual",
       "localizations": {
@@ -4580,6 +4745,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আমার প্রতিদিনের আয়াত শুরু করুন"
+          }
+        }
+      }
+    },
+    "Staying forever in the Fire": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জাহান্নামে চিরকাল থাকা"
           }
         }
       }
@@ -4782,6 +4958,17 @@
         }
       }
     },
+    "Terrors of the Day of Judgement": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কিয়ামত দিবসের ভয়াবহতা"
+          }
+        }
+      }
+    },
     "Text size": {
       "extractionState": "manual",
       "localizations": {
@@ -4881,6 +5068,17 @@
         }
       }
     },
+    "The best reward (al-Husna)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সর্বোত্তম প্রতিদান (আল-হুসনা)"
+          }
+        }
+      }
+    },
     "The best to send down": {
       "extractionState": "manual",
       "localizations": {
@@ -4888,6 +5086,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "শ্রেষ্ঠ অবতরণকারী"
+          }
+        }
+      }
+    },
+    "The body will testify": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অঙ্গপ্রত্যঙ্গের সাক্ষ্য"
           }
         }
       }
@@ -4910,6 +5119,39 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নবীদের কাছ থেকে নেওয়া অঙ্গীকার"
+          }
+        }
+      }
+    },
+    "The Day of Gathering": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হাশরের দিন"
+          }
+        }
+      }
+    },
+    "The Day of Judgement": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিচার দিবস"
+          }
+        }
+      }
+    },
+    "The end of the wrongdoers": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জালিমদের পরিণতি"
           }
         }
       }
@@ -4943,6 +5185,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মহাপ্লাবন"
+          }
+        }
+      }
+    },
+    "The Hereafter is better than this world": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "দুনিয়ার চেয়ে আখিরাত উত্তম"
           }
         }
       }
@@ -5020,6 +5273,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "রাস্সের অধিবাসীগণ"
+          }
+        }
+      }
+    },
+    "The people of Jannah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জান্নাতবাসী"
           }
         }
       }
@@ -5266,6 +5530,39 @@
         }
       }
     },
+    "The recompense of evil deeds": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মন্দকাজের প্রতিফল"
+          }
+        }
+      }
+    },
+    "The resurrection": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পুনরুত্থান"
+          }
+        }
+      }
+    },
+    "The reward of good deeds": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সৎকাজের প্রতিদান"
+          }
+        }
+      }
+    },
     "The Romans' victory": {
       "extractionState": "manual",
       "localizations": {
@@ -5273,6 +5570,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "রোমানদের বিজয়"
+          }
+        }
+      }
+    },
+    "The scale and the records": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মীযান ও আমলনামা"
           }
         }
       }
@@ -5328,6 +5636,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "হুদাইবিয়ার সন্ধি"
+          }
+        }
+      }
+    },
+    "The tree of Zaqqum": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "যাক্কুম গাছ"
           }
         }
       }

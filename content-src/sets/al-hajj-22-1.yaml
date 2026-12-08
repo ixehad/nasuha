@@ -1,0 +1,18 @@
+id: al-hajj-22-1
+topics:
+- terrors-of-the-day
+ayah: '22:1'
+context:
+  before: []
+  after:
+  - '22:2'
+  - '22:3'
+when:
+  place: madinah
+  order: 103
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '22:1'

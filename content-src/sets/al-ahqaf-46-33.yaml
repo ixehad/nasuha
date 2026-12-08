@@ -1,0 +1,20 @@
+id: al-ahqaf-46-33
+topics:
+- proofs-hereafter
+ayah: '46:33'
+context:
+  before:
+  - '46:31'
+  - '46:32'
+  after:
+  - '46:34'
+  - '46:35'
+when:
+  place: makkah
+  order: 66
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '46:33'

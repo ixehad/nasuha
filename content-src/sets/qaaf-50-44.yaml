@@ -1,0 +1,19 @@
+id: qaaf-50-44
+topics:
+- gathering
+ayah: '50:44'
+context:
+  before:
+  - '50:42'
+  - '50:43'
+  after:
+  - '50:45'
+when:
+  place: makkah
+  order: 34
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '50:44'

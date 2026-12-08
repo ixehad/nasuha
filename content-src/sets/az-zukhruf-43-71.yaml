@@ -1,0 +1,20 @@
+id: az-zukhruf-43-71
+topics:
+- jannah-description
+ayah: 43:71
+context:
+  before:
+  - 43:69
+  - 43:70
+  after:
+  - 43:72
+  - 43:73
+when:
+  place: makkah
+  order: 63
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 43:71

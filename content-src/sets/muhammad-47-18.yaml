@@ -1,0 +1,20 @@
+id: muhammad-47-18
+topics:
+- signs-of-hour
+ayah: '47:18'
+context:
+  before:
+  - '47:16'
+  - '47:17'
+  after:
+  - '47:19'
+  - '47:20'
+when:
+  place: madinah
+  order: 95
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '47:18'

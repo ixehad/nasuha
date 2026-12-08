@@ -1,0 +1,20 @@
+id: yaseen-36-65
+topics:
+- body-witness
+ayah: 36:65
+context:
+  before:
+  - 36:63
+  - 36:64
+  after:
+  - 36:66
+  - 36:67
+when:
+  place: makkah
+  order: 41
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 36:65

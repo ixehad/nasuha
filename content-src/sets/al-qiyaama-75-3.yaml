@@ -1,0 +1,20 @@
+id: al-qiyaama-75-3
+topics:
+- resurrection
+ayah: '75:3'
+context:
+  before:
+  - '75:1'
+  - '75:2'
+  after:
+  - '75:4'
+  - '75:5'
+when:
+  place: makkah
+  order: 31
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '75:3'

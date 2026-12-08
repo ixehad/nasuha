@@ -1,0 +1,20 @@
+id: ad-dukhaan-44-43
+topics:
+- zaqqum
+ayah: '44:43'
+context:
+  before:
+  - '44:41'
+  - '44:42'
+  after:
+  - '44:44'
+  - '44:45'
+when:
+  place: makkah
+  order: 64
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '44:43'

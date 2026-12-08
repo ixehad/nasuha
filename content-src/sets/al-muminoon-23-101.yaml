@@ -1,0 +1,20 @@
+id: al-muminoon-23-101
+topics:
+- no-lineage
+ayah: 23:101
+context:
+  before:
+  - 23:99
+  - 23:100
+  after:
+  - 23:102
+  - 23:103
+when:
+  place: makkah
+  order: 74
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 23:101

@@ -1,0 +1,20 @@
+id: al-kahf-18-107
+topics:
+- jannah-names
+ayah: 18:107
+context:
+  before:
+  - 18:105
+  - 18:106
+  after:
+  - 18:108
+  - 18:109
+when:
+  place: makkah
+  order: 69
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 18:107

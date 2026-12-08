@@ -1,0 +1,20 @@
+id: al-lail-92-6
+topics:
+- al-husna
+ayah: '92:6'
+context:
+  before:
+  - '92:4'
+  - '92:5'
+  after:
+  - '92:7'
+  - '92:8'
+when:
+  place: makkah
+  order: 9
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '92:6'

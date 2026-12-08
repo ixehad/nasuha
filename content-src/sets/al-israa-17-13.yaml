@@ -1,0 +1,20 @@
+id: al-israa-17-13
+topics:
+- scale-records
+ayah: '17:13'
+context:
+  before:
+  - '17:11'
+  - '17:12'
+  after:
+  - '17:14'
+  - '17:15'
+when:
+  place: makkah
+  order: 50
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '17:13'

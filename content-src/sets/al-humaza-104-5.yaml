@@ -1,0 +1,20 @@
+id: al-humaza-104-5
+topics:
+- hell-names
+ayah: '104:5'
+context:
+  before:
+  - '104:3'
+  - '104:4'
+  after:
+  - '104:6'
+  - '104:7'
+when:
+  place: makkah
+  order: 32
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '104:5'

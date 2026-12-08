@@ -1,0 +1,20 @@
+id: abasa-80-37
+topics:
+- no-lineage
+ayah: '80:37'
+context:
+  before:
+  - '80:35'
+  - '80:36'
+  after:
+  - '80:38'
+  - '80:39'
+when:
+  place: makkah
+  order: 24
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '80:37'

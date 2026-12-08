@@ -1,0 +1,20 @@
+id: ar-ra-d-13-35
+topics:
+- jannah-description
+ayah: '13:35'
+context:
+  before:
+  - '13:33'
+  - '13:34'
+  after:
+  - '13:36'
+  - '13:37'
+when:
+  place: madinah
+  order: 96
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '13:35'

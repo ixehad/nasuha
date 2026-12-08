@@ -1,0 +1,20 @@
+id: al-ma-aarij-70-8
+topics:
+- terrors-of-the-day
+ayah: '70:8'
+context:
+  before:
+  - '70:6'
+  - '70:7'
+  after:
+  - '70:9'
+  - '70:10'
+when:
+  place: makkah
+  order: 79
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '70:8'

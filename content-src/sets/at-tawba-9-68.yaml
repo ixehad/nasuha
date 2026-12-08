@@ -1,0 +1,20 @@
+id: at-tawba-9-68
+topics:
+- hell-eternity
+ayah: 9:68
+context:
+  before:
+  - 9:66
+  - 9:67
+  after:
+  - 9:69
+  - 9:70
+when:
+  place: madinah
+  order: 113
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 9:68

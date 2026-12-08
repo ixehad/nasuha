@@ -1,0 +1,20 @@
+id: as-saaffaat-37-62
+topics:
+- zaqqum
+ayah: 37:62
+context:
+  before:
+  - 37:60
+  - 37:61
+  after:
+  - 37:63
+  - 37:64
+when:
+  place: makkah
+  order: 56
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 37:62

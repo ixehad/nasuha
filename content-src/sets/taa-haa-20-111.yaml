@@ -1,0 +1,20 @@
+id: taa-haa-20-111
+topics:
+- evildoers-end
+ayah: 20:111
+context:
+  before:
+  - 20:109
+  - 20:110
+  after:
+  - 20:112
+  - 20:113
+when:
+  place: makkah
+  order: 45
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 20:111

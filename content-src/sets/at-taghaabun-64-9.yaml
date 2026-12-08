@@ -1,0 +1,20 @@
+id: at-taghaabun-64-9
+topics:
+- names-of-the-day
+ayah: '64:9'
+context:
+  before:
+  - '64:7'
+  - '64:8'
+  after:
+  - '64:10'
+  - '64:11'
+when:
+  place: madinah
+  order: 108
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '64:9'

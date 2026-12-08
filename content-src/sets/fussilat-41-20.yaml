@@ -1,0 +1,20 @@
+id: fussilat-41-20
+topics:
+- body-witness
+ayah: '41:20'
+context:
+  before:
+  - '41:18'
+  - '41:19'
+  after:
+  - '41:21'
+  - '41:22'
+when:
+  place: makkah
+  order: 61
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '41:20'

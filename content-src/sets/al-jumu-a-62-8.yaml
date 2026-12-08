@@ -1,0 +1,20 @@
+id: al-jumu-a-62-8
+topics:
+- death
+ayah: '62:8'
+context:
+  before:
+  - '62:6'
+  - '62:7'
+  after:
+  - '62:9'
+  - '62:10'
+when:
+  place: madinah
+  order: 110
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '62:8'

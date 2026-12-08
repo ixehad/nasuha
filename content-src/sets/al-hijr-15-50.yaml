@@ -1,0 +1,20 @@
+id: al-hijr-15-50
+topics:
+- punishment
+ayah: '15:50'
+context:
+  before:
+  - '15:48'
+  - '15:49'
+  after:
+  - '15:51'
+  - '15:52'
+when:
+  place: makkah
+  order: 54
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '15:50'

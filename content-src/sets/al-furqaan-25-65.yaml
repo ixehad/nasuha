@@ -1,0 +1,20 @@
+id: al-furqaan-25-65
+topics:
+- punishment
+ayah: 25:65
+context:
+  before:
+  - 25:63
+  - 25:64
+  after:
+  - 25:66
+  - 25:67
+when:
+  place: makkah
+  order: 42
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 25:65

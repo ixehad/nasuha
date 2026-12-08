@@ -1,0 +1,20 @@
+id: al-haaqqa-69-19
+topics:
+- scale-records
+ayah: '69:19'
+context:
+  before:
+  - '69:17'
+  - '69:18'
+  after:
+  - '69:20'
+  - '69:21'
+when:
+  place: makkah
+  order: 78
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '69:19'

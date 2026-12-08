@@ -1,0 +1,20 @@
+id: al-mutaffifin-83-6
+topics:
+- day-of-judgement
+ayah: '83:6'
+context:
+  before:
+  - '83:4'
+  - '83:5'
+  after:
+  - '83:7'
+  - '83:8'
+when:
+  place: makkah
+  order: 86
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '83:6'

@@ -1,0 +1,18 @@
+id: al-qaari-a-101-1
+topics:
+- names-of-the-day
+ayah: '101:1'
+context:
+  before: []
+  after:
+  - '101:2'
+  - '101:3'
+when:
+  place: makkah
+  order: 30
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '101:1'

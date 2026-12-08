@@ -1,0 +1,20 @@
+id: yunus-10-27
+topics:
+- recompense-evil
+ayah: '10:27'
+context:
+  before:
+  - '10:25'
+  - '10:26'
+  after:
+  - '10:28'
+  - '10:29'
+when:
+  place: makkah
+  order: 51
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '10:27'

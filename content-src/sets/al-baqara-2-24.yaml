@@ -1,0 +1,20 @@
+id: al-baqara-2-24
+topics:
+- hellfire
+ayah: '2:24'
+context:
+  before:
+  - '2:22'
+  - '2:23'
+  after:
+  - '2:25'
+  - '2:26'
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '2:24'

@@ -1,0 +1,20 @@
+id: al-a-laa-87-16
+topics:
+- hereafter-better
+ayah: '87:16'
+context:
+  before:
+  - '87:14'
+  - '87:15'
+  after:
+  - '87:17'
+  - '87:18'
+when:
+  place: makkah
+  order: 8
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '87:16'

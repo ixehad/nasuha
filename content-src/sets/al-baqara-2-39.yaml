@@ -1,0 +1,20 @@
+id: al-baqara-2-39
+topics:
+- hell-eternity
+ayah: '2:39'
+context:
+  before:
+  - '2:37'
+  - '2:38'
+  after:
+  - '2:40'
+  - '2:41'
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '2:39'

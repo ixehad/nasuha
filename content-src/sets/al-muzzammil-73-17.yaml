@@ -1,0 +1,20 @@
+id: al-muzzammil-73-17
+topics:
+- terrors-of-the-day
+ayah: '73:17'
+context:
+  before:
+  - '73:15'
+  - '73:16'
+  after:
+  - '73:18'
+  - '73:19'
+when:
+  place: makkah
+  order: 3
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '73:17'

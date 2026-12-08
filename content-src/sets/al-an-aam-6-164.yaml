@@ -1,0 +1,19 @@
+id: al-an-aam-6-164
+topics:
+- own-burden
+ayah: 6:164
+context:
+  before:
+  - 6:162
+  - 6:163
+  after:
+  - 6:165
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:164

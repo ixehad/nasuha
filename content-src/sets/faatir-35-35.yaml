@@ -1,0 +1,20 @@
+id: faatir-35-35
+topics:
+- jannah-names
+ayah: '35:35'
+context:
+  before:
+  - '35:33'
+  - '35:34'
+  after:
+  - '35:36'
+  - '35:37'
+when:
+  place: makkah
+  order: 43
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '35:35'

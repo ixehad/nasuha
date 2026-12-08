@@ -1,0 +1,20 @@
+id: maryam-19-95
+topics:
+- gathering
+ayah: 19:95
+context:
+  before:
+  - 19:93
+  - 19:94
+  after:
+  - 19:96
+  - 19:97
+when:
+  place: makkah
+  order: 44
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 19:95

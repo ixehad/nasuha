@@ -1,0 +1,20 @@
+id: al-hijr-15-47
+topics:
+- jannah-people
+ayah: '15:47'
+context:
+  before:
+  - '15:45'
+  - '15:46'
+  after:
+  - '15:48'
+  - '15:49'
+when:
+  place: makkah
+  order: 54
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '15:47'
