@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-18
+topics:
+- scholars
+ayah: '3:18'
+context:
+  before:
+  - '3:16'
+  - '3:17'
+  after:
+  - '3:19'
+  - '3:20'
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '3:18'

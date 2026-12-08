@@ -1,0 +1,20 @@
+id: al-baqara-2-159
+topics:
+- concealing-knowledge
+ayah: 2:159
+context:
+  before:
+  - 2:157
+  - 2:158
+  after:
+  - 2:160
+  - 2:161
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:159

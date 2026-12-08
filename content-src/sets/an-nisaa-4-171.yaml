@@ -1,0 +1,20 @@
+id: an-nisaa-4-171
+topics:
+- ghuluw
+ayah: 4:171
+context:
+  before:
+  - 4:169
+  - 4:170
+  after:
+  - 4:172
+  - 4:173
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 4:171

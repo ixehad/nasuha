@@ -1,0 +1,20 @@
+id: al-mulk-67-10
+topics:
+- reason
+ayah: '67:10'
+context:
+  before:
+  - '67:8'
+  - '67:9'
+  after:
+  - '67:11'
+  - '67:12'
+when:
+  place: makkah
+  order: 77
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '67:10'

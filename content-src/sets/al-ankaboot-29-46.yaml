@@ -1,0 +1,20 @@
+id: al-ankaboot-29-46
+topics:
+- wisdom-dawah
+ayah: '29:46'
+context:
+  before:
+  - '29:44'
+  - '29:45'
+  after:
+  - '29:47'
+  - '29:48'
+when:
+  place: makkah
+  order: 85
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '29:46'

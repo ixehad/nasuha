@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-187
+topics:
+- concealing-knowledge
+ayah: 3:187
+context:
+  before:
+  - 3:185
+  - 3:186
+  after:
+  - 3:188
+  - 3:189
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 3:187

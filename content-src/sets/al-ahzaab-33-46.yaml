@@ -1,0 +1,20 @@
+id: al-ahzaab-33-46
+topics:
+- dawah
+ayah: '33:46'
+context:
+  before:
+  - '33:44'
+  - '33:45'
+  after:
+  - '33:47'
+  - '33:48'
+when:
+  place: madinah
+  order: 90
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '33:46'

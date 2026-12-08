@@ -1,0 +1,20 @@
+id: faatir-35-28
+topics:
+- scholars
+ayah: '35:28'
+context:
+  before:
+  - '35:26'
+  - '35:27'
+  after:
+  - '35:29'
+  - '35:30'
+when:
+  place: makkah
+  order: 43
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '35:28'

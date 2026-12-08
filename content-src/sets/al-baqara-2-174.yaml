@@ -1,0 +1,20 @@
+id: al-baqara-2-174
+topics:
+- concealing-knowledge
+ayah: 2:174
+context:
+  before:
+  - 2:172
+  - 2:173
+  after:
+  - 2:175
+  - 2:176
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:174

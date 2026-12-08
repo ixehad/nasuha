@@ -1,0 +1,20 @@
+id: yusuf-12-108
+topics:
+- dawah
+ayah: 12:108
+context:
+  before:
+  - 12:106
+  - 12:107
+  after:
+  - 12:109
+  - 12:110
+when:
+  place: makkah
+  order: 53
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 12:108

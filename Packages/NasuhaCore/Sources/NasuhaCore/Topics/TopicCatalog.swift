@@ -540,6 +540,21 @@ public enum TopicCatalog {
             Topic(id: "authority", label: "Those in authority", isFeatured: false),
             Topic(id: "just-ruler", label: "A ruler's kindness to people", isFeatured: false),
         ]),
+        TopicGroup(id: "calling-knowledge", title: "Calling to Allah and knowledge", note: nil, topics: [
+            Topic(id: "dawah", label: "Calling to Allah", isFeatured: false),
+            Topic(id: "wisdom-dawah", label: "Calling with wisdom", isFeatured: false),
+            Topic(id: "enjoin-good", label: "Enjoining good and forbidding evil", isFeatured: false),
+            Topic(id: "no-insulting", label: "Do not insult what others worship", isFeatured: false),
+            Topic(id: "ghuluw", label: "Extremism in religion", isFeatured: false),
+            Topic(id: "no-persecution", label: "Persecution for faith is wrong", isFeatured: false),
+            Topic(id: "concealing-knowledge", label: "Do not hide knowledge", isFeatured: false),
+            Topic(id: "knowledge", label: "Seeking knowledge", isFeatured: false),
+            Topic(id: "reason", label: "Using your mind", isFeatured: false),
+            Topic(id: "scholars", label: "The virtue of scholars", isFeatured: false),
+            Topic(id: "ignorance", label: "Ignorance", isFeatured: false),
+            Topic(id: "poets", label: "Poetry and poets", isFeatured: false),
+            Topic(id: "clothing", label: "Clothing", isFeatured: false),
+        ]),
     ]
 
     public static let all: [Topic] = groups.flatMap(\.topics)

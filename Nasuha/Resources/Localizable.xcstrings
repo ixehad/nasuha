@@ -1999,6 +1999,39 @@
         }
       }
     },
+    "Calling to Allah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আল্লাহর দিকে আহ্বান"
+          }
+        }
+      }
+    },
+    "Calling to Allah and knowledge": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "দাওয়াত ও জ্ঞান"
+          }
+        }
+      }
+    },
+    "Calling with wisdom": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হিকমতের সাথে দাওয়াত"
+          }
+        }
+      }
+    },
     "CC BY 3.0, used unchanged": {
       "extractionState": "manual",
       "localizations": {
@@ -2171,6 +2204,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "বন্ধ করে হোমে যান"
+          }
+        }
+      }
+    },
+    "Clothing": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পোশাক"
           }
         }
       }
@@ -2417,6 +2461,28 @@
         }
       }
     },
+    "Do not hide knowledge": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জ্ঞান গোপন কোরো না"
+          }
+        }
+      }
+    },
+    "Do not insult what others worship": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অন্যদের উপাস্যকে গালি দিয়ো না"
+          }
+        }
+      }
+    },
     "Done": {
       "extractionState": "manual",
       "localizations": {
@@ -2501,6 +2567,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সম্পাদনা"
+          }
+        }
+      }
+    },
+    "Enjoining good and forbidding evil": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সৎকাজের আদেশ ও অসৎকাজে নিষেধ"
           }
         }
       }
@@ -2633,6 +2710,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "ব্যাখ্যা"
+          }
+        }
+      }
+    },
+    "Extremism in religion": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "দ্বীনে বাড়াবাড়ি"
           }
         }
       }
@@ -3238,6 +3326,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কিছু না বাছলে পরের রিমাইন্ডার থেকে আমরা আবার প্রথম আয়াত থেকে শুরু করব।"
+          }
+        }
+      }
+    },
+    "Ignorance": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অজ্ঞতা"
           }
         }
       }
@@ -4562,6 +4661,17 @@
         }
       }
     },
+    "Persecution for faith is wrong": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ঈমানের কারণে নির্যাতন অন্যায়"
+          }
+        }
+      }
+    },
     "Pick as many as you like. We mix them, one ayah a day.": {
       "extractionState": "manual",
       "localizations": {
@@ -4701,6 +4811,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "বন্ধক ও জামানত"
+          }
+        }
+      }
+    },
+    "Poetry and poets": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কবিতা ও কবি"
           }
         }
       }
@@ -5460,6 +5581,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "ক্ষমা প্রার্থনা (ইস্তিগফার)"
+          }
+        }
+      }
+    },
+    "Seeking knowledge": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জ্ঞান অর্জন"
           }
         }
       }
@@ -6817,6 +6949,17 @@
         }
       }
     },
+    "The virtue of scholars": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আলেমদের মর্যাদা"
+          }
+        }
+      }
+    },
     "The virtue of those who pray": {
       "extractionState": "manual",
       "localizations": {
@@ -7121,6 +7264,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "প্রতিদিনের আয়াত পেতে সেটিংস থেকে চালু করুন। আপনার আয়াতগুলো এখানেও সবসময় আছে।"
+          }
+        }
+      }
+    },
+    "Using your mind": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "চিন্তা ও বিবেক"
           }
         }
       }

@@ -1,0 +1,19 @@
+id: ash-shu-araa-26-224
+topics:
+- poets
+ayah: 26:224
+context:
+  before:
+  - 26:222
+  - 26:223
+  after:
+  - 26:225
+  - 26:226
+when:
+  place: madinah
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 26:224

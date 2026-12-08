@@ -1,0 +1,20 @@
+id: az-zumar-39-9
+topics:
+- knowledge
+ayah: '39:9'
+context:
+  before:
+  - '39:7'
+  - '39:8'
+  after:
+  - '39:10'
+  - '39:11'
+when:
+  place: makkah
+  order: 59
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '39:9'
