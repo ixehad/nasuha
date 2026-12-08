@@ -1,0 +1,21 @@
+id: al-baqara-2-219
+topics:
+- gambling
+- alcohol
+ayah: 2:219
+context:
+  before:
+  - 2:217
+  - 2:218
+  after:
+  - 2:220
+  - 2:221
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:219

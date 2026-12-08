@@ -1,0 +1,20 @@
+id: an-nisaa-4-10
+topics:
+- peoples-wealth
+ayah: '4:10'
+context:
+  before:
+  - '4:8'
+  - '4:9'
+  after:
+  - '4:11'
+  - '4:12'
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '4:10'

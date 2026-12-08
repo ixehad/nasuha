@@ -1,0 +1,20 @@
+id: al-anbiyaa-21-80
+topics:
+- industry
+ayah: 21:80
+context:
+  before:
+  - 21:78
+  - 21:79
+  after:
+  - 21:81
+  - 21:82
+when:
+  place: makkah
+  order: 73
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 21:80

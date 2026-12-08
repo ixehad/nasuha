@@ -1153,6 +1153,17 @@
         }
       }
     },
+    "Alcohol and intoxicants": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মদ ও নেশাদ্রব্য"
+          }
+        }
+      }
+    },
     "Alhamdulillah": {
       "extractionState": "manual",
       "localizations": {
@@ -2043,6 +2054,17 @@
         }
       }
     },
+    "Cheating and fraud": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "প্রতারণা"
+          }
+        }
+      }
+    },
     "Children": {
       "extractionState": "manual",
       "localizations": {
@@ -2230,6 +2252,17 @@
         }
       }
     },
+    "Debt and writing it down": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ঋণ ও তা লিখে রাখা"
+          }
+        }
+      }
+    },
     "Departing from 'Arafat": {
       "extractionState": "manual",
       "localizations": {
@@ -2369,6 +2402,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "প্রত্যেকে নিজের বোঝা বহন করবে"
+          }
+        }
+      }
+    },
+    "Earning a living": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হালাল উপার্জন"
           }
         }
       }
@@ -2534,6 +2578,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পরিবার ও সমাজ"
+          }
+        }
+      }
+    },
+    "Farming": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কৃষি"
           }
         }
       }
@@ -2736,6 +2791,17 @@
         }
       }
     },
+    "Gambling": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "জুয়া"
+          }
+        }
+      }
+    },
     "Get one ayah a day": {
       "extractionState": "manual",
       "localizations": {
@@ -2743,6 +2809,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "প্রতিদিন একটি আয়াত পান"
+          }
+        }
+      }
+    },
+    "Giving full measure": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মাপে পূর্ণ দেওয়া"
           }
         }
       }
@@ -2820,6 +2897,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "হজ ও ঈদুল আযহা"
+          }
+        }
+      }
+    },
+    "Halal and haram food": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "হালাল ও হারাম খাদ্য"
           }
         }
       }
@@ -2934,6 +3022,17 @@
         }
       }
     },
+    "Hoarding wealth": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সম্পদ জমিয়ে রাখা"
+          }
+        }
+      }
+    },
     "Holding together and not dividing": {
       "extractionState": "manual",
       "localizations": {
@@ -2985,6 +3084,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কনটেন্ট যেভাবে তৈরি হয়"
+          }
+        }
+      }
+    },
+    "Hunting": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শিকার"
           }
         }
       }
@@ -3062,6 +3172,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সংক্ষেপে: আপনার সম্পর্কে কিছুই কখনো ফোনের বাইরে যায় না।"
+          }
+        }
+      }
+    },
+    "Industry and crafts": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শিল্প ও কারিগরি"
           }
         }
       }
@@ -3429,6 +3550,17 @@
         }
       }
     },
+    "Love of wealth": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সম্পদের মোহ"
+          }
+        }
+      }
+    },
     "Loving praise": {
       "extractionState": "manual",
       "localizations": {
@@ -3447,6 +3579,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "জ্ঞানী লুকমান"
+          }
+        }
+      }
+    },
+    "Luxury": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ভোগবিলাস"
           }
         }
       }
@@ -3656,6 +3799,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "অর্থ ও সততা"
+          }
+        }
+      }
+    },
+    "Money and work": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সম্পদ ও কাজ"
           }
         }
       }
@@ -4155,6 +4309,17 @@
         }
       }
     },
+    "Other people's wealth": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অন্যের সম্পদ"
+          }
+        }
+      }
+    },
     "Out of respect, Arabic shows only inside the app": {
       "extractionState": "manual",
       "localizations": {
@@ -4173,6 +4338,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "কুরআনের উপমা"
+          }
+        }
+      }
+    },
+    "Partnership": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অংশীদারিত্ব"
           }
         }
       }
@@ -4393,6 +4569,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আয়াত সম্মানের সাথে এবং সূত্রসহ শেয়ার করুন।"
+          }
+        }
+      }
+    },
+    "Pledges and security": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বন্ধক ও জামানত"
           }
         }
       }
@@ -4998,6 +5185,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "%@য় নাজিল হয়েছে"
+          }
+        }
+      }
+    },
+    "Riba (interest)": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সুদ (রিবা)"
           }
         }
       }
@@ -6652,6 +6850,17 @@
         }
       }
     },
+    "Trade": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ব্যবসা"
+          }
+        }
+      }
+    },
     "Translation": {
       "extractionState": "manual",
       "localizations": {
@@ -6758,6 +6967,28 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আমরা সবকিছু যত্ন নিয়ে যাচাই করি, তবে আমরা মানুষ। ভুল পেলে \"ভুল জানান\"-এ চাপুন, ইনশাআল্লাহ আমরা ঠিক করব।"
+          }
+        }
+      }
+    },
+    "Wealth of those who can't manage it": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অবুঝদের সম্পদ"
+          }
+        }
+      }
+    },
+    "What is halal and what is haram": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কী হালাল, কী হারাম"
           }
         }
       }

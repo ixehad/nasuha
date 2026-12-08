@@ -1,0 +1,20 @@
+id: al-baqara-2-276
+topics:
+- riba
+ayah: 2:276
+context:
+  before:
+  - 2:274
+  - 2:275
+  after:
+  - 2:277
+  - 2:278
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:276

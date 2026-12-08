@@ -1,0 +1,20 @@
+id: al-mutaffifin-83-3
+topics:
+- fraud
+ayah: '83:3'
+context:
+  before:
+  - '83:1'
+  - '83:2'
+  after:
+  - '83:4'
+  - '83:5'
+when:
+  place: makkah
+  order: 86
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '83:3'

@@ -1,0 +1,21 @@
+id: al-maaida-5-90
+topics:
+- gambling
+- alcohol
+ayah: 5:90
+context:
+  before:
+  - 5:88
+  - 5:89
+  after:
+  - 5:91
+  - 5:92
+when:
+  place: madinah
+  order: 112
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 5:90

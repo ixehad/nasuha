@@ -1,0 +1,19 @@
+id: al-humaza-104-2
+topics:
+- hoarding
+ayah: '104:2'
+context:
+  before:
+  - '104:1'
+  after:
+  - '104:3'
+  - '104:4'
+when:
+  place: makkah
+  order: 32
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '104:2'

@@ -1,0 +1,20 @@
+id: al-baqara-2-283
+topics:
+- pledge
+ayah: 2:283
+context:
+  before:
+  - 2:281
+  - 2:282
+  after:
+  - 2:284
+  - 2:285
+when:
+  place: madinah
+  order: 87
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 2:283

@@ -1,0 +1,20 @@
+id: an-nisaa-4-5
+topics:
+- foolish-wealth
+ayah: '4:5'
+context:
+  before:
+  - '4:3'
+  - '4:4'
+  after:
+  - '4:6'
+  - '4:7'
+when:
+  place: madinah
+  order: 92
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '4:5'

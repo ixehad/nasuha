@@ -1,0 +1,20 @@
+id: ash-shu-araa-26-181
+topics:
+- fair-measure
+ayah: 26:181
+context:
+  before:
+  - 26:179
+  - 26:180
+  after:
+  - 26:182
+  - 26:183
+when:
+  place: makkah
+  order: 47
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 26:181

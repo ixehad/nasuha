@@ -1,0 +1,20 @@
+id: saad-38-24
+topics:
+- partnership
+ayah: '38:24'
+context:
+  before:
+  - '38:22'
+  - '38:23'
+  after:
+  - '38:25'
+  - '38:26'
+when:
+  place: makkah
+  order: 38
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '38:24'

@@ -1,0 +1,20 @@
+id: aal-i-imraan-3-14
+topics:
+- love-of-wealth
+ayah: '3:14'
+context:
+  before:
+  - '3:12'
+  - '3:13'
+  after:
+  - '3:15'
+  - '3:16'
+when:
+  place: madinah
+  order: 89
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '3:14'

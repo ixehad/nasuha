@@ -501,6 +501,28 @@ public enum TopicCatalog {
             Topic(id: "self-praise", label: "Do not claim purity for yourselves", isFeatured: false),
             Topic(id: "infanticide", label: "Killing children", isFeatured: false),
         ]),
+        TopicGroup(id: "money-work", title: "Money and work", note: nil, topics: [
+            Topic(id: "earning", label: "Earning a living", isFeatured: false),
+            Topic(id: "trade", label: "Trade", isFeatured: false),
+            Topic(id: "debt", label: "Debt and writing it down", isFeatured: false),
+            Topic(id: "pledge", label: "Pledges and security", isFeatured: false),
+            Topic(id: "partnership", label: "Partnership", isFeatured: false),
+            Topic(id: "riba", label: "Riba (interest)", isFeatured: false),
+            Topic(id: "fraud", label: "Cheating and fraud", isFeatured: false),
+            Topic(id: "fair-measure", label: "Giving full measure", isFeatured: false),
+            Topic(id: "hoarding", label: "Hoarding wealth", isFeatured: false),
+            Topic(id: "love-of-wealth", label: "Love of wealth", isFeatured: false),
+            Topic(id: "luxury", label: "Luxury", isFeatured: false),
+            Topic(id: "gambling", label: "Gambling", isFeatured: false),
+            Topic(id: "agriculture", label: "Farming", isFeatured: false),
+            Topic(id: "industry", label: "Industry and crafts", isFeatured: false),
+            Topic(id: "hunting", label: "Hunting", isFeatured: false),
+            Topic(id: "alcohol", label: "Alcohol and intoxicants", isFeatured: false),
+            Topic(id: "halal-food", label: "Halal and haram food", isFeatured: false),
+            Topic(id: "halal-haram", label: "What is halal and what is haram", isFeatured: false),
+            Topic(id: "foolish-wealth", label: "Wealth of those who can't manage it", isFeatured: false),
+            Topic(id: "peoples-wealth", label: "Other people's wealth", isFeatured: false),
+        ]),
     ]
 
     public static let all: [Topic] = groups.flatMap(\.topics)

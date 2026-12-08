@@ -1,0 +1,20 @@
+id: al-an-aam-6-141
+topics:
+- agriculture
+ayah: 6:141
+context:
+  before:
+  - 6:139
+  - 6:140
+  after:
+  - 6:142
+  - 6:143
+when:
+  place: makkah
+  order: 55
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 6:141

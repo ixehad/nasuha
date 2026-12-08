@@ -1,0 +1,20 @@
+id: al-mulk-67-15
+topics:
+- earning
+ayah: '67:15'
+context:
+  before:
+  - '67:13'
+  - '67:14'
+  after:
+  - '67:16'
+  - '67:17'
+when:
+  place: makkah
+  order: 77
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: '67:15'

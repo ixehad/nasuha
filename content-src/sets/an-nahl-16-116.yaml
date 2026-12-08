@@ -1,0 +1,20 @@
+id: an-nahl-16-116
+topics:
+- halal-haram
+ayah: 16:116
+context:
+  before:
+  - 16:114
+  - 16:115
+  after:
+  - 16:117
+  - 16:118
+when:
+  place: makkah
+  order: 70
+  approx: true
+  refs:
+  - book: Tanzil revelation order
+tafsir_refs:
+- book: Al-Mukhtasar fi Tafsir
+  ayah: 16:116
