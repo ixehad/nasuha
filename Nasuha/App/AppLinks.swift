@@ -6,7 +6,7 @@ enum AppLinks {
     static let repository = URL(string: "https://github.com/ixehad/nasuha")!
     static let issues = URL(string: "https://github.com/ixehad/nasuha/issues")!
     /// The privacy text as a web page (required by the App Store).
-    static let privacyPage = URL(string: "https://github.com/ixehad/nasuha/blob/main/PRIVACY.md")!
+    static let privacyPage = URL(string: "https://ixehad.github.io/nasuha/privacy/")!
     /// Address for "Report a mistake" and "Contact us". While it is empty, both open the issue page instead.
     static let contactEmail = ""
 
