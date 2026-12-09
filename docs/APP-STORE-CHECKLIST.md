@@ -20,7 +20,7 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 - [ ] **4.2 Minimum functionality / 4.3 Spam:** there are many Qur'an apps. The description and screenshots must lead with what is different: the story and time of each ayah's revelation, the ayahs around it, and topic-based reminders.
 
 ## Privacy
-- [ ] **5.1.1 Privacy policy URL:** required for every app. Host the Legal page (for example on GitHub Pages) and put the URL in App Store Connect.
+- [ ] **5.1.1 Privacy policy URL:** required for every app. The page is `docs/privacy/index.html`, built from `PRIVACY.md` by `tools/build_privacy_page.py`. Once GitHub Pages serves the `docs` folder, its address is https://ixehad.github.io/nasuha/privacy/ : put that in App Store Connect and in `AppLinks.privacyPage`.
 - [ ] App Privacy label in App Store Connect: "Data Not Collected".
 - [x] No accounts, so the account-deletion rule (5.1.1(v)) does not apply.
 - [ ] Recitation downloads audio files from the reciter's host when the user presses play. Nothing about the user is sent, but the host sees the request like any web server does. Say this in the privacy text.

@@ -156,10 +156,10 @@ struct AboutScreen: View {
                                       : String(localized: "Free use with credit")))
         }
         rows.append(SourceRow(id: "asbab", what: String(localized: "Stories of revelation"),
-                              name: "Sahih al-Bukhari · Sahih Muslim · sunnah.com",
+                              name: "Sahih al-Bukhari · Sahih Muslim · Jami' at-Tirmidhi · sunnah.com",
                               licence: String(localized: "Only reports graded authentic are used")))
         rows.append(SourceRow(id: "hadith", what: String(localized: "Hadith"),
-                              name: "Sahih al-Bukhari · Sahih Muslim",
+                              name: "Sahih al-Bukhari · Sahih Muslim · Jami' at-Tirmidhi",
                               licence: String(localized: "Number and grade shown each time")))
         if let reciter = player.reciter {
             rows.append(SourceRow(id: "recitation", what: String(localized: "Recitation"),

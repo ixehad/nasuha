@@ -2,7 +2,7 @@
 
 A free iOS app, with its source code published, that sends one Qur'an ayah a day on the topics you pick, with the story and time of its revelation, a translation, and the ayahs around it.
 
-No accounts, no analytics, no ads. Everything stays on the phone.
+No accounts, no analytics, no ads. Everything stays on the phone. See [PRIVACY.md](PRIVACY.md).
 
 ## Layout
 
@@ -13,7 +13,8 @@ No accounts, no analytics, no ads. Everything stays on the phone.
 | `Packages/NasuhaCore/` | Content reader (GRDB), SwiftData models, topic catalog, colour tokens. Builds and tests on macOS. |
 | `tools/build_content.py` | Builds `Nasuha/Resources/nasuha.sqlite` from `content-src/`. The only way content gets into the app. |
 | `content-src/` | Source files. See `content-src/README.md` and `CONTENT-POLICY.md`. |
-| `docs/` | Release checklist |
+| `tools/build_privacy_page.py` | Builds the privacy web page `docs/privacy/index.html` from `PRIVACY.md`. |
+| `docs/` | Release checklist and the privacy web page (served by GitHub Pages) |
 
 ## Build
 
@@ -35,6 +36,8 @@ For a release build use `python3 tools/build_content.py --release`, which fails 
 python3 -m unittest discover -s tools/tests      # content pipeline and validation
 cd Packages/NasuhaCore && swift test             # reader, models, palette contrast
 ```
+
+After editing `PRIVACY.md`, run `python3 tools/build_privacy_page.py`; a test fails while the web page is out of date. Keep the Privacy and terms screen in `Nasuha/Screens/AboutScreen.swift` in step with it.
 
 The Python tests also rebuild `Packages/NasuhaCore/Tests/NasuhaCoreTests/Fixtures/content-fixture.sqlite`, which the Swift tests read. Fixtures hold placeholder strings ("FIXTURE 2:3"), never Qur'an text.
 
