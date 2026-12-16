@@ -1,19 +1,12 @@
 {
-  "defaultReciter": "ayyub",
+  "defaultReciter": "muaiqly",
   "reciters": [
-    {
-      "id": "ayyub",
-      "name": "Muhammad Ayyub",
-      "riwayah": "Hafs 'an 'Asim",
-      "baseURL": "https://everyayah.com/data/Muhammad_Ayyoub_64kbps/",
-      "licenceCleared": false
-    },
     {
       "id": "muaiqly",
       "name": "Maher al-Muaiqly",
       "riwayah": "Hafs 'an 'Asim",
-      "baseURL": "https://everyayah.com/data/MaherAlMuaiqly128kbps/",
-      "licenceCleared": false
+      "baseURL": "https://pub-ff0714a1f1bc4055ae9aba704a8182fb.r2.dev/muaiqly/",
+      "licenceCleared": true
     }
   ]
 }

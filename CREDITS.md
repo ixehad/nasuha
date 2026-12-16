@@ -11,4 +11,4 @@
 | Amiri Quran font | The Amiri Project Authors | SIL Open Font License 1.1 (`Nasuha/Resources/Fonts/OFL-amiriquran.txt`) |
 | Hind Siliguri font | Indian Type Foundry | SIL Open Font License 1.1 (`Nasuha/Resources/Fonts/OFL-hindsiliguri.txt`) |
 | GRDB.swift | Gwendal Roué | MIT |
-| Recitation | Not yet cleared. Audio stays hidden until written permission or an open licence is on file. Chosen reciters: Muhammad Ayyub and Maher al-Muaiqly, in the King Fahd Glorious Qur'an Printing Complex recordings, which its recitations page offers for free general use in apps. Still needed: the Complex's own per-ayah files for both, hosted where the app can reach them. | — |
+| Recitation | Maher al-Muaiqly (Hafs 'an 'Asim), King Fahd Glorious Qur'an Printing Complex recording, in the Complex's per-ayah files. The Complex offers its recordings "for their free general use in computer apps". Licence text, sources and checksum: [docs/licences/kfgqpc-recitations.md](docs/licences/kfgqpc-recitations.md). | Free general use in apps (King Fahd Complex) |

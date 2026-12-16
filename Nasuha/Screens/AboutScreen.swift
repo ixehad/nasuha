@@ -163,7 +163,7 @@ struct AboutScreen: View {
                               licence: String(localized: "Number and grade shown each time")))
         if let reciter = player.reciter {
             rows.append(SourceRow(id: "recitation", what: String(localized: "Recitation"),
-                                  name: "\(reciter.name) (\(reciter.riwayah))",
+                                  name: "\(reciter.name) (\(reciter.riwayah)) · King Fahd Glorious Qur'an Printing Complex",
                                   licence: String(localized: "Shared with permission of the rights holder")))
         }
         rows.append(SourceRow(id: "font", what: String(localized: "Fonts"),

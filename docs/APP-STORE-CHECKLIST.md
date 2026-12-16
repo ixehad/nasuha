@@ -14,7 +14,8 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 ## Content and completeness
 - [ ] **2.1 App completeness:** the app must have real content. With no curated sets every topic is hidden, and an empty app will be rejected. Ship 3–5 real sets per visible topic.
 - [ ] **2.1:** no placeholder text, no "coming soon", no dead buttons. Run `python3 tools/build_content.py --release`: it fails if any sample set is still included.
-- [ ] **2.1:** recitation stays hidden until `licenceCleared` is true for the reciter. The King Fahd Complex offers its recordings for free general use in apps (usage licence on its recitations page, qurancomplex.gov.sa). Before switching: save a copy of that licence text, use the Complex's own files for the chosen reciter split by ayah, and host them where the app can reach them.
+- [x] **2.1:** recitation plays only for a reciter whose `licenceCleared` is true. Cleared: Maher al-Muaiqly, the King Fahd Complex's own per-ayah files, under the Complex's usage licence for free general use in apps. Licence text and file checksum: `docs/licences/kfgqpc-recitations.md`. Files are hosted on Cloudflare R2 (bucket `nasuha-audio`).
+- [ ] Before the App Store release, serve the recitation bucket from a custom domain instead of its `r2.dev` address, which Cloudflare rate-limits, and update `baseURL` in `Nasuha/Resources/reciters.json`.
 - [ ] **1.1.5 Accurate religious quotation:** Arabic from Tanzil and translations from QuranEnc, unchanged, with their versions shown. Check each asbab reference against the printed source before release.
 - [ ] **5.2 Intellectual property:** keep the Tanzil credit (CC BY 3.0), follow QuranEnc's terms, keep the font licences, and get written permission for any recitation before it ships.
 - [ ] **4.2 Minimum functionality / 4.3 Spam:** there are many Qur'an apps. The description and screenshots must lead with what is different: the story and time of each ayah's revelation, the ayahs around it, and topic-based reminders.
@@ -23,7 +24,7 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 - [ ] **5.1.1 Privacy policy URL:** required for every app. GitHub Pages serves `docs/privacy/index.html` (built from `PRIVACY.md` by `tools/build_privacy_page.py`) at https://ixehad.github.io/nasuha/privacy/, and `AppLinks.privacyPage` points there. Put the same address in App Store Connect.
 - [ ] App Privacy label in App Store Connect: "Data Not Collected".
 - [x] No accounts, so the account-deletion rule (5.1.1(v)) does not apply.
-- [ ] Recitation downloads audio files from the reciter's host when the user presses play. Nothing about the user is sent, but the host sees the request like any web server does. Say this in the privacy text.
+- [x] Recitation downloads audio files from the reciter's host when the user presses play. Nothing about the user is sent, but the host sees the request like any web server does. Say this in the privacy text.
 - [ ] Ask for notification permission only after "Start my daily ayah", and the app must still work if the user says no.
 
 ## Payments
