@@ -21,7 +21,8 @@ No accounts, no analytics, no ads. Everything stays on the phone. See [PRIVACY.m
 Needs Xcode 16+ with the iOS platform installed, XcodeGen (`brew install xcodegen`) and Python 3 with PyYAML.
 
 ```bash
-python3 tools/fetch_sources.py --agree-tanzil-terms --quranenc   # once: approved sources
+python3 tools/fetch_sources.py --agree-tanzil-terms --quranenc --mukhtasar   # approved sources
+python3 tools/check_sources.py                                   # stops if any text changed
 python3 tools/build_content.py                                   # builds nasuha.sqlite
 echo 'DEVELOPMENT_TEAM = YOUR_TEAM_ID' > Config/Signing.local.xcconfig
 xcodegen generate
@@ -29,6 +30,15 @@ open Nasuha.xcodeproj
 ```
 
 For a release build use `python3 tools/build_content.py --release`, which fails if any sample set is included.
+
+### Cloud build (Xcode Cloud)
+
+Xcode Cloud builds from GitHub and sends builds to TestFlight, so no local build is needed. After each clone it runs `ci_scripts/ci_post_clone.sh`, which:
+
+1. installs XcodeGen and PyYAML;
+2. downloads the approved sources and checks them against `tools/sources.lock.json` (`tools/check_sources.py`). The build stops if Tanzil or QuranEnc has changed any text. Review the change, then run `python3 tools/check_sources.py --write` and commit the lock file;
+3. builds the content database with `--release`;
+4. writes the Team ID from the workflow's `NASUHA_TEAM_ID` environment variable, sets the build number from `CI_BUILD_NUMBER`, and generates the Xcode project.
 
 ## Tests
 

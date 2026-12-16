@@ -1,0 +1,28 @@
+{
+ "quranenc/arabic_mokhtasar.json": {
+  "ayahs": 6236,
+  "sha256": "7d5ce87d503c4378713dcd1c1e7e7157811141c0ca1f4a0befb190f529e8baf2",
+  "version": "1.0.0"
+ },
+ "quranenc/bengali_mokhtasar.json": {
+  "ayahs": 6236,
+  "sha256": "3aedf1a94d8d27c1fb2e8a644bcfe16f45af9411cd72ad0f0affcd41ea8db1af",
+  "version": "1.0.0"
+ },
+ "quranenc/bengali_zakaria.json": {
+  "ayahs": 6236,
+  "sha256": "0bb0ce5222e5a7d948a95077ff38355e92c79a11a6e7a371c9d51aca27abcefe",
+  "version": "1.1.1"
+ },
+ "quranenc/english_saheeh.json": {
+  "ayahs": 6236,
+  "sha256": "90b8a725b23fa40eb6cf0bbbf75e57d29e76521820d11616930cd7eb849fe25e",
+  "version": "1.1.2"
+ },
+ "tanzil/quran-data.xml": {
+  "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a"
+ },
+ "tanzil/quran-uthmani.xml": {
+  "sha256": "8c5aeae20363a98f6963720d29fce040ca8b56a8e75f8b564c257fce7f6d0417"
+ }
+}
