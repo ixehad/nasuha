@@ -151,9 +151,7 @@ struct AboutScreen: View {
         if !tafsirLanguages.isEmpty {
             rows.append(SourceRow(id: "tafsir", what: String(localized: "Explanation"),
                                   name: "Al-Mukhtasar fi Tafsir al-Qur'an · QuranEnc.com",
-                                  licence: tafsirLanguages.contains("en")
-                                      ? String(localized: "Free use with credit · the English text is not yet versioned by QuranEnc")
-                                      : String(localized: "Free use with credit")))
+                                  licence: String(localized: "Free use with credit")))
         }
         rows.append(SourceRow(id: "asbab", what: String(localized: "Stories of revelation"),
                               name: "Sahih al-Bukhari · Sahih Muslim · Jami' at-Tirmidhi · sunnah.com",

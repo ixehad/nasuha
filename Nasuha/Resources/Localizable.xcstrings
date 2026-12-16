@@ -9100,28 +9100,6 @@
           }
         }
       }
-    },
-    "From QuranEnc, not yet versioned": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "QuranEnc থেকে, এখনো সংস্করণ নম্বর দেওয়া হয়নি"
-          }
-        }
-      }
-    },
-    "Free use with credit · the English text is not yet versioned by QuranEnc": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "কৃতজ্ঞতাসহ ব্যবহারযোগ্য · ইংরেজি পাঠের সংস্করণ নম্বর QuranEnc এখনো দেয়নি"
-          }
-        }
-      }
     }
   },
   "version": "1.0"

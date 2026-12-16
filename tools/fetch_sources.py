@@ -32,11 +32,9 @@ QURANENC_INDEX = "https://quranenc.com/en/home"
 QURANENC_SURA = "https://quranenc.com/api/v1/translation/sura/{key}/{sura}"
 
 TRANSLATIONS = {"english_saheeh": "en", "bengali_zakaria": "bn"}
-MUKHTASAR = {"arabic_mokhtasar": "ar", "english_mokhtasar": "en", "bengali_mokhtasar": "bn"}
-# Served by QuranEnc's API but not yet on its published list, so it has no version.
-# It is taken unchanged and marked "unlisted" so the app can say so; switch to the
-# published release once QuranEnc lists it.
-UNLISTED_TAFSIR = {"english_mokhtasar": "Al-Mukhtasar fi Tafsir al-Qur'an (English)"}
+# No English: QuranEnc withdrew its unversioned English Al-Mukhtasar in December 2026.
+# Add "english_mokhtasar": "en" back once QuranEnc publishes a versioned English release.
+MUKHTASAR = {"arabic_mokhtasar": "ar", "bengali_mokhtasar": "bn"}
 
 
 def get(url):
@@ -66,15 +64,21 @@ def site_info(key):
     """Title, version and date of a translation that the API serves but leaves out of its list.
 
     They are read from QuranEnc's own pages: the title from the translation's page, and the
-    version and date from the index, where each entry reads "22/05/2021 - V1.1.1 <title>".
+    version and date from the same page ("Version V1.1.1 Last update 22/05/2021"), or else
+    from the index, where each entry reads "22/05/2021 - V1.1.1 <title>".
     """
     try:
-        title, _ = page_text(f"https://quranenc.com/en/browse/{key}")
+        title, page = page_text(f"https://quranenc.com/en/browse/{key}")
     except urllib.error.HTTPError:
         return None
     title = title.replace(" - Encyclopedia of the Noble Quran", "").strip()
+    if not title:
+        return None
+    found = re.search(r"Version V(\d+(?:\.\d+)+) Last update (\d\d/\d\d/\d{4})", page)
+    if found:
+        return {"title": title, "version": found.group(1), "last_update": found.group(2)}
     _, index = page_text(QURANENC_INDEX)
-    found = re.search(r"(\d\d/\d\d/\d{4}) - V(\d+(?:\.\d+)+) " + re.escape(title), index) if title else None
+    found = re.search(r"(\d\d/\d\d/\d{4}) - V(\d+(?:\.\d+)+) " + re.escape(title), index)
     if not found:
         return None
     return {"title": title, "version": found.group(2), "last_update": found.group(1)}
@@ -86,9 +90,6 @@ def fetch_quranenc(keys, kind):
     out.mkdir(parents=True, exist_ok=True)
     for key, lang in keys.items():
         info = catalogue.get(key) or site_info(key)
-        if not info and kind == "tafsir" and key in UNLISTED_TAFSIR:
-            info = {"title": UNLISTED_TAFSIR[key], "version": "unlisted",
-                    "last_update": time.strftime("%d/%m/%Y")}
         if not info:
             if kind == "tafsir":
                 # Not published on QuranEnc in this language: leave it out.

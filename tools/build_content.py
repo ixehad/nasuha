@@ -317,9 +317,8 @@ def build(src, out, release=False, include_samples=True):
                 errors.append(f"{p.name}: QuranEnc tafsir must be Al-Mukhtasar, got {doc.get('book')!r}")
                 continue
             for a in doc["ayahs"]:
-                version = "unlisted" if doc["version"] == "unlisted" else f"v{doc['version']}"
                 tafsir_rows.append((book, doc["language"], int(a["sura"]), int(a["aya"]), a["translation"],
-                                    f"QuranEnc {doc['key']} {version}"))
+                                    f"QuranEnc {doc['key']} v{doc['version']}"))
         else:
             translations.append(doc)
 

@@ -514,12 +514,6 @@ struct AyahScreen: View {
                     Text(verbatim: excerpt.book)
                         .font(.caption)
                         .foregroundStyle(Palette.muted)
-                    // QuranEnc serves this text but has not yet published a version of it.
-                    if excerpt.location?.hasSuffix("unlisted") == true {
-                        Text("From QuranEnc, not yet versioned")
-                            .font(.caption)
-                            .foregroundStyle(Palette.muted)
-                    }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
