@@ -43,6 +43,8 @@ public struct AyahDetail: Hashable, Sendable, Identifiable {
     /// The one-line summary, only when the source gives one in a reading language.
     public let oneLine: String?
     public let tafsir: [TafsirExcerpt]
+    /// Other ayahs of the same surah, within the wider range, that have their own story of revelation.
+    public let nearbyStories: [StoryPointer]
     public let contentVersion: String
     public let textCredit: String?
 
@@ -124,12 +126,19 @@ public struct AyahDetailLoader {
             }
         }
 
+        let sameSurah = wideKeys.filter { $0.surah == set.ayah.surah }.map(\.ayah)
+        var nearbyStories: [StoryPointer] = []
+        if let low = sameSurah.min(), let high = sameSurah.max() {
+            nearbyStories = try store.storySets(surah: set.ayah.surah, ayahs: low...high).filter { $0.key != set.ayah }
+        }
+
         let meta = try store.meta()
         return AyahDetail(
             ayahSet: set, surah: surah, arabic: ayah.arabic, translations: translations,
             near: try rows(nearKeys), more: try rows(wideKeys),
             storySteps: steps, oneLine: oneLine,
             tafsir: try store.tafsir(for: set.ayah, languages: Array(Set(languages + extraTafsirLanguages))),
+            nearbyStories: nearbyStories,
             contentVersion: meta.contentVersion, textCredit: meta.values["tanzil_credit"])
     }
 }

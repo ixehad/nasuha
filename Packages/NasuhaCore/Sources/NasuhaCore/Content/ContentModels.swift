@@ -66,6 +66,18 @@ public struct StoryStep: Hashable, Sendable {
     public let language: String
 }
 
+/// A curated set that has a story of revelation, found by its ayah.
+public struct StoryPointer: Hashable, Sendable, Identifiable {
+    public var id: String { setID }
+    public let setID: String
+    public let key: AyahKey
+
+    public init(setID: String, key: AyahKey) {
+        self.setID = setID
+        self.key = key
+    }
+}
+
 public struct Story: Hashable, Sendable {
     public let steps: [StoryStep]
     /// Only present when the source itself gives a one-line summary.

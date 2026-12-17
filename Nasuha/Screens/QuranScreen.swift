@@ -125,7 +125,8 @@ struct QuranScreen: View {
                 Spacer(minLength: 4)
                 IconButton(systemName: "magnifyingglass", label: "Find a surah") { showsPicker = true }
             }
-            .padding(.horizontal, 10)
+            .padding(.horizontal, 12)
+            .padding(.top, 8)
             SegmentedBar(options: [
                 (true, String(localized: "Arabic + translation")),
                 (false, String(localized: "Arabic only")),

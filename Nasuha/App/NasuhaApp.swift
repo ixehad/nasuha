@@ -17,6 +17,8 @@ struct NasuhaApp: App {
                 .environment(services.router)
                 .environment(services.player)
                 .environment(services.tips)
+                // scenePhase does not change on a cold launch, so bring reminders up to date here too.
+                .task { await services.refillReminders() }
                 .onOpenURL { url in
                     if let link = DeepLink(url: url) { services.router.open(link) }
                 }

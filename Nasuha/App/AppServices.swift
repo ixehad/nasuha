@@ -61,7 +61,20 @@ final class AppServices {
     }
 
     /// Brings reminders up to date and asks iOS for the next background refresh.
+    /// Refills run one after another, so launch, foreground and settings changes never interleave.
     func refillReminders() async {
+        let previous = refill
+        let next = Task { @MainActor in
+            await previous?.value
+            await self.performRefill()
+        }
+        refill = next
+        await next.value
+    }
+
+    private var refill: Task<Void, Never>?
+
+    private func performRefill() async {
         guard let reminders else { return }
         do {
             try await reminders.refill()

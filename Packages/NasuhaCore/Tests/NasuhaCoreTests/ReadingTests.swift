@@ -75,6 +75,20 @@ final class AyahDetailTests: XCTestCase {
         XCTAssertNil(detail.ayahSet.when)
     }
 
+    func testStorySetsAreFoundByAyah() throws {
+        XCTAssertEqual(try store.storySets(surah: 2, ayahs: 1...5),
+                       [StoryPointer(setID: "fixture-2-3", key: AyahKey(surah: 2, ayah: 3))])
+        XCTAssertEqual(try store.storySets(surah: 2, ayahs: 4...5), [])
+        XCTAssertEqual(try store.storySets(surah: 1, ayahs: 1...3), [])
+    }
+
+    func testNearbyStoriesLeaveOutTheAyahItself() throws {
+        let withStory = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_en"]))
+        XCTAssertEqual(withStory.nearbyStories, [])
+        let without = try XCTUnwrap(loader.load(setID: "fixture-1-2", preferredTranslations: ["fixture_en"]))
+        XCTAssertEqual(without.nearbyStories, [])
+    }
+
     func testMissingSetIsNil() throws {
         XCTAssertNil(try loader.load(setID: "nope", preferredTranslations: []))
     }

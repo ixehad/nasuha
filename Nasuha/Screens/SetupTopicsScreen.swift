@@ -183,6 +183,8 @@ struct SetupHeader: View {
             Color.clear.frame(width: 44, height: 44)
         }
         .padding(.horizontal, 12)
+        .padding(.top, 8)
+        .padding(.bottom, 6)
         .background(Palette.bg)
     }
 }

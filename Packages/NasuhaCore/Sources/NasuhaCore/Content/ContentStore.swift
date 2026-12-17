@@ -158,6 +158,18 @@ public final class ContentStore: Sendable {
 
     // MARK: Curated sets
 
+    /// Sets with a story of revelation for ayahs `range` of one surah, in ayah order.
+    public func storySets(surah: Int, ayahs range: ClosedRange<Int>) throws -> [StoryPointer] {
+        try db.read { db in
+            try Row.fetchAll(db, sql: """
+                SELECT id, surah, ayah FROM ayah_set
+                WHERE has_story = 1 AND surah = ? AND ayah BETWEEN ? AND ?
+                ORDER BY ayah, id
+                """, arguments: [surah, range.lowerBound, range.upperBound])
+                .map { StoryPointer(setID: $0["id"], key: AyahKey(surah: $0["surah"], ayah: $0["ayah"])) }
+        }
+    }
+
     /// Set IDs for one topic, in curated order.
     public func setIDs(topic: String) throws -> [String] {
         try db.read {

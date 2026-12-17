@@ -195,6 +195,8 @@ struct ScreenHeader: View {
             }
         }
         .padding(.horizontal, 12)
+        .padding(.top, 8)
+        .padding(.bottom, 6)
         .background(Palette.bg)
     }
 }

@@ -1,0 +1,557 @@
+import NasuhaCore
+import SwiftUI
+
+/// Everything shown for one ayah, in reading order: the ayah and its translation, the recitation,
+/// where and when it was revealed, the explanation, the story of its revelation, a way into the
+/// surah, and the sources. Used on Home and on the Ayah screen. Every text comes from the content
+/// database unchanged.
+struct AyahBody: View {
+    @Environment(RecitationPlayer.self) private var player
+    @Environment(\.openURL) private var openURL
+
+    let detail: AyahDetail
+    /// The small label above the Arabic, such as "Today's ayah · Mercy".
+    var badge: String?
+    /// Opens the Qur'an reader.
+    let onRead: (ReaderTarget) -> Void
+    /// Opens another curated set, used for the stories of nearby ayahs.
+    let onOpenSet: (String) -> Void
+
+    @State private var repeatsThree = false
+    @State private var openNotes: Set<String> = []
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 28) {
+            ayah
+            if player.isAvailable, let reciter = player.reciter {
+                recitation(reciter)
+            }
+            revelation
+            explanation
+            story
+            readInSurah
+            references
+            closing
+        }
+    }
+
+    // MARK: 1. The ayah and its translation
+
+    private var ayah: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            AdaptiveStack(rowAlignment: .firstTextBaseline) {
+                if let badge {
+                    Text(verbatim: badge)
+                        .font(.caption.weight(.semibold))
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 5)
+                        .foregroundStyle(Palette.dawnInk)
+                        .background(Palette.dawnTint, in: Capsule())
+                }
+                if detail.ayahSet.isSample {
+                    Text("Sample content")
+                        .font(.caption.weight(.semibold))
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 5)
+                        .foregroundStyle(Palette.muted)
+                        .background(Palette.fill, in: Capsule())
+                }
+                Spacer(minLength: 8)
+                Text(verbatim: detail.reference)
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Palette.muted)
+            }
+            ArabicText(detail.arabic, size: 32, style: .largeTitle)
+                .padding(.top, 4)
+            ForEach(Array(detail.translations.enumerated()), id: \.element.id) { index, item in
+                TranslationText(item, size: index == 0 ? 20 : 18, style: index == 0 ? .title3 : .body,
+                                color: index == 0 ? Palette.ink : Palette.ink2)
+            }
+        }
+    }
+
+    // MARK: 2. Listen
+
+    private func recitation(_ reciter: Reciter) -> some View {
+        let plan = PlaybackPlan(keys: [detail.ayahSet.ayah], repeatCount: repeatsThree ? PlaybackPlan.repeatChoice : 1)
+        return HStack(spacing: 12) {
+            PlayButton(plan: plan, label: String(localized: "Play recitation"), diameter: 46, filled: true)
+            VStack(alignment: .leading, spacing: 1) {
+                Text("Listen")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Palette.ink)
+                Text(player.status == .failed
+                     ? String(localized: "Couldn't load the recitation. Check your connection.")
+                     : reciter.name)
+                    .font(.caption)
+                    .foregroundStyle(Palette.muted)
+            }
+            Spacer(minLength: 0)
+            Button {
+                repeatsThree.toggle()
+            } label: {
+                Text("Repeat 3×")
+                    .font(.footnote.weight(repeatsThree ? .semibold : .medium))
+                    .padding(.horizontal, 12)
+                    .frame(minHeight: 44)
+                    .foregroundStyle(repeatsThree ? Palette.tintInk : Palette.ink)
+                    .background(repeatsThree ? Palette.tint : Palette.fill, in: Capsule())
+                    .overlay(Capsule().stroke(repeatsThree ? Palette.accent : Palette.line, lineWidth: 1))
+                    .contentShape(Capsule())
+            }
+            .buttonStyle(.plain)
+            .accessibilityAddTraits(repeatsThree ? .isSelected : [])
+        }
+        .padding(.leading, 8)
+        .padding(.trailing, 10)
+        .padding(.vertical, 6)
+        .background(Palette.surface, in: Capsule())
+        .overlay(Capsule().stroke(Palette.line, lineWidth: 1))
+    }
+
+    // MARK: 3. Where and in what order it was revealed
+
+    @ViewBuilder
+    private var revelation: some View {
+        let tiles = revelationTiles
+        if !tiles.isEmpty {
+            VStack(alignment: .leading, spacing: 12) {
+                // The tiles show the place and the surah's place in the order of revelation,
+                // so the title says that rather than promising a date.
+                sectionTitle(tiles.contains { $0.id == "order" } ? LocalizedStringKey("Place and order of revelation")
+                                                                 : LocalizedStringKey("Where it was revealed"))
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
+                    ForEach(tiles) { tile in
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(verbatim: tile.label)
+                                .font(.caption)
+                                .foregroundStyle(tile.highlighted ? Palette.tintInk : Palette.muted)
+                            Text(verbatim: tile.value)
+                                .font(.callout.weight(.semibold))
+                                .foregroundStyle(Palette.ink)
+                            if let note = tile.note {
+                                Text(verbatim: note)
+                                    .font(.caption)
+                                    .foregroundStyle(Palette.muted)
+                            }
+                        }
+                        .padding(.horizontal, 14)
+                        .padding(.vertical, 12)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+                        .background(tile.highlighted ? Palette.tint : Palette.fill,
+                                    in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                        .accessibilityElement(children: .combine)
+                    }
+                }
+                if detail.ayahSet.when?.scholarsDiffer == true {
+                    Text("Scholars differ on the exact time, so it is shown as a range.")
+                        .font(.subheadline)
+                        .foregroundStyle(Palette.ink2)
+                }
+                if let refs = detail.ayahSet.when?.refs, !refs.isEmpty {
+                    Text("Source: \(refs.map(\.display).joined(separator: " · "))")
+                        .font(.caption)
+                        .foregroundStyle(Palette.muted)
+                }
+            }
+        }
+    }
+
+    private struct Tile: Identifiable {
+        let id: String
+        let label: String
+        let value: String
+        var note: String?
+        var highlighted = false
+    }
+
+    /// The set's own revelation details, falling back to its surah's place and order.
+    private var revelationTiles: [Tile] {
+        let when = detail.ayahSet.when
+        var tiles: [Tile] = []
+        if let place = when?.place ?? detail.surah?.place {
+            tiles.append(Tile(id: "place", label: String(localized: "Place"), value: RevelationText.place(place)))
+        }
+        if let order = when?.order ?? detail.surah?.revelationOrder {
+            let formatter = NumberFormatter()
+            formatter.numberStyle = .ordinal
+            let ordinal = formatter.string(from: NSNumber(value: order)) ?? "\(order)"
+            tiles.append(Tile(id: "order", label: String(localized: "Order of its surah"),
+                              value: String(localized: "\(ordinal) surah")))
+        }
+        if let period = when?.periodText, !period.isEmpty {
+            tiles.append(Tile(id: "period", label: String(localized: "Period"), value: period))
+        }
+        if let age = when?.ageText {
+            tiles.append(Tile(id: "age", label: String(localized: "Age of the Prophet ﷺ"),
+                              value: String(localized: "About \(age)"),
+                              note: String(localized: "approximate"), highlighted: true))
+        }
+        return tiles
+    }
+
+    // MARK: 4. Explanation
+
+    private var explanation: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            sectionTitle("Explanation")
+            ForEach(Array(detail.tafsir.enumerated()), id: \.offset) { _, excerpt in
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(verbatim: excerpt.text)
+                        .font(excerpt.language == "bn" ? Fonts.bangla(16, relativeTo: .callout) : .callout)
+                        .lineSpacing(excerpt.language == "ar" ? 8 : 3)
+                        .foregroundStyle(Palette.ink)
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        // Arabic reads right to left, whatever the app's language.
+                        .environment(\.layoutDirection, excerpt.language == "ar" ? .rightToLeft : .leftToRight)
+                        .environment(\.locale, Locale(identifier: excerpt.language))
+                    Text(verbatim: excerpt.book)
+                        .font(.caption)
+                        .foregroundStyle(Palette.muted)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            ForEach(notes) { item in
+                translatorNotes(item)
+            }
+            ForEach(languagesWithoutExplanation, id: \.self) { language in
+                Text("No explanation in \(languageName(language)) for this ayah yet. Nasuha adds explanations only from approved sources.")
+                    .font(.footnote)
+                    .foregroundStyle(Palette.muted)
+            }
+        }
+    }
+
+    /// Translations whose translator added notes to this ayah.
+    private var notes: [SourcedTranslation] {
+        detail.translations.filter { !($0.translation.footnotes ?? "").isEmpty }
+    }
+
+    /// Reading languages that have neither an explanation nor a translator's note for this ayah.
+    private var languagesWithoutExplanation: [String] {
+        let covered = Set(detail.tafsir.map(\.language) + notes.map(\.source.language))
+        var out: [String] = []
+        for language in detail.translations.map(\.source.language) where !covered.contains(language) && !out.contains(language) {
+            out.append(language)
+        }
+        return out
+    }
+
+    /// The translator's own notes, exactly as published. Long notes open on request.
+    private func translatorNotes(_ item: SourcedTranslation) -> some View {
+        let isOpen = openNotes.contains(item.id)
+        let text = item.translation.footnotes ?? ""
+        return VStack(alignment: .leading, spacing: 6) {
+            VStack(alignment: .leading, spacing: 1) {
+                Text("Translator's footnotes")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Palette.tintInk)
+                Text(verbatim: item.source.title)
+                    .font(.caption)
+                    .foregroundStyle(Palette.muted)
+            }
+            Text(Self.styled(text))
+                .font(item.source.language == "bn" ? Fonts.bangla(15, relativeTo: .subheadline) : .subheadline)
+                .lineSpacing(3)
+                .foregroundStyle(Palette.ink2)
+                .lineLimit(isOpen ? nil : 6)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .environment(\.locale, Locale(identifier: item.source.language))
+            if text.count > 320 {
+                Button {
+                    withAnimation(.snappy(duration: 0.2)) {
+                        if isOpen { openNotes.remove(item.id) } else { openNotes.insert(item.id) }
+                    }
+                } label: {
+                    Text(isOpen ? LocalizedStringKey("Show less") : LocalizedStringKey("Read more"))
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(Palette.accent)
+                        .frame(minHeight: 36)
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Palette.fill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+    }
+
+    /// The source marks headings with `<b>…</b>`. They are shown in bold; the words are unchanged.
+    static func styled(_ text: String) -> AttributedString {
+        var out = AttributedString()
+        var rest = Substring(text)
+        while let open = rest.range(of: "<b>") {
+            out += AttributedString(String(rest[..<open.lowerBound]))
+            rest = rest[open.upperBound...]
+            let close = rest.range(of: "</b>")
+            var bold = AttributedString(String(rest[..<(close?.lowerBound ?? rest.endIndex)]))
+            bold.inlinePresentationIntent = .stronglyEmphasized
+            out += bold
+            rest = close.map { rest[$0.upperBound...] } ?? rest[rest.endIndex...]
+        }
+        out += AttributedString(String(rest))
+        return out
+    }
+
+    private func languageName(_ code: String) -> String {
+        Locale.current.localizedString(forLanguageCode: code) ?? LanguageName.autonym(code)
+    }
+
+    // MARK: 5. The story of its revelation
+
+    private var story: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            sectionTitle("The story of its revelation")
+            if detail.storySteps.isEmpty {
+                Text("No report about the occasion of this ayah's revelation is in Nasuha's sources yet.")
+                    .font(.subheadline)
+                    .foregroundStyle(Palette.muted)
+            } else {
+                storySteps
+            }
+            if detail.storySteps.isEmpty, !detail.nearbyStories.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Nearby ayahs with a story of revelation")
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(Palette.ink)
+                    ForEach(detail.nearbyStories) { pointer in
+                        linkRow(icon: "text.book.closed",
+                                title: String(localized: "Ayah \(pointer.key.description)"),
+                                note: String(localized: "Read its story")) {
+                            onOpenSet(pointer.setID)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var storySteps: some View {
+        Text("About ayah \(detail.ayahSet.ayah.description)")
+            .font(.caption.weight(.semibold))
+            .padding(.horizontal, 10)
+            .padding(.vertical, 5)
+            .foregroundStyle(Palette.tintInk)
+            .background(Palette.tint, in: Capsule())
+        // Stories are copied from their source and exist in fewer languages than the
+        // app, so say so when this one is not in the app's language.
+        let appLanguage = Bundle.main.preferredLocalizations.first ?? "en"
+        if let storyLanguage = detail.storySteps.first?.language, storyLanguage != appLanguage {
+            Text("This report is available in \(Locale(identifier: appLanguage).localizedString(forLanguageCode: storyLanguage) ?? LanguageName.autonym(storyLanguage)) only for now.")
+                .font(.footnote)
+                .foregroundStyle(Palette.muted)
+        }
+        VStack(alignment: .leading, spacing: 0) {
+            ForEach(Array(detail.storySteps.enumerated()), id: \.offset) { index, step in
+                let isLast = index == detail.storySteps.count - 1
+                HStack(alignment: .top, spacing: 14) {
+                    VStack(spacing: 0) {
+                        Circle()
+                            .fill(isLast ? Palette.dawn : Palette.accent)
+                            .frame(width: 12, height: 12)
+                            .padding(.top, 5)
+                        if !isLast {
+                            Rectangle().fill(Palette.line).frame(width: 2)
+                        }
+                    }
+                    .accessibilityHidden(true)
+                    Text(verbatim: step.text)
+                        .font(step.language == "bn" ? Fonts.bangla(16, relativeTo: .callout) : .callout)
+                        .environment(\.locale, Locale(identifier: step.language))
+                        .lineSpacing(3)
+                        .foregroundStyle(Palette.ink)
+                        .padding(.bottom, isLast ? 0 : 16)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        if let refs = detail.ayahSet.story?.refs, !refs.isEmpty {
+            Text("Source: \(refs.map(\.display).joined(separator: " · "))")
+                .font(.caption)
+                .foregroundStyle(Palette.muted)
+        }
+        // The Bangla text of these reports is sunnah.com's, which does not name its translator.
+        if detail.storySteps.first?.language == "bn" {
+            Text("Bangla text: sunnah.com, translator not named")
+                .font(.caption)
+                .foregroundStyle(Palette.muted)
+        }
+        if let oneLine = detail.oneLine {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("In one line")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Palette.tintInk)
+                Text(verbatim: oneLine)
+                    .font(.system(.body, design: .serif))
+                    .foregroundStyle(Palette.ink)
+            }
+            .padding(.horizontal, 18)
+            .padding(.vertical, 16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Palette.tint, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        }
+    }
+
+    // MARK: 6. Read it in the surah
+
+    private var readInSurah: some View {
+        let key = detail.ayahSet.ayah
+        return VStack(alignment: .leading, spacing: 8) {
+            sectionTitle("Read it with the ayahs around it")
+            linkRow(icon: "book", title: String(localized: "Open at this ayah"), note: key.description) {
+                onRead(ReaderTarget(surah: key.surah, ayah: key.ayah, todaySetID: detail.id))
+            }
+            if key.ayah > 1 {
+                linkRow(icon: "arrow.up.to.line", title: String(localized: "From the ayah before"),
+                        note: AyahKey(surah: key.surah, ayah: key.ayah - 1).description) {
+                    onRead(ReaderTarget(surah: key.surah, ayah: key.ayah - 1, todaySetID: detail.id))
+                }
+            }
+            linkRow(icon: "text.justify.leading", title: String(localized: "The full surah from the beginning"),
+                    note: detail.surah?.nameTransliterated ?? "") {
+                onRead(ReaderTarget(surah: key.surah, ayah: 1, todaySetID: detail.id))
+            }
+        }
+    }
+
+    private func linkRow(icon: String, title: String, note: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack(spacing: 12) {
+                Image(systemName: icon)
+                    .font(.body)
+                    .foregroundStyle(Palette.accent)
+                    .frame(width: 24)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(verbatim: title)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Palette.ink)
+                    if !note.isEmpty {
+                        Text(verbatim: note)
+                            .font(.caption)
+                            .foregroundStyle(Palette.muted)
+                    }
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.forward")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Palette.muted)
+                    .accessibilityHidden(true)
+            }
+            .padding(.horizontal, 14)
+            .padding(.vertical, 10)
+            .frame(maxWidth: .infinity, minHeight: 56, alignment: .leading)
+            .background(Palette.fill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+    }
+
+    // MARK: 7. References and sources
+
+    private var references: some View {
+        let rows = referenceRows
+        return VStack(alignment: .leading, spacing: 10) {
+            Divider().overlay(Palette.line)
+            sectionTitle("References and sources", small: true)
+                .padding(.top, 6)
+            VStack(alignment: .leading, spacing: 0) {
+                ForEach(Array(rows.enumerated()), id: \.element.id) { index, row in
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(verbatim: row.title)
+                            .font(.footnote.weight(.semibold))
+                            .foregroundStyle(Palette.ink)
+                        ForEach(row.lines, id: \.self) { line in
+                            Text(verbatim: line)
+                                .font(.footnote)
+                                .foregroundStyle(Palette.ink2)
+                        }
+                        if let note = row.note {
+                            Text(verbatim: note)
+                                .font(.footnote)
+                                .foregroundStyle(Palette.muted)
+                        }
+                    }
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 10)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityElement(children: .combine)
+                    if index < rows.count - 1 {
+                        Divider().overlay(Palette.line)
+                    }
+                }
+            }
+            .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).stroke(Palette.line, lineWidth: 1))
+            if let report = AppLinks.mistakeReport(ayahKey: detail.ayahSet.ayah.description, setID: detail.ayahSet.id,
+                                                   contentVersion: detail.contentVersion) {
+                Button("Report a mistake") { openURL(report) }
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Palette.accent)
+                    .frame(minHeight: 44)
+            }
+        }
+    }
+
+    private struct ReferenceRow: Identifiable {
+        let id: String
+        let title: String
+        let lines: [String]
+        var note: String?
+    }
+
+    private var referenceRows: [ReferenceRow] {
+        var rows: [ReferenceRow] = []
+        if let refs = detail.ayahSet.story?.refs, !refs.isEmpty {
+            rows.append(ReferenceRow(
+                id: "story", title: String(localized: "Story"), lines: refs.map(\.display),
+                note: refs.contains(where: \.isNumbered) ? String(localized: "Hadith numbers follow the sunnah.com numbering") : nil))
+        }
+        var books: [String] = []
+        for book in detail.tafsir.map(\.book) + detail.ayahSet.tafsirRefs.map(\.book) where !books.contains(book) {
+            books.append(book)
+        }
+        if !books.isEmpty {
+            rows.append(ReferenceRow(id: "tafsir", title: String(localized: "Explanation"), lines: [books.joined(separator: " · ")]))
+        }
+        var text: [String] = []
+        if let credit = detail.textCredit, !credit.isEmpty { text.append(credit) }
+        for item in detail.translations {
+            text.append(String(localized: "\(item.source.title), version \(item.source.version)"))
+        }
+        if !text.isEmpty {
+            rows.append(ReferenceRow(id: "text", title: String(localized: "Arabic text and translation"), lines: text))
+        }
+        if let reciter = player.reciter {
+            rows.append(ReferenceRow(id: "recitation", title: String(localized: "Recitation"),
+                                     lines: ["\(reciter.name), \(reciter.riwayah)"]))
+        }
+        return rows
+    }
+
+    // MARK: 8. Closing line
+
+    private var closing: some View {
+        VStack(spacing: 4) {
+            Text(verbatim: "وَاللَّهُ أَعْلَمُ")
+                .font(Fonts.arabic(20, relativeTo: .title3))
+                .foregroundStyle(Palette.ink2)
+                .environment(\.locale, Locale(identifier: "ar"))
+            Text("And Allah knows best. May Allah forgive us for any mistake in what we share.")
+                .font(.subheadline)
+                .foregroundStyle(Palette.muted)
+                .multilineTextAlignment(.center)
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    private func sectionTitle(_ key: LocalizedStringKey, small: Bool = false) -> some View {
+        Text(key)
+            .font(small ? .headline : .title3.bold())
+            .foregroundStyle(Palette.ink)
+            .accessibilityAddTraits(.isHeader)
+    }
+}

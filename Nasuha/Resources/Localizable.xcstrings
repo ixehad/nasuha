@@ -361,17 +361,6 @@
         }
       }
     },
-    "2 before · 2 after": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "আগের ২ · পরের ২"
-          }
-        }
-      }
-    },
     "A du'a from the Qur'an": {
       "extractionState": "manual",
       "localizations": {
@@ -434,6 +423,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "প্রায় %@"
+          }
+        }
+      }
+    },
+    "About ayah %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আয়াত %@ সম্পর্কে"
           }
         }
       }
@@ -1230,6 +1230,28 @@
         }
       }
     },
+    "Alhamdulillah. You read this ayah.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আলহামদুলিল্লাহ। আয়াতটি পড়া হয়েছে।"
+          }
+        }
+      }
+    },
+    "Alhamdulillah. You've read every ayah in this topic.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আলহামদুলিল্লাহ। এই বিষয়ের সব আয়াত পড়া হয়েছে।"
+          }
+        }
+      }
+    },
     "All settings": {
       "extractionState": "manual",
       "localizations": {
@@ -1600,6 +1622,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আসসালামু আলাইকুম, %@"
+          }
+        }
+      }
+    },
+    "Ayah %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আয়াত %@"
           }
         }
       }
@@ -2307,6 +2340,17 @@
         }
       }
     },
+    "Continue reading in the Qur'an": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআনে পড়া চালিয়ে যান"
+          }
+        }
+      }
+    },
     "Continue: %@, ayah %lld": {
       "extractionState": "manual",
       "localizations": {
@@ -2974,6 +3018,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "শুক্রবার"
+          }
+        }
+      }
+    },
+    "From the ayah before": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আগের আয়াত থেকে"
           }
         }
       }
@@ -3682,17 +3737,6 @@
         }
       }
     },
-    "Listen to this ayah": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "এই আয়াতটি শুনুন"
-          }
-        }
-      }
-    },
     "Listening": {
       "extractionState": "manual",
       "localizations": {
@@ -4254,6 +4298,17 @@
         }
       }
     },
+    "Nearby ayahs with a story of revelation": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কাছের যেসব আয়াতের শানে নুযূল আছে"
+          }
+        }
+      }
+    },
     "Neighbours and companions": {
       "extractionState": "manual",
       "localizations": {
@@ -4272,6 +4327,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "পরের"
+          }
+        }
+      }
+    },
+    "Next ayah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পরের আয়াত"
           }
         }
       }
@@ -4397,6 +4463,17 @@
         }
       }
     },
+    "No explanation in %@ for this ayah yet. Nasuha adds explanations only from approved sources.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই আয়াতের %@ ব্যাখ্যা এখনো নেই। নাসুহা শুধু অনুমোদিত উৎস থেকে ব্যাখ্যা যোগ করে।"
+          }
+        }
+      }
+    },
     "No family ties on that Day": {
       "extractionState": "manual",
       "localizations": {
@@ -4404,6 +4481,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সেদিন আত্মীয়তার বন্ধন কাজে আসবে না"
+          }
+        }
+      }
+    },
+    "No report about the occasion of this ayah's revelation is in Nasuha's sources yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই আয়াত নাযিলের প্রেক্ষাপট নিয়ে কোনো বর্ণনা এখনো নাসুহার উৎসগুলোতে নেই।"
           }
         }
       }
@@ -4558,6 +4646,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "শুধু সহিহ হিসেবে মান দেওয়া বর্ণনা ব্যবহার করা হয়"
+          }
+        }
+      }
+    },
+    "Open at this ayah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই আয়াত থেকে পড়ুন"
           }
         }
       }
@@ -5178,17 +5277,6 @@
         }
       }
     },
-    "Read full surah": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "পুরো সূরা পড়ুন"
-          }
-        }
-      }
-    },
     "Read in": {
       "extractionState": "manual",
       "localizations": {
@@ -5196,17 +5284,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "যে ভাষায় পড়বেন"
-          }
-        }
-      }
-    },
-    "Read in context": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "প্রসঙ্গসহ পড়ুন"
           }
         }
       }
@@ -5229,6 +5306,39 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আগে-পরের আয়াতসহ পড়ুন"
+          }
+        }
+      }
+    },
+    "Read its story": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শানে নুযূল পড়ুন"
+          }
+        }
+      }
+    },
+    "Read more": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আরও পড়ুন"
+          }
+        }
+      }
+    },
+    "Read on": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "পড়তে থাকুন"
           }
         }
       }
@@ -5772,13 +5882,13 @@
         }
       }
     },
-    "Show more": {
+    "Show less": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "আরও দেখুন"
+            "value": "কম দেখান"
           }
         }
       }
@@ -6439,6 +6549,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "মহাপ্লাবন"
+          }
+        }
+      }
+    },
+    "The full surah from the beginning": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শুরু থেকে পুরো সূরা"
           }
         }
       }
@@ -7682,17 +7803,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "আপনি %@ বিষয়ের সব আয়াত পড়েছেন।"
-          }
-        }
-      }
-    },
-    "You read today's ayah and its story.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "আপনি আজকের আয়াত ও তার ঘটনা পড়েছেন।"
           }
         }
       }

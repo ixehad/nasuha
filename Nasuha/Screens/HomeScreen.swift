@@ -19,72 +19,152 @@ struct HomeScreen: View {
 
     @State private var selectedTopic: String?
     @State private var card: AyahDetail?
+    /// Keeps an ayah on Home after it is marked read, until "Next ayah" is tapped.
+    @State private var pinnedSetID: String?
+    @State private var nextSetID: String?
     @State private var topics: [Topic] = []
     @State private var notificationsAllowed = true
     @State private var readerSurah: (number: Int, name: String, ayah: Int)?
     @Query private var progress: [ReadingProgress]
     @Query private var saved: [SavedAyah]
+    @Environment(\.modelContext) private var context
 
     private var isSetUp: Bool { settings.first?.hasCompletedSetup ?? false }
     private var state: ReminderState { records.first?.state ?? ReminderState() }
     private var readIDs: Set<String> { Set(reads.map(\.ayahSetID)) }
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 14) {
-                header
-                if !topics.isEmpty {
-                    chips
-                }
-                if let card, let topic = currentTopic {
-                    TodayCard(detail: card, topic: topic, isToday: card.ayahSet.id == state.currentSetID) {
-                        router.ayah = AyahTarget(setID: card.ayahSet.id)
+        ScrollViewReader { scroller in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    header
+                    if !topics.isEmpty {
+                        chips
                     }
-                } else if topics.isEmpty {
-                    Text("Your ayahs will appear here.")
-                        .font(.subheadline)
+                    if let card, let topic = currentTopic {
+                        AyahBody(detail: card,
+                                 badge: card.ayahSet.id == state.currentSetID
+                                     ? String(localized: "Today's ayah · \(topic.localizedLabel)") : topic.localizedLabel,
+                                 onRead: { open(.reader($0)) },
+                                 onOpenSet: { router.ayah = AyahTarget(setID: $0) })
+                            .padding(.top, 6)
+                            .id(card.id)
+                        Divider().overlay(Palette.line)
+                            .padding(.vertical, 4)
+                    } else if topics.isEmpty {
+                        Text("Your ayahs will appear here.")
+                            .font(.subheadline)
+                            .foregroundStyle(Palette.muted)
+                            .frame(maxWidth: .infinity, minHeight: 120)
+                    }
+                    if readerSurah != nil {
+                        readTile
+                    }
+                    if !saved.isEmpty {
+                        tile(icon: "bookmark", title: "Saved", note: String(localized: "\(saved.count) ayahs you kept")) {
+                            open(.saved)
+                        }
+                    }
+                    if isSetUp {
+                        topicsAndTime
+                        if !notificationsAllowed {
+                            notificationsOff
+                        } else if let next = state.nextSlot {
+                            nextReminder(next)
+                        }
+                    } else if !topics.isEmpty {
+                        setUpPrompt
+                    }
+                    Text("Missed a day? It's okay. Your ayahs wait for you here.")
+                        .font(.footnote)
                         .foregroundStyle(Palette.muted)
-                        .frame(maxWidth: .infinity, minHeight: 120)
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: .infinity)
+                        .padding(.top, 4)
                 }
-                if readerSurah != nil {
-                    readTile
-                }
-                if !saved.isEmpty {
-                    tile(icon: "bookmark", title: "Saved", note: String(localized: "\(saved.count) ayahs you kept")) {
-                        open(.saved)
-                    }
-                }
-                if isSetUp {
-                    topicsAndTime
-                    if !notificationsAllowed {
-                        notificationsOff
-                    } else if let next = state.nextSlot {
-                        nextReminder(next)
-                    }
-                } else if !topics.isEmpty {
-                    setUpPrompt
-                }
-                Text("Missed a day? It's okay. Your ayahs wait for you here.")
-                    .font(.footnote)
-                    .foregroundStyle(Palette.muted)
-                    .multilineTextAlignment(.center)
-                    .frame(maxWidth: .infinity)
-                    .padding(.top, 4)
+                .padding(.horizontal, 20)
+                .padding(.top, 14)
+                .padding(.bottom, 24)
+                .id("top")
             }
-            .padding(.horizontal, 20)
-            .padding(.top, 8)
-            .padding(.bottom, 24)
+            .background(Palette.bg)
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if let card {
+                    actionBar(card) {
+                        pinnedSetID = nextSetID
+                        loadCard()
+                        withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) }
+                    }
+                }
+            }
         }
-        .background(Palette.bg)
         .task { reload() }
         .task(id: scenePhase) { await checkNotifications() }
         .onChange(of: choices.map(\.topicID)) { reload() }
-        .onChange(of: records.first?.updatedAt) { loadCard() }
+        .onChange(of: records.first?.updatedAt) {
+            pinnedSetID = nil
+            loadCard()
+        }
         .onChange(of: reads.count) { loadCard() }
         .onChange(of: settings.first?.readingTranslations) { loadCard() }
-        .onChange(of: selectedTopic) { loadCard() }
+        .onChange(of: settings.first?.showArabicTafsir) { loadCard() }
+        .onChange(of: selectedTopic) {
+            pinnedSetID = nil
+            loadCard()
+        }
         .onChange(of: progress.first?.lastAyah) { loadReaderPlace() }
         .onChange(of: progress.first?.lastSurah) { loadReaderPlace() }
+    }
+
+    // MARK: Bottom bar
+
+    /// Save, keep reading in the Qur'an, and "I've read it", which becomes "Next ayah" once read.
+    private func actionBar(_ card: AyahDetail, onNext: @escaping () -> Void) -> some View {
+        let isRead = readIDs.contains(card.id)
+        let isSaved = saved.contains { $0.ayahKey == card.ayahSet.ayah.description }
+        return VStack(alignment: .leading, spacing: 8) {
+            if isRead {
+                HStack(spacing: 8) {
+                    Image(systemName: "checkmark.circle.fill")
+                        .foregroundStyle(Palette.dawn)
+                        .accessibilityHidden(true)
+                    Text(nextSetID == nil
+                         ? LocalizedStringKey("Alhamdulillah. You've read every ayah in this topic.")
+                         : LocalizedStringKey("Alhamdulillah. You read this ayah."))
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(Palette.dawnInk)
+                }
+                .accessibilityElement(children: .combine)
+            }
+            AdaptiveStack(spacing: 8) {
+                SaveButton(isSaved: isSaved) {
+                    AyahActions.toggleSaved(card, saved: saved, context: context)
+                }
+                Button {
+                    let key = card.ayahSet.ayah
+                    open(.reader(ReaderTarget(surah: key.surah, ayah: key.ayah, todaySetID: card.id)))
+                } label: {
+                    Label("Read on", systemImage: "book")
+                }
+                .buttonStyle(OutlineButtonStyle(minHeight: 54))
+                .accessibilityLabel("Continue reading in the Qur'an")
+                if !isRead {
+                    Button("I've read it") {
+                        pinnedSetID = card.id
+                        Task { await AyahActions.markRead(card, reads: reads, context: context) }
+                    }
+                    .buttonStyle(PrimaryButtonStyle())
+                } else if nextSetID != nil {
+                    Button("Next ayah", action: onNext)
+                        .buttonStyle(PrimaryButtonStyle())
+                }
+            }
+        }
+        .padding(.horizontal, 20)
+        .padding(.top, 10)
+        .padding(.bottom, 8)
+        .background(Palette.bg)
+        .overlay(alignment: .top) { Divider().overlay(Palette.line) }
     }
 
     // MARK: Header
@@ -390,119 +470,30 @@ struct HomeScreen: View {
 
     private func loadCard() {
         guard let store = content.store, let topic = currentTopic,
-              let setIDs = try? store.setIDs(topic: topic.id),
-              let setID = TopicReading.homeSet(topic: topic.id, state: state, setIDs: setIDs, read: readIDs)
+              let setIDs = try? store.setIDs(topic: topic.id)
         else {
             card = nil
+            nextSetID = nil
+            return
+        }
+        let pinned = pinnedSetID.flatMap { setIDs.contains($0) ? $0 : nil }
+        guard let setID = pinned ?? TopicReading.homeSet(topic: topic.id, state: state, setIDs: setIDs, read: readIDs) else {
+            card = nil
+            nextSetID = nil
             return
         }
         card = try? AyahDetailLoader(store: store)
             .load(setID: setID, preferredTranslations: settings.first?.readingTranslations ?? [],
+                  extraTafsirLanguages: settings.first?.extraTafsirLanguages ?? [],
                   storyLanguage: Bundle.main.preferredLocalizations.first)
+        // The next unread ayah after this one, else the first unread one before it.
+        let read = readIDs.union([setID])
+        nextSetID = TopicReading.next(after: setID, in: setIDs, read: read) ?? setIDs.first { !read.contains($0) }
     }
 
     private func checkNotifications() async {
         guard isSetUp else { return }
         let status = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
         notificationsAllowed = status != .denied
-    }
-}
-
-/// The card with one ayah: Arabic, translation, the story box and "Read in context".
-struct TodayCard: View {
-    @Environment(RecitationPlayer.self) private var player
-    @Environment(\.dynamicTypeSize) private var textSize
-    let detail: AyahDetail
-    let topic: Topic
-    let isToday: Bool
-    let onRead: () -> Void
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            AdaptiveStack(rowAlignment: .firstTextBaseline) {
-                Text(isToday ? String(localized: "Today's ayah · \(topic.localizedLabel)") : topic.localizedLabel)
-                    .font(.caption.weight(.semibold))
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 5)
-                    .foregroundStyle(Palette.dawnInk)
-                    .background(Palette.dawnTint, in: Capsule())
-                if !textSize.isAccessibilitySize { Spacer(minLength: 8) }
-                Text(verbatim: detail.reference)
-                    .font(.caption)
-                    .foregroundStyle(Palette.muted)
-            }
-            ArabicText(detail.arabic, size: 27, style: .title2)
-            ForEach(detail.translations) { item in
-                TranslationText(item, size: 18, style: .body)
-            }
-            if let story = StoryBox(detail: detail) {
-                story
-            }
-            HStack(spacing: 10) {
-                if player.isAvailable {
-                    PlayButton(plan: PlaybackPlan(keys: [detail.ayahSet.ayah]),
-                               label: String(localized: "Listen to this ayah"), diameter: 48)
-                        .overlay(Circle().stroke(Palette.line, lineWidth: 1).frame(width: 48, height: 48))
-                }
-                Button(action: onRead) {
-                    HStack(spacing: 8) {
-                        Text("Read in context")
-                        Image(systemName: "arrow.forward")
-                            .accessibilityHidden(true)
-                    }
-                }
-                .buttonStyle(PrimaryButtonStyle(minHeight: 48))
-            }
-        }
-        .padding(18)
-        .background(Palette.surface, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Palette.line, lineWidth: 1))
-        .shadow(color: Color(red: 40 / 255, green: 28 / 255, blue: 90 / 255).opacity(0.06), radius: 10, y: 6)
-    }
-}
-
-/// The story of the ayah's revelation on Home. Built only from what the set provides; absent when it has neither story nor timing.
-struct StoryBox: View {
-    let story: String?
-    let when: String?
-    let source: String?
-
-    init?(detail: AyahDetail) {
-        let text = detail.oneLine ?? (detail.storySteps.isEmpty ? nil : detail.storySteps.map(\.text).joined(separator: " "))
-        let when = RevelationText.summary(detail)
-        guard text != nil || when != nil else { return nil }
-        story = text
-        self.when = when
-        let refs = detail.ayahSet.story?.refs ?? []
-        source = text == nil || refs.isEmpty ? nil : refs.map(\.display).joined(separator: " · ")
-    }
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            if let story {
-                Text("The story of its revelation")
-                    .font(.caption.weight(.bold))
-                    .textCase(.uppercase)
-                    .tracking(0.4)
-                    .foregroundStyle(Palette.tintInk)
-                Text(verbatim: story)
-                    .font(.subheadline)
-                    .foregroundStyle(Palette.ink2)
-            }
-            if let when {
-                Text(verbatim: when)
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(Palette.tintInk)
-            }
-            if let source {
-                Text("Source: \(source)")
-                    .font(.caption)
-                    .foregroundStyle(Palette.muted)
-            }
-        }
-        .padding(.horizontal, 14)
-        .padding(.vertical, 12)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Palette.tint, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
     }
 }
