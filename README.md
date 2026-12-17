@@ -33,7 +33,7 @@ For a release build use `python3 tools/build_content.py --release`, which fails 
 
 ### Cloud build (Xcode Cloud)
 
-Xcode Cloud builds from GitHub and sends builds to TestFlight, so no local build is needed. After each clone it runs `ci_scripts/ci_post_clone.sh`, which:
+Xcode Cloud builds from GitHub and sends builds to TestFlight, so no local build is needed. Builds start by hand, from Xcode or from App Store Connect (Xcode Cloud, Start Build), so pushes do not use compute hours. After each clone it runs `ci_scripts/ci_post_clone.sh`, which:
 
 1. installs XcodeGen and PyYAML;
 2. downloads the approved sources and checks them against `tools/sources.lock.json` (`tools/check_sources.py`). The build stops if Tanzil or QuranEnc has changed any text. Review the change, then run `python3 tools/check_sources.py --write` and commit the lock file;
