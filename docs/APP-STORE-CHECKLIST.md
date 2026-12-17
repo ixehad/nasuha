@@ -40,7 +40,7 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 - [ ] Apple Developer Program membership ($99 a year) on the account that will publish.
 - [ ] Register the bundle ID `app.nasuha.ios`.
 - [x] Xcode Cloud: the Default workflow archives for TestFlight internal testing and starts only by hand, to stay within the free monthly compute hours. Build 1 reached TestFlight.
-- [ ] TestFlight: create an internal testing group and add testers.
+- [x] TestFlight: the internal testing group "Team" gets each new build automatically and has two testers.
 - [ ] Age rating questionnaire, including the newer questions (answers are required for new apps and updates). Expected: 4+.
 - [ ] Name "Nasuha: Daily Quran Ayah" (30-character limit), subtitle "Reminders by Topic You Choose" (30), plus the Bangla localisation.
 - [ ] Screenshots from the real app: 6.9" and 6.5" iPhone, light and dark. Take them after the real content is in: screenshots must not show sample content.
