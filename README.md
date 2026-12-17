@@ -38,7 +38,7 @@ Xcode Cloud builds from GitHub and sends builds to TestFlight, so no local build
 1. installs XcodeGen and PyYAML;
 2. downloads the approved sources and checks them against `tools/sources.lock.json` (`tools/check_sources.py`). The build stops if Tanzil or QuranEnc has changed any text. Review the change, then run `python3 tools/check_sources.py --write` and commit the lock file;
 3. builds the content database with `--release`;
-4. writes the Team ID from the workflow's `NASUHA_TEAM_ID` environment variable, sets the build number from `CI_BUILD_NUMBER`, and generates the Xcode project.
+4. writes the Team ID (the workflow's `NASUHA_TEAM_ID` environment variable if set, otherwise Xcode Cloud's own `CI_TEAM_ID`), sets the build number from `CI_BUILD_NUMBER`, and generates the Xcode project.
 
 ## Tests
 

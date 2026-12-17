@@ -13,9 +13,10 @@ python3 tools/fetch_sources.py --agree-tanzil-terms --quranenc --mukhtasar
 python3 tools/check_sources.py
 python3 tools/build_content.py --release
 
-# Team ID from the workflow's environment variable, if set.
-if [ -n "${NASUHA_TEAM_ID:-}" ]; then
-    echo "DEVELOPMENT_TEAM = ${NASUHA_TEAM_ID}" > Config/Signing.local.xcconfig
+# Team ID: the workflow's NASUHA_TEAM_ID if set, else the team Xcode Cloud builds for.
+TEAM="${NASUHA_TEAM_ID:-${CI_TEAM_ID:-}}"
+if [ -n "$TEAM" ]; then
+    echo "DEVELOPMENT_TEAM = ${TEAM}" > Config/Signing.local.xcconfig
 fi
 # Each cloud build gets its own build number, as TestFlight requires.
 if [ -n "${CI_BUILD_NUMBER:-}" ]; then
