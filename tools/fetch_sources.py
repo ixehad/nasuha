@@ -11,8 +11,10 @@ QuranEnc: the ayah's Arabic in QuranEnc responses is dropped; Arabic comes from 
 """
 
 import argparse
+import http.client
 import json
 import re
+import socket
 import sys
 import time
 import urllib.error
@@ -37,9 +39,48 @@ TRANSLATIONS = {"english_saheeh": "en", "bengali_zakaria": "bn"}
 MUKHTASAR = {"arabic_mokhtasar": "ar", "bengali_mokhtasar": "bn"}
 
 
+# A dropped connection or a busy server is retried a few times, waiting longer each time.
+# Anything else, such as "not found", fails at once, so a real problem is never hidden.
+ATTEMPTS = 4
+FIRST_WAIT = 2.0
+RETRY_STATUS = {429, 500, 502, 503, 504}
+
+
+def is_transient(error):
+    """True for errors that a later attempt can get past: a busy server or a dropped connection."""
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in RETRY_STATUS
+    # socket.timeout is not yet TimeoutError on Python 3.9, which Xcode Cloud runs.
+    return isinstance(error, (urllib.error.URLError, ConnectionError, TimeoutError, socket.timeout,
+                              http.client.HTTPException))
+
+
+def wait_before_retry(error, attempt):
+    """Seconds to wait before the next attempt: the server's Retry-After if it gives a short one, else doubling."""
+    if isinstance(error, urllib.error.HTTPError):
+        after = (error.headers or {}).get("Retry-After", "")
+        if after.isdigit() and int(after) <= 60:
+            return float(after)
+    return FIRST_WAIT * 2 ** (attempt - 1)
+
+
+def download(url, headers, sleep=time.sleep, open_url=urllib.request.urlopen):
+    """The body of `url`, retrying a busy server or a dropped connection up to ATTEMPTS times."""
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            with open_url(urllib.request.Request(url, headers=headers), timeout=60) as r:
+                return r.read()
+        except Exception as error:  # noqa: BLE001 - sorted by is_transient below
+            if attempt == ATTEMPTS or not is_transient(error):
+                raise
+            seconds = wait_before_retry(error, attempt)
+            print(f"{url}: {error}; trying again in {seconds:g} s ({attempt} of {ATTEMPTS - 1} retries)",
+                  file=sys.stderr)
+            sleep(seconds)
+
+
 def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-        return r.read()
+    return download(url, UA)
 
 
 def fetch_tanzil():
@@ -52,8 +93,7 @@ def fetch_tanzil():
 
 def page_text(url):
     """A web page as plain text."""
-    html = urllib.request.urlopen(
-        urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read().decode("utf-8", "replace")
+    html = download(url, {"User-Agent": "Mozilla/5.0"}).decode("utf-8", "replace")
     title = re.search(r"<title>(.*?)</title>", html, re.S)
     body = re.sub(r"<script.*?</script>|<style.*?</style>", "", html, flags=re.S)
     body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body))
