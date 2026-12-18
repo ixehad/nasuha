@@ -72,6 +72,7 @@ struct AllReadScreen: View {
             .padding(.bottom, 24)
         }
         .background(Palette.bg)
+        .statusBarBackground()
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 8) {
                 Button(goLabel) {

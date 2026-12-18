@@ -217,6 +217,16 @@ final class ExtraTafsirTests: XCTestCase {
                                              extraTafsirLanguages: ["en"]))
         XCTAssertFalse(with.tafsir.isEmpty)
         XCTAssertEqual(Set(with.tafsir.map(\.language)), ["en"])
+        XCTAssertTrue(with.otherTafsir.isEmpty, "an explanation already shown is not offered again")
+    }
+
+    func testExplanationInAnotherLanguageIsOffered() throws {
+        let url = try XCTUnwrap(Bundle.module.url(forResource: "content-fixture", withExtension: "sqlite", subdirectory: "Fixtures"))
+        let loader = AyahDetailLoader(store: try ContentStore(path: url.path))
+        let detail = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"]))
+        XCTAssertTrue(detail.tafsir.isEmpty)
+        XCTAssertEqual(Set(detail.otherTafsir.map(\.language)), ["en"],
+                       "a reader with no explanation in their language can open the one that exists")
     }
 
     func testArabicExplanationIsOffByDefault() {
