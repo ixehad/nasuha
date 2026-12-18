@@ -88,6 +88,7 @@ struct HomeScreen: View {
                 .id("top")
             }
             .background(Palette.bg)
+            .statusBarBackground()
             .safeAreaInset(edge: .bottom, spacing: 0) {
                 if let card {
                     actionBar(card) {

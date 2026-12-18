@@ -19,6 +19,8 @@ struct AyahBody: View {
 
     @State private var repeatsThree = false
     @State private var openNotes: Set<String> = []
+    /// Languages whose explanation the reader opened after finding none in their own.
+    @State private var openOtherLanguages: Set<String> = []
 
     var body: some View {
         VStack(alignment: .leading, spacing: 28) {
@@ -196,31 +198,103 @@ struct AyahBody: View {
         VStack(alignment: .leading, spacing: 14) {
             sectionTitle("Explanation")
             ForEach(Array(detail.tafsir.enumerated()), id: \.offset) { _, excerpt in
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(verbatim: excerpt.text)
-                        .font(excerpt.language == "bn" ? Fonts.bangla(16, relativeTo: .callout) : .callout)
-                        .lineSpacing(excerpt.language == "ar" ? 8 : 3)
-                        .foregroundStyle(Palette.ink)
-                        .multilineTextAlignment(.leading)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        // Arabic reads right to left, whatever the app's language.
-                        .environment(\.layoutDirection, excerpt.language == "ar" ? .rightToLeft : .leftToRight)
-                        .environment(\.locale, Locale(identifier: excerpt.language))
-                    Text(verbatim: excerpt.book)
-                        .font(.caption)
-                        .foregroundStyle(Palette.muted)
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
+                tafsirExcerpt(excerpt)
             }
             ForEach(notes) { item in
                 translatorNotes(item)
             }
-            ForEach(languagesWithoutExplanation, id: \.self) { language in
-                Text("No explanation in \(languageName(language)) for this ayah yet. Nasuha adds explanations only from approved sources.")
-                    .font(.footnote)
+            if !languagesWithoutExplanation.isEmpty || offersOtherLanguages {
+                missingExplanation
+            }
+        }
+    }
+
+    /// One explanation, exactly as published, with its book.
+    private func tafsirExcerpt(_ excerpt: TafsirExcerpt) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(verbatim: excerpt.text)
+                .font(excerpt.language == "bn" ? Fonts.bangla(16, relativeTo: .callout) : .callout)
+                .lineSpacing(excerpt.language == "ar" ? 8 : 3)
+                .foregroundStyle(Palette.ink)
+                .multilineTextAlignment(.leading)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                // Arabic reads right to left, whatever the app's language.
+                .environment(\.layoutDirection, excerpt.language == "ar" ? .rightToLeft : .leftToRight)
+                .environment(\.locale, Locale(identifier: excerpt.language))
+            Text(verbatim: excerpt.book)
+                .font(.caption)
+                .foregroundStyle(Palette.muted)
+            // Al-Mukhtasar keeps close to the ayah's wording, so say what kind of explanation it is.
+            if excerpt.book.hasPrefix("Al-Mukhtasar") {
+                Text("A short explanation that stays close to the ayah's wording")
+                    .font(.caption)
                     .foregroundStyle(Palette.muted)
             }
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    /// Says which reading languages have no explanation, and offers the ones that exist in other languages.
+    private var missingExplanation: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            ForEach(languagesWithoutExplanation, id: \.self) { language in
+                Text("No explanation in \(languageName(language)) for this ayah yet. Nasuha adds explanations only from approved sources.")
+                    .font(.footnote)
+                    .foregroundStyle(Palette.ink2)
+            }
+            if offersOtherLanguages {
+                ForEach(otherLanguages, id: \.self) { language in
+                    let isOpen = openOtherLanguages.contains(language)
+                    Button {
+                        withAnimation(.snappy(duration: 0.2)) {
+                            if isOpen { openOtherLanguages.remove(language) } else { openOtherLanguages.insert(language) }
+                        }
+                    } label: {
+                        HStack(spacing: 8) {
+                            Image(systemName: isOpen ? "chevron.up" : "chevron.down")
+                                .font(.footnote.weight(.semibold))
+                                .accessibilityHidden(true)
+                            Group {
+                                if isOpen {
+                                    Text("Hide the explanation in \(LanguageName.autonym(language))")
+                                } else {
+                                    Text("Read the explanation in \(LanguageName.autonym(language))")
+                                }
+                            }
+                            .font(.footnote.weight(.semibold))
+                            .multilineTextAlignment(.leading)
+                        }
+                        .foregroundStyle(Palette.accent)
+                        .frame(minHeight: 44, alignment: .leading)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    if isOpen {
+                        ForEach(Array(detail.otherTafsir.filter { $0.language == language }.enumerated()), id: \.offset) { _, excerpt in
+                            tafsirExcerpt(excerpt)
+                        }
+                    }
+                }
+            }
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Palette.fill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+    }
+
+    /// True when no reading language has an explanation but another language does.
+    private var offersOtherLanguages: Bool {
+        let reading = Set(detail.translations.map(\.source.language))
+        return !detail.tafsir.contains { reading.contains($0.language) } && !detail.otherTafsir.isEmpty
+    }
+
+    /// Languages of `otherTafsir`, in its order.
+    private var otherLanguages: [String] {
+        var out: [String] = []
+        for language in detail.otherTafsir.map(\.language) where !out.contains(language) {
+            out.append(language)
+        }
+        return out
     }
 
     /// Translations whose translator added notes to this ayah.

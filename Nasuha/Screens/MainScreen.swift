@@ -53,6 +53,7 @@ struct MainScreen: View {
             .padding(.bottom, 24)
         }
         .background(Palette.bg)
+        .statusBarBackground()
         .safeAreaInset(edge: .bottom, spacing: 0) { actions }
         .task { loadSample() }
     }

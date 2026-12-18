@@ -9210,6 +9210,39 @@
           }
         }
       }
+    },
+    "A short explanation that stays close to the ayah's wording": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সংক্ষিপ্ত ব্যাখ্যা, যা আয়াতের শব্দের কাছাকাছি থাকে"
+          }
+        }
+      }
+    },
+    "Read the explanation in %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ ভাষায় ব্যাখ্যা পড়ুন"
+          }
+        }
+      }
+    },
+    "Hide the explanation in %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ ভাষার ব্যাখ্যা লুকান"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

@@ -69,6 +69,7 @@ struct DoneScreen: View {
             .padding(.bottom, 24)
         }
         .background(Palette.bg)
+        .statusBarBackground()
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 10) {
                 if let next {

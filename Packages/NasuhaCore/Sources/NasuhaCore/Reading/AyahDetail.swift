@@ -43,6 +43,9 @@ public struct AyahDetail: Hashable, Sendable, Identifiable {
     /// The one-line summary, only when the source gives one in a reading language.
     public let oneLine: String?
     public let tafsir: [TafsirExcerpt]
+    /// Explanations of this ayah in languages the reader hasn't chosen, Arabic last. The Ayah screen
+    /// offers them when there is no explanation in a reading language.
+    public let otherTafsir: [TafsirExcerpt]
     /// Other ayahs of the same surah, within the wider range, that have their own story of revelation.
     public let nearbyStories: [StoryPointer]
     public let contentVersion: String
@@ -132,12 +135,18 @@ public struct AyahDetailLoader {
             nearbyStories = try store.storySets(surah: set.ayah.surah, ayahs: low...high).filter { $0.key != set.ayah }
         }
 
+        let shownLanguages = Array(Set(languages + extraTafsirLanguages))
+        let otherLanguages = try store.tafsirLanguages().filter { !shownLanguages.contains($0) }
+        let otherTafsir = try store.tafsir(for: set.ayah, languages: otherLanguages)
+            .sorted { ($0.language == "ar" ? 1 : 0) < ($1.language == "ar" ? 1 : 0) }
+
         let meta = try store.meta()
         return AyahDetail(
             ayahSet: set, surah: surah, arabic: ayah.arabic, translations: translations,
             near: try rows(nearKeys), more: try rows(wideKeys),
             storySteps: steps, oneLine: oneLine,
-            tafsir: try store.tafsir(for: set.ayah, languages: Array(Set(languages + extraTafsirLanguages))),
+            tafsir: try store.tafsir(for: set.ayah, languages: shownLanguages),
+            otherTafsir: otherTafsir,
             nearbyStories: nearbyStories,
             contentVersion: meta.contentVersion, textCredit: meta.values["tanzil_credit"])
     }

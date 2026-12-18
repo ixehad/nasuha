@@ -1,5 +1,18 @@
 import SwiftUI
 
+extension View {
+    /// Paints the status bar area in the screen colour, so content that scrolls under the clock
+    /// and battery is hidden instead of showing through. For screens with no header of their own.
+    func statusBarBackground() -> some View {
+        safeAreaInset(edge: .top, spacing: 0) {
+            Color.clear
+                .frame(height: 0)
+                .background(Palette.bg)
+                .accessibilityHidden(true)
+        }
+    }
+}
+
 /// The one accent button on a screen.
 struct PrimaryButtonStyle: ButtonStyle {
     @Environment(\.isEnabled) private var isEnabled
