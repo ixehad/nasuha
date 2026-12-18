@@ -471,6 +471,28 @@
         }
       }
     },
+    "Add or change topics": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিষয় যোগ বা পরিবর্তন করুন"
+          }
+        }
+      }
+    },
+    "Add topics": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বিষয় যোগ করুন"
+          }
+        }
+      }
+    },
     "Add your name": {
       "extractionState": "manual",
       "localizations": {
@@ -1967,6 +1989,17 @@
         }
       }
     },
+    "Back to top": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "উপরে ফিরে যান"
+          }
+        }
+      }
+    },
     "Bangla text: sunnah.com, translator not named": {
       "localizations": {
         "bn": {
@@ -3018,17 +3051,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "শুক্রবার"
-          }
-        }
-      }
-    },
-    "From the ayah before": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "আগের আয়াত থেকে"
           }
         }
       }
@@ -4122,6 +4144,17 @@
         }
       }
     },
+    "More below": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নিচে আরও আছে"
+          }
+        }
+      }
+    },
     "Most people": {
       "extractionState": "manual",
       "localizations": {
@@ -4591,6 +4624,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "চালু"
+          }
+        }
+      }
+    },
+    "On this page": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই পাতায়"
           }
         }
       }
@@ -5629,6 +5673,17 @@
         }
       }
     },
+    "Revelation": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অবতরণ"
+          }
+        }
+      }
+    },
     "Riba (interest)": {
       "extractionState": "manual",
       "localizations": {
@@ -5904,6 +5959,17 @@
         }
       }
     },
+    "Shows the parts of this page": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই পাতার অংশগুলো দেখায়"
+          }
+        }
+      }
+    },
     "Signs in creation": {
       "extractionState": "manual",
       "localizations": {
@@ -5955,6 +6021,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "উৎস: %@"
+          }
+        }
+      }
+    },
+    "Sources": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সূত্র"
           }
         }
       }
@@ -6164,6 +6241,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "নাসূহাকে সহায়তা করুন"
+          }
+        }
+      }
+    },
+    "Surah": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "সূরা"
           }
         }
       }

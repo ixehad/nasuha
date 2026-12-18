@@ -16,6 +16,8 @@ struct AyahBody: View {
     let onRead: (ReaderTarget) -> Void
     /// Opens another curated set, used for the stories of nearby ayahs.
     let onOpenSet: (String) -> Void
+    /// The scroll view the body sits in, for the "On this page" menu. No menu without it.
+    var scroller: ScrollViewProxy?
 
     @State private var repeatsThree = false
     @State private var openNotes: Set<String> = []
@@ -25,23 +27,79 @@ struct AyahBody: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 28) {
             ayah
-            if player.isAvailable, let reciter = player.reciter {
+            if scroller != nil {
+                pageMenu
+            }
+            if hasRecitation, let reciter = player.reciter {
                 recitation(reciter)
+                    .id(AyahSection.listen.anchor)
             }
             revelation
+                .id(AyahSection.revelation.anchor)
             explanation
+                .id(AyahSection.explanation.anchor)
             story
+                .id(AyahSection.story.anchor)
             readInSurah
+                .id(AyahSection.surah.anchor)
             references
+                .id(AyahSection.sources.anchor)
             closing
         }
     }
 
+    private var hasRecitation: Bool { player.isAvailable && player.reciter != nil }
+
+    // MARK: On this page
+
+    /// The parts that follow the ayah on this page, in order.
+    private var sections: [AyahSection] {
+        AyahSection.allCases.filter { section in
+            switch section {
+            case .listen: hasRecitation
+            case .revelation: !revelationTiles.isEmpty
+            default: true
+            }
+        }
+    }
+
+    /// Shows what follows the ayah, so it is clear the page goes on, and jumps to a part.
+    private var pageMenu: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("On this page")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(Palette.muted)
+                .accessibilityAddTraits(.isHeader)
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(sections) { section in
+                        Button {
+                            withAnimation(.snappy) { scroller?.scrollTo(section.anchor, anchor: .top) }
+                        } label: {
+                            Label(section.title, systemImage: section.icon)
+                                .font(.footnote.weight(.semibold))
+                                .padding(.horizontal, 12)
+                                .frame(minHeight: 40)
+                                .foregroundStyle(Palette.ink)
+                                .background(Palette.fill, in: Capsule())
+                                .contentShape(Capsule())
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+                .padding(.horizontal, 20)
+            }
+            .padding(.horizontal, -20)
+        }
+        .id(AyahSection.menuAnchor)
+    }
+
     // MARK: 1. The ayah and its translation
 
+    /// The ayah in its own card, so it stands apart from the header above and the sections below.
     private var ayah: some View {
         VStack(alignment: .leading, spacing: 14) {
-            AdaptiveStack(rowAlignment: .firstTextBaseline) {
+            AdaptiveStack(rowAlignment: .center) {
                 if let badge {
                     Text(verbatim: badge)
                         .font(.caption.weight(.semibold))
@@ -59,17 +117,32 @@ struct AyahBody: View {
                         .background(Palette.fill, in: Capsule())
                 }
                 Spacer(minLength: 8)
-                Text(verbatim: detail.reference)
-                    .font(.footnote.weight(.semibold))
-                    .foregroundStyle(Palette.muted)
+                Label {
+                    Text(verbatim: detail.reference)
+                } icon: {
+                    Image(systemName: "book.closed")
+                        .accessibilityHidden(true)
+                }
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(Palette.ink)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 5)
+                .background(Palette.fill, in: Capsule())
             }
             ArabicText(detail.arabic, size: 32, style: .largeTitle)
-                .padding(.top, 4)
+                .padding(.top, 6)
             ForEach(Array(detail.translations.enumerated()), id: \.element.id) { index, item in
+                if index > 0 {
+                    Divider().overlay(Palette.line)
+                }
                 TranslationText(item, size: index == 0 ? 20 : 18, style: index == 0 ? .title3 : .body,
                                 color: index == 0 ? Palette.ink : Palette.ink2)
             }
         }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Palette.surface, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Palette.line, lineWidth: 1))
     }
 
     // MARK: 2. Listen
@@ -121,7 +194,8 @@ struct AyahBody: View {
                 // The tiles show the place and the surah's place in the order of revelation,
                 // so the title says that rather than promising a date.
                 sectionTitle(tiles.contains { $0.id == "order" } ? LocalizedStringKey("Place and order of revelation")
-                                                                 : LocalizedStringKey("Where it was revealed"))
+                                                                 : LocalizedStringKey("Where it was revealed"),
+                             icon: AyahSection.revelation.icon)
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
                     ForEach(tiles) { tile in
                         VStack(alignment: .leading, spacing: 2) {
@@ -196,7 +270,7 @@ struct AyahBody: View {
 
     private var explanation: some View {
         VStack(alignment: .leading, spacing: 14) {
-            sectionTitle("Explanation")
+            sectionTitle("Explanation", icon: AyahSection.explanation.icon)
             ForEach(Array(detail.tafsir.enumerated()), id: \.offset) { _, excerpt in
                 tafsirExcerpt(excerpt)
             }
@@ -243,6 +317,7 @@ struct AyahBody: View {
                     .foregroundStyle(Palette.ink2)
             }
             if offersOtherLanguages {
+                VStack(alignment: .leading, spacing: 0) {
                 ForEach(otherLanguages, id: \.self) { language in
                     let isOpen = openOtherLanguages.contains(language)
                     Button {
@@ -272,8 +347,10 @@ struct AyahBody: View {
                     if isOpen {
                         ForEach(Array(detail.otherTafsir.filter { $0.language == language }.enumerated()), id: \.offset) { _, excerpt in
                             tafsirExcerpt(excerpt)
+                                .padding(.bottom, 10)
                         }
                     }
+                }
                 }
             }
         }
@@ -377,7 +454,7 @@ struct AyahBody: View {
 
     private var story: some View {
         VStack(alignment: .leading, spacing: 14) {
-            sectionTitle("The story of its revelation")
+            sectionTitle("The story of its revelation", icon: AyahSection.story.icon)
             if detail.storySteps.isEmpty {
                 Text("No report about the occasion of this ayah's revelation is in Nasuha's sources yet.")
                     .font(.subheadline)
@@ -475,15 +552,9 @@ struct AyahBody: View {
     private var readInSurah: some View {
         let key = detail.ayahSet.ayah
         return VStack(alignment: .leading, spacing: 8) {
-            sectionTitle("Read it with the ayahs around it")
+            sectionTitle("Read it with the ayahs around it", icon: AyahSection.surah.icon)
             linkRow(icon: "book", title: String(localized: "Open at this ayah"), note: key.description) {
                 onRead(ReaderTarget(surah: key.surah, ayah: key.ayah, todaySetID: detail.id))
-            }
-            if key.ayah > 1 {
-                linkRow(icon: "arrow.up.to.line", title: String(localized: "From the ayah before"),
-                        note: AyahKey(surah: key.surah, ayah: key.ayah - 1).description) {
-                    onRead(ReaderTarget(surah: key.surah, ayah: key.ayah - 1, todaySetID: detail.id))
-                }
             }
             linkRow(icon: "text.justify.leading", title: String(localized: "The full surah from the beginning"),
                     note: detail.surah?.nameTransliterated ?? "") {
@@ -531,7 +602,7 @@ struct AyahBody: View {
         let rows = referenceRows
         return VStack(alignment: .leading, spacing: 10) {
             Divider().overlay(Palette.line)
-            sectionTitle("References and sources", small: true)
+            sectionTitle("References and sources", icon: AyahSection.sources.icon, small: true)
                 .padding(.top, 6)
             VStack(alignment: .leading, spacing: 0) {
                 ForEach(Array(rows.enumerated()), id: \.element.id) { index, row in
@@ -622,10 +693,21 @@ struct AyahBody: View {
         .frame(maxWidth: .infinity)
     }
 
-    private func sectionTitle(_ key: LocalizedStringKey, small: Bool = false) -> some View {
-        Text(key)
-            .font(small ? .headline : .title3.bold())
-            .foregroundStyle(Palette.ink)
-            .accessibilityAddTraits(.isHeader)
+    /// A section heading with its icon, the same icon the "On this page" menu uses.
+    private func sectionTitle(_ key: LocalizedStringKey, icon: String? = nil, small: Bool = false) -> some View {
+        HStack(spacing: 10) {
+            if let icon {
+                Image(systemName: icon)
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Palette.tintInk)
+                    .frame(width: 32, height: 32)
+                    .background(Palette.tint, in: Circle())
+                    .accessibilityHidden(true)
+            }
+            Text(key)
+                .font(small ? .headline : .title3.bold())
+                .foregroundStyle(Palette.ink)
+                .accessibilityAddTraits(.isHeader)
+        }
     }
 }

@@ -25,6 +25,7 @@ struct HomeScreen: View {
     @State private var topics: [Topic] = []
     @State private var notificationsAllowed = true
     @State private var readerSurah: (number: Int, name: String, ayah: Int)?
+    @State private var scrollPlace: ScrollPlace = .top
     @Query private var progress: [ReadingProgress]
     @Query private var saved: [SavedAyah]
     @Environment(\.modelContext) private var context
@@ -46,8 +47,9 @@ struct HomeScreen: View {
                                  badge: card.ayahSet.id == state.currentSetID
                                      ? String(localized: "Today's ayah · \(topic.localizedLabel)") : topic.localizedLabel,
                                  onRead: { open(.reader($0)) },
-                                 onOpenSet: { router.ayah = AyahTarget(setID: $0) })
-                            .padding(.top, 6)
+                                 onOpenSet: { router.ayah = AyahTarget(setID: $0) },
+                                 scroller: scroller)
+                            .padding(.top, 10)
                             .id(card.id)
                         Divider().overlay(Palette.line)
                             .padding(.vertical, 4)
@@ -86,6 +88,7 @@ struct HomeScreen: View {
                 .padding(.top, 14)
                 .padding(.bottom, 24)
                 .id("top")
+                .readsScrollPlace(into: $scrollPlace)
             }
             .background(Palette.bg)
             .statusBarBackground()
@@ -96,6 +99,9 @@ struct HomeScreen: View {
                         loadCard()
                         withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) }
                     }
+                    .scrollHint(scrollPlace,
+                                onMore: { withAnimation(.snappy) { scroller.scrollTo(AyahSection.menuAnchor, anchor: .top) } },
+                                onTop: { withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) } })
                 }
             }
         }
@@ -279,6 +285,21 @@ struct HomeScreen: View {
                         .buttonStyle(.plain)
                         .accessibilityAddTraits(isOn ? .isSelected : [])
                     }
+                    // Opens the topic list, so readers with only a few topics can add more.
+                    Button {
+                        open(.topics)
+                    } label: {
+                        Label("Add topics", systemImage: "plus")
+                            .font(.subheadline.weight(.semibold))
+                            .padding(.horizontal, 14)
+                            .frame(minHeight: 44)
+                            .foregroundStyle(Palette.accent)
+                            .background(Palette.tint, in: Capsule())
+                            .overlay(Capsule().stroke(Palette.accent.opacity(0.35), style: StrokeStyle(lineWidth: 1, dash: [4, 3])))
+                            .contentShape(Capsule())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Add or change topics")
                 }
                 .padding(.horizontal, 20)
             }

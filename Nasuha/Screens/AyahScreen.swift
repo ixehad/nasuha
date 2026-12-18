@@ -91,20 +91,30 @@ struct AyahScreen: View {
     let onOpenSet: (String) -> Void
 
     @State private var justRead = false
+    @State private var scrollPlace: ScrollPlace = .top
 
     private var isSaved: Bool { saved.contains { $0.ayahKey == detail.ayahSet.ayah.description } }
 
     var body: some View {
-        ScrollView {
-            AyahBody(detail: detail, badge: detail.ayahSet.topics.compactMap(TopicCatalog.topic).first?.localizedReminderTitle,
-                     onRead: onRead, onOpenSet: onOpenSet)
-                .padding(.horizontal, 20)
-                .padding(.top, 12)
-                .padding(.bottom, 24)
+        ScrollViewReader { scroller in
+            ScrollView {
+                AyahBody(detail: detail, badge: detail.ayahSet.topics.compactMap(TopicCatalog.topic).first?.localizedReminderTitle,
+                         onRead: onRead, onOpenSet: onOpenSet, scroller: scroller)
+                    .padding(.horizontal, 20)
+                    .padding(.top, 14)
+                    .padding(.bottom, 24)
+                    .id("top")
+                    .readsScrollPlace(into: $scrollPlace)
+            }
+            .background(Palette.bg)
+            .safeAreaInset(edge: .top, spacing: 0) { header }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                footer
+                    .scrollHint(justRead ? .middle : scrollPlace,
+                                onMore: { withAnimation(.snappy) { scroller.scrollTo(AyahSection.menuAnchor, anchor: .top) } },
+                                onTop: { withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) } })
+            }
         }
-        .background(Palette.bg)
-        .safeAreaInset(edge: .top, spacing: 0) { header }
-        .safeAreaInset(edge: .bottom, spacing: 0) { footer }
     }
 
     // MARK: Header
