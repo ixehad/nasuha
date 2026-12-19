@@ -14,17 +14,33 @@ python3 tools/fetch_sources.py --agree-tanzil-terms --quranenc --mukhtasar
 # English Al-Mukhtasar: QUL's downloads need an account, so the build reads QUL's file,
 # unchanged, from Nasuha's private R2 bucket, and --qul-zip checks it against QUL's checksum.
 # The workflow sets NASUHA_SOURCES_URL (the bucket's S3 address) and, as secrets,
-# NASUHA_SOURCES_KEY_ID and NASUHA_SOURCES_SECRET (a read-only R2 API token for that bucket).
+# NASUHA_SOURCES_KEY_ID and NASUHA_SOURCES_SECRET: the Access Key ID and Secret Access Key
+# of a read-only R2 API token for that bucket (not the token value).
 # The file name carries QUL's version, as in QUL_ENGLISH in tools/fetch_sources.py.
 QUL_FILE=qul/english-al-mukhtasar-1750675955.zip
 : "${NASUHA_SOURCES_URL:?is not set in the Xcode Cloud workflow}"
 : "${NASUHA_SOURCES_KEY_ID:?is not set in the Xcode Cloud workflow}"
 : "${NASUHA_SOURCES_SECRET:?is not set in the Xcode Cloud workflow}"
+# A space or line break pasted with a key is not part of it.
+KEY_ID=$(printf '%s' "$NASUHA_SOURCES_KEY_ID" | tr -d '[:space:]')
+SECRET=$(printf '%s' "$NASUHA_SOURCES_SECRET" | tr -d '[:space:]')
 mkdir -p content-src/qul
-# The key goes to curl on standard input, so it is not in the command line.
-printf 'user = "%s:%s"\n' "$NASUHA_SOURCES_KEY_ID" "$NASUHA_SOURCES_SECRET" |
-    curl --config - --fail --silent --show-error --retry 3 --aws-sigv4 "aws:amz:auto:s3" \
-        --output "content-src/$QUL_FILE" "${NASUHA_SOURCES_URL%/}/$QUL_FILE"
+# The key goes to curl on standard input, so it is not in the command line. The download is
+# checked here: in an Xcode Cloud build, set -e did not stop the script when it failed.
+if ! printf 'user = "%s:%s"\n' "$KEY_ID" "$SECRET" |
+    curl --config - --fail-with-body --silent --show-error --retry 3 --aws-sigv4 "aws:amz:auto:s3" \
+        --output "content-src/$QUL_FILE" "${NASUHA_SOURCES_URL%/}/$QUL_FILE"; then
+    # R2's reply says what was wrong, such as a key of the wrong length.
+    if [ -f "content-src/$QUL_FILE" ]; then
+        reason=$(sed -n 's|.*<Code>\(.*\)</Code>.*<Message>\(.*\)</Message>.*|\1: \2|p' "content-src/$QUL_FILE")
+        rm -f "content-src/$QUL_FILE"
+        if [ -n "$reason" ]; then
+            echo "R2: $reason" >&2
+        fi
+    fi
+    echo "Could not download $QUL_FILE from the nasuha-sources bucket." >&2
+    exit 1
+fi
 python3 tools/fetch_sources.py --qul-zip "content-src/$QUL_FILE"
 
 python3 tools/check_sources.py
