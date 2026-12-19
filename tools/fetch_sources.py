@@ -4,14 +4,19 @@
     python3 tools/fetch_sources.py --agree-tanzil-terms     # Tanzil text + metadata
     python3 tools/fetch_sources.py --quranenc               # QuranEnc translations
     python3 tools/fetch_sources.py --quranenc --mukhtasar   # + Al-Mukhtasar tafsir
+    python3 tools/fetch_sources.py --qul-zip FILE           # English Al-Mukhtasar from QUL
 
 Tanzil: Arabic text only (never its translations). Its terms (CC BY 3.0, text
 unchanged, credit kept) must be accepted by the maintainer, hence the flag.
 QuranEnc: the ayah's Arabic in QuranEnc responses is dropped; Arabic comes from Tanzil.
+QUL: its downloads need a free account, so the file is downloaded by hand and
+imported here. It must match the checksum QUL publishes for it.
 """
 
 import argparse
+import hashlib
 import http.client
+import io
 import json
 import re
 import socket
@@ -19,6 +24,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,9 +40,29 @@ QURANENC_INDEX = "https://quranenc.com/en/home"
 QURANENC_SURA = "https://quranenc.com/api/v1/translation/sura/{key}/{sura}"
 
 TRANSLATIONS = {"english_saheeh": "en", "bengali_zakaria": "bn"}
-# No English: QuranEnc withdrew its unversioned English Al-Mukhtasar in December 2026.
-# Add "english_mokhtasar": "en" back once QuranEnc publishes a versioned English release.
+# QuranEnc withdrew its unversioned English Al-Mukhtasar in December 2026, so the English
+# comes from QUL (see QUL_ENGLISH). Add "english_mokhtasar": "en" back once QuranEnc publishes
+# a versioned English release; the build then uses QuranEnc's text instead of QUL's.
 MUKHTASAR = {"arabic_mokhtasar": "ar", "bengali_mokhtasar": "bn"}
+
+# English Al-Mukhtasar from QUL, Tarteel's Quranic Universal Library. Download the JSON file
+# from the page below while signed in, then import it with --qul-zip.
+QUL_ENGLISH = {
+    "key": "english-al-mukhtasar",
+    "language": "en",
+    "title": "English Al-Mukhtasar",
+    "version": "1750675955",
+    "last_update": "23/06/2025",
+    "source_url": "https://qul.tarteel.ai/resources/tafsir/english-al-mukhtasar",
+    "md5": "f08298c53976f6e948d188bf62b71cb3",
+    "member": "abridged-explanation-of-the-quran.json",
+    "out": "english_mokhtasar.json",
+}
+# In these groups of two ayahs QUL's text explains only the second ayah: the part for the
+# first is missing, as a comparison with the Arabic Al-Mukhtasar shows (the first five are QUL
+# issue 968). The text is kept for the second ayah, and the first is left without an English
+# explanation.
+QUL_SECOND_AYAH_ONLY = {(2, 3), (4, 98), (14, 49), (37, 165), (42, 49), (11, 54)}
 
 
 # A dropped connection or a busy server is retried a few times, waiting longer each time.
@@ -151,13 +177,85 @@ def fetch_quranenc(keys, kind):
         print(f"{key} v{doc['version']}: {len(ayahs)} ayahs")
 
 
+def qul_paragraphs(text, where):
+    """QUL wraps a few texts in HTML paragraphs. The words are kept, with a blank line between paragraphs."""
+    text = re.sub(r"\s*</p>\s*<p>\s*", "\n\n", text.strip())
+    text = re.sub(r"^<p>\s*|\s*</p>$", "", text)
+    if re.search(r"<[a-zA-Z/!][^>]*>", text):
+        raise ValueError(f"{where}: markup other than paragraphs in the text")
+    return text
+
+
+def qul_ayahs(raw):
+    """One entry per ayah from QUL's tafsir JSON, in the same shape as QuranEnc's.
+
+    QUL gives the first ayah of a group {"text": ..., "ayah_keys": [...]}, and each other ayah of
+    the group the key of that first ayah. Every ayah of a group gets the group's text, and
+    "covers" names the ayahs the text explains together, such as "54–55".
+    """
+    def parse(key):
+        sura, aya = key.split(":")
+        return int(sura), int(aya)
+
+    ayahs = []
+    for key, value in raw.items():
+        here = parse(key)
+        first = parse(value) if isinstance(value, str) else here
+        head = raw.get(value) if isinstance(value, str) else value
+        if not isinstance(head, dict) or not str(head.get("text", "")).strip():
+            raise ValueError(f"{key}: no text")
+        group = [parse(k) for k in head.get("ayah_keys", [f"{first[0]}:{first[1]}"])]
+        numbers = [a for _, a in group]
+        if (here not in group or len({s for s, _ in group}) != 1
+                or numbers != list(range(numbers[0], numbers[0] + len(numbers)))):
+            raise ValueError(f"{key}: group {head.get('ayah_keys')} is not a run of ayahs that includes it")
+        if first in QUL_SECOND_AYAH_ONLY:
+            if len(group) != 2:
+                raise ValueError(f"{key}: expected a group of two ayahs, got {head.get('ayah_keys')}")
+            if here == first:
+                continue
+            group = [here]
+        entry = {"sura": here[0], "aya": here[1], "translation": qul_paragraphs(head["text"], key),
+                 "footnotes": ""}
+        if len(group) > 1:
+            entry["covers"] = f"{numbers[0]}–{numbers[-1]}"
+        ayahs.append(entry)
+    return sorted(ayahs, key=lambda a: (a["sura"], a["aya"]))
+
+
+def import_qul(zip_path, out_dir=None, expected_md5=None):
+    """Convert QUL's English Al-Mukhtasar download into content-src/qul/."""
+    info = QUL_ENGLISH
+    want = expected_md5 or info["md5"]
+    data = Path(zip_path).read_bytes()
+    md5 = hashlib.md5(data).hexdigest()
+    if md5 != want:
+        sys.exit(f"{zip_path}: checksum {md5} does not match the one QUL publishes ({want}). "
+                 f"Download it again from {info['source_url']}")
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        raw = json.loads(z.read(info["member"]).decode("utf-8"))
+    try:
+        ayahs = qul_ayahs(raw)
+    except ValueError as error:
+        sys.exit(f"{zip_path}: {error}")
+    doc = {"key": info["key"], "language": info["language"], "title": info["title"],
+           "version": info["version"], "last_update": info["last_update"], "kind": "tafsir",
+           "book": "Al-Mukhtasar fi Tafsir al-Qur'an", "source_url": info["source_url"], "ayahs": ayahs}
+    out = Path(out_dir) if out_dir else SRC / "qul"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / info["out"]).write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{info['key']} v{info['version']}: {len(ayahs)} ayahs")
+    return doc
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--agree-tanzil-terms", action="store_true")
     ap.add_argument("--quranenc", action="store_true")
     ap.add_argument("--mukhtasar", action="store_true")
+    ap.add_argument("--qul-zip", metavar="FILE", help="import the English Al-Mukhtasar downloaded from QUL")
     a = ap.parse_args()
-    if not (a.agree_tanzil_terms or a.quranenc):
+    if not (a.agree_tanzil_terms or a.quranenc or a.qul_zip):
         ap.print_help()
         return
     if a.agree_tanzil_terms:
@@ -166,6 +264,8 @@ def main():
         fetch_quranenc(TRANSLATIONS, "translation")
         if a.mukhtasar:
             fetch_quranenc(MUKHTASAR, "tafsir")
+    if a.qul_zip:
+        import_qul(a.qul_zip)
 
 
 if __name__ == "__main__":

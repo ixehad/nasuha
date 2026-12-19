@@ -35,6 +35,7 @@ class CheckSourcesTests(unittest.TestCase):
         self.assertIn("tanzil/quran-uthmani.xml", locked)
         self.assertIn("quranenc/english_saheeh.json", locked)
         self.assertIn("quranenc/bengali_zakaria.json", locked)
+        self.assertIn("qul/english_mokhtasar.json", locked)
 
 
 if __name__ == "__main__":

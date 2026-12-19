@@ -2802,6 +2802,17 @@
         }
       }
     },
+    "Explains ayahs %@ together": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আয়াত %@ একসঙ্গে ব্যাখ্যা করা হয়েছে"
+          }
+        }
+      }
+    },
     "Explanation": {
       "extractionState": "manual",
       "localizations": {
@@ -2809,6 +2820,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "ব্যাখ্যা"
+          }
+        }
+      }
+    },
+    "Explanation · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ব্যাখ্যা · %@"
           }
         }
       }
@@ -7616,6 +7638,17 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "প্রতিদিনের আয়াত পেতে সেটিংস থেকে চালু করুন। আপনার আয়াতগুলো এখানেও সবসময় আছে।"
+          }
+        }
+      }
+    },
+    "Used unchanged, with credit": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "অপরিবর্তিত রেখে, উৎস উল্লেখ করে ব্যবহৃত"
           }
         }
       }

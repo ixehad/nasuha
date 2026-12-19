@@ -146,7 +146,8 @@ public final class ContentStore: Sendable {
             return try Row.fetchAll(db, sql: """
                 SELECT * FROM tafsir WHERE surah = ? AND ayah = ? AND lang IN (\(marks)) ORDER BY book, lang
                 """, arguments: StatementArguments(args)).map {
-                TafsirExcerpt(book: $0["book"], language: $0["lang"], text: $0["text"], location: $0["location"])
+                TafsirExcerpt(book: $0["book"], language: $0["lang"], text: $0["text"], location: $0["location"],
+                              covers: $0["covers"])
             }
         }
     }
@@ -154,6 +155,21 @@ public final class ContentStore: Sendable {
     /// Languages that have at least one explanation, e.g. ["ar", "bn"].
     public func tafsirLanguages() throws -> [String] {
         try db.read { try String.fetchAll($0, sql: "SELECT DISTINCT lang FROM tafsir ORDER BY lang") }
+    }
+
+    /// Where Al-Mukhtasar comes from in each language: "QuranEnc" or "QUL", e.g. ["ar": "QuranEnc", "en": "QUL"].
+    public func mukhtasarSources() throws -> [String: String] {
+        try db.read { db in
+            let rows = try Row.fetchAll(db, sql: """
+                SELECT lang, MIN(location) AS location FROM tafsir WHERE book = ? GROUP BY lang
+                """, arguments: ["Al-Mukhtasar fi Tafsir al-Qur'an"])
+            var out: [String: String] = [:]
+            for row in rows {
+                let location: String = row["location"] ?? ""
+                out[row["lang"]] = String(location.split(separator: " ").first ?? "")
+            }
+            return out
+        }
     }
 
     // MARK: Curated sets

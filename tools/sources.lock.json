@@ -1,4 +1,9 @@
 {
+ "qul/english_mokhtasar.json": {
+  "ayahs": 6230,
+  "sha256": "7c47538cba759bb63bcc0fc4a2a4ed2eb05b73e698cd5a64504ffe68ce61e9a3",
+  "version": "1750675955"
+ },
  "quranenc/arabic_mokhtasar.json": {
   "ayahs": 6236,
   "sha256": "7d5ce87d503c4378713dcd1c1e7e7157811141c0ca1f4a0befb190f529e8baf2",

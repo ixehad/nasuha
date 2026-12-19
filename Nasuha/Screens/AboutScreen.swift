@@ -147,11 +147,21 @@ struct AboutScreen: View {
                                   name: "\(source.title) · QuranEnc.com",
                                   licence: String(localized: "Free use with credit · version \(source.version)")))
         }
-        let tafsirLanguages = (try? store?.tafsirLanguages()) ?? []
-        if !tafsirLanguages.isEmpty {
-            rows.append(SourceRow(id: "tafsir", what: String(localized: "Explanation"),
-                                  name: "Al-Mukhtasar fi Tafsir al-Qur'an · QuranEnc.com",
+        // Al-Mukhtasar comes from QuranEnc, and in English from QUL.
+        let mukhtasar = (try? store?.mukhtasarSources()) ?? [:]
+        func languages(from source: String) -> String {
+            mukhtasar.filter { $0.value == source }.keys.sorted().map { LanguageName.autonym($0) }.joined(separator: ", ")
+        }
+        let fromQuranEnc = languages(from: "QuranEnc"), fromQUL = languages(from: "QUL")
+        if !fromQuranEnc.isEmpty {
+            rows.append(SourceRow(id: "tafsir", what: String(localized: "Explanation · \(fromQuranEnc)"),
+                                  name: "Al-Mukhtasar fi Tafsir al-Qur'an · Tafsir Center for Quranic Studies · QuranEnc.com",
                                   licence: String(localized: "Free use with credit")))
+        }
+        if !fromQUL.isEmpty {
+            rows.append(SourceRow(id: "tafsir-qul", what: String(localized: "Explanation · \(fromQUL)"),
+                                  name: "Al-Mukhtasar fi Tafsir al-Qur'an · Tafsir Center for Quranic Studies · QUL (qul.tarteel.ai)",
+                                  licence: String(localized: "Used unchanged, with credit")))
         }
         rows.append(SourceRow(id: "asbab", what: String(localized: "Stories of revelation"),
                               name: "Sahih al-Bukhari · Sahih Muslim · Jami' at-Tirmidhi · sunnah.com",

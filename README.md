@@ -22,12 +22,17 @@ Needs Xcode 16+ with the iOS platform installed, XcodeGen (`brew install xcodege
 
 ```bash
 python3 tools/fetch_sources.py --agree-tanzil-terms --quranenc --mukhtasar   # approved sources
+python3 tools/fetch_sources.py --qul-zip FILE                    # English Al-Mukhtasar from QUL
 python3 tools/check_sources.py                                   # stops if any text changed
 python3 tools/build_content.py                                   # builds nasuha.sqlite
 echo 'DEVELOPMENT_TEAM = YOUR_TEAM_ID' > Config/Signing.local.xcconfig
 xcodegen generate
 open Nasuha.xcodeproj
 ```
+
+QUL's downloads need a free account, so download the JSON file of the [English Al-Mukhtasar](https://qul.tarteel.ai/resources/tafsir/english-al-mukhtasar) while signed in and pass the zip file to `--qul-zip`. It must match the checksum QUL publishes.
+
+When QUL publishes a new version, update `QUL_ENGLISH` in `tools/fetch_sources.py` (version, date and checksum), upload the zip to the `nasuha-sources` bucket as `qul/english-al-mukhtasar-<version>.zip`, set `QUL_FILE` in `ci_scripts/ci_post_clone.sh` to that name, then review the text and update the lock file.
 
 For a release build use `python3 tools/build_content.py --release`, which fails if any sample set is included.
 
@@ -36,7 +41,7 @@ For a release build use `python3 tools/build_content.py --release`, which fails 
 Xcode Cloud builds from GitHub and sends builds to TestFlight, so no local build is needed. Builds start by hand, from Xcode or from App Store Connect (Xcode Cloud, Start Build), so pushes do not use compute hours. After each clone it runs `ci_scripts/ci_post_clone.sh`, which:
 
 1. installs XcodeGen and PyYAML;
-2. downloads the approved sources and checks them against `tools/sources.lock.json` (`tools/check_sources.py`). The build stops if Tanzil or QuranEnc has changed any text. Review the change, then run `python3 tools/check_sources.py --write` and commit the lock file;
+2. downloads the approved sources and checks them against `tools/sources.lock.json` (`tools/check_sources.py`). QUL's file comes from Nasuha's private R2 bucket, `nasuha-sources`, which holds it unchanged, and must match QUL's checksum. For this the workflow sets `NASUHA_SOURCES_URL` (the bucket's S3 address) and, as secrets, `NASUHA_SOURCES_KEY_ID` and `NASUHA_SOURCES_SECRET` (a read-only R2 API token for that bucket). The build stops if Tanzil, QuranEnc or QUL has changed any text. Review the change, then run `python3 tools/check_sources.py --write` and commit the lock file;
 3. builds the content database with `--release`;
 4. writes the Team ID (the workflow's `NASUHA_TEAM_ID` environment variable if set, otherwise Xcode Cloud's own `CI_TEAM_ID`), sets the build number from `CI_BUILD_NUMBER`, and generates the Xcode project.
 

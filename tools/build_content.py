@@ -13,6 +13,7 @@ Inputs (under --src):
     tanzil/quran-data.xml             Tanzil metadata (names, type, counts)    required
     meta/revelation_order_cairo1924.csv   surah,order; replaces Tanzil's order  optional
     quranenc/*.json                   QuranEnc translations and Al-Mukhtasar   optional
+    qul/*.json                        English Al-Mukhtasar from QUL            optional
     tafsir/*.yaml                     curated Ibn Kathir / as-Sa'di excerpts    optional
     sets/*.yaml                       curated ayah sets (maintainer)           optional
     sample/*.yaml                     sample sets, marked "# SAMPLE"           optional
@@ -318,9 +319,31 @@ def build(src, out, release=False, include_samples=True):
                 continue
             for a in doc["ayahs"]:
                 tafsir_rows.append((book, doc["language"], int(a["sura"]), int(a["aya"]), a["translation"],
-                                    f"QuranEnc {doc['key']} v{doc['version']}"))
+                                    f"QuranEnc {doc['key']} v{doc['version']}", None))
         else:
             translations.append(doc)
+
+    # Al-Mukhtasar from QUL (made by fetch_sources.py --qul-zip), only in languages QuranEnc
+    # does not publish it in: once QuranEnc has a language, its text is used instead.
+    from_quranenc = {row[1] for row in tafsir_rows}
+    for p in sorted((src / "qul").glob("*.json")):
+        inputs.append(p)
+        doc = json.loads(p.read_text(encoding="utf-8"))
+        for field in ("key", "language", "title", "version", "ayahs"):
+            if not doc.get(field):
+                errors.append(f"{p.name}: missing {field}")
+        if errors:
+            continue
+        book = sources.canonical(doc.get("book"))
+        if doc.get("kind") != "tafsir" or book != "Al-Mukhtasar fi Tafsir al-Qur'an":
+            errors.append(f"{p.name}: QUL file must be the Al-Mukhtasar tafsir, got {doc.get('book')!r}")
+            continue
+        if doc["language"] in from_quranenc:
+            print(f"{p.name}: QuranEnc has Al-Mukhtasar in {doc['language']}, so QUL's is not used")
+            continue
+        for a in doc["ayahs"]:
+            tafsir_rows.append((book, doc["language"], int(a["sura"]), int(a["aya"]), a["translation"],
+                                f"QUL {doc['key']} v{doc['version']}", a.get("covers")))
 
     for p in sorted((src / "tafsir").glob("*.yaml")):
         inputs.append(p)
@@ -338,7 +361,7 @@ def build(src, out, release=False, include_samples=True):
             if not item.get("text") or not item.get("lang") or not item.get("location"):
                 errors.append(f"{where}: needs text, lang and location")
                 continue
-            tafsir_rows.append((book, item["lang"], k[0], k[1], item["text"], str(item["location"])))
+            tafsir_rows.append((book, item["lang"], k[0], k[1], item["text"], str(item["location"]), None))
 
     # Curated sets
     set_files = [(p, False) for p in sorted((src / "sets").glob("*.yaml"))]
@@ -424,7 +447,7 @@ def build(src, out, release=False, include_samples=True):
                 "INSERT INTO translation VALUES (?,?,?,?,?)",
                 [(doc["key"], int(a["sura"]), int(a["aya"]), a["translation"], a.get("footnotes") or None)
                  for a in doc["ayahs"]])
-        con.executemany("INSERT INTO tafsir VALUES (?,?,?,?,?,?)", tafsir_rows)
+        con.executemany("INSERT INTO tafsir VALUES (?,?,?,?,?,?,?)", tafsir_rows)
         for s in sets:
             st, w = s["story"], s["when"]
             con.execute(

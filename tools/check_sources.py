@@ -5,9 +5,9 @@
     python3 tools/check_sources.py --write   # record the current sources
 
 The cloud build downloads the sources fresh each time. This check stops it if
-Tanzil or QuranEnc has changed a text, so the app never changes without review.
-For QuranEnc files it compares the version and the ayah texts (not the fetch
-date); for Tanzil files it compares the whole file.
+Tanzil, QuranEnc or QUL has changed a text, so the app never changes without review.
+For QuranEnc and QUL files it compares the version and the ayah texts (not the
+fetch date); for Tanzil files it compares the whole file.
 """
 
 import argparse
@@ -32,7 +32,8 @@ def fingerprint(path):
 
 
 def current():
-    files = sorted(SRC.glob("tanzil/*.xml")) + sorted(SRC.glob("quranenc/*.json"))
+    files = (sorted(SRC.glob("tanzil/*.xml")) + sorted(SRC.glob("quranenc/*.json"))
+             + sorted(SRC.glob("qul/*.json")))
     return {str(p.relative_to(SRC)): fingerprint(p) for p in files}
 
 

@@ -100,7 +100,8 @@ CREATE TABLE source_ref (
   PRIMARY KEY (set_id, block, position)
 );
 
--- Al-Mukhtasar comes whole from QuranEnc; Ibn Kathir and as-Sa'di are curated excerpts.
+-- Al-Mukhtasar comes whole from QuranEnc, and in English from QUL; Ibn Kathir and as-Sa'di
+-- are curated excerpts. covers names the ayahs a text explains together, such as "54–55".
 CREATE TABLE tafsir (
   book     TEXT NOT NULL,
   lang     TEXT NOT NULL,
@@ -108,5 +109,6 @@ CREATE TABLE tafsir (
   ayah     INTEGER NOT NULL,
   text     TEXT NOT NULL,
   location TEXT,
+  covers   TEXT,
   PRIMARY KEY (book, lang, surah, ayah)
 ) WITHOUT ROWID;

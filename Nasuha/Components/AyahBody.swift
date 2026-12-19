@@ -298,6 +298,12 @@ struct AyahBody: View {
             Text(verbatim: excerpt.book)
                 .font(.caption)
                 .foregroundStyle(Palette.muted)
+            // One text for several ayahs: say which, as the Arabic text does with its "54 - 55 -".
+            if let covers = excerpt.covers {
+                Text("Explains ayahs \(covers) together")
+                    .font(.caption)
+                    .foregroundStyle(Palette.muted)
+            }
             // Al-Mukhtasar keeps close to the ayah's wording, so say what kind of explanation it is.
             if excerpt.book.hasPrefix("Al-Mukhtasar") {
                 Text("A short explanation that stays close to the ayah's wording")

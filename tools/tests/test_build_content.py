@@ -6,6 +6,9 @@ Fixtures in fixtures/src hold placeholder strings ("FIXTURE 2:3"), not Qur'an te
 Running these tests also refreshes the Swift test fixture database.
 """
 
+import contextlib
+import io
+import json
 import re
 import shutil
 import sqlite3
@@ -203,6 +206,37 @@ class FailingBuilds(BuildTestCase):
         p = self.src / "quranenc" / "fixture_mukhtasar_en.json"
         p.write_text(p.read_text().replace("Al-Mukhtasar fi Tafsir al-Qur'an", "Another Tafsir"))
         self.assertBuildFails(r"QuranEnc tafsir must be Al-Mukhtasar")
+
+    def write_qul(self, language="fr", book="Al-Mukhtasar fi Tafsir al-Qur'an"):
+        (self.src / "qul").mkdir(exist_ok=True)
+        doc = {"key": "fixture-qul", "language": language, "title": "Fixture QUL tafsir", "version": "123",
+               "kind": "tafsir", "book": book,
+               "ayahs": [{"sura": 2, "aya": a, "translation": "FIXTURE QUL 2:3-4", "footnotes": "", "covers": "3–4"}
+                         for a in (3, 4)]}
+        (self.src / "qul" / "fixture.json").write_text(json.dumps(doc), encoding="utf-8")
+
+    def test_qul_tafsir_is_stored_with_the_ayahs_it_covers(self):
+        self.write_qul()
+        build_content.build(self.src, self.out)
+        con = sqlite3.connect(self.out)
+        rows = con.execute("SELECT surah, ayah, text, location, covers FROM tafsir WHERE lang='fr' ORDER BY ayah").fetchall()
+        self.assertEqual(rows, [(2, 3, "FIXTURE QUL 2:3-4", "QUL fixture-qul v123", "3–4"),
+                                (2, 4, "FIXTURE QUL 2:3-4", "QUL fixture-qul v123", "3–4")])
+        self.assertEqual({r[0] for r in con.execute("SELECT covers FROM tafsir WHERE lang='en'")}, {None})
+
+    def test_quranenc_text_is_used_over_qul_in_the_same_language(self):
+        self.write_qul(language="en")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            build_content.build(self.src, self.out)
+        self.assertIn("QUL's is not used", out.getvalue())
+        con = sqlite3.connect(self.out)
+        self.assertEqual(con.execute("SELECT location FROM tafsir WHERE lang='en' AND book=?",
+                                     ("Al-Mukhtasar fi Tafsir al-Qur'an",)).fetchall(),
+                         [("QuranEnc fixture_mukhtasar_en v1.0",)])
+
+    def test_qul_tafsir_must_be_mukhtasar(self):
+        self.write_qul(book="Another Tafsir")
+        self.assertBuildFails(r"QUL file must be the Al-Mukhtasar tafsir")
 
     def test_tafsir_excerpt_must_be_allowed(self):
         (self.src / "tafsir" / "bad.yaml").write_text(

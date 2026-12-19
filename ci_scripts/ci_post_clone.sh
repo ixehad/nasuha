@@ -10,6 +10,23 @@ python3 -m pip install --user --quiet pyyaml
 
 # Download the approved sources, then stop if any text differs from the lock file.
 python3 tools/fetch_sources.py --agree-tanzil-terms --quranenc --mukhtasar
+
+# English Al-Mukhtasar: QUL's downloads need an account, so the build reads QUL's file,
+# unchanged, from Nasuha's private R2 bucket, and --qul-zip checks it against QUL's checksum.
+# The workflow sets NASUHA_SOURCES_URL (the bucket's S3 address) and, as secrets,
+# NASUHA_SOURCES_KEY_ID and NASUHA_SOURCES_SECRET (a read-only R2 API token for that bucket).
+# The file name carries QUL's version, as in QUL_ENGLISH in tools/fetch_sources.py.
+QUL_FILE=qul/english-al-mukhtasar-1750675955.zip
+: "${NASUHA_SOURCES_URL:?is not set in the Xcode Cloud workflow}"
+: "${NASUHA_SOURCES_KEY_ID:?is not set in the Xcode Cloud workflow}"
+: "${NASUHA_SOURCES_SECRET:?is not set in the Xcode Cloud workflow}"
+mkdir -p content-src/qul
+# The key goes to curl on standard input, so it is not in the command line.
+printf 'user = "%s:%s"\n' "$NASUHA_SOURCES_KEY_ID" "$NASUHA_SOURCES_SECRET" |
+    curl --config - --fail --silent --show-error --retry 3 --aws-sigv4 "aws:amz:auto:s3" \
+        --output "content-src/$QUL_FILE" "${NASUHA_SOURCES_URL%/}/$QUL_FILE"
+python3 tools/fetch_sources.py --qul-zip "content-src/$QUL_FILE"
+
 python3 tools/check_sources.py
 python3 tools/build_content.py --release
 

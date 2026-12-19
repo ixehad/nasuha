@@ -104,6 +104,8 @@ public struct TafsirExcerpt: Hashable, Sendable {
     public let language: String
     public let text: String
     public let location: String?
+    /// The ayahs the text explains together, such as "54–55"; nil when it explains one ayah.
+    public let covers: String?
 }
 
 /// A curated set: one ayah with its context, story and timing.
