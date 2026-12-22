@@ -182,6 +182,7 @@ struct SetupHeader: View {
             Spacer()
             Color.clear.frame(width: 44, height: 44)
         }
+        .clearOfWindowControls()
         .padding(.horizontal, 12)
         .padding(.top, 8)
         .padding(.bottom, 6)

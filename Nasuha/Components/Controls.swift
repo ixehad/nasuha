@@ -3,13 +3,38 @@ import SwiftUI
 extension View {
     /// Paints the status bar area in the screen colour, so content that scrolls under the clock
     /// and battery is hidden instead of showing through. For screens with no header of their own.
+    /// On iPad it also keeps the content below the window buttons in the top corner.
     func statusBarBackground() -> some View {
-        safeAreaInset(edge: .top, spacing: 0) {
-            Color.clear
-                .frame(height: 0)
-                .background(Palette.bg)
-                .accessibilityHidden(true)
+        modifier(StatusBarBackground())
+    }
+
+    /// Keeps a top bar clear of the window buttons that iPadOS draws over the top corner of an
+    /// app's window. Without this they cover Back and Close. On iPhone it changes nothing.
+    @ViewBuilder func clearOfWindowControls() -> some View {
+        if #available(iOS 26, *) {
+            containerCornerOffset(.leading, sizeToFit: true)
+        } else {
+            self
         }
+    }
+}
+
+private struct StatusBarBackground: ViewModifier {
+    /// How far the window buttons reach below the status bar. Zero on iPhone.
+    @State private var controlsHeight: CGFloat = 0
+
+    func body(content: Content) -> some View {
+        content
+            .safeAreaInset(edge: .top, spacing: 0) {
+                Color.clear
+                    .frame(height: controlsHeight)
+                    .background(Palette.bg)
+                    .accessibilityHidden(true)
+            }
+            .onGeometryChange(for: CGFloat.self) { proxy in
+                guard #available(iOS 26, *) else { return 0 }
+                return max(0, proxy.containerCornerInsets.topLeading.height - proxy.safeAreaInsets.top)
+            } action: { controlsHeight = $0 }
     }
 }
 

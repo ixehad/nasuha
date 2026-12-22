@@ -11,8 +11,9 @@ let package = Package(
         .library(name: "NasuhaCore", targets: ["NasuhaCore"]),
     ],
     dependencies: [
-        // GRDB.swift (MIT) is the only third-party package.
-        .package(url: "https://github.com/groue/GRDB.swift.git", from: "7.0.0"),
+        // GRDB.swift (MIT) is the only third-party package. The version is exact, so a cloud build
+        // never picks up a newer release that has not been tested here.
+        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.0"),
     ],
     targets: [
         .target(

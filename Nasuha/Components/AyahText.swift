@@ -32,16 +32,20 @@ struct TranslationText: View {
     let size: CGFloat
     let style: Font.TextStyle
     var color: Color = Palette.ink
+    /// False where the translator's footnotes are not shown, so no number points to nothing.
+    var showsFootnoteNumbers = true
 
-    init(_ item: SourcedTranslation, size: CGFloat = 18, style: Font.TextStyle = .body, color: Color = Palette.ink) {
+    init(_ item: SourcedTranslation, size: CGFloat = 18, style: Font.TextStyle = .body, color: Color = Palette.ink,
+         showsFootnoteNumbers: Bool = true) {
         self.item = item
         self.size = size
         self.style = style
         self.color = color
+        self.showsFootnoteNumbers = showsFootnoteNumbers
     }
 
     var body: some View {
-        Text(verbatim: item.translation.text)
+        Text(verbatim: showsFootnoteNumbers ? item.translation.text : item.translation.textWithoutFootnoteNumbers)
             .font(item.source.language == "bn" ? Fonts.bangla(size, relativeTo: style) : .system(style, design: .serif))
             .lineSpacing(4)
             .foregroundStyle(color)
@@ -79,7 +83,7 @@ enum RevelationText {
     static func shareText(_ detail: AyahDetail) -> String {
         var lines = [detail.arabic]
         for item in detail.translations {
-            lines.append(item.translation.text)
+            lines.append(item.translation.textWithoutFootnoteNumbers)
         }
         lines.append(detail.reference)
         let sources = detail.translations.map(\.source.title)

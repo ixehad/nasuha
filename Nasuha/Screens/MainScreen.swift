@@ -37,7 +37,7 @@ struct MainScreen: View {
                         .background(Palette.dawnTint, in: Capsule())
                     ArabicText(sample.arabic, size: 31, style: .title)
                     if let translation = sample.translation {
-                        Text(translation.text)
+                        Text(verbatim: translation.textWithoutFootnoteNumbers)
                             .font(sample.language == "bn" ? Fonts.bangla(20, relativeTo: .title3) : .system(.title3, design: .serif))
                             .lineSpacing(4)
                             .foregroundStyle(Palette.ink)

@@ -125,6 +125,7 @@ struct QuranScreen: View {
                 Spacer(minLength: 4)
                 IconButton(systemName: "magnifyingglass", label: "Find a surah") { showsPicker = true }
             }
+            .clearOfWindowControls()
             .padding(.horizontal, 12)
             .padding(.top, 8)
             SegmentedBar(options: [
@@ -300,7 +301,7 @@ struct QuranScreen: View {
 
     private func texts(for ayah: Int) -> [ReaderRow.Line] {
         sources.compactMap { source in
-            translations[source.key]?[ayah].map { ReaderRow.Line(language: source.language, text: $0.text) }
+            translations[source.key]?[ayah].map { ReaderRow.Line(language: source.language, text: $0.textWithoutFootnoteNumbers) }
         }
     }
 

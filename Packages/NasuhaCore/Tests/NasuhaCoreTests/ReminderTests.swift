@@ -285,6 +285,18 @@ final class ReminderContentTests: XCTestCase {
         XCTAssertEqual(text.userInfo[ReminderUserInfo.ayahKey], "2:3")
     }
 
+    func testFootnoteNumbersAreLeftOutAndNothingElse() {
+        func plain(_ text: String, notes: String? = "[1] note") -> String {
+            Translation(sourceKey: "x", key: AyahKey(surah: 1, ayah: 1), text: text, footnotes: notes).textWithoutFootnoteNumbers
+        }
+        XCTAssertEqual(plain("A b.[1354] C [i.e., d]."), "A b. C [i.e., d].")
+        XCTAssertEqual(plain("ক [১] খ [২], গ [৩]"), "ক খ, গ")
+        XCTAssertEqual(plain("A [1]b"), "A b", "two words are never joined")
+        XCTAssertEqual(plain("A[1][2] b"), "A b")
+        XCTAssertEqual(plain("[1] A"), "A")
+        XCTAssertEqual(plain("A [1] b", notes: nil), "A [1] b", "without footnotes a number is part of the text")
+    }
+
     func testNoArabicWhileTheLockScreenSettingIsOn() throws {
         var settings = ReminderSettings(topics: ["hope"])
         let off = try XCTUnwrap(builder().ayah(setID: "fixture-2-3", topicID: "hope", settings: settings))

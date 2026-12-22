@@ -88,7 +88,7 @@ public struct ReminderContentBuilder {
             lines.append(arabic)
         }
         if let t = try source.translation(for: key, language: lang, preferring: settings.preferredTranslations) {
-            lines.append("\u{201C}\(t.text)\u{201D} \(reference)")
+            lines.append("\u{201C}\(t.textWithoutFootnoteNumbers)\u{201D} \(reference)")
         } else {
             lines.append(reference)
         }

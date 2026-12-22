@@ -285,7 +285,8 @@ struct SavedScreen: View {
                             VStack(alignment: .leading, spacing: 8) {
                                 ArabicText(item.arabic, size: 24, style: .title2)
                                 if let translation = item.translation {
-                                    TranslationText(translation, size: 16, style: .callout, color: Palette.ink2)
+                                    TranslationText(translation, size: 16, style: .callout, color: Palette.ink2,
+                                                    showsFootnoteNumbers: false)
                                 }
                             }
                             .contentShape(Rectangle())

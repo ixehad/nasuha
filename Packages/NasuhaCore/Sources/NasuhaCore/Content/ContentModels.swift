@@ -46,6 +46,17 @@ public struct Translation: Hashable, Sendable {
     public let key: AyahKey
     public let text: String
     public let footnotes: String?
+
+    /// The text without its footnote numbers, such as "[1354]" or "[১]", for places that do not
+    /// show the footnotes. Only those numbers go: every word stays exactly as published.
+    public var textWithoutFootnoteNumbers: String {
+        guard !(footnotes ?? "").isEmpty else { return text }
+        return text
+            // The space before a number goes with it, unless that would join two words.
+            .replacingOccurrences(of: #"[ \u00A0]?\[[0-9০-৯]+\](?=[\s\p{P}]|$)"#, with: "", options: .regularExpression)
+            .replacingOccurrences(of: #"\[[0-9০-৯]+\]"#, with: "", options: .regularExpression)
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+    }
 }
 
 /// One reference to a source book. Hadith refs carry a number (sunnah.com

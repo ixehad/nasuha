@@ -145,6 +145,7 @@ struct AyahScreen: View {
             }
             .accessibilityLabel("Share")
         }
+        .clearOfWindowControls()
         .padding(.horizontal, 12)
         .padding(.top, 8)
         .padding(.bottom, 6)
