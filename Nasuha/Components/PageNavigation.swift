@@ -114,11 +114,25 @@ struct ScrollHint: View {
 }
 
 extension View {
-    /// Places the scroll button just above this view (the bottom bar) without taking any room.
+    /// Adds the scroll button to this view (the bottom bar). "More below" gets its own strip above
+    /// the bar, so it covers nothing on the page; the button back to the top floats at the side.
     func scrollHint(_ place: ScrollPlace, onMore: @escaping () -> Void, onTop: @escaping () -> Void) -> some View {
-        overlay(alignment: .top) {
-            ScrollHint(place: place, onMore: onMore, onTop: onTop)
+        VStack(spacing: 0) {
+            if place == .top {
+                ScrollHint(place: .top, onMore: onMore, onTop: onTop)
+                    .padding(.top, 12)
+                    .padding(.bottom, 8)
+                    .background {
+                        LinearGradient(colors: [Palette.bg.opacity(0), Palette.bg], startPoint: .top, endPoint: .center)
+                    }
+                    .transition(.opacity)
+            }
+            self
+        }
+        .overlay(alignment: .top) {
+            ScrollHint(place: place == .far ? .far : .middle, onMore: onMore, onTop: onTop)
                 .alignmentGuide(.top) { $0[.bottom] + 10 }
         }
+        .animation(.snappy(duration: 0.25), value: place)
     }
 }

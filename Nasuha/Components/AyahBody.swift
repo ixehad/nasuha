@@ -99,35 +99,17 @@ struct AyahBody: View {
     /// The ayah in its own card, so it stands apart from the header above and the sections below.
     private var ayah: some View {
         VStack(alignment: .leading, spacing: 14) {
-            AdaptiveStack(rowAlignment: .center) {
-                if let badge {
-                    Text(verbatim: badge)
-                        .font(.caption.weight(.semibold))
-                        .padding(.horizontal, 10)
-                        .padding(.vertical, 5)
-                        .foregroundStyle(Palette.dawnInk)
-                        .background(Palette.dawnTint, in: Capsule())
+            // Badge and reference on one line when both fit unbroken, else the reference goes below.
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) {
+                    labels.fixedSize()
+                    Spacer(minLength: 8)
+                    reference.fixedSize()
                 }
-                if detail.ayahSet.isSample {
-                    Text("Sample content")
-                        .font(.caption.weight(.semibold))
-                        .padding(.horizontal, 10)
-                        .padding(.vertical, 5)
-                        .foregroundStyle(Palette.muted)
-                        .background(Palette.fill, in: Capsule())
+                VStack(alignment: .leading, spacing: 8) {
+                    labels
+                    reference
                 }
-                Spacer(minLength: 8)
-                Label {
-                    Text(verbatim: detail.reference)
-                } icon: {
-                    Image(systemName: "book.closed")
-                        .accessibilityHidden(true)
-                }
-                .font(.footnote.weight(.semibold))
-                .foregroundStyle(Palette.ink)
-                .padding(.horizontal, 10)
-                .padding(.vertical, 5)
-                .background(Palette.fill, in: Capsule())
             }
             ArabicText(detail.arabic, size: 32, style: .largeTitle)
                 .padding(.top, 6)
@@ -143,6 +125,43 @@ struct AyahBody: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Palette.surface, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Palette.line, lineWidth: 1))
+    }
+
+    /// "Today's ayah · topic" and, for sample content, a note saying so.
+    @ViewBuilder private var labels: some View {
+        HStack(spacing: 8) {
+            if let badge {
+                Text(verbatim: badge)
+                    .font(.caption.weight(.semibold))
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 5)
+                    .foregroundStyle(Palette.dawnInk)
+                    .background(Palette.dawnTint, in: Capsule())
+            }
+            if detail.ayahSet.isSample {
+                Text("Sample content")
+                    .font(.caption.weight(.semibold))
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 5)
+                    .foregroundStyle(Palette.muted)
+                    .background(Palette.fill, in: Capsule())
+            }
+        }
+    }
+
+    /// The surah and ayah number.
+    private var reference: some View {
+        Label {
+            Text(verbatim: detail.reference)
+        } icon: {
+            Image(systemName: "book.closed")
+                .accessibilityHidden(true)
+        }
+        .font(.footnote.weight(.semibold))
+        .foregroundStyle(Palette.ink)
+        .padding(.horizontal, 10)
+        .padding(.vertical, 5)
+        .background(Palette.fill, in: Capsule())
     }
 
     // MARK: 2. Listen

@@ -26,10 +26,13 @@ KEY_ID=$(printf '%s' "$NASUHA_SOURCES_KEY_ID" | tr -d '[:space:]')
 SECRET=$(printf '%s' "$NASUHA_SOURCES_SECRET" | tr -d '[:space:]')
 mkdir -p content-src/qul
 # The key goes to curl on standard input, so it is not in the command line. The download is
-# checked here: in an Xcode Cloud build, set -e did not stop the script when it failed.
-if ! printf 'user = "%s:%s"\n' "$KEY_ID" "$SECRET" |
-    curl --config - --fail-with-body --silent --show-error --retry 3 --aws-sigv4 "aws:amz:auto:s3" \
-        --output "content-src/$QUL_FILE" "${NASUHA_SOURCES_URL%/}/$QUL_FILE"; then
+# judged by its HTTP status: in Xcode Cloud, curl reported an HTTP error but still exited 0.
+status=$(printf 'user = "%s:%s"\n' "$KEY_ID" "$SECRET" |
+    curl --config - --silent --show-error --retry 3 --aws-sigv4 "aws:amz:auto:s3" \
+        --output "content-src/$QUL_FILE" --write-out '%{http_code}' \
+        "${NASUHA_SOURCES_URL%/}/$QUL_FILE") || true
+if [ "$status" != 200 ]; then
+    echo "R2 answered HTTP ${status:-nothing}." >&2
     # R2's reply says what was wrong, such as a key of the wrong length.
     if [ -f "content-src/$QUL_FILE" ]; then
         reason=$(sed -n 's|.*<Code>\(.*\)</Code>.*<Message>\(.*\)</Message>.*|\1: \2|p' "content-src/$QUL_FILE")

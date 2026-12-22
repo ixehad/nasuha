@@ -31,7 +31,12 @@ struct HomeScreen: View {
     @Environment(\.modelContext) private var context
 
     private var isSetUp: Bool { settings.first?.hasCompletedSetup ?? false }
-    private var state: ReminderState { records.first?.state ?? ReminderState() }
+    /// The saved state, with any reminder whose time has passed already applied. The saved copy
+    /// catches up a moment after the app opens; without this, the first open of a day showed the
+    /// previous ayah until then.
+    private var state: ReminderState {
+        ReminderEngine.reconcile(records.first?.state ?? ReminderState(), now: Date())
+    }
     private var readIDs: Set<String> { Set(reads.map(\.ayahSetID)) }
 
     var body: some View {
@@ -277,9 +282,9 @@ struct HomeScreen: View {
                                 .font(.subheadline.weight(isOn ? .semibold : .medium))
                                 .padding(.horizontal, 14)
                                 .frame(minHeight: 44)
-                                .foregroundStyle(isOn ? Palette.onAccent : Palette.ink)
-                                .background(isOn ? Palette.accent : Palette.surface, in: Capsule())
-                                .overlay(Capsule().stroke(isOn ? .clear : Palette.line, lineWidth: 1))
+                                .foregroundStyle(isOn ? Palette.tintInk : Palette.ink)
+                                .background(isOn ? Palette.tint : Palette.surface, in: Capsule())
+                                .overlay(Capsule().stroke(isOn ? Palette.accent : Palette.line, lineWidth: isOn ? 1.5 : 1))
                                 .contentShape(Capsule())
                         }
                         .buttonStyle(.plain)
