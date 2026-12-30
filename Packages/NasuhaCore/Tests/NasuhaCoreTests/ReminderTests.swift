@@ -436,6 +436,18 @@ final class ReminderControllerTests: XCTestCase {
         XCTAssertEqual(controller.state.planned.first?.kind, .ayah(setID: "fixture-2-3", topicID: "hope"))
     }
 
+    func testReminderLanguageFollowsTheCountryAndTheChoiceIsKept() throws {
+        let container = try NasuhaSchema.container(inMemory: true)
+        let service = ReminderService(source: try fixtureStore(), notifications: FakeScheduler(), localizer: TaggingLocalizer())
+        let user = try UserSettings.current(in: container.mainContext)
+        user.reminderLanguage = "bn"
+        let home = ReminderController(context: container.mainContext, service: service, isOffered: { _ in true })
+        let abroad = ReminderController(context: container.mainContext, service: service, isOffered: { $0 != "bn" })
+        XCTAssertEqual(try home.settings().language, "bn")
+        XCTAssertEqual(try abroad.settings().language, "en")
+        XCTAssertEqual(user.reminderLanguage, "bn", "it is Bangla again back home")
+    }
+
     func testSaveFromNotificationIsStoredOnce() throws {
         let container = try NasuhaSchema.container(inMemory: true)
         let service = ReminderService(source: try fixtureStore(), notifications: FakeScheduler(), localizer: TaggingLocalizer())
@@ -443,6 +455,21 @@ final class ReminderControllerTests: XCTestCase {
         try controller.save(ayahKey: "2:3", setID: "fixture-2-3")
         try controller.save(ayahKey: "2:3", setID: "fixture-2-3")
         XCTAssertEqual(try container.mainContext.fetchCount(FetchDescriptor<SavedAyah>()), 1)
+    }
+}
+
+// MARK: Hijri date
+
+final class HijriTextTests: XCTestCase {
+    func testDateTextInEachLanguage() throws {
+        let zone = try XCTUnwrap(TimeZone(identifier: "Asia/Dhaka"))
+        let date = Date(timeIntervalSince1970: 1_798_632_000) // 30 December 2026, 21 Rajab 1448
+        let english = HijriDate.text(for: date, timeZone: zone, locale: Locale(identifier: "en_GB"))
+        XCTAssertTrue(english.contains("Rajab") && english.contains("21") && english.contains("AH"), english)
+        let bangla = HijriDate.text(for: date, timeZone: zone, locale: Locale(identifier: "bn_BD"))
+        XCTAssertTrue(bangla.contains("হিজরি") && !bangla.contains("যুগ"), bangla)
+        XCTAssertFalse(HijriDate.text(for: date, showsDay: false, timeZone: zone, locale: Locale(identifier: "en_GB")).contains("21"))
+        XCTAssertTrue(HijriDate.text(for: date, offset: -1, timeZone: zone, locale: Locale(identifier: "en_GB")).contains("20"))
     }
 }
 

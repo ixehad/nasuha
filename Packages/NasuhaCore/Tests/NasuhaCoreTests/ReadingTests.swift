@@ -10,7 +10,7 @@ final class AyahDetailTests: XCTestCase {
     override func setUpWithError() throws {
         let url = try XCTUnwrap(Bundle.module.url(forResource: "content-fixture", withExtension: "sqlite", subdirectory: "Fixtures"))
         store = try ContentStore(path: url.path)
-        loader = AyahDetailLoader(store: store)
+        loader = AyahDetailLoader(store: store, isOffered: { _ in true })
     }
 
     func testLoadsAyahWithChosenTranslationsInOrder() throws {
@@ -173,35 +173,52 @@ final class ClockTimeTests: XCTestCase {
 }
 
 final class LanguageOfferTests: XCTestCase {
-    func testEnglishAndArabicAreOfferedEverywhere() {
-        for region in ["BD", "GB", "SA", "US", nil] {
-            XCTAssertTrue(LanguageOffer.isOffered("en", region: region, preferredLanguages: []))
-            XCTAssertTrue(LanguageOffer.isOffered("ar", region: region, preferredLanguages: []))
+    private let dhaka = TimeZone(identifier: "Asia/Dhaka")!
+    private let elsewhere = ["Europe/London", "Asia/Kolkata", "Asia/Riyadh", "America/New_York", "Asia/Thimphu"]
+        .map { TimeZone(identifier: $0)! }
+
+    func testEnglishAndArabicAreShownEverywhere() {
+        for zone in elsewhere + [dhaka] {
+            XCTAssertTrue(LanguageOffer.isOffered("en", timeZone: zone))
+            XCTAssertTrue(LanguageOffer.isOffered("ar", timeZone: zone))
         }
     }
 
-    func testBanglaIsOfferedInBangladesh() {
-        XCTAssertTrue(LanguageOffer.isOffered("bn", region: "BD", preferredLanguages: ["en-BD"]))
-        XCTAssertTrue(LanguageOffer.isOffered("bn", region: "bd", preferredLanguages: []))
+    func testBanglaIsShownOnlyInBangladesh() {
+        XCTAssertTrue(LanguageOffer.isOffered("bn", timeZone: dhaka))
+        for zone in elsewhere { XCTAssertFalse(LanguageOffer.isOffered("bn", timeZone: zone), zone.identifier) }
     }
 
-    func testBanglaIsNotOfferedElsewhereByDefault() {
-        XCTAssertFalse(LanguageOffer.isOffered("bn", region: "GB", preferredLanguages: ["en-GB"]))
-        XCTAssertFalse(LanguageOffer.isOffered("bn", region: nil, preferredLanguages: []))
-    }
-
-    func testBanglaSpeakerAbroadStillGetsBangla() {
-        XCTAssertTrue(LanguageOffer.isOffered("bn", region: "GB", preferredLanguages: ["en-GB", "bn-GB"]))
-        XCTAssertTrue(LanguageOffer.isOffered("bn", region: "IN", preferredLanguages: ["bn_IN"]))
-    }
-
-    func testSourcesAreFilteredButAChosenOneIsKept() {
+    func testSourcesFollowTheSameRule() {
         let en = TranslationSource(key: "e", language: "en", title: "E", version: "1", lastUpdate: nil)
         let bn = TranslationSource(key: "b", language: "bn", title: "B", version: "1", lastUpdate: nil)
-        XCTAssertEqual(LanguageOffer.offered([bn, en], region: "US", preferredLanguages: ["en-US"]).map(\.key), ["e"])
-        XCTAssertEqual(LanguageOffer.offered([bn, en], region: "BD", preferredLanguages: ["en-BD"]).map(\.key), ["b", "e"])
-        XCTAssertEqual(LanguageOffer.offered([bn, en], keeping: ["b"], region: "US", preferredLanguages: ["en-US"]).map(\.key),
-                       ["b", "e"], "a translation the person already reads with is not taken away")
+        XCTAssertEqual(LanguageOffer.offered([bn, en], timeZone: dhaka).map(\.key), ["b", "e"])
+        for zone in elsewhere { XCTAssertEqual(LanguageOffer.offered([bn, en], timeZone: zone).map(\.key), ["e"]) }
+    }
+
+    func testInterfaceLanguages() {
+        let london = elsewhere[0]
+        XCTAssertEqual(LanguageOffer.interfaceLanguages(["bn-BD", "en-GB"], timeZone: dhaka), ["bn-BD", "en-GB"])
+        XCTAssertEqual(LanguageOffer.interfaceLanguages(["bn-BD", "en-GB"], timeZone: london), ["en-GB"])
+        XCTAssertEqual(LanguageOffer.interfaceLanguages(["bn"], timeZone: london), ["en"], "never empty")
+        XCTAssertEqual(LanguageOffer.interfaceLanguages(["fr-FR", "ur"], timeZone: london), ["fr-FR", "ur"],
+                       "languages the app does not have are left to iOS")
+    }
+
+    func testAyahPageHidesALanguageThatIsNotShownHere() throws {
+        let url = try XCTUnwrap(Bundle.module.url(forResource: "content-fixture", withExtension: "sqlite", subdirectory: "Fixtures"))
+        let store = try ContentStore(path: url.path)
+        let abroad = AyahDetailLoader(store: store) { $0 != "bn" }
+        let home = AyahDetailLoader(store: store) { _ in true }
+        XCTAssertEqual(try home.resolveSources(preferred: ["fixture_bn"]).map(\.language), ["bn"])
+        XCTAssertEqual(try abroad.resolveSources(preferred: ["fixture_bn"]).map(\.language), ["en"])
+
+        let detail = try XCTUnwrap(abroad.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"],
+                                               extraTafsirLanguages: ["bn"], storyLanguage: "bn"))
+        let shown = detail.translations.map(\.source.language) + detail.storySteps.map(\.language)
+            + detail.tafsir.map(\.language) + detail.otherTafsir.map(\.language)
+        XCTAssertFalse(shown.isEmpty)
+        XCTAssertFalse(shown.contains("bn"))
     }
 }
 
@@ -209,7 +226,7 @@ final class ExtraTafsirTests: XCTestCase {
     func testExplanationInAnExtraLanguage() throws {
         let url = try XCTUnwrap(Bundle.module.url(forResource: "content-fixture", withExtension: "sqlite", subdirectory: "Fixtures"))
         let store = try ContentStore(path: url.path)
-        let loader = AyahDetailLoader(store: store)
+        let loader = AyahDetailLoader(store: store, isOffered: { _ in true })
         XCTAssertEqual(try store.tafsirLanguages(), ["en"])
         let without = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"]))
         XCTAssertTrue(without.tafsir.isEmpty, "the fixture has no Bangla explanation")
@@ -222,7 +239,7 @@ final class ExtraTafsirTests: XCTestCase {
 
     func testExplanationInAnotherLanguageIsOffered() throws {
         let url = try XCTUnwrap(Bundle.module.url(forResource: "content-fixture", withExtension: "sqlite", subdirectory: "Fixtures"))
-        let loader = AyahDetailLoader(store: try ContentStore(path: url.path))
+        let loader = AyahDetailLoader(store: try ContentStore(path: url.path), isOffered: { _ in true })
         let detail = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"]))
         XCTAssertTrue(detail.tafsir.isEmpty)
         XCTAssertEqual(Set(detail.otherTafsir.map(\.language)), ["en"],

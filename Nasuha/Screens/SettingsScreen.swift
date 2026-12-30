@@ -163,7 +163,7 @@ struct SettingsScreen: View {
     }
 
     private func translationNames(_ settings: UserSettings) -> String {
-        let sources = (try? content.store?.translationSources()) ?? []
+        let sources = LanguageOffer.offered((try? content.store?.translationSources()) ?? [])
         var names: [String] = []
         for key in settings.readingTranslations {
             if let source = sources.first(where: { $0.key == key }) {
@@ -171,6 +171,7 @@ struct SettingsScreen: View {
                 if !names.contains(name) { names.append(name) }
             }
         }
+        if names.isEmpty { names.append(LanguageName.autonym("en")) }
         if settings.showArabicTafsir { names.append(LanguageName.autonym("ar")) }
         return names.joined(separator: ", ")
     }
@@ -288,7 +289,7 @@ struct SettingsScreen: View {
             RowDivider()
             NavRow(title: "Report a mistake") {
                 let version = (try? content.store?.meta().contentVersion) ?? ""
-                if let url = AppLinks.mistakeReport(contentVersion: version) { openURL(url) }
+                if let url = AppLinks.mistakeReport(contentVersion: version) { openURL.email(url) }
             }
         }
     }

@@ -44,7 +44,7 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 - [ ] Age rating questionnaire, including the newer questions (answers are required for new apps and updates). Expected: 4+.
 - [ ] Name "Nasuha: Daily Quran Ayah" (30-character limit), subtitle "Reminders by Topic You Choose" (30), plus the Bangla localisation.
 - [ ] Screenshots from the real app: 6.9" and 6.5" iPhone, light and dark. Take them after the real content is in: screenshots must not show sample content.
-- [ ] Support URL (for example the GitHub repo's issues page) and contact email.
+- [ ] Support URL (for example the GitHub repo's issues page). Contact email: nasuhaapp@gmail.com.
 - [ ] EU Digital Services Act: declare trader or non-trader status. Selling tips usually counts as trader, which means a public address and phone number.
 - [ ] Review notes: explain that reminders are local, there's no login, and where the content comes from.
 - [ ] Run a trademark search for "Nasuha" before release.

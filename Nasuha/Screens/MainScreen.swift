@@ -101,7 +101,7 @@ struct MainScreen: View {
     private func loadSample() {
         guard sample == nil, let store = content.store,
               let ayah = try? store.ayah(Self.sampleKey) else { return }
-        let appLanguage = Locale.current.language.languageCode?.identifier ?? "en"
+        let appLanguage = Bundle.main.preferredLocalizations.first ?? "en"
         var translation: Translation?
         var language = appLanguage
         if let own = try? store.translation(for: Self.sampleKey, language: appLanguage) {

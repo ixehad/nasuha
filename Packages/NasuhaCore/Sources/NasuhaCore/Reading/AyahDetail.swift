@@ -67,15 +67,18 @@ public struct AyahDetailLoader {
     public static let wideReach = 5
 
     private let store: ContentStore
+    private let isOffered: (String) -> Bool
 
-    public init(store: ContentStore) {
+    /// `isOffered` says which languages may be shown (see `LanguageOffer`).
+    public init(store: ContentStore, isOffered: @escaping (String) -> Bool = { LanguageOffer.isOffered($0) }) {
         self.store = store
+        self.isOffered = isOffered
     }
 
     /// The translation sources to read with: the user's choices that exist in the
     /// database, in their order. Falls back to the first English source, then to any.
     public func resolveSources(preferred: [String]) throws -> [TranslationSource] {
-        let all = try store.translationSources()
+        let all = try store.translationSources().filter { isOffered($0.language) }
         let chosen = preferred.compactMap { key in all.first { $0.key == key } }
         if !chosen.isEmpty { return chosen }
         if let english = all.first(where: { $0.language == "en" }) { return [english] }
@@ -122,7 +125,7 @@ public struct AyahDetailLoader {
         var steps: [StoryStep] = []
         var oneLine: String?
         if let story = set.story {
-            let available = story.steps.map(\.language)
+            let available = story.steps.map(\.language).filter(isOffered)
             let order = [storyLanguage].compactMap { $0 } + languages
             let language = order.first(where: available.contains) ?? available.first
             steps = story.steps.filter { $0.language == language }
@@ -137,8 +140,8 @@ public struct AyahDetailLoader {
             nearbyStories = try store.storySets(surah: set.ayah.surah, ayahs: low...high).filter { $0.key != set.ayah }
         }
 
-        let shownLanguages = Array(Set(languages + extraTafsirLanguages))
-        let otherLanguages = try store.tafsirLanguages().filter { !shownLanguages.contains($0) }
+        let shownLanguages = Array(Set(languages + extraTafsirLanguages.filter(isOffered)))
+        let otherLanguages = try store.tafsirLanguages().filter { isOffered($0) && !shownLanguages.contains($0) }
         let otherTafsir = try store.tafsir(for: set.ayah, languages: otherLanguages)
             .sorted { ($0.language == "ar" ? 1 : 0) < ($1.language == "ar" ? 1 : 0) }
 

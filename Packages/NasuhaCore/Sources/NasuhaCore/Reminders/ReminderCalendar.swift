@@ -55,6 +55,22 @@ public enum HijriDate {
         return Value(year: c.year ?? 0, month: c.month ?? 0, day: c.day ?? 0)
     }
 
+    /// The date as text, such as "21 Rajab 1448 AH", or only its month and year.
+    public static func text(for date: Date, offset: Int = 0, showsDay: Bool = true,
+                            timeZone: TimeZone = .current, locale: Locale = .current) -> String {
+        var calendar = Calendar(identifier: .islamicUmmAlQura)
+        calendar.timeZone = timeZone
+        let shifted = calendar.date(byAdding: .day, value: min(2, max(-2, offset)), to: date) ?? date
+        var style = Date.FormatStyle.dateTime.month(.wide).year()
+        if showsDay { style = style.day() }
+        style.calendar = calendar
+        style.timeZone = timeZone
+        style.locale = locale
+        let text = shifted.formatted(style)
+        // iOS writes the Bangla name of the Hijri era as "যুগ", which only means "era".
+        return locale.language.languageCode?.identifier == "bn" ? text.replacingOccurrences(of: "যুগ", with: "হিজরি") : text
+    }
+
     public static func isRamadan(_ date: Date, offset: Int, timeZone: TimeZone) -> Bool {
         value(for: date, offset: offset, timeZone: timeZone).month == 9
     }

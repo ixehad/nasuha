@@ -17,11 +17,15 @@ public final class ReminderController {
     private let context: ModelContext
     private let service: ReminderService
     private let now: () -> Date
+    private let isOffered: (String) -> Bool
 
-    public init(context: ModelContext, service: ReminderService, now: @escaping () -> Date = Date.init) {
+    /// `isOffered` says which languages may be shown (see `LanguageOffer`).
+    public init(context: ModelContext, service: ReminderService, now: @escaping () -> Date = Date.init,
+                isOffered: @escaping (String) -> Bool = { LanguageOffer.isOffered($0) }) {
         self.context = context
         self.service = service
         self.now = now
+        self.isOffered = isOffered
     }
 
     public var state: ReminderState {
@@ -37,7 +41,9 @@ public final class ReminderController {
         let topics = try context.fetch(FetchDescriptor<TopicChoice>(sortBy: [SortDescriptor(\.order)])).map(\.topicID)
         return ReminderSettings(
             topics: topics, hour: user.reminderHour, minute: user.reminderMinute, frequency: user.frequency,
-            pausedUntil: user.pausedUntil, anchor: user.scheduleAnchor, language: user.reminderLanguage,
+            pausedUntil: user.pausedUntil, anchor: user.scheduleAnchor,
+            // The choice itself is kept, so it is back when the person is home again.
+            language: isOffered(user.reminderLanguage) ? user.reminderLanguage : "en",
             preferredTranslations: user.readingTranslations, keepArabicOffLockScreen: user.keepArabicOffLockScreen,
             hijriOffset: user.hijriOffset)
     }

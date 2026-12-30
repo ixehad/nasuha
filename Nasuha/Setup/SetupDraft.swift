@@ -34,6 +34,9 @@ final class SetupDraft {
     /// True when changing an existing setup.
     var isEditing = false
 
+    /// Chosen translations that are not shown here. Saving keeps them for when they are.
+    private var hiddenTranslations: [String] = []
+
     /// Translations in the content database, for the "Read in" choice.
     private(set) var sources: [TranslationSource] = []
 
@@ -49,10 +52,12 @@ final class SetupDraft {
         let settings = try? UserSettings.current(in: context)
         let choices = (try? context.fetch(FetchDescriptor<TopicChoice>(sortBy: [SortDescriptor(\.order)]))) ?? []
         let chosen = settings?.readingTranslations ?? []
-        // English is offered everywhere; a regional language where it is spoken.
-        sources = LanguageOffer.offered((try? store?.translationSources()) ?? [], keeping: chosen,
-                                        region: Locale.current.region?.identifier,
-                                        preferredLanguages: Locale.preferredLanguages)
+        // English is offered everywhere, Bangla only in Bangladesh.
+        let all = (try? store?.translationSources()) ?? []
+        sources = LanguageOffer.offered(all)
+        hiddenTranslations = chosen.filter { key in
+            all.contains { $0.key == key } && !sources.contains { $0.key == key }
+        }
         hasArabicTafsir = ((try? store?.tafsirLanguages()) ?? []).contains("ar")
         showArabicTafsir = hasArabicTafsir && (settings?.showArabicTafsir ?? false)
         let available = Set(TopicCatalog.available(setCounts: (try? store?.topicSetCounts()) ?? [:]).flatMap(\.topics).map(\.id))
@@ -65,8 +70,8 @@ final class SetupDraft {
         let keys = Set(sources.map(\.key))
         readingTranslations = (settings?.readingTranslations ?? []).filter(keys.contains)
         if readingTranslations.isEmpty {
-            // Start with the phone's own language when it is offered, else English.
-            let own = Locale.current.language.languageCode?.identifier
+            // Start with the app's language, else English.
+            let own = Bundle.main.preferredLocalizations.first
             let first = sources.first { $0.language == own } ?? sources.first { $0.language == "en" } ?? sources.first
             readingTranslations = first.map { [$0.key] } ?? []
         }
@@ -95,7 +100,7 @@ final class SetupDraft {
     @MainActor
     func commitReading(to context: ModelContext) throws {
         let settings = try UserSettings.current(in: context)
-        if !readingTranslations.isEmpty { settings.readingTranslations = readingTranslations }
+        if !readingTranslations.isEmpty { settings.readingTranslations = readingTranslations + hiddenTranslations }
         settings.showArabicTafsir = showArabicTafsir
         try context.save()
     }
@@ -107,8 +112,9 @@ final class SetupDraft {
         settings.reminderHour = time.hour24
         settings.reminderMinute = time.minute
         settings.frequency = frequency
-        if !readingTranslations.isEmpty { settings.readingTranslations = readingTranslations }
-        settings.reminderLanguage = reminderLanguage
+        if !readingTranslations.isEmpty { settings.readingTranslations = readingTranslations + hiddenTranslations }
+        // A reminder language that is not shown here is kept for when it is.
+        if LanguageOffer.isOffered(settings.reminderLanguage) { settings.reminderLanguage = reminderLanguage }
         settings.showArabicTafsir = showArabicTafsir
         settings.hasCompletedSetup = true
         if settings.joinedAt == nil { settings.joinedAt = .now }

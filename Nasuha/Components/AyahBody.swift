@@ -784,7 +784,7 @@ struct AyahBody: View {
             .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).stroke(Palette.line, lineWidth: 1))
             if let report = AppLinks.mistakeReport(ayahKey: detail.ayahSet.ayah.description, setID: detail.ayahSet.id,
                                                    contentVersion: detail.contentVersion) {
-                Button("Report a mistake") { openURL(report) }
+                Button("Report a mistake") { openURL.email(report) }
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(Palette.accent)
                     .frame(minHeight: 44)

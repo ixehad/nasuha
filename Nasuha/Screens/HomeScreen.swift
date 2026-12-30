@@ -255,13 +255,7 @@ struct HomeScreen: View {
     private var dateLine: String {
         let now = Date.now
         let gregorian = now.formatted(.dateTime.weekday(.wide).day().month(.abbreviated))
-        var hijriCalendar = Calendar(identifier: .islamicUmmAlQura)
-        hijriCalendar.timeZone = .current
-        let offset = min(2, max(-2, settings.first?.hijriOffset ?? 0))
-        let shifted = hijriCalendar.date(byAdding: .day, value: offset, to: now) ?? now
-        var style = Date.FormatStyle.dateTime.day().month(.wide).year()
-        style.calendar = hijriCalendar
-        return "\(gregorian) · \(shifted.formatted(style))"
+        return "\(gregorian) · \(HijriDate.text(for: now, offset: settings.first?.hijriOffset ?? 0))"
     }
 
     // MARK: Topics

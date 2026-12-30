@@ -40,9 +40,12 @@ struct ProfileScreen: View {
                         RowDivider()
                         RowLabel(title: "Reciter", value: reciter.name, showsChevron: false)
                     }
-                    RowDivider()
-                    NavRow(title: "App language", value: LanguageName.autonym(appLanguage)) {
-                        if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                    // Outside Bangladesh the app is in English only, so there is nothing to choose.
+                    if LanguageOffer.isOffered("bn") {
+                        RowDivider()
+                        NavRow(title: "App language", value: LanguageName.autonym(appLanguage)) {
+                            if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                        }
                     }
                     RowDivider()
                     NavRow(title: "All settings") { open(.settings) }
@@ -129,11 +132,7 @@ struct ProfileScreen: View {
     /// "Reading with Nasuha since Shawwal 1447", in the Hijri calendar.
     private var sinceText: String? {
         guard let joined = allSettings.first?.joinedAt else { return nil }
-        var calendar = Calendar(identifier: .islamicUmmAlQura)
-        calendar.timeZone = .current
-        var style = Date.FormatStyle.dateTime.month(.wide).year()
-        style.calendar = calendar
-        return String(localized: "Reading with Nasuha since \(joined.formatted(style))")
+        return String(localized: "Reading with Nasuha since \(HijriDate.text(for: joined, showsDay: false))")
     }
 
     private func saveName() {

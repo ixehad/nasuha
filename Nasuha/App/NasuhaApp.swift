@@ -10,6 +10,8 @@ struct NasuhaApp: App {
 
     private var services: AppServices { AppServices.shared }
 
+    init() { AppLanguage.keepToOffered() }
+
     var body: some Scene {
         WindowGroup {
             RootView()

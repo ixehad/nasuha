@@ -3704,13 +3704,13 @@
         }
       }
     },
-    "Last updated 12 November 2026": {
+    "Last updated 30 December 2026": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "সর্বশেষ হালনাগাদ ১২ নভেম্বর ২০২৬"
+            "value": "সর্বশেষ হালনাগাদ ৩০ ডিসেম্বর ২০২৬"
           }
         }
       }
@@ -7433,13 +7433,13 @@
         }
       }
     },
-    "To decide which languages to offer, the app reads the region and language set on your iPhone. It does not use your location, and this never leaves your phone.": {
+    "To decide which languages to offer, the app reads the time zone set on your iPhone. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your phone.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "কোন ভাষা দেখানো হবে তা ঠিক করতে অ্যাপটি আপনার iPhone-এ সেট করা অঞ্চল ও ভাষা দেখে। এটি আপনার অবস্থান ব্যবহার করে না, এবং এই তথ্য কখনো ফোনের বাইরে যায় না।"
+            "value": "কোন ভাষা দেখানো হবে তা ঠিক করতে অ্যাপটি আপনার iPhone-এ সেট করা সময় অঞ্চল দেখে। বাংলা শুধু বাংলাদেশে দেখা যায়। এটি আপনার অবস্থান ব্যবহার করে না, এবং এই তথ্য কখনো ফোনের বাইরে যায় না।"
           }
         }
       }

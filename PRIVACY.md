@@ -1,6 +1,6 @@
 # Nasuha: privacy and terms
 
-Last updated 12 November 2026. This page mirrors the "Privacy and terms" screen in the app.
+Last updated 30 December 2026. This page mirrors the "Privacy and terms" screen in the app.
 
 ## Privacy
 
@@ -12,7 +12,7 @@ In short: nothing about you ever leaves your phone.
 
 **Reminders.** Reminders are set up on your iPhone itself. No server knows when or what you read.
 
-**Languages.** To decide which languages to offer, the app reads the region and language set on your iPhone. It does not use your location, and this never leaves your phone.
+**Languages.** To decide which languages to offer, the app reads the time zone set on your iPhone. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your phone.
 
 **Recitation.** The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you.
 
@@ -44,4 +44,4 @@ In short: free to use, sources always named, and not a replacement for a scholar
 
 ## Questions
 
-Open an issue at https://github.com/ixehad/nasuha/issues.
+Write to nasuhaapp@gmail.com, or open an issue at https://github.com/ixehad/nasuha/issues.

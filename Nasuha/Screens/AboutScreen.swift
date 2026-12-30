@@ -69,7 +69,7 @@ struct AboutScreen: View {
                 HStack(spacing: 10) {
                     Button("Code on GitHub") { openURL(AppLinks.repository) }
                         .buttonStyle(OutlineButtonStyle(minHeight: 48))
-                    Button("Contact us") { openURL(AppLinks.contact) }
+                    Button("Contact us") { openURL.email(AppLinks.contact) }
                         .buttonStyle(OutlineButtonStyle(minHeight: 48))
                 }
                 Text("Anything right in this app is from Allah. Any mistake is from us. May Allah forgive us, and Allah knows best.")
@@ -141,7 +141,7 @@ struct AboutScreen: View {
         rows.append(SourceRow(id: "arabic", what: String(localized: "Arabic text"),
                               name: meta?.values["tanzil_credit"] ?? "Tanzil Quran Text (Uthmani), tanzil.net",
                               licence: String(localized: "CC BY 3.0, used unchanged")))
-        for source in (try? store?.translationSources()) ?? [] {
+        for source in LanguageOffer.offered((try? store?.translationSources()) ?? []) {
             rows.append(SourceRow(id: source.key,
                                   what: String(localized: "Translation · \(LanguageName.autonym(source.language))"),
                                   name: "\(source.title) · QuranEnc.com",
@@ -150,7 +150,7 @@ struct AboutScreen: View {
         // Al-Mukhtasar comes from QuranEnc, and in English from QUL.
         let mukhtasar = (try? store?.mukhtasarSources()) ?? [:]
         func languages(from source: String) -> String {
-            mukhtasar.filter { $0.value == source }.keys.sorted().map { LanguageName.autonym($0) }.joined(separator: ", ")
+            mukhtasar.filter { $0.value == source && LanguageOffer.isOffered($0.key) }.keys.sorted().map { LanguageName.autonym($0) }.joined(separator: ", ")
         }
         let fromQuranEnc = languages(from: "QuranEnc"), fromQUL = languages(from: "QUL")
         if !fromQuranEnc.isEmpty {
@@ -215,7 +215,7 @@ struct LegalScreen: View {
                     }
                 }
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("Last updated 12 November 2026")
+                    Text("Last updated 30 December 2026")
                     Button("The full text is also on our website.") { openURL(AppLinks.privacyPage) }
                         .foregroundStyle(Palette.accent)
                         .frame(minHeight: 44)
@@ -259,7 +259,7 @@ enum LegalText {
         Item(id: 3, heading: "Reminders",
              text: "Reminders are set up on your iPhone itself. No server knows when or what you read."),
         Item(id: 4, heading: "Languages",
-             text: "To decide which languages to offer, the app reads the region and language set on your iPhone. It does not use your location, and this never leaves your phone."),
+             text: "To decide which languages to offer, the app reads the time zone set on your iPhone. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your phone."),
         Item(id: 5, heading: "Recitation",
              text: "The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you."),
         Item(id: 6, heading: "Tips",
