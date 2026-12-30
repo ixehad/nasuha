@@ -1,0 +1,888 @@
+{
+ "surah": 76,
+ "ayahs": [
+  {
+   "ayah": "76:1",
+   "passages": [
+    {
+     "arabic": "قَدْ تَقَدَّمَ فِي صَحِيحِ مُسْلِمٍ، عَنِ ابْنِ عَبَّاسٍ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ فِي صَلَاةِ الصُّبْحِ يَوْمَ الْجُمُعَةِ \" الم تَنزيلُ \" السَّجْدَةَ، وَ \" هَلْ أَتَى عَلَى الإنْسَانِ",
+     "english": "It came before, in Sahih Muslim, from Ibn 'Abbas: the Messenger of Allah ﷺ used to recite, in the dawn prayer on Friday, \"Alif-lam-mim tanzil\" [the surah] as-Sajdah and {76:1:0-29} [this surah].",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "76:1",
+     "volume": 8,
+     "pages": [
+      285
+     ]
+    },
+    {
+     "arabic": "يَقُولُ تَعَالَى مُخْبِرًا عَنِ الْإِنْسَانِ أَنَّهُ أَوْجَدَهُ بَعْدَ أَنْ لَمْ يَكُنْ شَيْئًا يُذْكَرُ لِحَقَارَتِهِ وَضَعْفِهِ، فَقَالَ: ﴿هَلْ أَتَى عَلَى الإنْسَانِ حِينٌ مِنَ الدَّهْرِ لَمْ يَكُنْ شَيْئًا مَذْكُورًا﴾",
+     "english": "The Exalted tells about man: that He brought him into being after he had not been a thing that is mentioned, being so lowly and weak. He said: {76:1}",
+     "left_out_before": "a report about a man who died on hearing this surah, not used here, and the ayahs",
+     "source_entry": "76:1",
+     "volume": 8,
+     "pages": [
+      285
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "879a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 879a"
+      }
+     ],
+     "match": "The same report from Ibn 'Abbas. It goes on to name what he recited in the Friday prayer."
+    }
+   },
+   "left_out": [
+    {
+     "what": "A man died of longing for the Garden when the Prophet ﷺ recited this surah (from Ibn Zayd)",
+     "why": "Ibn Kathir calls it broken in its chain and strange",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "76:2",
+   "passages": [
+    {
+     "arabic": "ثم بين ذلك فقال :﴿إِنَّا خَلَقْنَا الإنْسَانَ مِنْ نُطْفَةٍ أَمْشَاجٍ﴾أي : أخلاط. والمشج والمشيج : الشيء الخَليط، بعضه في بعض. قال ابن عباس في قوله :﴿مِنْ نُطْفَةٍ أَمْشَاجٍ﴾ يعني : ماء الرجل وماء المرأة إذا اجتمعا واختلطا، ثم ينتقل بعد من طور إلى طور، وحال إلى حال، ولون إلى لون. وهكذا قال عكرمة، ومجاهد، والحسن، والربيع بن أنس : الأمشاج : هو اختلاط ماء الرجل بماء المرأة. وقوله :﴿نَبْتَلِيهِ﴾ أي : نختبره، كقوله :﴿لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلا﴾ [الملك: ٢]. ﴿فَجَعَلْنَاهُ سَمِيعًا بَصِيرًا﴾ أي : جعلنا له سمعا وبصرًا يتمكن بهما من الطاعة والمعصية.",
+     "english": "Then He made that clear and said: {76:2:0-48} That is, things mixed together. {76:2|~Mashj} and {76:2|~mashij} mean a thing that is mixed, one part of it with another. Ibn 'Abbas said of His saying {76:2:23-48}: it means the water of the man and the water of the woman when they come together and mix. Then [the human being] passes on from stage to stage, from state to state, and from color to color. 'Ikrimah, Mujahid, al-Hasan and ar-Rabi' ibn Anas said the same: {76:2|~amshaj} [the word behind {76:2:41-48}] is the mixing of the water of the man with the water of the woman. His saying: {76:2:49-68}: that is, We test him, as in His saying: {67:2:32-80}. {76:2:70-104}: that is, We gave him hearing and sight, by which he is able to obey and to disobey.",
+     "source_entry": "76:2",
+     "volume": 8,
+     "pages": [
+      285
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:3",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿إِنَّا هَدَيْنَاهُ السَّبِيلَ﴾ أَيْ: بَيَّنَّاهُ لَهُ وَوَضَّحْنَاهُ وَبَصَّرْنَاهُ بِهِ، كَقَوْلِهِ: ﴿وَأَمَّا ثَمُودُ فَهَدَيْنَاهُمْ فَاسْتَحَبُّوا الْعَمَى عَلَى الْهُدَى﴾ [فُصِّلَتْ: ١٧]، وَكَقَوْلِهِ: ﴿وَهَدَيْنَاهُ النَّجْدَيْنِ﴾ [الْبَلَدِ: ١٠]، أَيْ: بَيَّنَّا لَهُ طَرِيقَ الْخَيْرِ وَطَرِيقَ الشَّرِّ. وَهَذَا قَوْلُ عِكْرِمَةَ، وَعَطِيَّةَ، وَابْنِ زَيْدٍ، وَمُجَاهِدٍ -فِي الْمَشْهُورِ عَنْهُ-وَالْجُمْهُورِ. ورُوي عَنْ مُجَاهِدٍ، وَأَبِي صَالِحٍ، وَالضَّحَّاكِ، وَالسُّدِّيِّ أَنَّهُمْ قَالُوا فِي قَوْلِهِ: ﴿إِنَّا هَدَيْنَاهُ السَّبِيلَ﴾ يَعْنِي خُرُوجَهُ مِنَ الرَّحِمِ. وَهَذَا قَوْلٌ غَرِيبٌ، وَالصَّحِيحُ الْمَشْهُورُ الْأَوَّلُ.",
+     "english": "His saying: {76:3:0-32} That is, We made it clear and plain to him, and made him see it, as in His saying: {41:17:0-77} It is also like His saying: {90:10} That is, We made clear to him the way of good and the way of evil. This is the saying of 'Ikrimah, 'Atiyyah, Ibn Zayd, Mujahid in what is well known from him, and most scholars. It is reported from Mujahid, Abu Salih, ad-Dahhak and as-Suddi that they said of His saying {76:3:0-32}: it means his coming out of the womb. This is a strange saying. What is correct and well known is the first.",
+     "source_entry": "76:1",
+     "volume": 8,
+     "pages": [
+      286
+     ]
+    },
+    {
+     "arabic": "فَهُوَ فِي ذَلِكَ إِمَّا شَقِيٌّ وَإِمَّا سَعِيدٌ، كَمَا جَاءَ فِي الْحَدِيثِ الَّذِي رَوَاهُ مُسْلِمٌ، عَنْ أَبِي مَالِكٍ الْأَشْعَرِيِّ قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"كُلُّ النَّاسِ يَغْدو، فَبَائِعٌ نَفْسَهُ فَمَوْبِقُهَا أَوْ مُعْتقها\"",
+     "english": "[On {76:3:34-68}:] [the sense is,] so in that he is either wretched or happy, as came in the hadith that Muslim related from Abu Malik al-Ash'ari, who said: The Messenger of Allah ﷺ said: \"All people go out in the morning, and each one sells himself: he destroys himself or sets himself free.\"",
+     "left_out_before": "a note on the grammar of the words that follow",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "76:1",
+     "volume": 8,
+     "pages": [
+      286
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "223",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 223"
+      }
+     ],
+     "match": "The last words of the hadith of Abu Malik al-Ash'ari. There, setting free comes before destroying."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"Every child is born on the natural way, until his tongue speaks for him; then he is either grateful or ungrateful\" (from Jabir)",
+     "why": "no grade was found for this wording",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Two flags at the door of everyone who goes out, one in the hand of an angel and one in the hand of a devil (from Abu Hurayrah)",
+     "why": "no grade was looked up",
+     "source": "Ibn Kathir, same passage, from Ahmad"
+    },
+    {
+     "what": "\"May Allah protect you from the rule of the foolish\", said to Ka'b ibn 'Ujrah (from Jabir)",
+     "why": "left out for length, and no grade was looked up for this wording",
+     "source": "Ibn Kathir, same passage, from Ahmad"
+    }
+   ]
+  },
+  {
+   "ayah": "76:4",
+   "passages": [
+    {
+     "arabic": "﴿إِنَّا أَعْتَدْنَا لِلْكَافِرِينَ سَلاسِلا وَأَغْلالا وَسَعِيرًا",
+     "english": "{76:4}",
+     "source_entry": "76:4",
+     "volume": 8,
+     "pages": [
+      287
+     ]
+    },
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَمَّا أَرْصَدَهُ لِلْكَافِرِينَ مِنْ خَلْقِهِ بِهِ مِنَ السَّلَاسِلِ وَالْأَغْلَالِ وَالسَّعِيرِ، وَهُوَ اللَّهَبُ وَالْحَرِيقُ فِي نَارِ جَهَنَّمَ، كَمَا قَالَ: ﴿إِذِ الأغْلالُ فِي أَعْنَاقِهِمْ وَالسَّلاسِلُ يُسْحَبُونَ فِي الْحَمِيمِ ثُمَّ فِي النَّارِ يُسْجَرُونَ﴾",
+     "english": "The Exalted tells what He has made ready for those of His creatures who disbelieve in Him: chains, shackles and a blaze, which is flame and burning in the fire of Hell, as He said: {40:71} {40:72}",
+     "source_entry": "76:6",
+     "volume": 8,
+     "pages": [
+      287
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:5",
+   "passages": [
+    {
+     "arabic": "ولما ذكر ما أعده لهؤلاء الأشقياء من السعير قال بعده :﴿إِنَّ الأبْرَارَ يَشْرَبُونَ مِنْ كَأْسٍ كَانَ مِزَاجُهَا كَافُورًا﴾ وقد علم ما في الكافور من التبريد والرائحة الطيبة، مع ما يضاف إلى ذلك من اللذاذة في الجنة. قال الحسن : برد الكافور في طيب الزنجبيل ؛ ولهذا قال :﴿عَيْنًا يَشْرَبُ بِهَا عِبَادُ اللَّهِ يُفَجِّرُونَهَا تَفْجِيرًا﴾",
+     "english": "After He mentioned the blaze that He has prepared for those wretched ones, He said: {76:5} It is known that camphor [{76:5:74-79}] is cooling and has a good scent, and in the Garden there is also the delight that is added to that. Al-Hasan said: the coolness of camphor with the pleasantness of ginger. That is why He said: {76:6}",
+     "source_entry": "76:5",
+     "volume": 8,
+     "pages": [
+      287
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:6",
+   "passages": [
+    {
+     "arabic": "﴿عَيْنًا يَشْرَبُ بِهَا عِبَادُ اللَّهِ يُفَجِّرُونَهَا تَفْجِيرًا﴾ أَيْ: هَذَا الَّذِي مُزج لِهَؤُلَاءِ الْأَبْرَارِ مِنَ الْكَافُورِ هُوَ عَيْنٌ يَشْرَبُ بِهَا الْمُقَرَّبُونَ مِنْ عِبَادِ اللَّهِ صَرْفًا بِلَا مَزْجٍ ويَرْوَوْنَ بِهَا",
+     "english": "{76:6} That is, this camphor that is mixed for these righteous ones is a spring from which those of Allah's servants who are brought near to Him drink, pure and unmixed, and with which they quench their thirst.",
+     "source_entry": "76:6",
+     "volume": 8,
+     "pages": [
+      287
+     ]
+    },
+    {
+     "arabic": "قَالَ بَعْضُهُمْ: هَذَا الشَّرَابُ فِي طِيبِهِ كَالْكَافُورِ. وَقَالَ بَعْضُهُمْ: هُوَ مِنْ عَيْنٍ كَافُورٍ.",
+     "english": "[On the camphor:] Some of them said: This drink is like camphor in its goodness. Some of them said: It is from a spring of camphor.",
+     "left_out_before": "a note on the grammar of the ayah",
+     "source_entry": "76:6",
+     "volume": 8,
+     "pages": [
+      287
+     ]
+    },
+    {
+     "arabic": "يَتَصَرَّفُونَ فِيهَا حَيْثُ شَاؤُوا وَأَيْنَ شَاؤُوا، مِنْ قُصُورِهِمْ وَدُورِهِمْ وَمَجَالِسِهِمْ وَمَحَالِّهِمْ. وَالتَّفْجِيرُ هُوَ الْإِنْبَاعُ، كَمَا قَالَ تَعَالَى: ﴿وَقَالُوا لَنْ نُؤْمِنَ لَكَ حَتَّى تَفْجُرَ لَنَا مِنَ الأرْضِ يَنْبُوعًا﴾ [الْإِسْرَاءِ: ٩٠]. وَقَالَ: ﴿وَفَجَّرْنَا خِلالَهُمَا نَهَرًا﴾ [الْكَهْفِ: ٣٣]. وَقَالَ مُجَاهِدٌ: ﴿يُفَجِّرُونَهَا تَفْجِيرًا﴾ يَقُودُونَهَا حَيْثُ شَاؤُوا، وَكَذَا قَالَ عِكْرِمَةُ، وَقَتَادَةُ. وَقَالَ الثَّوْرِيُّ: يَصْرِفُونَهَا حَيْثُ شَاؤُوا.",
+     "english": "[On {76:6:64-117}:] they direct it as they wish and where they wish, in their palaces, their homes, their gatherings and their places. {76:6|~Tafjir} [the word behind {76:6:82-92}] is making water spring up, as the Exalted said: {17:90} He also said: {18:33:87-135} Mujahid said: {76:6:64-117}: they lead it where they wish. 'Ikrimah and Qatadah said the same. Ath-Thawri said: they turn it where they wish.",
+     "left_out_before": "a third view, which is about grammar, and who related the three",
+     "source_entry": "76:6",
+     "volume": 8,
+     "pages": [
+      287
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:7",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿يُوفُونَ بِالنَّذْرِ وَيَخَافُونَ يَوْمًا كَانَ شَرُّهُ مُسْتَطِيرًا﴾ أي : يتعبدون لله فيما أوجبه عليهم من [ فعل ] الطاعات الواجبة بأصل الشرع، وما أوجبوه على أنفسهم بطريق النذر.",
+     "english": "His saying: {76:7} That is, they worship Allah by what He made obligatory on them, the acts of obedience that are obligatory from the start in the law, and by what they made obligatory on themselves by a vow.",
+     "source_entry": "76:7",
+     "volume": 8,
+     "pages": [
+      287
+     ]
+    },
+    {
+     "arabic": "عن عائشة، رضي الله عنها، أن رسول الله ﷺ قال :\" من نذر أن يطيع الله فليطعه، ومن نذر أن يَعصي الله فلا يَعصِه \"، رواه البخاري من حديث مالك. ويتركون المحرمات التي نهاهم عنها خيفة من سوء الحساب يوم المعاد، وهو اليوم الذي شره مستطير، أي : منتشر عام على الناس إلا من رَحِمَ الله. قال ابن عباس : فاشيًا. وقال قتادة : استطار - والله - شرّ ذلك اليوم حتى مَلأ السماوات والأرض.",
+     "english": "From 'A'ishah, may Allah be pleased with her: the Messenger of Allah ﷺ said: \"Whoever vows to obey Allah, let him obey Him, and whoever vows to disobey Allah, let him not disobey Him.\" Al-Bukhari related it, from the hadith of Malik. They [also] leave the forbidden things that He forbade them, out of fear of a bad reckoning on the Day of Return. That is the Day whose evil is {76:7:76-86}, that is, spread out over all people, except those on whom Allah has mercy. Ibn 'Abbas said: spreading. Qatadah said: By Allah, the evil of that Day has spread until it has filled the heavens and the earth.",
+     "left_out_before": "the names of the narrators, from Malik",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "76:7",
+     "volume": 8,
+     "pages": [
+      288
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "6696",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6696"
+      }
+     ],
+     "match": "The same hadith by way of Malik. It has \"disobey Him\" where Ibn Kathir has \"disobey Allah\"."
+    },
+    "h2": {
+     "book": "Sunan Abi Dawud",
+     "number": "3289",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 3289"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 3289"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 3289"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih bukhari (6696، 6700)",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 3289"
+      }
+     ],
+     "match": "The same hadith by way of Malik, in the words that Ibn Kathir quotes."
+    }
+   }
+  },
+  {
+   "ayah": "76:8",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَيُطْعِمُونَ الطَّعَامَ عَلَى حُبِّهِ﴾ قيل : على حب الله تعالى. وجعلوا الضمير عائدًا إلى الله عز وجل لدلالة السياق عليه. والأظهر أن الضمير عائد على الطعام، أي : ويطعمون الطعام في حال محبتهم وشهوتهم له، قاله مجاهد، ومقاتل، واختاره ابن جرير، كقوله تعالى :﴿وَآتَى الْمَالَ عَلَى حُبِّهِ﴾ [البقرة: ١٧٧]، وكقوله تعالى :﴿لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ﴾",
+     "english": "His saying: {76:8:0-42} It is said: out of love for Allah, the Exalted. They took the pronoun [the \"it\" in the ayah] to refer to Allah, the Mighty and Majestic, because the context points to Him. What is more apparent is that it refers to the food. That is, they give food while they love it and desire it. Mujahid and Muqatil said it, and Ibn Jarir chose it. It is like the saying of the Exalted: {2:177:188-229} It is also like the saying of the Exalted: {3:92:0-103}",
+     "source_entry": "76:8",
+     "volume": 8,
+     "pages": [
+      288
+     ]
+    },
+    {
+     "arabic": "وفي الصحيح :\" أفضل الصدقة أن تَصَدّقَ وأنت صحيح، شحيح، تأمل الغنى، وتخشى الفقر \" أي : في حال محبتك للمال وحرصك عليه وحاجتك إليه ؛ ولهذا قال تعالى :﴿وَيُطْعِمُونَ الطَّعَامَ عَلَى حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا﴾ أما المسكين واليتيم، فقد تقدم بيانهما وصفتهما. وأما الأسير : فقال سعيد بن جبير، والحسن، والضحاك : الأسير : من أهل القبلة. وقال ابن عباس : كان أسراؤهم يومئذ مشركين.",
+     "english": "In the Sahih: \"The best charity is to give charity while you are healthy and tight-fisted, hoping for wealth and fearing poverty.\" That is, while you love wealth, are eager for it and need it. That is why the Exalted said: {76:8} As for the needy and the orphan, who they are and what they are like was explained before. As for the captive, Sa'id ibn Jubayr, al-Hasan and ad-Dahhak said: The captive is one of the people of the qiblah [the Muslims]. Ibn 'Abbas said: Their captives at that time were idolaters.",
+     "left_out_before": "a story about Ibn 'Umar, who gave away grapes that he longed for, not used here",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "76:8",
+     "volume": 8,
+     "pages": [
+      288
+     ]
+    },
+    {
+     "arabic": "وَقَدْ وَصَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وسلم بالإحسان إلى الأرقاء في غير ما حَدِيثٍ، حَتَّى إِنَّهُ كَانَ آخِرَ مَا أَوْصَى أَنْ جَعَلَ يَقُولُ: \"الصلاةَ وَمَا مَلَكَتْ أَيْمَانُكُمْ\" . وَقَالَ عِكْرِمَةُ: هُمُ الْعَبِيدُ -وَاخْتَارَهُ ابْنُ جَرِيرٍ-لِعُمُومِ الْآيَةِ لِلْمُسْلِمِ وَالْمُشْرِكِ. قَالَ مُجَاهِدٌ: هُوَ الْمَحْبُوسُ",
+     "english": "The Messenger of Allah ﷺ gave instructions, in more than one hadith, to treat slaves well. So much so that, as the last instruction that he gave, he kept saying: \"The prayer, and those whom your right hands possess.\" 'Ikrimah said: they are the slaves. Ibn Jarir chose this, because the ayah is general and takes in the Muslim and the idolater. Mujahid said: he is the one who is held in prison.",
+     "left_out_before": "that the captives of Badr were treated with honor, which Ibn Kathir gives in support of Ibn 'Abbas and which is not used here, and that Sa'id ibn Jubayr, 'Ata', al-Hasan and Qatadah said likewise",
+     "hadith": [
+      "h3"
+     ],
+     "source_entry": "76:6",
+     "volume": 8,
+     "pages": [
+      289
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "1419",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1419"
+      }
+     ],
+     "match": "The same hadith from Abu Hurayrah, in nearly the same words. It answers the question which charity has the greatest reward."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "2748",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 2748"
+      }
+     ],
+     "match": "The same hadith from Abu Hurayrah. It answers the question which charity is best, and has \"eager\" in place of \"tight-fisted\"."
+    },
+    "h3": {
+     "book": "Sunan Ibn Majah",
+     "number": "2698",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2698"
+      },
+      {
+       "name": "Muhammad Fouad Abd al-Baqi",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2698"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih lighairihi",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2698"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2698"
+      }
+     ],
+     "match": "From 'Ali: these were the last words of the Prophet ﷺ."
+    }
+   },
+   "left_out": [
+    {
+     "what": "Ibn 'Umar longed for grapes when he was ill, and gave them to a beggar each time",
+     "why": "no grade of sound or good was found",
+     "source": "Ibn Kathir, same passage, from al-Bayhaqi"
+    },
+    {
+     "what": "The Prophet ﷺ told his Companions on the day of Badr to honor the captives, and they gave them food before themselves",
+     "why": "Ibn Kathir gives no source here, and no grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "76:9",
+   "passages": [
+    {
+     "arabic": "أَيْ: يُطْعِمُونَ لِهَؤُلَاءِ الطَّعَامَ وَهُمْ يَشْتَهُونَهُ وَيُحِبُّونَهُ، قَائِلِينَ بِلِسَانِ الْحَالِ: ﴿إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ اللَّهِ﴾ أَيْ: رجاءَ ثَوَابِ اللَّهِ وَرِضَاهُ ﴿لَا نُرِيدُ مِنْكُمْ جَزَاءً وَلا شُكُورًا﴾ أَيْ: لَا نَطْلُبُ مِنْكُمْ مُجَازَاةً تُكَافِئُونَا بِهَا وَلَا أَنْ تَشْكُرُونَا عِنْدَ النَّاسِ. قَالَ مُجَاهِدٌ وَسَعِيدُ بْنُ جُبَيْرٍ: أَمَا وَاللَّهِ مَا قَالُوهُ بِأَلْسِنَتِهِمْ، وَلَكِنْ عَلِمَ اللَّهُ بِهِ مِنْ قُلُوبِهِمْ، فَأَثْنَى عَلَيْهِمْ بِهِ لِيَرْغَبَ فِي ذَلِكَ رَاغِبٌ.",
+     "english": "That is, they give food to these people while they themselves desire it and love it, saying by their state [not aloud]: {76:9:11-67} That is, hoping for the reward of Allah and His pleasure. {76:9:68-109} That is, we do not ask you to repay us for it, or to thank us in front of people. Mujahid and Sa'id ibn Jubayr said: By Allah, they did not say it with their tongues. But Allah knew it from their hearts, and He praised them for it, so that others would desire to do the same.",
+     "source_entry": "76:6",
+     "volume": 8,
+     "pages": [
+      289
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:10",
+   "passages": [
+    {
+     "arabic": "﴿إِنَّا نَخَافُ مِنْ رَبِّنَا يَوْمًا عَبُوسًا قَمْطَرِيرًا﴾ أي : إنما نفعل هذا لعل الله أن يرحمنا ويتلقانا بلطفه، في اليوم العبوس القمطرير. قال علي بن أبي طلحة، عن ابن عباس ﴿عَبُوسًا﴾ ضيقا، ﴿قَمْطَرِيرًا﴾ طويلا. وقال عكرمة وغيره، عنه، في قوله :﴿يَوْمًا عَبُوسًا قَمْطَرِيرًا﴾ أي : يعبس الكافر يومئذ حتى يسيل من بين عينيه عَرَق مثل القَطرَان. وقال مجاهد :﴿عَبُوسًا﴾ العابس الشفتين، ﴿قَمْطَرِيرًا﴾ قال : تقبيض الوَجه بالبُسُور. وقال سعيد بن جبير، وقتادة : تعبس فيه الوجوه من الهول، ﴿قَمْطَرِيرًا﴾ تقليص الجبين وما بين العينين، من الهول. وقال ابن زيد : العبوس : الشر. والقمطرير : الشديد. وأوضح العبارات وأجلاها وأحلاها، وأعلاها وأولاها - قولُ ابن عباس، رضي الله عنه. قال ابن جرير : والقمطرير هو : الشديد",
+     "english": "{76:10:0-60} That is, we only do this so that perhaps Allah will have mercy on us and meet us with His kindness on that austere and distressful Day. 'Ali ibn Abi Talhah said, from Ibn 'Abbas: {76:10|~'abus} [the word behind {76:10:36-43}] is narrow, and {76:10|~qamtarir} [the word behind {76:10:48-59}] is long. 'Ikrimah and others said, from him, of His saying {76:10:30-59}: that is, the disbeliever will frown on that Day until sweat like tar flows from between his eyes. Mujahid said: {76:10|~'abus} is one whose lips are drawn in a frown, and {76:10|~qamtarir}, he said, is the tightening of the face in a scowl. Sa'id ibn Jubayr and Qatadah said: faces will frown on it from terror, and {76:10|~qamtarir} is the wrinkling of the forehead and of what is between the eyes, from terror. Ibn Zayd said: {76:10|~'abus} is evil, and {76:10|~qamtarir} is severe. The plainest of these wordings, the clearest, sweetest, highest and most fitting, is the saying of Ibn 'Abbas, may Allah be pleased with him. Ibn Jarir said: {76:10|~Qamtarir} is severe.",
+     "source_entry": "76:10",
+     "volume": 8,
+     "pages": [
+      289
+     ]
+    },
+    {
+     "arabic": "وذلك أشد الأيام وأطولها في البلاء والشدة",
+     "english": "[A day described like this] is the most severe of days, and the longest in trial and hardship.",
+     "left_out_before": "other forms of the word in Arabic",
+     "source_entry": "76:10",
+     "volume": 8,
+     "pages": [
+      289
+     ]
+    }
+   ],
+   "to_check": [
+    "Two sayings of Ibn 'Abbas are given, and Ibn Kathir does not say which of them he prefers."
+   ]
+  },
+  {
+   "ayah": "76:11",
+   "passages": [
+    {
+     "arabic": "قال الله تعالى :﴿فَوَقَاهُمُ اللَّهُ شَرَّ ذَلِكَ الْيَوْمِ وَلَقَّاهُمْ نَضْرَةً وَسُرُورًا﴾ وهذا من باب التجانس البليغ، ﴿فَوَقَاهُمُ اللَّهُ شَرَّ ذَلِكَ الْيَوْمِ﴾ أي : آمنهم مما خافوا منه، ﴿وَلَقَّاهُمْ نَضْرَةً﴾ أي : في وجوههم، ﴿وَسُرُورًا﴾ أي : في قلوبهم. قاله الحسن البصري، وقتادة، وأبو العالية، والربيع بن أنس. وهذه كقوله تعالى :﴿وُجُوهٌ يَوْمَئِذٍ مُسْفِرَةٌ ضَاحِكَةٌ مُسْتَبْشِرَةٌ﴾ [عبس: ٣٨، ٣٩]. وذلك أن القلب إذا سُرَّ استنار الوجه، قال كعب بن مالك في حديثه الطويل : وكان رسول الله ﷺ إذا سُرَّ، استنار وجهه حتى كأنه قطعة قَمَر وقالت عائشةُ : دخل عَلَيّ رسول الله ﷺ مسرورا تَبرُقُ أسَاريرُ وَجْهه.",
+     "english": "Allah, the Exalted, said: {76:11} This is an eloquent matching of words that sound alike. {76:11:0-52}: that is, He made them safe from what they feared. {76:11:53-75}: that is, in their faces, {76:11:76-89}: that is, in their hearts. Al-Hasan al-Basri, Qatadah, Abu al-'Aliyah and ar-Rabi' ibn Anas said it. This is like the saying of the Exalted: {80:38} {80:39} That is because when the heart is glad, the face lights up. Ka'b ibn Malik said in his long hadith: When the Messenger of Allah ﷺ was glad, his face would light up, until it was as if it were a piece of the moon. 'A'ishah said: The Messenger of Allah ﷺ came in to me, glad, with the lines of his face shining.",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "76:11",
+     "volume": 8,
+     "pages": [
+      289
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4418",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4418"
+      }
+     ],
+     "match": "The same words in the long hadith of Ka'b ibn Malik."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "6770",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6770"
+      }
+     ],
+     "match": "The opening of the same hadith from 'A'ishah."
+    }
+   }
+  },
+  {
+   "ayah": "76:12",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَجَزَاهُمْ بِمَا صَبَرُوا﴾ أي : بسبب صبرهم أعطاهم ونَوّلهم وبوّأهم ﴿جَنَّةً وَحَرِيرًا﴾ أي : منزلا رحبا، وعيشا رَغَدًا ولباسًا حَسَنًا.",
+     "english": "His saying: {76:12:0-52}: that is, because of their patience He gave to them, granted them and settled them in {76:12:60-102}: that is, a wide home, a life of plenty, and beautiful clothing.",
+     "source_entry": "76:12",
+     "volume": 8,
+     "pages": [
+      290
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Abu Sulayman ad-Darani explains the patience as leaving desires in this world, and recites two lines of poetry",
+     "why": "the saying of a later scholar, given with poetry; left out for that reason",
+     "source": "Ibn Kathir, same passage, from Ibn 'Asakir"
+    }
+   ]
+  },
+  {
+   "ayah": "76:13",
+   "passages": [
+    {
+     "arabic": "يُخْبَرُ تَعَالَى عَنْ أَهْلِ الْجَنَّةِ وَمَا هُمْ فِيهِ مِنَ النَّعِيمِ الْمُقِيمِ، وَمَا أُسْبِغَ عَلَيْهِمْ مِنَ الْفَضْلِ العَميم فَقَالَ: ﴿مُتَّكِئِينَ فِيهَا عَلَى الأرَائِكِ﴾ وَقَدْ تَقَدَّمَ الْكَلَامُ عَلَى ذَلِكَ فِي سُورَةِ \"الصَّافَّاتِ\"، وَذَكَرَ الْخِلَافِ فِي الِاتِّكَاءِ: هَلْ هُوَ الِاضْطِجَاعُ، أَوِ التَّمَرْفُقُ، أَوِ التَّرَبُّعُ أَوِ التَّمَكُّنُ فِي الْجُلُوسِ؟ وَأَنَّ الْأَرَائِكَ هِيَ السُّرر تَحْتَ الْحِجَالِ. وَقَوْلُهُ: ﴿لَا يَرَوْنَ فِيهَا شَمْسًا وَلا زَمْهَرِيرًا﴾ أَيْ: لَيْسَ عِنْدَهُمْ حَرّ مُزْعِجٌ، وَلَا بَرْدٌ مُؤْلِمٌ، بَلْ هِيَ مِزَاجٌ وَاحِدٌ دَائِمٌ سَرْمَدْيّ، ﴿لَا يَبْغُونَ عَنْهَا حِوَلا﴾",
+     "english": "The Exalted tells about the people of the Garden, the lasting bliss that they are in, and the wide favor that He has poured on them. He said: {76:13:0-52} This was spoken of before, in surah as-Saffat, where the difference about reclining was mentioned: is it lying down, or leaning on the elbow, or sitting cross-legged, or sitting firmly? [It was also mentioned] that the couches are beds under canopies. His saying: {76:13:53-116} That is, they have no heat that troubles them and no cold that hurts them. Rather, it is one even climate, lasting and without end, {18:108:30-72}",
+     "source_entry": "76:13",
+     "volume": 8,
+     "pages": [
+      290
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:14",
+   "passages": [
+    {
+     "arabic": "﴿وَدَانِيَةً عَلَيْهِمْ ظِلالُهَا﴾ أي : قريبة إليهم أغصانها، ﴿وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلا﴾ أي : متى تعاطاه دنا القطْفُ إليه وتدلى من أعلى غصنه، كأنه سامع طائع، كما قال تعالى في الآية الأخرى :﴿وَجَنَى الْجَنَّتَيْنِ دَانٍ﴾ [الرحمن: ٥٤] وقال تعالى ﴿قُطُوفُهَا دَانِيَةٌ﴾ [الحاقة: ٢٣] قال مجاهد :﴿وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلا﴾ إن قام ارتفعت بقَدْره، وإن قعد تَدَلَّتْ له حتى ينالها، وإن اضطجع تَدَلَّت له حتى ينالها، فذلك قوله :﴿تَذْلِيلا﴾ وقال قتادة : لا يرد أيديهم عنها شوكٌ ولا بُعدٌ.",
+     "english": "{76:14:0-34}: that is, its branches are near to them. {76:14:36-94}: that is, whenever one reaches for it, the fruit comes near to him and hangs down from the top of its branch, as if it hears and obeys, as the Exalted said in another ayah: {55:54:64-112} The Exalted also said: {69:23} Mujahid said: {76:14:36-94}: if he stands, it rises to his height; if he sits, it hangs down to him until he can reach it; and if he lies down, it hangs down to him until he can reach it. That is His saying {76:14:81-94}. Qatadah said: No thorn and no distance keeps their hands from it.",
+     "source_entry": "76:14",
+     "volume": 8,
+     "pages": [
+      291
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The ground of the Garden is silver and its soil is musk, and what its trees are made of (Mujahid)",
+     "why": "a detailed description of the unseen in the words of a Successor, with no chain",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "76:15",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَيُطَافُ عَلَيْهِمْ بِآنِيَةٍ مِنْ فِضَّةٍ وَأَكْوَابٍ﴾ أي : يطوف عليهم الخَدَم بأواني الطعام، وهي من فضة، وأكواب الشراب وهي الكيزان التي لا عرى لها ولا خراطيم.",
+     "english": "His saying: {76:15} That is, servants will go around among them with vessels of food, which are of silver, and with cups of drink. The cups are those that have no handles and no spouts.",
+     "source_entry": "76:15",
+     "volume": 8,
+     "pages": [
+      291
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:16",
+   "passages": [
+    {
+     "arabic": "قال ابن عباس، ومجاهد، والحسن البصري، وغير واحد : بياض الفضة في صفاء الزجاج، والقوارير لا تكون إلا من زجاج. فهذه الأكواب هي من فضة، وهي مع هذا شفافة يرى ما في باطنها من ظاهرها، وهذا مما لا نظير له في الدنيا.",
+     "english": "[On {76:16:0-32}:] Ibn 'Abbas, Mujahid, al-Hasan al-Basri and others said: the whiteness of silver with the clearness of glass. {76:16|~Qawarir} [the word behind {76:16:0-13}] are only made of glass. So these cups are of silver, and yet they are clear: what is inside them can be seen from the outside. This is something that has no like in this world.",
+     "left_out_before": "a note on the grammar of the ayah",
+     "source_entry": "76:16",
+     "volume": 8,
+     "pages": [
+      291
+     ]
+    },
+    {
+     "arabic": "وقوله :﴿قَدَّرُوهَا تَقْدِيرًا﴾ أي : على قدر ريّهم، لا تزيد عنه ولا تنقص، بل هي مُعَدّة لذلك، مقدرة بحسب ريّ صاحبها. هذا معنى قول ابن عباس، ومجاهد، وسعيد بن جبير، وأبي صالح، وقتادة، وابن أبزى، وعبد الله بن عُبَيد الله بن عمير، وقتادة، والشعبي، وابن زيد. وقاله ابن جرير وغير واحد. وهذا أبلغ في الاعتناء والشرف والكرامة.",
+     "english": "His saying: {76:16:33-74}: that is, by how much quenches their thirst, neither more than that nor less. Rather, they are made ready for that, and measured by what quenches the thirst of their owner. This is the meaning of what Ibn 'Abbas, Mujahid, Sa'id ibn Jubayr, Abu Salih, Qatadah, Ibn Abza, 'Abdullah ibn 'Ubaydillah ibn 'Umayr, Qatadah, ash-Sha'bi and Ibn Zayd said. Ibn Jarir and others said it too. This shows the greatest care, honor and generosity.",
+     "left_out_before": "a saying from Ibn 'Abbas, not used here",
+     "source_entry": "76:16",
+     "volume": 8,
+     "pages": [
+      291
+     ]
+    },
+    {
+     "arabic": "وقال الضحاك : على قدر أكُفّ الخُدّام. وهذا لا ينافي القول الأول، فإنها مقدرة في القَدْر والرّي.",
+     "english": "Ad-Dahhak said: by the size of the hands of the servants. This does not go against the first view, for they are measured both in size and in how much they quench thirst.",
+     "left_out_before": "a report through al-'Awfi from Ibn 'Abbas, that they are measured for the hand, and that ar-Rabi' ibn Anas said the same",
+     "source_entry": "76:16",
+     "volume": 8,
+     "pages": [
+      291
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"There is nothing in the Garden whose like you have not been given in this world, except glasses of silver\" (from Ibn 'Abbas)",
+     "why": "one of the narrators is not named",
+     "source": "Ibn Kathir, same passage, from Ibn Abi Hatim"
+    }
+   ],
+   "to_check": [
+    "Qatadah is named twice in the list, as in the digital Arabic text. The printed page should be checked."
+   ]
+  },
+  {
+   "ayah": "76:17",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَيُسْقَوْنَ فِيهَا كَأْسًا كَانَ مِزَاجُهَا زَنْجَبِيلا﴾ أي : ويسقون - يعني الأبرار أيضا - في هذه الأكواب ﴿كَأْسًا﴾ أي : خمرًا، ﴿كَانَ مِزَاجُهَا زَنْجَبِيلا﴾ فتارة يُمزَج لهم الشراب بالكافور وهو بارد، وتارة بالزنجبيل وهو حار، ليعتدل الأمر، وهؤلاء يمزج لهم من هذا تارة ومن هذا تارة. وأما المقربون فإنهم يشربون من كل منهما صِرْفًا، كما قاله قتادة وغير واحد.",
+     "english": "His saying: {76:17} That is, they too, meaning the righteous, will be given to drink in these cups {76:17:32-47}, that is, wine, {76:17:48-74}. At one time the drink will be mixed for them with camphor, which is cool, and at another with ginger, which is hot, so that it is balanced. For these people it is mixed at times from this and at times from that. As for those who are brought near [to Allah], they drink from each of the two pure and unmixed, as Qatadah and others said.",
+     "source_entry": "76:17",
+     "volume": 8,
+     "pages": [
+      292
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:18",
+   "passages": [
+    {
+     "arabic": "وقد تقدم قوله :﴿عَيْنًا يَشْرَبُ بِهَا عِبَادُ اللَّهِ﴾ وقال هاهنا :﴿عَيْنًا فِيهَا تُسَمَّى سَلْسَبِيلا﴾ أي : الزنجبيل عين في الجنة تسمى سلسبيلا. قال عكرمة : اسم عين في الجنة. وقال مجاهد : سميت بذلك لسلاسة سيلها وحِدّة جَريها. وقال قتادة :﴿عَيْنًا فِيهَا تُسَمَّى سَلْسَبِيلا﴾ عين سَلِسَة مُستَقِيد ماؤها. وحكى ابنُ جرير عن بعضهم أنها سميت بذلك لسلاستها في الحَلْق. واختار هو أنها تَعُمّ ذلك كلَّه، وهو كما قال.",
+     "english": "His saying came before: {76:6:0-62} Here He said: {76:18} That is, the ginger is a spring in the Garden called Salsabil. 'Ikrimah said: It is the name of a spring in the Garden. Mujahid said: It was given this name because it flows smoothly and runs swiftly. Qatadah said: {76:18}: a smooth spring, whose water is easily led. Ibn Jarir related from some that it was given this name because it goes smoothly down the throat. He himself chose the view that it takes in all of that, and it is as he said.",
+     "source_entry": "76:18",
+     "volume": 8,
+     "pages": [
+      292
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:19",
+   "passages": [
+    {
+     "arabic": "وقوله تعالى :﴿وَيَطُوفُ عَلَيْهِمْ وِلْدَانٌ مُخَلَّدُونَ إِذَا رَأَيْتَهُمْ حَسِبْتَهُمْ لُؤْلُؤًا مَنْثُورًا﴾ أي : يطوف على أهل الجنة للخدْمَة ولدانٌ من ولدان الجنة ﴿مُخَلَّدُونَ﴾ أي : على حالة واحدة مخلدون عليها، لا يتغيرون عنها، لا تزيد أعمارهم عن تلك السن. ومن فسرهم بأنهم مُخَرّصُونَ في آذانهم الأقرطة، فإنما عبر عن المعنى بذلك ؛ لأن الصغير هو الذي يليق له ذلك دون الكبير.",
+     "english": "His saying, the Exalted: {76:19} That is, boys from the boys of the Garden will go around among the people of the Garden to serve them. {76:19:43-55}: that is, they stay in one state forever and do not change from it. They do not grow older than that age. Those who explained them as wearing earrings in their ears only expressed the meaning in that way, because it is the young whom that suits, not the old.",
+     "source_entry": "76:19",
+     "volume": 8,
+     "pages": [
+      292
+     ]
+    },
+    {
+     "arabic": "وقوله :﴿إِذَا رَأَيْتَهُمْ حَسِبْتَهُمْ لُؤْلُؤًا مَنْثُورًا﴾ أي : إذا رأيتهم في انتشارهم في قضاء حوائج السادة، وكثرتهم، وصباحة وجوههم، وحسن ألوانهم وثيابهم وحليهم، حسبتهم لؤلؤا منثورا. ولا يكون في التشبيه أحسن من هذا، ولا في المنظر أحسن من اللؤلؤ المنثور على المكان الحسن.",
+     "english": "His saying: {76:19:57-132} That is, when you see them spread out to meet the needs of their masters, how many they are, how bright their faces are, and how beautiful their colors, their clothes and their ornaments are, you would think them scattered pearls. There is no likeness more beautiful than this, and no sight more beautiful than pearls scattered over a beautiful place.",
+     "source_entry": "76:20",
+     "volume": 8,
+     "pages": [
+      292
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Every one of the people of the Garden has a thousand servants (from 'Abdullah ibn 'Amr)",
+     "why": "the grade that was found, sahih from Al-Albani, is for a wording about the lowest in rank of the people of the Garden, not about every one of them",
+     "source": "Ibn Kathir, same passage; Sahih at-Targhib 3705 on surahquran.com/Hadith-62949.html"
+    }
+   ]
+  },
+  {
+   "ayah": "76:20",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَإِذَا رَأَيْتَ﴾ أي : وإذا رأيت يا محمد، ﴿ثَمَّ﴾ أي : هناك، يعني في الجنة ونعيمها وسَعَتها وارتفاعها وما فيها من الحَبْرَة والسرور، ﴿رَأَيْتَ نَعِيمًا وَمُلْكًا كَبِيرًا﴾ أي : مملكةً لله هُناك عظيمةً وسلطانًا باهرًا. وثبت في الصحيح أن الله تعالى يقول لآخر أهل النار خروجا منها، وآخر أهل الجنة دخولا إليها : إن لك مثلَ الدنيا وعشرة أمثالها.",
+     "english": "His saying: {76:20:0-17}: that is, when you look, O Muhammad, {76:20:18-37}: that is, at that place, meaning in the Garden, its bliss, its breadth, its height, and the delight and happiness in it, {76:20:39-79}: that is, a great kingdom that belongs to Allah there, and dazzling authority. It is established in the Sahih that Allah, the Exalted, will say to the last of the people of the Fire to come out of it, who is the last of the people of the Garden to enter it: \"You have the like of the world and ten times its like.\"",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "76:20",
+     "volume": 8,
+     "pages": [
+      292
+     ]
+    },
+    {
+     "arabic": "فإذا كان هذا عطاؤه تعالى لأدنى من يكون في الجنة، فما ظنك بما هو أعلى منزلة، وأحظى عنده تعالى.",
+     "english": "If this is what the Exalted gives to the lowest of those who are in the Garden, then what do you think of the one who is higher in rank and more favored with Him, the Exalted?",
+     "left_out_before": "a hadith from Ibn 'Umar about how far the lowest of the people of the Garden sees, not used here",
+     "source_entry": "76:20",
+     "volume": 8,
+     "pages": [
+      292
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "6571",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6571"
+      }
+     ],
+     "match": "The same words, in the hadith of Ibn Mas'ud about the last person to leave the Fire."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "186a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 186a"
+      }
+     ],
+     "match": "The same hadith of Ibn Mas'ud."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"The lowest in rank of the people of the Garden looks over his kingdom for a journey of two thousand years\" (from Ibn 'Umar)",
+     "why": "the like of it at at-Tirmidhi, through the same narrator, Thuwayr, is graded weak",
+     "source": "Ahmad Shakir, Al-Albani and Zubair Ali Zai on at-Tirmidhi 2553"
+    },
+    {
+     "what": "A man from Abyssinia asks whether he will be with the Prophet ﷺ in the Garden, and dies on hearing this surah (from Ibn 'Umar)",
+     "why": "Ibn Kathir calls it a very strange hadith",
+     "source": "Ibn Kathir, same passage, from at-Tabarani"
+    }
+   ]
+  },
+  {
+   "ayah": "76:21",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿عَالِيَهُمْ ثِيَابُ سُنْدُسٍ خُضْرٌ وَإِسْتَبْرَقٌ﴾ أي : لباس أهل الجنة فيها الحرير، ومنه سندس، وهو رفيع الحرير كالقمصان ونحوها مما يلي أبدانهم، والإستبرق منه ما فيه بريق ولمعان، وهو مما يلي الظاهر، كما هو المعهود في اللباس ﴿وَحُلُّوا أَسَاوِرَ مِنْ فِضَّةٍ﴾ وهذه صفة الأبرار، وأما المقربون فكما قال :﴿يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِنْ ذَهَبٍ وَلُؤْلُؤًا وَلِبَاسُهُمْ فِيهَا حَرِيرٌ﴾ [الحج: ٢٣] ولما ذكر تعالى زينة الظاهر بالحرير والحلي قال بعده :﴿وَسَقَاهُمْ رَبُّهُمْ شَرَابًا طَهُورًا﴾ أي : طهر بواطنهم من الحَسَد والحقد والغل والأذى وسائر الأخلاق الرّديَّة",
+     "english": "His saying: {76:21:0-82} That is, the clothing of the people of the Garden in it is silk. Some of it is {76:21|~sundus} [the word behind {76:21:60-69}], which is fine silk, for shirts and the like, worn next to their bodies. {76:21|~Istabraq} [the word behind {76:21:74-81}] is the kind that has gleam and shine, and it is worn on the outside, as is usual in clothing. {76:21:83-132}: this describes the righteous. As for those who are brought near [to Allah], it is as He said: {22:23:104-207} After the Exalted mentioned the outward adornment of silk and jewelry, He said: {76:21:134-181}: that is, He purified their inner selves from envy, hatred, rancor, harm and all other bad traits.",
+     "source_entry": "76:21",
+     "volume": 8,
+     "pages": [
+      293
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The people of the Garden find two springs at its gate, drink from one and wash in the other (from 'Ali)",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "76:22",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿إِنَّ هَذَا كَانَ لَكُمْ جَزَاءً وَكَانَ سَعْيُكُمْ مَشْكُورًا﴾ أي : يقال لهم ذلك تكريما لهم وإحسانا إليهم كقوله :﴿كُلُوا وَاشْرَبُوا هَنِيئًا بِمَا أَسْلَفْتُمْ فِي الأيَّامِ الْخَالِيَةِ﴾ [الحاقة: ٢٤] وكقوله :﴿وَنُودُوا أَنْ تِلْكُمُ الْجَنَّةُ أُورِثْتُمُوهَا بِمَا كُنْتُمْ تَعْمَلُونَ﴾ [الأعراف: ٤٣] وقوله :﴿وَكَانَ سَعْيُكُمْ مَشْكُورًا﴾ أي : جزاكم الله على القليل بالكثير.",
+     "english": "His saying: {76:22} That is, this will be said to them to honor them and to be good to them, as in His saying: {69:24} It is also like His saying: {7:43:305-410} His saying: {76:22:58-94}: that is, Allah has rewarded you with much for little.",
+     "source_entry": "76:22",
+     "volume": 8,
+     "pages": [
+      293
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:23",
+   "passages": [
+    {
+     "arabic": "﴿إِنَّا نَحْنُ نزلْنَا عَلَيْكَ الْقُرْآنَ تَنزيلا",
+     "english": "{76:23}",
+     "source_entry": "76:23",
+     "volume": 8,
+     "pages": [
+      293
+     ]
+    },
+    {
+     "arabic": "يَقُولُ تَعَالَى مُمْتَنًّا عَلَى رَسُولِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمَا نَزَّلَهُ عَلَيْهِ مِنَ الْقُرْآنِ الْعَظِيمِ تَنْزِيلًا",
+     "english": "The Exalted says this, reminding His Messenger ﷺ of His favor to him in sending down to him the mighty Qur'an, part by part.",
+     "left_out_before": "the ayahs that follow",
+     "source_entry": "76:26",
+     "volume": 8,
+     "pages": [
+      294
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:24",
+   "passages": [
+    {
+     "arabic": "﴿فَاصْبِرْ لِحُكْمِ رَبِّكَ﴾أي : كما أكرمتُكَ بما أنزلتُ عليك، فاصبر على قضائه وقَدَره، واعلم أنه سَيُدَبرك بحسن تدبيره، ﴿وَلا تُطِعْ مِنْهُمْ آثِمًا أَوْ كَفُورًا﴾ أي : لا تطع الكافرين والمنافقين إن أرادوا صَدّك عما أنزل إليك بل بَلّغ ما أنزل إليك من ربك، وتوكل على الله ؛ فإن الله يعصمك من الناس. فالآثم هو الفاجر في أفعاله، والكفور هو الكافر بقلبه.",
+     "english": "{76:24:0-43}: that is, as I have honored you by what I sent down to you, be patient with what He has decided and decreed, and know that He will take care of you with the best care. {76:24:44-112}: that is, do not obey the disbelievers and the hypocrites if they want to turn you away from what was sent down to you. Rather, convey what was sent down to you from your Lord, and put your trust in Allah, for Allah will protect you from the people. The sinner is the one who does wicked deeds, and the ungrateful one is the one who disbelieves in his heart.",
+     "source_entry": "76:24",
+     "volume": 8,
+     "pages": [
+      294
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:25",
+   "passages": [
+    {
+     "arabic": "﴿وَاذْكُرِ اسْمَ رَبِّكَ بُكْرَةً وَأَصِيلا﴾ أي : أولَ النهار وآخره.",
+     "english": "{76:25} That is, at the beginning of the day and at its end.",
+     "source_entry": "76:25",
+     "volume": 8,
+     "pages": [
+      294
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:26",
+   "passages": [
+    {
+     "arabic": "﴿وَمِنَ اللَّيْلِ فَاسْجُدْ لَهُ وَسَبِّحْهُ لَيْلا طَوِيلا﴾ كَقَوْلِهِ: ﴿وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَكَ عَسَى أَنْ يَبْعَثَكَ رَبُّكَ مَقَامًا مَحْمُودًا﴾ [الْإِسْرَاءِ: ٧٩] وَكَقَوْلِهِ: ﴿يَا أَيُّهَا الْمُزَّمِّلُ قُمِ اللَّيْلَ إِلا قَلِيلا نِصْفَهُ أَوِ انْقُصْ مِنْهُ قَلِيلا أَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْآنَ تَرْتِيلا﴾",
+     "english": "{76:26} This is like His saying: {17:79} It is also like His saying: {73:1} {73:2} {73:3} {73:4}",
+     "source_entry": "76:26",
+     "volume": 8,
+     "pages": [
+      294
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:27",
+   "passages": [
+    {
+     "arabic": "ثم قال : منكرًا على الكفار ومن أشبههم في حُبّ الدنيا والإقبال عليها والانصباب إليها، وترك الدار الآخرة وراء ظهورهم :﴿إِنَّ هَؤُلاءِ يُحِبُّونَ الْعَاجِلَةَ وَيَذَرُونَ وَرَاءَهُمْ يَوْمًا ثَقِيلا﴾ يعني : يوم القيامة.",
+     "english": "Then He said, reproaching the disbelievers, and those who are like them in loving this world, turning to it and throwing themselves into it, and leaving the abode of the Hereafter behind their backs: {76:27} It means the Day of Resurrection.",
+     "source_entry": "76:27",
+     "volume": 8,
+     "pages": [
+      294
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:28",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿نَحْنُ خَلَقْنَاهُمْ وَشَدَدْنَا أَسْرَهُمْ﴾ قال ابن عباس، ومجاهد، وغير واحد : يعني خَلْقَهم. ﴿وَإِذَا شِئْنَا بَدَّلْنَا أَمْثَالَهُمْ تَبْدِيلا﴾ أي : وإذا شئنا بعثناهم يوم القيامة، وبَدلناهم فأعدناهم خلقا جديدا. وهذا استدلال بالبداءة على الرجعة. وقال ابن زيد، وابن جرير :﴿وَإِذَا شِئْنَا بَدَّلْنَا أَمْثَالَهُمْ تَبْدِيلا﴾ [ أي ] : وإذا شئنا أتينا بقوم آخرين غيرهم، كقوله :﴿إِنْ يَشَأْ يُذْهِبْكُمْ أَيُّهَا النَّاسُ وَيَأْتِ بِآخَرِينَ وَكَانَ اللَّهُ عَلَى ذَلِكَ قَدِيرًا﴾ [النساء: ١٣٣] وكقوله :﴿إِنْ يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍ جَدِيدٍ وَمَا ذَلِكَ عَلَى اللَّهِ بِعَزِيزٍ﴾ [ إبراهيم : ١٩، ٢٠، وفاطر ١٦، ١٧ ].",
+     "english": "Then He said: {76:28:0-49} Ibn 'Abbas, Mujahid and others said: it means their creation. {76:28:51-127} That is, when We will, We raise them on the Day of Resurrection, and We change them and bring them back as a new creation. This gives the first creation as proof of the return [to life]. [A second view:] Ibn Zayd and Ibn Jarir said of {76:28:51-126}: that is, when We will, We bring another people in their place, as in His saying: {4:133} It is also like His saying: {14:19:92-156} {14:20}",
+     "source_entry": "76:28",
+     "volume": 8,
+     "pages": [
+      294
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:29",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿إِنَّ هَذِهِ﴾ يعنى : هذه السورة ﴿تَذْكِرَةٌ فَمَنْ شَاءَ اتَّخَذَ إِلَى رَبِّهِ سَبِيلا﴾ أي طريقا ومسلكا، أي : من شاء اهتدى بالقرآن، كقوله :﴿وَمَاذَا عَلَيْهِمْ لَوْ آمَنُوا بِاللَّهِ وَالْيَوْمِ الآخِرِ وَأَنْفَقُوا مِمَّا رَزَقَهُمُ اللَّهُ وَكَانَ اللَّهُ بِهِمْ عَلِيمًا﴾ [النساء: ٣٩].",
+     "english": "Then the Exalted said: {76:29:0-12}, meaning this surah, {76:29:13-71} That is, a road and a path. It means: whoever wills is guided by the Qur'an, as in His saying: {4:39}",
+     "source_entry": "76:29",
+     "volume": 8,
+     "pages": [
+      294
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:30",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿وَمَا تَشَاءُونَ إِلا أَنْ يَشَاءَ اللَّهُ﴾ أي : لا يقدر أحد أن يَهدي نفسه، ولا يدخل في الإيمان ولا يجر لنفسه نفعًا، ﴿إِلا أَنْ يَشَاءَ اللَّهُ إِنَّ اللَّهَ كَانَ عَلِيمًا حَكِيمًا﴾ أي : عليم بمن يستحق الهداية فَيُيَسّرها له، ويقيض له أسبابها، ومن يستحق الغواية فيصرفه عن الهدى، وله الحكمة البالغة، والحجة الدامغة ؛ ولهذا قال تعالى :﴿إِنَّ اللَّهَ كَانَ عَلِيمًا حَكِيمًا﴾",
+     "english": "Then He said: {76:30:0-44} That is, no one is able to guide himself, or to enter into faith, or to bring any good to himself, {76:30:20-84} That is, He knows who deserves guidance, so He makes it easy for him and provides for him the means to it, and He knows who deserves to go astray, so He turns him away from guidance. His is the perfect wisdom and the overwhelming proof. That is why the Exalted said: {76:30:45-84}",
+     "source_entry": "76:30",
+     "volume": 8,
+     "pages": [
+      295
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "76:31",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿يُدْخِلُ مَنْ يَشَاءُ فِي رَحْمَتِهِ وَالظَّالِمِينَ أَعَدَّ لَهُمْ عَذَابًا أَلِيمًا﴾ أي : يهدي من يشاء ويضل من يشاء، ومن يهده فلا مضل له، ومن يضلل فلا هادي له.",
+     "english": "Then He said: {76:31} That is, He guides whom He wills and leads astray whom He wills. Whoever He guides, no one can lead him astray, and whoever He leads astray, no one can guide him.",
+     "source_entry": "76:31",
+     "volume": 8,
+     "pages": [
+      295
+     ]
+    }
+   ]
+  }
+ ]
+}

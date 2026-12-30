@@ -1,0 +1,981 @@
+{
+ "surah": 89,
+ "ayahs": [
+  {
+   "ayah": "89:1",
+   "passages": [
+    {
+     "arabic": "﴿وَالْفَجْرِ",
+     "english": "{89:1}",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      390
+     ]
+    },
+    {
+     "arabic": "أَمَّا الْفَجْرُ فَمَعْرُوفٌ، وَهُوَ: الصُّبْحُ. قَالَهُ عَلَيٌّ، وَابْنُ عَبَّاسٍ، وَمُجَاهِدٌ، وَعِكْرِمَةُ، وَالسُّدِّيُّ. وَعَنْ مَسْرُوقٍ، وَمُجَاهِدٍ، وَمُحَمَّدِ بْنِ كَعْبٍ: الْمُرَادُ بِهِ فَجْرُ يَوْمِ النَّحْرِ خَاصَّةً، وَهُوَ خَاتِمَةُ اللَّيَالِي الْعَشْرِ. وَقِيلَ: الْمُرَادُ بِذَلِكَ الصَّلَاةُ الَّتِي تُفْعَلُ عِنْدَهُ، كَمَا قَالَهُ عِكْرِمَةُ. وَقِيلَ: الْمُرَادُ بِهِ جَمِيعُ النَّهَارِ. وَهُوَ رِوَايَةٌ عَنِ ابْنِ عَبَّاسٍ.",
+     "english": "{89:1:3-11} is well known: it is the morning. 'Ali, Ibn 'Abbas, Mujahid, 'Ikrimah and as-Suddi said it. From Masruq, Mujahid and Muhammad ibn Ka'b: What is meant is only the dawn of the Day of Sacrifice, which is the end of the ten nights. It is also said that what is meant is the prayer that is done at that time, as 'Ikrimah said. And it is said that what is meant is the whole day. That is a report from Ibn 'Abbas.",
+     "left_out_before": "the ayahs that follow",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      390
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:2",
+   "passages": [
+    {
+     "arabic": "وَلَيَالٍ عَشْرٍ",
+     "english": "{89:2}",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      390,
+      391
+     ]
+    },
+    {
+     "arabic": "وَاللَّيَالِي الْعَشْرُ: الْمُرَادُ بِهَا عَشَرُ ذِي الْحِجَّةِ. كَمَا قَالَهُ ابْنُ عَبَّاسٍ، وَابْنُ الزُّبَيْرِ، وَمُجَاهِدٌ، وَغَيْرُ وَاحِدٍ مِنَ السَّلَفِ وَالْخَلَفِ.",
+     "english": "What is meant by the {89:2:9-19} is the ten of Dhul-Hijjah, as Ibn 'Abbas, Ibn az-Zubayr, Mujahid and more than one of the early and later scholars said.",
+     "left_out_before": "the ayahs that follow, and the explanation of the dawn",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      390
+     ]
+    },
+    {
+     "arabic": "وَقَدْ ثَبَتَ فِي صَحِيحِ الْبُخَارِيِّ، عَنِ ابْنِ عَبَّاسٍ مَرْفُوعًا: \"مَا مِنْ أَيَّامٍ الْعَمَلُ الصَّالِحُ أَحَبُّ إِلَى اللَّهِ فِيهِنَّ مِنْ هَذِهِ الْأَيَّامِ\" -يَعْنِي عَشَرَ ذِي الْحِجَّةِ -قَالُوا: وَلَا الْجِهَادُ فِي سَبِيلِ اللَّهِ؟ قَالَ: \"وَلَا الْجِهَادُ فِي سَبِيلِ اللَّهِ، إِلَّا رَجُلًا خَرَجَ بِنَفْسِهِ وَمَالِهِ، ثُمَّ لَمْ يَرْجِعُ مِنْ ذَلِكَ بِشَيْءٍ\"",
+     "english": "It is established in Sahih al-Bukhari, from Ibn 'Abbas, from the Prophet ﷺ: \"There are no days in which righteous deeds are dearer to Allah than these days\", meaning the ten [days] of Dhul-Hijjah. They said: \"Not even jihad in the way of Allah?\" He said: \"Not even jihad in the way of Allah, except for a man who went out with himself and his wealth, and then came back with nothing of that.\"",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      390
+     ]
+    },
+    {
+     "arabic": "وَقِيلَ: الْمُرَادُ بِذَلِكَ الْعَشْرُ الْأَوَّلُ مِنَ الْمُحَرَّمِ، حكاه أبو جعفر ابن جَرِيرٍ وَلَمْ يَعْزُهُ إِلَى أَحَدٍ وَقَدْ رَوَى أَبُو كُدَيْنة، عَنْ قَابُوسُ بْنُ أَبِي ظِبْيان، عَنْ أَبِيهِ، عَنْ ابْنِ عَبَّاسٍ: ﴿وَلَيَالٍ عَشْرٍ﴾ قَالَ: هُوَ الْعَشْرُ الْأَوَّلُ مِنْ رَمَضَانَ. وَالصَّحِيحُ الْقَوْلُ الْأَوَّلُ",
+     "english": "It is also said that what is meant is the first ten of Muharram. Abu Ja'far Ibn Jarir reported this and did not say whose view it is. Abu Kudaynah narrated from Qabus ibn Abi Zabyan, from his father, from Ibn 'Abbas: {89:2:9-19}: they are the first ten of Ramadan. The right view is the first.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      391
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sunan Abi Dawud",
+     "number": "2438",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 2438"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 2438"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 2438"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih bukhari (969)",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 2438"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "969",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 969"
+      }
+     ],
+     "match": "The same report in other words."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"The ten are the ten of al-Adha, the odd is the day of 'Arafah, and the even is the Day of Sacrifice\" (from Jabir)",
+     "why": "Ibn Kathir finds it objectionable as words of the Prophet ﷺ",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "89:3",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَالشَّفْعِ وَالْوَتْرِ﴾",
+     "english": "His saying: {89:3}",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      391
+     ]
+    },
+    {
+     "arabic": "الْوَتْرَ يَوْمُ عَرَفَةَ، لِكَوْنِهِ التَّاسِعَ، وَأَنَّ الشَّفْعَ يَوْمُ النَّحْرِ لِكَوْنِهِ الْعَاشِرَ. وَقَالَهُ ابْنُ عَبَّاسٍ، وَعِكْرِمَةُ، وَالضَّحَّاكُ أَيْضًا.",
+     "english": "[The first view is that] the odd is the day of 'Arafah, because it is the ninth, and the even is the Day of Sacrifice, because it is the tenth. Ibn 'Abbas, 'Ikrimah and ad-Dahhak also said it.",
+     "left_out_before": "a mention of the report that is not used here",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      391
+     ]
+    },
+    {
+     "arabic": "سَمِعَ ابْنَ الزُّبَيْرِ يَقُولُ: الشَّفْعُ أَوْسَطُ أَيَّامِ التَّشْرِيقِ، وَالْوَتْرُ آخِرُ أَيَّامِ التَّشْرِيقِ.",
+     "english": "[A third view:] [Muhammad ibn al-Murtafi'] heard Ibn az-Zubayr say: The even is the middle of the days of at-Tashriq [the three days after the Day of Sacrifice], and the odd is the last of them.",
+     "left_out_before": "a second view, another report from Ibn az-Zubayr, and the names of the narrators",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      391
+     ]
+    },
+    {
+     "arabic": "وَفِي الصَّحِيحَيْنِ مِنْ رِوَايَةِ أَبِي هُرَيرة، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"إِنْ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا، مِائَةٌ إِلَّا وَاحِدًا، مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ، وهو وتر يحب الوتر\"",
+     "english": "In the two Sahihs, in the narration of Abu Hurayrah, from the Messenger of Allah ﷺ: \"Allah has ninety-nine names, one hundred less one. Whoever keeps count of them enters Paradise. He is witr [One, an odd number], and He loves what is odd in number.\"",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      391
+     ]
+    },
+    {
+     "arabic": "قَوْلٌ رَابِعٌ: قَالَ الْحَسَنُ الْبَصْرِيُّ، وَزَيْدُ بْنُ أَسْلَمَ: الْخَلْقُ كُلُّهُمْ شَفْعٌ، وَوِتْرٌ، أَقْسَمَ تَعَالَى بِخَلْقِهِ. وَهُوَ رِوَايَةٌ عَنْ مُجَاهِدٍ، وَالْمَشْهُورُ عَنْهُ الأول.",
+     "english": "A fourth view: Al-Hasan al-Basri and Zayd ibn Aslam said: All of creation is even and odd. The Exalted swore by His creation. This is also reported from Mujahid, but the better-known report from him is the first.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      391
+     ]
+    },
+    {
+     "arabic": "عَنْ مُجَاهِدٍ: ﴿وَالشَّفْعِ وَالْوَتْرِ﴾ قَالَ: الشَّفْعُ الزَّوْجُ، وَالْوَتْرُ: اللَّهُ عَزَّ وَجَلَّ. وَقَالَ أَبُو عَبْدِ اللَّهِ، عَنْ مُجَاهِدٍ: اللَّهُ الْوَتْرُ، وَخَلْقُهُ الشَّفْعُ، الذَّكَرُ وَالْأُنْثَى.",
+     "english": "[A fifth view:] From Mujahid: {89:3:9-38}: He said: The even is the pair, and the odd is Allah, the Mighty and Majestic. Abu 'Abdullah said, from Mujahid: Allah is the odd [the One], and His creation is the even: the male and the female.",
+     "left_out_before": "a report with a chain that is not used, a saying with no name that the even is the dawn prayer and the odd is the Maghrib prayer, and the names of the narrators",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      392
+     ]
+    },
+    {
+     "arabic": "وَقَالَ ابْنُ أَبِي نَجِيح، عَنْ مُجَاهِدٍ قَوْلُهُ: ﴿وَالشَّفْعِ وَالْوَتْرِ﴾ كُلُّ شَيْءٍ خَلَقَهُ اللَّهُ شَفْعٌ، السَّمَاءُ وَالْأَرْضُ، وَالْبَرُّ وَالْبَحْرُ، وَالْجِنُّ وَالْإِنْسُ، وَالشَّمْسُ وَالْقَمَرُ، وَنَحْوُ هَذَا. وَنَحَا مُجَاهِدٌ فِي هَذَا مَا ذَكَرُوهُ فِي قَوْلِهِ تَعَالَى: ﴿وَمِنْ كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ﴾ [الذَّارِيَاتِ: ٤٩] أَيْ: لِتَعْلَمُوا أَنَّ خَالِقَ الْأَزْوَاجِ وَاحِدٌ.",
+     "english": "Ibn Abi Najih said, from Mujahid, about His saying: {89:3:9-38}: Everything that Allah created is in pairs: the heaven and the earth, the land and the sea, the jinn and mankind, the sun and the moon, and the like. In this Mujahid followed what they said about the saying of the Exalted: {51:49}: that is, so that you know that the Creator of the pairs is One.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      392
+     ]
+    },
+    {
+     "arabic": "قَالَ أَبُو الْعَالِيَةِ، وَالرَّبِيعُ بْنُ أَنَسٍ، وَغَيْرُهُمَا: هِيَ الصَّلَاةُ، مِنْهَا شَفْعٌ كَالرُّبَاعِيَّةِ وَالثُّنَائِيَّةِ، وَمِنْهَا وَتْرٌ كَالْمَغْرِبِ، فَإِنَّهَا ثَلَاثٌ، وَهِيَ وَتْرُ النَّهَارِ. وَكَذَلِكَ صَلَاةُ الْوِتْرِ فِي آخِرِ التَّهَجُّدِ مِنَ اللَّيْلِ.",
+     "english": "Abu al-'Aliyah, ar-Rabi' ibn Anas and others said: [What is meant] is the prayer. Some of it is even, like the prayers of four and of two, and some of it is odd, like Maghrib, which is three and is the witr of the day. So too is the Witr prayer at the end of the night prayer.",
+     "left_out_before": "a sixth view, that numbers are meant, and a seventh with a report that is not used here",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      392
+     ]
+    },
+    {
+     "arabic": "وَلَمْ يَجْزِمِ ابْنُ جَرِيرٍ بِشَيْءٍ مِنْ هَذِهِ الْأَقْوَالِ فِي الشَّفْعِ وَالْوَتْرِ.",
+     "english": "Ibn Jarir did not settle on any of these views on the even and the odd.",
+     "left_out_before": "reports on this from 'Imran ibn Husayn",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      393
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2677b",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2677b"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "6410",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6410"
+      }
+     ],
+     "match": "The same report in other words."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"The odd is the day of 'Arafah, and the even is the Day of Sacrifice\", and \"The even is the two days, and the odd is the third day\" (both from Jabir)",
+     "why": "Ibn Kathir finds the first objectionable as words of the Prophet ﷺ, and says that the second goes against it",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"It is the prayer. Some of it is even and some of it is odd\" (from 'Imran ibn Husayn)",
+     "why": "graded weak",
+     "source": "Shakir, al-Albani and Zubair Ali Zai on at-Tirmidhi 3342"
+    }
+   ],
+   "to_check": [
+    "\"The better-known report from him is the first\": which view is meant by \"the first\"? For a reader of Arabic."
+   ]
+  },
+  {
+   "ayah": "89:4",
+   "passages": [
+    {
+     "arabic": "وَقَالَ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ: ﴿وَاللَّيْلِ إِذَا يَسْرِ﴾ حَتَّى يُذْهِبَ بَعْضُهُ بَعْضًا. وَقَالَ مُجَاهِدٌ، وَأَبُو الْعَالِيَةِ، وَقَتَادَةُ، وَمَالِكٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ وَابْنِ زَيْدٍ: ﴿وَاللَّيْلِ إِذَا يَسْرِ﴾ إِذَا سَارَ. وَهَذَا يُمْكِنُ حَمْلُهُ عَلَى مَا قَالَهُ ابْنُ عَبَّاسٍ، أَيْ: ذَهَبَ. ويحتمل أن يكون المراد إذا سار، أَيْ: أَقْبَلَ. وَقَدْ يُقَالُ: إِنَّ هَذَا أَنْسَبُ؛ لِأَنَّهُ فِي مُقَابَلَةِ قَوْلِهِ: ﴿وَالْفَجْرِ﴾ فَإِنَّ الْفَجْرَ هُوَ إِقْبَالُ النَّهَارِ وَإِدْبَارُ اللَّيْلِ، فَإِذَا حُمِلَ قَوْلُهُ: ﴿وَاللَّيْلِ إِذَا يَسْرِ﴾ عَلَى إِقْبَالِهِ كَانَ قَسَمًا بِإِقْبَالِ اللَّيْلِ وَإِدْبَارِ النَّهَارِ، وَبِالْعَكْسِ، كَقَوْلِهِ: ﴿وَاللَّيْلِ إِذَا عَسْعَسَ وَالصُّبْحِ إِذَا تَنَفَّسَ﴾",
+     "english": "'Abdullah ibn az-Zubayr said: {89:4}: until part of it takes away part of it. Mujahid, Abu al-'Aliyah and Qatadah said, and Malik from Zayd ibn Aslam, and Ibn Zayd: {89:4}: when it travels. This can be understood in the way that Ibn 'Abbas said [in a report whose chain is not used here], that is: it goes away. It can also mean: when it travels, that is, it comes. It may be said that this fits better, because it stands opposite His saying: {89:1}. The dawn is the coming of the day and the going of the night. If His saying {89:4} is taken as its coming, then it is an oath by the coming of the night and the going of the day, and the other way round, like His saying: {81:17} {81:18}",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      393,
+      394
+     ]
+    },
+    {
+     "arabic": "وَكَذَا قَالَ الضَّحَّاكُ: ﴿[وَاللَّيْلِ] إِذَا يَسْرِ﴾ أَيْ: يَجْرِي. وَقَالَ عِكْرِمَةُ: ﴿وَاللَّيْلِ إِذَا يَسْرِ﴾ يَعْنِي: لَيْلَةَ جَمْع.",
+     "english": "Ad-Dahhak also said: {89:4}: that is, it runs. 'Ikrimah said: {89:4}: it means the night of Jam' [Muzdalifah].",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      394
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Al-'Awfi from Ibn 'Abbas: \"when it goes away\"",
+     "why": "a chain that is not used. Ibn Kathir's own words above refer to it.",
+     "source": "the README's rule on chains"
+    }
+   ]
+  },
+  {
+   "ayah": "89:5",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿هَلْ فِي ذَلِكَ قَسَمٌ لِذِي حِجْرٍ﴾ أَيْ: لِذِي عَقْلٍ وَلُبٍّ وَحِجَا [وَدِينٍ] وَإِنَّمَا سُمِّيَ الْعَقْلُ حجْرًا لِأَنَّهُ يَمْنَعُ الْإِنْسَانَ مِنْ تَعَاطِي مَا لَا يَلِيقُ بِهِ مِنَ الْأَفْعَالِ وَالْأَقْوَالِ، وَمِنْهُ حجْرُ الْبَيْتِ لِأَنَّهُ يَمْنَعُ الطَّائِفَ مِنَ اللُّصُوقِ بِجِدَارِهِ الشَّامِيِّ. وَمِنْهُ حِجْرُ الْيَمَامَةِ، وحَجَرَ الْحَاكِمُ عَلَى فُلَانٍ: إِذَا مَنَعَهُ التَّصَرُّفَ، ﴿وَيَقُولُونَ حِجْرًا مَحْجُورًا﴾ [الْفُرْقَانِ: ٢٢]، كُلُّ هَذَا مِنْ قَبِيلٍ وَاحِدٍ، وَمَعْنًى مُتَقَارِبٍ، وَهَذَا الْقَسَمُ هُوَ بِأَوْقَاتِ الْعِبَادَةِ، وَبِنَفْسِ الْعِبَادَةِ مِنْ حَجٍّ وَصَلَاةٍ وَغَيْرِ ذَلِكَ مِنْ أَنْوَاعِ الْقُرَبِ الَّتِي يَتَقَرَّبُ بِهَا [إِلَيْهِ عِبَادُهُ] الْمُتَّقُونَ الْمُطِيعُونَ لَهُ، الْخَائِفُونَ مِنْهُ، الْمُتَوَاضِعُونَ لَدَيْهِ، الْخَاشِعُونَ لِوَجْهِهِ الْكَرِيمِ.",
+     "english": "His saying: {89:5} That is, for one who has reason, a mind, good sense and religion. Reason is called {89:5|~hijr} [the word behind {89:5:61-71}] because it keeps a person from doing and saying what does not suit him. From this comes the Hijr of the House [the Ka'bah], because it keeps the one who walks round it from touching its Syrian wall. From this too comes the Hijr of al-Yamamah, and the judge putting a {89:5|~hijr} on someone, when he stops him from dealing [with his wealth]. {25:22:115-144} All of this is of one kind, and close in meaning. This oath is by the times of worship, and by worship itself: Hajj, prayer and other kinds of acts that bring one near [to Allah]. By them His servants come near to Him: those who are mindful of Him and obey Him, who fear Him, who are humble before Him, and who are submissive before His noble Face.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      394
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:6",
+   "passages": [
+    {
+     "arabic": "وَلَمَّا ذَكَرَ هَؤُلَاءِ وَعِبَادَتَهُمْ وَطَاعَتَهُمْ قَالَ بَعْدَهُ: ﴿أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ﴾ وَهَؤُلَاءِ كَانُوا مُتَمَرِّدِينَ عُتَاةً جَبَّارِينَ، خَارِجِينَ عَنْ طَاعَتِهِ مُكَذِّبِينَ لِرُسُلِهِ، جَاحِدِينَ لِكُتُبِهِ. فَذَكَرَ تَعَالَى كَيْفَ أَهْلَكَهُمْ وَدَمَّرَهُمْ، وَجَعَلَهُمْ أَحَادِيثَ وعبَرا، فَقَالَ: ﴿أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ إِرَمَ ذَاتِ الْعِمَادِ﴾ وَهَؤُلَاءِ عَادٌ الْأَوْلَى، وَهُمْ أَوْلَادُ عَادِ بْنِ إِرَمَ بْنِ عَوص بْنِ سَامَ بْنِ نُوحٍ، قَالَهُ ابْنُ إِسْحَاقَ وَهُمُ الَّذِينَ بَعَثَ اللَّهُ فِيهِمْ رَسُولَهُ هُودًا، عَلَيْهِ السَّلَامُ، فَكَذَّبُوهُ وَخَالَفُوهُ، فَأَنْجَاهُ اللَّهُ مِنْ بَيْنِ أَظْهُرِهِمْ وَمَنْ آمَنُ مَعَهُ مِنْهُمْ، وَأَهْلَكَهُمْ بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ، ﴿سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَانِيَةَ أَيَّامٍ حُسُومًا فَتَرَى الْقَوْمَ فِيهَا صَرْعَى كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ فَهَلْ تَرَى لَهُمْ مِنْ بَاقِيَةٍ﴾ [الْحَاقَّةِ: ٧، ٨] وَقَدْ ذَكَرَ اللَّهُ قِصَّتَهُمْ فِي الْقُرْآنِ فِي غَيْرِ مَا مَوْضِعٍ، لِيَعْتَبِرَ بِمَصْرَعِهِمُ الْمُؤْمِنُونَ.",
+     "english": "When He had mentioned these [servants], their worship and their obedience, He said after it: {89:6} These were rebels, insolent and tyrants, who had left His obedience, denied His messengers and rejected His books. So the Exalted mentioned how He destroyed them and wiped them out, and made them into stories and lessons. He said: {89:6} {89:7} These are the first 'Aad. They are the children of 'Aad ibn Iram ibn 'Us ibn Sam ibn Nuh. Ibn Ishaq said it. They are the ones to whom Allah sent His messenger Hud, peace be upon him. They denied him and opposed him, so Allah saved him, and those of them who believed with him, from among them, and destroyed them with a violent, screaming wind: {69:7} {69:8} Allah has told their story in the Qur'an in more than one place, so that the believers take a lesson from their fall.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      394
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:7",
+   "passages": [
+    {
+     "arabic": "فَقَوْلُهُ تَعَالَى: ﴿إِرَمَ ذَاتِ الْعِمَادِ﴾ عَطْفُ بَيَانٍ؛ زِيَادَةُ تَعْرِيفٍ بِهِمْ. وَقَوْلُهُ: ﴿ذَاتِ الْعِمَادِ﴾ لِأَنَّهُمْ كَانُوا يَسْكُنُونَ بُيُوتَ الشِّعر الَّتِي تُرْفَعُ بِالْأَعْمِدَةِ الشِّدَادِ، وَقَدْ كَانُوا أَشَدَّ النَّاسِ فِي زَمَانِهِمْ خِلْقَةً وَأَقْوَاهُمْ بَطْشًا، وَلِهَذَا ذكَّرهم هُودٌ بِتِلْكَ النِّعْمَةِ وَأَرْشَدَهُمْ إِلَى أَنْ يَسْتَعْمِلُوهَا فِي طَاعَةِ رَبِّهِمُ الَّذِي خَلَقَهُمْ، فَقَالَ: ﴿وَاذْكُرُوا إِذْ جَعَلَكُمْ خُلَفَاءَ مِنْ بَعْدِ قَوْمِ نُوحٍ وَزَادَكُمْ فِي الْخَلْقِ بَسْطَةً فَاذْكُرُوا آلاءَ اللَّهِ [لَعَلَّكُمْ تُفْلِحُونَ]﴾",
+     "english": "The saying of the Exalted: {89:7} explains [who 'Aad were], to make them better known. His saying: {89:7:14-35} is because they lived in tents of hair that are raised on strong poles. In their time they were the strongest of people in body and the mightiest in power. This is why Hud reminded them of that favor and guided them to use it in obeying their Lord who created them. He said: {7:69:124-287}",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      394
+     ]
+    },
+    {
+     "arabic": "وَمَنْ زَعَمَ أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿إِرَمَ ذَاتِ الْعِمَادِ﴾ مَدِينَةٌ إِمَّا دِمَشْقُ، كَمَا رُوِيَ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ وَعِكْرِمَةَ، أَوِ إِسْكَنْدَرِيَّةُ كَمَا رُوي عَنِ القُرَظي أَوْ غَيْرُهُمَا، فَفِيهِ نَظَرٌ، فَإِنَّهُ كَيْفَ يَلْتَئِمُ الْكَلَامُ عَلَى هَذَا: ﴿أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ إِرَمَ ذَاتِ الْعِمَادِ﴾ إِنْ جَعَلَ ذَلِكَ بَدَلًا أَوْ عَطْفَ بَيَانٍ، فَإِنَّهُ لَا يَتَّسِقُ الْكَلَامُ حِينَئِذٍ. ثُمَّ الْمُرَادُ إِنَّمَا هُوَ الْإِخْبَارُ عَنْ إِهْلَاكِ الْقَبِيلَةِ الْمُسَمَّاةِ بِعَادٍ، وَمَا أَحَلَّ اللَّهُ بِهِمْ مِنْ بَأْسِهِ الَّذِي لَا يُرَد",
+     "english": "As for the one who claims that what is meant by His saying {89:7:0-35} is a city, either Damascus, as is reported from Sa'id ibn al-Musayyib and 'Ikrimah, or Alexandria, as is reported from al-Qurazi, or some other city: this is open to question. How would the words fit together then? {89:6} {89:7} If that [city] is taken to stand for ['Aad] or to explain them, the words do not agree. What is meant is only to tell of the destruction of the tribe called 'Aad, and of the punishment that Allah brought down on them, which cannot be turned back. [...]",
+     "left_out_before": "other sayings about the pillars",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      395
+     ]
+    },
+    {
+     "arabic": "وَإِنَّمَا نَبَّهْتُ عَلَى ذَلِكَ لِئَلَّا يُغْتَرَّ بِكَثِيرٍ مِمَّا ذَكَرَهُ جَمَاعَةٌ مِنَ الْمُفَسِّرِينَ عِنْدَ هَذِهِ الْآيَةِ، مِنْ ذِكْرِ مَدِينَةٍ يُقَالُ لَهَا: ﴿إِرَمَ ذَاتِ الْعِمَادِ﴾ مَبْنِيَّةٍ بِلَبِنِ الذَّهَبِ وَالْفِضَّةِ",
+     "english": "I have pointed this out only so that no one is deceived by much of what a group of commentators mention at this ayah, about a city called {89:7:7-35}, built with bricks of gold and silver. [...]",
+     "left_out_before": "the end of the sentence, that a city or a region is not meant",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      396
+     ]
+    },
+    {
+     "arabic": "فَإِنَّ هَذَا كُلَّهُ مِنْ خُرَافَاتِ الْإِسْرَائِيلِيِّينَ",
+     "english": "All of this is from the fables of the Israelites. [...]",
+     "left_out_before": "more of what is told about that city",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      396
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The story of the golden city of Iram and the man who found it ('Abdullah ibn Qilabah)",
+     "why": "Ibn Kathir rejects it: its chain is not authentic",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "89:8",
+   "passages": [
+    {
+     "arabic": "وَقَالَ هَاهُنَا: ﴿الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلادِ﴾ أَيِ: الْقَبِيلَةُ الَّتِي لَمْ يَخْلُقْ مِثْلَهَا فِي بِلَادِهِمْ، لِقُوَّتِهِمْ وَشِدَّتِهِمْ وَعِظَمِ تَرْكِيبِهِمْ.",
+     "english": "Here He said: {89:8} That is, the tribe whose like had not been created in their land, because of their strength, their might and their great build.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      395
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلادِ﴾ أَعَادَ ابْنُ زَيْدٍ الضميرَ عَلَى الْعِمَادِ؛ لِارْتِفَاعِهَا، وَقَالَ: بَنَوْا عُمُدا بِالْأَحْقَافِ لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ. وَأَمَّا قَتَادَةُ وَابْنُ جَرِيرٍ فَأَعَادَ الضَّمِيرَ عَلَى الْقَبِيلَةِ، أَيْ: لَمْ يَخْلُقْ مِثْلَ تِلْكَ الْقَبِيلَةِ فِي الْبِلَادِ، يَعْنِي فِي زَمَانِهِمْ. وَهَذَا الْقَوْلُ هُوَ الصَّوَابُ، وَقَوْلُ ابْنِ زَيْدٍ وَمَنْ ذَهَبَ مَذْهَبَهُ ضَعِيفٌ؛ لِأَنَّهُ لَوْ كَانَ أَرَادَ ذَلِكَ لَقَالَ: الَّتِي لَمْ يُعْمَلْ مِثْلُهَا فِي الْبِلَادِ، وَإِنَّمَا قَالَ: ﴿لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلادِ﴾",
+     "english": "His saying: {89:8} Ibn Zayd took this to be about the pillars, because of their height. He said: They built pillars in al-Ahqaf whose like had not been created in the land. Qatadah and Ibn Jarir took it to be about the tribe: that is, the like of that tribe had not been created in the land, meaning in their time. This view is the right one, and the view of Ibn Zayd and those who followed him is weak. If He had meant that, He would have said: \"whose like had not been made in the land.\" But He said: {89:8:18-52}.",
+     "left_out_before": "sayings about Iram and the pillars",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      395
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"One of them would come to a rock, carry it to a settlement and destroy them with it\" (from al-Miqdam)",
+     "why": "one narrator is not named",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "What Thawr ibn Zayd read in a document of \"Shaddad ibn 'Aad\"",
+     "why": "an old writing with no known origin",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "89:9",
+   "passages": [
+    {
+     "arabic": "﴿وَثَمُودَ الَّذِينَ جَابُوا الصَّخْرَ بِالْوَادِ﴾ يَعْنِي: يَقْطَعُونَ الصَّخْرَ بِالْوَادِي. قَالَ ابْنُ عَبَّاسٍ: يَنْحِتُونَهَا وَيَخْرِقُونَهَا. وَكَذَا قَالَ مُجَاهِدٌ، وَقَتَادَةُ، وَالضَّحَّاكُ، وَابْنُ زَيْدٍ.",
+     "english": "{89:9} It means that they cut the rocks in the valley. Ibn 'Abbas said: They carved them and made openings in them. Mujahid, Qatadah, ad-Dahhak and Ibn Zayd said the same.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      396
+     ]
+    },
+    {
+     "arabic": "وَقَالَ اللَّهُ تَعَالَى: ﴿وَتَنْحِتُونَ مِنَ الْجِبَالِ بُيُوتًا فَارِهِينَ﴾",
+     "english": "And Allah, the Exalted, said: {26:149}",
+     "left_out_before": "other uses of the same Arabic word",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      396
+     ]
+    },
+    {
+     "arabic": "وَقَالَ ابْنُ إِسْحَاقَ: كَانُوا عَرَبًا، وَكَانَ مَنْزِلُهُمْ بِوَادِي الْقُرَى.",
+     "english": "Ibn Ishaq said: They were Arabs, and their home was in Wadi al-Qura.",
+     "left_out_before": "two lines of poetry",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:10",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَفِرْعَوْنَ ذِي الأوْتَادِ﴾",
+     "english": "His saying: {89:10}",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    },
+    {
+     "arabic": "وَيُقَالُ: كَانَ فِرْعَوْنُ يُوتِدُ أَيْدِيَهُمْ وَأَرْجُلَهُمْ فِي أَوْتَادٍ مِنْ حَديد يُعَلِّقُهُمْ بِهَا. وَكَذَا قَالَ مُجَاهِدٌ: كَانَ يُوتِدُ النَّاسَ بِالْأَوْتَادِ. وَهَكَذَا قَالَ سَعِيدُ بْنُ جُبَيْرٍ، وَالْحَسَنُ، وَالسُّدِّيُّ.",
+     "english": "It is said: Pharaoh used to fix [people's] hands and feet to stakes of iron and hang them by them. Mujahid said the same: He used to fix people to stakes. Sa'id ibn Jubayr, al-Hasan and as-Suddi said this too.",
+     "left_out_before": "a saying with a chain that is not used",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    },
+    {
+     "arabic": "وَقَالَ قَتَادَةُ: بَلَغَنَا أَنَّهُ كَانَتْ لَهُ مَطَالٌّ وَمَلَاعِبٌ، يَلْعَبُ لَهُ تَحْتَهَا، مِنْ أَوْتَادٍ وَحِبَالٍ.",
+     "english": "Qatadah said: We were told that he had shades and places for games, made of stakes and ropes, and that people played for him under them.",
+     "left_out_before": "a detail that is not used here",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Al-'Awfi from Ibn 'Abbas: the stakes are the soldiers who made his rule firm",
+     "why": "a chain that is not used",
+     "source": "the README's rule on chains"
+    },
+    {
+     "what": "As-Suddi: he tied a man to stakes and dropped a great rock on him",
+     "why": "no chain and no grade",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Abu Rafi': he fixed his wife to four stakes and put a millstone on her back until she died",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "89:11",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿الَّذِينَ طَغَوْا فِي الْبِلادِ فَأَكْثَرُوا فِيهَا الْفَسَادَ﴾ أَيْ: تَمَرَّدُوا وَعَتَوْا وَعَاثُوا فِي الْأَرْضِ بِالْإِفْسَادِ وَالْأَذِيَّةِ لِلنَّاسِ",
+     "english": "His saying: {89:11} {89:12} That is, they rebelled, were insolent, and spread corruption and harm to people through the land.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:12",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿الَّذِينَ طَغَوْا فِي الْبِلادِ فَأَكْثَرُوا فِيهَا الْفَسَادَ﴾ أَيْ: تَمَرَّدُوا وَعَتَوْا وَعَاثُوا فِي الْأَرْضِ بِالْإِفْسَادِ وَالْأَذِيَّةِ لِلنَّاسِ",
+     "english": "His saying: {89:11} {89:12} That is, they rebelled, were insolent, and spread corruption and harm to people through the land.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:13",
+   "passages": [
+    {
+     "arabic": "﴿فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍ﴾ أَيْ: أَنْزَلَ عَلَيْهِمْ رِجْزًا مِنَ السَّمَاءِ، وَأَحَلَّ بِهِمْ عُقُوبَةً لَا يَرُدُّهَا عَنِ الْقَوْمِ الْمُجْرِمِينَ.",
+     "english": "{89:13} That is, He sent down on them a punishment from the heaven, and brought on them a penalty that He does not turn back from the criminal people.",
+     "source_entry": "89:1",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:14",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿إِنَّ رَبَّكَ لَبِالْمِرْصَادِ﴾ قال ابن عباس : يسمع ويرى. يعني : يرصد خلقه فيما يعملون، ويجازي كلا بسعيه في الدنيا والآخرة، وسيعرض الخلائق كلهم عليه، فيحكم فيهم بعدله، ويقابل كلا بما يستحقه. وهو المنزه عن الظلم والجور.",
+     "english": "His saying: {89:14} Ibn 'Abbas said: He hears and He sees. It means that He watches what His creatures do, and repays each for his effort in this world and the Hereafter. All creatures will be brought before Him. He will judge between them with His justice, and give each what he deserves. He is far above wrong and injustice.",
+     "source_entry": "89:14",
+     "volume": 8,
+     "pages": [
+      397
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"O Mu'adh, the believer is a prisoner of the truth ...\" (from Mu'adh ibn Jabal)",
+     "why": "Ibn Kathir calls it very odd and doubts that it is authentic; two of its narrators are unknown",
+     "source": "Ibn Kathir, same passage, quoting Ibn Abi Hatim"
+    },
+    {
+     "what": "Hell has seven bridges, where people are asked about prayer, trust and family ties (Ayfa' ibn 'Abd al-Kala'i)",
+     "why": "a preacher's words about the unseen, with no source given and no grade found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "89:15",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى مُنْكِرًا عَلَى الْإِنْسَانِ فِي اعْتِقَادِهِ إِذَا وَسَّعَ اللَّهُ عَلَيْهِ فِي الرِّزْقِ لِيَخْتَبِرَهُ فِي ذَلِكَ، فَيَعْتَقِدُ أَنَّ ذَلِكَ مِنَ اللَّهِ إِكْرَامٌ لَهُ وَلَيْسَ كَذَلِكَ، بَلْ هُوَ ابْتِلَاءٌ وَامْتِحَانٌ. كَمَا قَالَ تَعَالَى: ﴿أَيَحْسَبُونَ أَنَّمَا نُمِدُّهُمْ بِهِ مِنْ مَالٍ وَبَنِينَ نُسَارِعُ لَهُمْ فِي الْخَيْرَاتِ بَل لَا يَشْعُرُونَ﴾",
+     "english": "The Exalted rejects what man believes when Allah gives him plenty of provision to test him with it: he believes that this is an honor to him from Allah. It is not so. It is a trial and a test, as the Exalted said: {23:55} {23:56}",
+     "source_entry": "89:15",
+     "volume": 8,
+     "pages": [
+      398
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:16",
+   "passages": [
+    {
+     "arabic": "وَكَذَلِكَ فِي الْجَانِبِ الْآخَرِ إِذَا ابْتَلَاهُ وَامْتَحَنَهُ وضَيَّق عَلَيْهِ فِي الرِّزْقِ، يَعْتَقِدُ أَنَّ ذَلِكَ مِنَ اللَّهِ إِهَانَةٌ لَهُ. قَالَ اللَّهُ: ﴿كَلا﴾ أَيْ: لَيْسَ الْأَمْرُ كَمَا زَعَمَ، لَا فِي هَذَا وَلَا فِي هَذَا، فَإِنَّ اللَّهَ يُعْطِي الْمَالَ مَنْ يُحِبُّ وَمَنْ لَا يُحِبُّ، وَيُضَيِّقُ عَلَى مَنْ يُحِبُّ وَمَنْ لَا يُحِبُّ، وَإِنَّمَا الْمَدَارُ فِي ذَلِكَ عَلَى طَاعَةِ اللَّهِ فِي كُلٍّ مِنَ الْحَالَيْنِ، إِذَا كَانَ غَنِيًّا بِأَنْ يَشْكُرَ اللَّهَ عَلَى ذَلِكَ، وَإِذَا كَانَ فَقِيرًا بِأَنْ يَصْبِرَ.",
+     "english": "[Plenty is not in itself an honor from Allah.] In the same way, on the other side, {89:16:4-21} and tests him {89:16:22-49}, he believes that this is Allah humiliating him. Allah said: {89:17:0-3} That is, the matter is not as he claimed, neither in this nor in that. Allah gives wealth to those He loves and those He does not love, and He restricts [the provision of] those He loves and those He does not love. What matters in this is obeying Allah in both states: when he is rich, by thanking Allah for it, and when he is poor, by being patient.",
+     "source_entry": "89:15",
+     "volume": 8,
+     "pages": [
+      398
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:17",
+   "passages": [
+    {
+     "arabic": "قال الله :﴿كَلا﴾ أي : ليس الأمر كما زعم، لا في هذا ولا في هذا، فإن الله يعطي المال من يحب ومن لا يحب، ويضيق على من يحب ومن لا يحب، وإنما المدار في ذلك على طاعة الله في كل من الحالين، إذا كان غنيا بأن يشكر الله على ذلك، وإذا كان فقيرًا بأن يصبر. وقوله :﴿بَل لا تُكْرِمُونَ الْيَتِيمَ﴾ فيه أمر بالإكرام له",
+     "english": "Allah said: {89:17:0-3} That is, the matter is not as he claimed, neither in this nor in that [neither wealth nor poverty shows honor or humiliation]. Allah gives wealth to those He loves and those He does not love, and He restricts [the provision of] those He loves and those He does not love. What matters in this is obeying Allah in both states: when he is rich, by thanking Allah for it, and when he is poor, by being patient. His saying: {89:17:4-35} has in it a command to honor him.",
+     "source_entry": "89:17",
+     "volume": 8,
+     "pages": [
+      398
+     ]
+    },
+    {
+     "arabic": "أن رسول الله ﷺ قال :\" أنا وكافل اليتيم كهاتين في الجنة \". وقرن بين إصبعيه : الوسطى والتي تلي الإبهام.",
+     "english": "[Sahl ibn Sa'd narrated] that the Messenger of Allah ﷺ said: \"I and the one who takes care of an orphan will be like these two in Paradise\", and he put two of his fingers together: the middle one and the one next to the thumb.",
+     "left_out_before": "a report that is not used here, and the names of the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "89:17",
+     "volume": 8,
+     "pages": [
+      398
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sunan Abi Dawud",
+     "number": "5150",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 5150"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 5150"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 5150"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih bukhari (6005)",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 5150"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "5304",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 5304"
+      }
+     ],
+     "match": "The same report in other words."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"The best house among the Muslims is a house with an orphan who is treated well ...\" (from Abu Hurayrah)",
+     "why": "graded weak",
+     "source": "al-Albani, 'Abdul-Baqi, Shu'ayb al-Arna'ut and Zubair Ali Zai on Ibn Majah 3679"
+    }
+   ]
+  },
+  {
+   "ayah": "89:18",
+   "passages": [
+    {
+     "arabic": "﴿وَلا تَحَاضُّونَ عَلَى طَعَامِ الْمِسْكِينِ﴾ يعني : لا يأمرون بالإحسان إلى الفقراء والمساكين، ويحث بعضهم على بعض في ذلك،",
+     "english": "{89:18} It means that they do not tell people to be good to the poor and the needy, and do not urge one another to do it.",
+     "source_entry": "89:18",
+     "volume": 8,
+     "pages": [
+      399
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:19",
+   "passages": [
+    {
+     "arabic": "﴿وَتَأْكُلُونَ التُّرَاثَ﴾ يعني : الميراث ﴿أَكْلا لَمًّا﴾ أي : من أي جهة حصل لهم، من حلال أو حرام،",
+     "english": "{89:19:0-27}: it means what is left by the dead, {89:19:29-54}: that is, from whatever side it came to them, lawful or unlawful.",
+     "source_entry": "89:19",
+     "volume": 8,
+     "pages": [
+      399
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:20",
+   "passages": [
+    {
+     "arabic": "﴿وَتُحِبُّونَ الْمَالَ حُبًّا جَمًّا﴾ أي : كثيرا - زاد بعضهم : فاحشا.",
+     "english": "{89:20}: that is, a great deal. Some of them added: excessively.",
+     "source_entry": "89:20",
+     "volume": 8,
+     "pages": [
+      398,
+      399
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:21",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَمَّا يَقَعُ يَوْمَ الْقِيَامَةِ مِنَ الْأَهْوَالِ الْعَظِيمَةِ، فَقَالَ: ﴿كَلا﴾ أَيْ: حَقًّا ﴿إِذَا دُكَّتِ الأرْضُ دَكًّا دَكًّا﴾ أَيْ: وُطِئَتْ وَمُهِّدَتْ وَسُوِّيَتِ الْأَرْضُ وَالْجِبَالُ، وَقَامَ الْخَلَائِقُ مِنْ قُبُورِهِمْ لِرَبِّهِمْ",
+     "english": "The Exalted tells of the great terrors that will happen on the Day of Resurrection. He said: {89:21|~Kalla} [the word behind {89:21:0-3}]: that is, truly, {89:21:4-57}: that is, the earth and the mountains have been trodden down, smoothed and made level, and the creatures have risen from their graves for their Lord.",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      399
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:22",
+   "passages": [
+    {
+     "arabic": "﴿وَجَاءَ رَبُّكَ﴾ يعني : لفصل القضاء بين خلقه، وذلك بعد ما يستشفعون إليه بسيد ولد آدم على الإطلاق محمد ﷺ، بعدما يسألون أولي العزم من الرسل واحدًا بعد واحد، فكلهم يقول : لست بصاحب ذاكم، حتى تنتهي النوبة إلى محمد صلى الله عليه وسلم فيقول :\" أنا لها، أنا لها \". فيذهب فيشفع عند الله في أن يأتي لفصل القضاء فيشفعه الله في ذلك، وهي أول الشفاعات، وهي المقام المحمود كما تقدم بيانه في سورة \" سبحان \" فيجيء الرب تعالى لفصل القضاء كما يشاء، والملائكة يجيئون بين يديه صفوفا صفوفا.",
+     "english": "{89:22:0-22}: it means, to give judgment between His creatures. This is after they ask for the intercession of the master of all the children of Adam, Muhammad ﷺ, and after they have asked the messengers of firm resolve one after another. Each of them says: \"I am not the one for that.\" Then the turn comes to Muhammad ﷺ, and he says: \"I am for it, I am for it.\" So he goes and intercedes with Allah that He come to give judgment, and Allah accepts his intercession in that. It is the first of the intercessions, and it is the praised station, as was explained in Surat Subhan [surah 17]. Then the Lord, the Exalted, comes to give judgment as He wills, and the angels come before Him {89:22:39-53}.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "89:22",
+     "volume": 8,
+     "pages": [
+      399
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "7510",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 7510"
+      }
+     ],
+     "match": "Ibn Kathir only retells this report here. Al-Bukhari's text has \"I am for it\" once."
+    }
+   }
+  },
+  {
+   "ayah": "89:23",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَجِيءَ يَوْمَئِذٍ بِجَهَنَّمَ﴾",
+     "english": "His saying: {89:23:0-44}",
+     "source_entry": "89:23",
+     "volume": 8,
+     "pages": [
+      399
+     ]
+    },
+    {
+     "arabic": "قال رسول الله ﷺ :\" يؤتى بجهنم يومئذ لها سبعون ألف زمام، مع كل زمام سبعون ألف مَلَك يجرونها",
+     "english": "['Abdullah ibn Mas'ud said:] The Messenger of Allah ﷺ said: \"Hell will be brought on that Day. It will have seventy thousand reins, and with every rein seventy thousand angels pulling it.\"",
+     "left_out_before": "the name of the collector and the narrators",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "89:23",
+     "volume": 8,
+     "pages": [
+      399
+     ]
+    },
+    {
+     "arabic": "وقوله :﴿يَوْمَئِذٍ يَتَذَكَّرُ الإنْسَانُ﴾ أي : عمله وما كان أسلفه في قديم دهره وحديثه، ﴿وَأَنَّى لَهُ الذِّكْرَى﴾ أي : وكيف تنفعه الذكرى",
+     "english": "His saying: {89:23:47-74}: that is, his deeds, and what he did before, long ago and lately. {89:23:76-133}: that is, how will remembering benefit him?",
+     "left_out_before": "the routes of this report",
+     "source_entry": "89:23",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2842",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2842"
+      }
+     ],
+     "match": "Ibn Kathir adds that at-Tirmidhi and Ibn Jarir also narrated it as Ibn Mas'ud's own words."
+    }
+   }
+  },
+  {
+   "ayah": "89:24",
+   "passages": [
+    {
+     "arabic": "﴿يَقُولُ يَا لَيْتَنِي قَدَّمْتُ لِحَيَاتِي﴾ يَعْنِي: يَنْدَمُ عَلَى مَا كَانَ سَلَفَ مِنْهُ مِنَ الْمَعَاصِي -إِنْ كَانَ عَاصِيًا-وَيَوَدُّ لَوْ كَانَ ازْدَادَ مِنَ الطَّاعَاتِ -إِنْ كَانَ طَائِعًا",
+     "english": "{89:24} It means that he regrets the sins he did before, if he was a sinner, and he wishes that he had done more acts of obedience, if he was obedient.",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    },
+    {
+     "arabic": "وَكَانَ مِنْ أَصْحَابِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ-قَالَ: لَوْ أَنَّ عَبْدًا خَرَّ عَلَى وَجْهِهِ مِنْ يَوْمِ وُلِدَ إِلَى أَنْ يَمُوتَ هَرمًا فِي طَاعَةِ اللَّهِ، لَحَقِرَه يَوْمَ الْقِيَامَةِ، ولودَّ أَنَّهُ يُرَدَّ إِلَى الدُّنْيَا كَيْمَا يَزْدَادُ مِنَ الْأَجْرِ وَالثَّوَابِ.",
+     "english": "[Muhammad ibn Abi 'Umayrah,] who was one of the Companions of the Messenger of Allah ﷺ, said: If a servant fell on his face [in prayer] from the day he was born until he died of old age, in obedience to Allah, he would think little of it on the Day of Resurrection, and he would wish to be sent back to this world so that he could gain more reward.",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Musnad Ahmad",
+     "number": "17650",
+     "numbering": "the number in the edition of Shu'ayb al-Arna'ut",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Shu'ayb al-Arna'ut and the editors with him",
+       "grade": "sahih",
+       "found": "hadithprophet.com/hadith-21582.html, which quotes the notes of that edition: \"its chain is sahih\""
+      }
+     ],
+     "match": "These are the words of a Companion. The Musnad has \"on that Day\" where Ibn Kathir has \"on the Day of Resurrection\"."
+    }
+   }
+  },
+  {
+   "ayah": "89:25",
+   "passages": [
+    {
+     "arabic": "قَالَ اللَّهُ تَعَالَى: ﴿فَيَوْمَئِذٍ لَا يُعَذِّبُ عَذَابَهُ أَحَدٌ﴾ أَيْ: لَيْسَ أَحَدٌ أَشَدَّ عَذَابًا مِنْ تَعْذِيبِ اللَّهِ مَنْ عَصَاهُ",
+     "english": "Allah, the Exalted, said: {89:25} That is, no one punishes more severely than Allah punishes those who disobeyed Him.",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:26",
+   "passages": [
+    {
+     "arabic": "﴿وَلا يُوثِقُ وَثَاقَهُ أَحَدٌ﴾ أَيْ: وَلَيْسَ أَحَدٌ أَشَدَّ قَبْضًا وَوَثْقًا مِنَ الزَّبَانِيَةِ لِمَنْ كَفَرَ بِرَبِّهِمْ، عَزَّ وَجَلَّ، هَذَا فِي حَقِّ الْمُجْرِمِينَ مِنَ الْخَلَائِقِ وَالظَّالِمِينَ",
+     "english": "{89:26} That is, no one seizes and binds more severely than the angels of Hell do to those who disbelieved in their Lord, the Mighty and Majestic. This is about the criminals and wrongdoers among the creatures.",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:27",
+   "passages": [
+    {
+     "arabic": "فَأَمَّا النَّفْسُ الزَّكِيَّةُ الْمُطْمَئِنَّةُ وَهِيَ السَّاكِنَةُ الثَّابِتَةُ الدَّائِرَةُ مَعَ الْحَقِّ فَيُقَالُ لَهَا: ﴿يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ",
+     "english": "As for the soul that is pure and reassured, the one that is at rest, firm, and goes with the truth wherever it goes, it will be told: {89:27}",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    },
+    {
+     "arabic": "وَهَذَا يُقَالُ لَهَا عِنْدَ الِاحْتِضَارِ، وَفِي يَوْمِ الْقِيَامَةِ أَيْضًا، كَمَا أَنَّ الْمَلَائِكَةَ يُبَشِّرُونَ الْمُؤْمِنَ عِنْدَ احْتِضَارِهِ وَعِنْدَ قِيَامِهِ مِنْ قَبْرِهِ، وَكَذَلِكَ هَاهُنَا.",
+     "english": "This is said to it when death comes, and on the Day of Resurrection too, just as the angels give good news to the believer when death comes to him and when he rises from his grave. So it is here.",
+     "left_out_before": "the explanation of the next ayahs",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "It came down about 'Uthman (ad-Dahhak, from Ibn 'Abbas), or about Hamzah (from Buraydah)",
+     "why": "no grade was found, and the two do not agree",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "The Prophet ﷺ told Abu Bakr that this will be said to him (from Ibn 'Abbas, and from Sa'id ibn Jubayr)",
+     "why": "no grade was found for the first. Ibn Kathir calls the second good, but its link to the Prophet ﷺ is missing.",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "The ayah heard at the grave of Ibn 'Abbas, and the head that recited it in the land of the Romans",
+     "why": "wonders with no grade found",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"O Allah, I ask You for a soul that is at rest with You ...\" (from Abu Umamah)",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "89:28",
+   "passages": [
+    {
+     "arabic": "ارْجِعِي إِلَى رَبِّكِ﴾ أَيْ: إِلَى جِوَارِهِ وَثَوَابِهِ وَمَا أَعَدَّ لِعِبَادِهِ فِي جَنَّتِهِ، ﴿رَاضِيَةً﴾ أَيْ: فِي نَفْسِهَا ﴿مَرْضِيَّةً﴾ أَيْ: قَدْ رَضِيَتْ عَنِ اللَّهِ وَرَضِيَ عَنْهَا وَأَرْضَاهَا",
+     "english": "{89:28:0-19}: that is, to being near Him, to His reward, and to what He has prepared for His servants in His Garden, {89:28:21-33}: that is, in itself, {89:28:34-55}: that is, it is pleased with Allah, and He is pleased with it and has made it pleased.",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "That \"your Lord\" here means the soul's own body, to which it returns",
+     "why": "from al-'Awfi and al-Kalbi, chains that are not used, and also from 'Ikrimah. Ibn Jarir chose it; Ibn Kathir calls it odd and prefers the first.",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "89:29",
+   "passages": [
+    {
+     "arabic": "﴿فَادْخُلِي فِي عِبَادِي﴾ أَيْ: فِي جُمْلَتِهِمْ",
+     "english": "{89:29} That is, as one of them.",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "89:30",
+   "passages": [
+    {
+     "arabic": "﴿وَادْخُلِي جَنَّتِي﴾ وَهَذَا يُقَالُ لَهَا عِنْدَ الِاحْتِضَارِ، وَفِي يَوْمِ الْقِيَامَةِ أَيْضًا، كَمَا أَنَّ الْمَلَائِكَةَ يُبَشِّرُونَ الْمُؤْمِنَ عِنْدَ احْتِضَارِهِ وَعِنْدَ قِيَامِهِ مِنْ قَبْرِهِ، وَكَذَلِكَ هَاهُنَا.",
+     "english": "{89:30} This is said to it when death comes, and on the Day of Resurrection too, just as the angels give good news to the believer when death comes to him and when he rises from his grave. So it is here.",
+     "source_entry": "89:24",
+     "volume": 8,
+     "pages": [
+      400
+     ]
+    }
+   ]
+  }
+ ]
+}

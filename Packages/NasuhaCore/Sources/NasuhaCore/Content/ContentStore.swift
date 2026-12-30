@@ -8,7 +8,7 @@ public enum ContentStoreError: Error, Equatable {
 
 /// Read-only access to the bundled nasuha.sqlite.
 public final class ContentStore: Sendable {
-    public static let schemaVersion = 1
+    public static let schemaVersion = 2
 
     private let db: DatabaseQueue
 
@@ -150,6 +150,31 @@ public final class ContentStore: Sendable {
                               covers: $0["covers"])
             }
         }
+    }
+
+    /// The Ibn Kathir passages on `key`, translated by AI. Nil when there are none, or when they
+    /// are held back until a scholar has read them.
+    public func kathir(for key: AyahKey) throws -> KathirExplanation? {
+        try db.read { db in
+            let passages = try Row.fetchAll(db, sql: """
+                SELECT * FROM ibn_kathir WHERE surah = ? AND ayah = ? ORDER BY position
+                """, arguments: [key.surah, key.ayah]).map {
+                KathirPassage(english: $0["english"], arabic: $0["arabic"], followsOmission: $0["omitted"],
+                              volume: $0["volume"], pages: $0["pages"])
+            }
+            guard !passages.isEmpty else { return nil }
+            let hadith = try Row.fetchAll(db, sql: """
+                SELECT * FROM ibn_kathir_hadith WHERE surah = ? AND ayah = ? ORDER BY position
+                """, arguments: [key.surah, key.ayah]).map {
+                KathirHadith(book: $0["book"], number: $0["number"], grade: $0["grade"], graders: $0["graders"])
+            }
+            return KathirExplanation(passages: passages, hadith: hadith)
+        }
+    }
+
+    /// True when the content holds passages translated by AI.
+    public func hasKathir() throws -> Bool {
+        try db.read { try Bool.fetchOne($0, sql: "SELECT EXISTS(SELECT 1 FROM ibn_kathir)") ?? false }
     }
 
     /// Languages that have at least one explanation, e.g. ["ar", "bn"].

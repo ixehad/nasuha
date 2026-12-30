@@ -33,8 +33,8 @@ struct AboutScreen: View {
                 }
                 section("How the content is made") {
                     VStack(alignment: .leading, spacing: 12) {
-                        rule(1, "No AI writes the content", "Every story, translation and explanation comes from a named, well-known book.")
-                        rule(2, "Word for word", "Translations are shown exactly as published, with their version.")
+                        rule(1, "AI only translates one book", "Only the English of Tafsir Ibn Kathir is translated by AI, from the Arabic. It is marked every time, and no scholar has checked it yet. Everything else is copied from named, well-known books.")
+                        rule(2, "Word for word", "Translations of the Qur'an are shown exactly as published, with their version.")
                         rule(3, "Always in context", "Every ayah links to the ayahs around it and the full surah.")
                         rule(4, "Found a mistake?", "Tap Report a mistake. We fix it in the next update, in sha Allah.")
                         rule(5, "Only authentic sources", "Trusted, widely used translations and tafsir. Stories only from narrations graded sahih or hasan. Weak reports and Isra'iliyyat are left out.")
@@ -64,7 +64,7 @@ struct AboutScreen: View {
                     .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).stroke(Palette.line, lineWidth: 1))
                 }
                 section("Who we are") {
-                    paragraph("Nasuha is made in Dhaka, Bangladesh, for the sake of Allah. Every word comes from the named sources, unchanged. The app is free and its code is public: anyone can read it, report a mistake or help add a language.")
+                    paragraph("Nasuha is made in Dhaka, Bangladesh, for the sake of Allah. The app is free and its code is public: anyone can read it, report a mistake or help add a language.")
                 }
                 HStack(spacing: 10) {
                     Button("Code on GitHub") { openURL(AppLinks.repository) }
@@ -162,6 +162,11 @@ struct AboutScreen: View {
             rows.append(SourceRow(id: "tafsir-qul", what: String(localized: "Explanation · \(fromQUL)"),
                                   name: "Al-Mukhtasar fi Tafsir al-Qur'an · Tafsir Center for Quranic Studies · QUL (qul.tarteel.ai)",
                                   licence: String(localized: "Used unchanged, with credit")))
+        }
+        if (try? store?.hasKathir()) == true {
+            rows.append(SourceRow(id: "kathir", what: String(localized: "Tafsir Ibn Kathir · translated by AI"),
+                                  name: "Arabic: Dar Taybah edition, Quranpedia.net, version 2026-12-22 · English begun from Tafsir Ibn Kathir, English by Yvette Z (SafhaJournal), and corrected",
+                                  licence: String(localized: "English: CC BY 4.0. No scholar has checked it yet.")))
         }
         rows.append(SourceRow(id: "asbab", what: String(localized: "Stories of revelation"),
                               name: "Sahih al-Bukhari · Sahih Muslim · Jami' at-Tirmidhi · sunnah.com",

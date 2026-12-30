@@ -15,6 +15,7 @@ Inputs (under --src):
     quranenc/*.json                   QuranEnc translations and Al-Mukhtasar   optional
     qul/*.json                        English Al-Mukhtasar from QUL            optional
     tafsir/*.yaml                     curated Ibn Kathir / as-Sa'di excerpts    optional
+    ibn-kathir-en/                    Ibn Kathir, translated by AI and labelled     optional
     sets/*.yaml                       curated ayah sets (maintainer)           optional
     sample/*.yaml                     sample sets, marked "# SAMPLE"           optional
     topic_order.yaml                  {topic: [set ids]} curated order         optional
@@ -37,9 +38,10 @@ import yaml
 
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
+import ibn_kathir  # noqa: E402
 import sources  # noqa: E402
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 SAMPLE_MARKER = "# SAMPLE – replace from source"
 TOPIC_IDS = set(json.loads((TOOLS / "topic_ids.json").read_text()))
 KEY_RE = re.compile(r"^\s*(\d{1,3})\s*:\s*(\d{1,3})\s*$")
@@ -383,6 +385,11 @@ def build(src, out, release=False, include_samples=True):
             s["is_sample"] = is_sample
             sets.append(s)
 
+    # Tafsir Ibn Kathir translated by AI, for the ayahs that have a page in the app.
+    kathir_dir = src / "ibn-kathir-en"
+    inputs += ibn_kathir.files(kathir_dir)
+    kathir, kathir_hadith = ibn_kathir.read(kathir_dir, quran, translations, {s["key"] for s in sets}, errors)
+
     order_path = src / "topic_order.yaml"
     curated_order = {}
     if order_path.exists():
@@ -448,6 +455,8 @@ def build(src, out, release=False, include_samples=True):
                 [(doc["key"], int(a["sura"]), int(a["aya"]), a["translation"], a.get("footnotes") or None)
                  for a in doc["ayahs"]])
         con.executemany("INSERT INTO tafsir VALUES (?,?,?,?,?,?,?)", tafsir_rows)
+        con.executemany("INSERT INTO ibn_kathir VALUES (?,?,?,?,?,?,?,?)", kathir)
+        con.executemany("INSERT INTO ibn_kathir_hadith VALUES (?,?,?,?,?,?,?)", kathir_hadith)
         for s in sets:
             st, w = s["story"], s["when"]
             con.execute(
@@ -480,6 +489,7 @@ def build(src, out, release=False, include_samples=True):
         "ayahs": len(quran),
         "translations": [d["key"] for d in translations],
         "sets": len(sets),
+        "ibn_kathir_ayahs": len({(k[0], k[1]) for k in kathir}),
         "samples": sum(1 for s in sets if s["is_sample"]),
         "topics_with_sets": sorted({t for (_, t, _) in topic_rows}),
     }

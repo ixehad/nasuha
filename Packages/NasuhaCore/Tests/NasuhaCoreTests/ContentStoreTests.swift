@@ -13,7 +13,7 @@ final class ContentStoreTests: XCTestCase {
     func testMeta() throws {
         let meta = try store.meta()
         XCTAssertFalse(meta.contentVersion.isEmpty)
-        XCTAssertEqual(meta.values["schema_version"], "1")
+        XCTAssertEqual(meta.values["schema_version"], "2")
     }
 
     func testSurahsAndAyahs() throws {
@@ -85,6 +85,28 @@ final class ContentStoreTests: XCTestCase {
 
     func testSampleFlag() throws {
         XCTAssertEqual(try store.ayahSet(id: "sample-2-4")?.isSample, true)
+    }
+
+    func testKathirPassages() throws {
+        let kathir = try XCTUnwrap(store.kathir(for: AyahKey(surah: 2, ayah: 3)))
+        XCTAssertEqual(kathir.passages.map(\.followsOmission), [false, true])
+        XCTAssertEqual(kathir.passages[0].arabic, "AR 1 AR 2")
+        XCTAssertEqual(kathir.passages[0].runs, [
+            .text("FIRST "), .quran("FIXTURE en 2:3", AyahKey(surah: 2, ayah: 3)), .text(" and "),
+            .quran("FIXTURE", AyahKey(surah: 2, ayah: 4)), .text(" with "), .arabicWord("kept"), .text(", broken in two."),
+        ])
+        XCTAssertEqual(kathir.passages[1].plainEnglish, "AFTER A GAP word.")
+        XCTAssertEqual(kathir.locations, ["vol. 1, p. 10\u{2013}11", "vol. 1, p. 12"])
+        XCTAssertEqual(kathir.hadith, [KathirHadith(book: "Sahih Muslim", number: "1", grade: "sahih", graders: "Imam Muslim")])
+        XCTAssertTrue(try store.hasKathir())
+    }
+
+    func testHeldBackKathirIsNotInTheContent() throws {
+        XCTAssertNil(try store.kathir(for: AyahKey(surah: 2, ayah: 4)))
+    }
+
+    func testKathirIsNeverAmongThePublishedExplanations() throws {
+        XCTAssertFalse(try store.tafsir(for: AyahKey(surah: 2, ayah: 3), languages: ["en", "ar", "bn"]).contains { $0.book == KathirExplanation.book })
     }
 
     func testTafsir() throws {

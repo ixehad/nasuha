@@ -1,0 +1,42 @@
+# Ayahs whose Ibn Kathir passage is not shown in the app until a scholar has read it.
+# One ayah on each line, then the reason. The build leaves these out.
+2:195  words on throwing oneself into destruction
+2:256  a view on abrogation; scholars differ
+4:29   words on taking one's own life
+4:105  how the Prophet ﷺ judged before revelation came
+4:128  a ruling between husband and wife
+5:67   protection of the Prophet ﷺ; a report was left out
+7:179  the decree, and children who die
+8:24   an attribute of Allah given word for word
+8:25   trials among the Companions
+9:36   fighting, and a view on abrogation
+9:113  asking forgiveness for relatives who did not believe
+10:59  words about Allah given word for word
+10:99  the decree
+11:88  a hadith that needs an explanation
+11:107 the exception in the ayah, and who leaves the Fire
+11:108 to be read together with 11:107
+17:15  those whom no messenger reached, and children who die
+17:29  words of others about Allah
+17:32  an adult subject
+17:81  may be misread as a call to damage what belongs to others
+22:25  a question of law on which the schools differ
+22:37  a question of law on which the schools differ
+22:78  allowances in prayer
+23:5   an adult subject, and slavery
+24:23  a ruling on insults
+24:31  dress, and the mixing of men and women
+24:35  Allah as the Light of the heavens and the earth
+24:37  women's prayer at home and in the mosque
+24:63  punishment in this world
+29:46  arguing with and fighting the People of the Scripture
+31:6   singing and instruments
+33:33  who the people of the household are
+33:53  the screen for the wives of the Prophet ﷺ
+33:56  when asking for blessing is a duty
+33:59  covering the face; scholars differ
+41:30  sayings whose grade was not found
+47:19  a sentence that differs between copies
+48:29  being hard against those who were fighting the Muslims
+52:48  a hadith whose chain scholars differ on
+66:1   a ruling on oaths, and slavery

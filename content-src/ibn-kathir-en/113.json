@@ -1,0 +1,216 @@
+{
+ "surah": 113,
+ "ayahs": [
+  {
+   "ayah": "113:1",
+   "passages": [
+    {
+     "arabic": "عَنْ جَابِرٍ قَالَ: الْفَلَقُ: الصُّبْحُ.",
+     "english": "From Jabir, who said: \"Al-falaq\" is the morning.",
+     "source_entry": "113:1",
+     "volume": 8,
+     "pages": [
+      535
+     ]
+    },
+    {
+     "arabic": "وَالصَّوَابُ الْقَوْلُ الْأَوَّلُ، أَنَّهُ فَلَقُ الصُّبْحِ. وَهَذَا هُوَ الصَّحِيحُ، وَهُوَ اخْتِيَارُ الْبُخَارِيُّ، رَحِمَهُ اللَّهُ، فِي صَحِيحِهِ",
+     "english": "[Ibn Jarir said:] What is correct is the first view, that it is the breaking of the morning. [Ibn Kathir says:] This is what is right, and it is the choice of al-Bukhari, may Allah have mercy on him, in his Sahih.",
+     "left_out_before": "other views on the word",
+     "source_entry": "113:1",
+     "volume": 8,
+     "pages": [
+      535
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Al-falaq is a covered well in Hell\" (Abu Hurayrah)",
+     "why": "Ibn Kathir says it is not authentic as words of the Prophet ﷺ",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "113:2",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿مِنْ شَرِّ مَا خَلَقَ﴾ أي : من شر جميع المخلوقات. وقال ثابت البناني، والحسن البصري : جهنم وإبليس وذريته مما خلق.",
+     "english": "{113:2}: that is, from the evil of all created things. Thabit al-Bunani and al-Hasan al-Basri said: Hell, and Iblis and his offspring, are among what He created.",
+     "source_entry": "113:2",
+     "volume": 8,
+     "pages": [
+      535
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "113:3",
+   "passages": [
+    {
+     "arabic": "قَالَ مُجَاهِدٌ: غاسقُ الليلُ إِذَا وقبَ غُروبُ الشَّمْسِ. حَكَاهُ الْبُخَارِيُّ عَنْهُ.",
+     "english": "Mujahid said: [The darkness] is the night; {113:3:30-45} is when the sun sets. Al-Bukhari related it from him.",
+     "source_entry": "113:1",
+     "volume": 8,
+     "pages": [
+      535
+     ]
+    },
+    {
+     "arabic": "قَالَتْ عَائِشَةُ، رَضِيَ اللَّهُ عَنْهَا: أَخَذَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِيَدِي، فَأَرَانِي الْقَمَرَ حِينَ يَطْلُعُ، وَقَالَ: \"تَعوَّذِي بِاللَّهِ مِنْ شَرِّ هَذَا الْغَاسِقِ إِذَا وَقَبَ\".",
+     "english": "'A'ishah, may Allah be pleased with her, said: The Messenger of Allah ﷺ took my hand, showed me the moon when it was rising, and said: \"Seek refuge in Allah from the evil of this [thing that grows] dark when it settles.\"",
+     "left_out_before": "other sayings, reports that it is a star, and the view that it is the moon",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "113:1",
+     "volume": 8,
+     "pages": [
+      536
+     ]
+    },
+    {
+     "arabic": "قَالَ أَصْحَابُ الْقَوْلِ الْأَوَّلِ وَهُوَ أَنَّهُ اللَّيْلُ إِذَا وَلَجَ -: هَذَا لَا يُنَافِي قَوْلَنَا؛ لِأَنَّ الْقَمَرَ آيةُ اللَّيْلِ، وَلَا يُوجَدُ لَهُ سُلْطَانٌ إِلَّا فِيهِ، وَكَذَلِكَ النُّجُومُ لَا تُضِيءُ، إِلَّا فِي اللَّيْلِ، فَهُوَ يَرْجِعُ إِلَى مَا قُلْنَاهُ",
+     "english": "Those who hold the first view, that it is the night when it comes in, said: This does not go against our view, for the moon is the sign of the night and has no power except in it. In the same way the stars do not shine except at night. So it goes back to what we said.",
+     "left_out_before": "how at-Tirmidhi and an-Nasa'i word the same report",
+     "source_entry": "113:1",
+     "volume": 8,
+     "pages": [
+      536
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Jami' at-Tirmidhi",
+     "number": "3366",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Ahmad Muhammad Shakir",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3366"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3366"
+      },
+      {
+       "name": "Bashar Awad Maarouf",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3366"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad hasan",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3366"
+      }
+     ],
+     "match": "At-Tirmidhi has nearly the same words."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"It is the star\" (Abu Hurayrah)",
+     "why": "Ibn Kathir says it is not authentic as words of the Prophet ﷺ",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "113:4",
+   "passages": [
+    {
+     "arabic": "قال مجاهد، وعكرمة، والحسن، وقتادة والضحاك : يعني : السواحر. قال مجاهد : إذا رقين ونفثن في العقد.",
+     "english": "Mujahid, 'Ikrimah, al-Hasan, Qatadah and ad-Dahhak said: He means the women who practise magic. Mujahid said: when they recite spells and blow into the knots.",
+     "source_entry": "113:4",
+     "volume": 8,
+     "pages": [
+      536
+     ]
+    },
+    {
+     "arabic": "أن جبريل جاء إلى رسول الله ﷺ فقال : اشتكيت يا محمد ؟ فقال :\" نعم \". فقال : بسم الله أرْقِيك، من كل داء يؤذيك، ومن شر كل حاسد وعين، الله يشفيك.",
+     "english": "Jibril came to the Messenger of Allah ﷺ and said: \"Are you ill, O Muhammad?\" He said: \"Yes.\" He said: \"In the name of Allah I recite over you, from every illness that harms you, and from the evil of every envier and [envious] eye. Allah heals you.\"",
+     "left_out_before": "a saying about spells",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "113:4",
+     "volume": 8,
+     "pages": [
+      536
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2186",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2186"
+      }
+     ],
+     "match": "Muslim has \"from the evil of every soul or envious eye\"."
+    }
+   },
+   "left_out": [
+    {
+     "what": "The Prophet ﷺ was affected by magic, and Allah healed him ('A'ishah, Sahih al-Bukhari 5765)",
+     "why": "authentic; left out only because it is long",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "The longer story in which a knot came undone with each ayah",
+     "why": "Ibn Kathir says it has no chain and that parts of it are very rejected",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "113:5",
+   "passages": [
+    {
+     "arabic": "أن جبريل جاء إلى رسول الله ﷺ فقال : اشتكيت يا محمد ؟ فقال :\" نعم \". فقال : بسم الله أرْقِيك، من كل داء يؤذيك، ومن شر كل حاسد وعين، الله يشفيك.",
+     "english": "Jibril came to the Messenger of Allah ﷺ and said: \"Are you ill, O Muhammad?\" He said: \"Yes.\" He said: \"In the name of Allah I recite over you, from every illness that harms you, and from the evil of every envier and [envious] eye. Allah heals you.\"",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "113:4",
+     "volume": 8,
+     "pages": [
+      536
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2186",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2186"
+      }
+     ],
+     "match": "Muslim has \"from the evil of every soul or envious eye\"."
+    }
+   },
+   "to_check": [
+    "Ibn Kathir has no comment of his own on 113:5. This report stands under 113:4 and speaks of the envier."
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Nasuha content policy
 
-Every line of religious content must come from a source on the list below, unchanged, with its reference. A source that isn't on this list is not used. Pull requests that add other sources are rejected.
+Every line of religious content must come from a source on the list below, unchanged, with its reference. There is one exception, described under "Tafsir Ibn Kathir in English". A source that isn't on this list is not used. Pull requests that add other sources are rejected.
 
 ## Approved sources
 | Content | Source | Notes |
@@ -17,10 +17,19 @@ Every line of religious content must come from a source on the list below, uncha
 | Recitation | Imams of the Haramain and well-known qurra', Hafs 'an 'Asim | Written permission or an open licence from the rights holder |
 
 ## Never add
-- AI-generated text of any kind
+- AI-generated text of any kind, except the English of Tafsir Ibn Kathir under the rules below
 - Weak (da'if) or fabricated narrations, or Isra'iliyyat
 - Your own explanations or summaries in place of a source
 - Images of prophets, Companions or angels
+
+## Tafsir Ibn Kathir in English
+AI translated the English of Tafsir Ibn Kathir from the Arabic, and no scholar has checked it yet. It is used only under these rules:
+1. AI translates and does not explain. Every passage keeps Ibn Kathir's Arabic beside it, unchanged, with its volume and page. Words added to help the reader stand in [square brackets].
+2. The app says "Translated by AI. No scholar has checked it yet." wherever a passage is shown, before the reader opens it. These passages are stored apart from the published explanations and are never mixed with them.
+3. An ayah inside a passage is only ever quoted from Saheeh International, word for word. AI never translates the Qur'an.
+4. A hadith is kept only when a named scholar graded it sahih or hasan. The number, the grade and the scholar are shown. Weak reports and Isra'iliyyat are left out, and every gap is marked.
+5. Passages that a scholar should read first, such as those on rulings, fighting, slavery or the attributes of Allah, are listed in `content-src/ibn-kathir-en/held-back.txt` and are not shown.
+6. A reported mistake that touches the meaning takes the passage out of the app until it is settled.
 
 ## How content is handled
 1. Copy the source text exactly. Record the book, edition or version, and the page or number.

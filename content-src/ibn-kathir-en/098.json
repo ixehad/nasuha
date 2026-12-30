@@ -1,0 +1,178 @@
+{
+ "surah": 98,
+ "ayahs": [
+  {
+   "ayah": "98:1",
+   "passages": [
+    {
+     "arabic": "عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِأُبَيِّ بْنِ كَعْبٍ: \"إِنَّ اللَّهَ أَمَرَنِي أَنْ أَقْرَأَ عَلَيْكَ: \" لَمْ يَكُنِ الَّذِينَ كَفَرُوا \" قَالَ: وَسَمَّانِي لَكَ؟ قَالَ: \"نَعَمْ\". فَبَكَى.",
+     "english": "From Anas ibn Malik, who said: The Messenger of Allah ﷺ said to Ubayy ibn Ka'b: \"Allah has commanded me to recite to you {98:1:0-21}.\" He said: \"And He named me to you?\" He said: \"Yes.\" So he wept.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "97:1",
+     "volume": 8,
+     "pages": [
+      454
+     ]
+    },
+    {
+     "arabic": "أَمَّا أَهْلُ الْكِتَابِ فَهُمُ: الْيَهُودُ وَالنَّصَارَى، وَالْمُشْرِكُونَ: عَبَدةُ الْأَوْثَانِ وَالنِّيرَانِ، مِنَ الْعَرَبِ وَمِنَ الْعَجَمِ. وَقَالَ مُجَاهِدٌ: لَمْ يَكُونُوا ﴿مُنْفَكِّينَ﴾ يَعْنِي: مُنْتَهِينَ حَتَّى يَتَبَيَّنَ لَهُمُ الْحَقُّ. وَكَذَا قَالَ قَتَادَةُ. ﴿حَتَّى تَأْتِيَهُمُ الْبَيِّنَةُ﴾ أَيْ: هَذَا الْقُرْآنُ",
+     "english": "The People of the Scripture are the Jews and the Christians. The polytheists are those who worship idols and fires, whether Arabs or not. Mujahid said: \"They were not {98:1:85-97}\" means: they would not stop until the truth became clear to them. Qatadah said the same. {98:1:115-154} means: this Qur'an.",
+     "left_out_before": "more on the same report, and a report on the merit of the surah",
+     "source_entry": "98:1",
+     "volume": 8,
+     "pages": [
+      456
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4959",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4959"
+      }
+     ],
+     "match": "Al-Bukhari has \"And He named me?\" without \"to you\"."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"Allah hears the recitation of this surah and says: Be glad, My servant ...\"",
+     "why": "Ibn Kathir calls it very gharib, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "98:2",
+   "passages": [
+    {
+     "arabic": "ثم فسر البينة بقوله :﴿رَسُولٌ مِنَ اللَّهِ يَتْلُو صُحُفًا مُطَهَّرَةً﴾ يعني : محمدًا ﷺ، وما يتلوه من القرآن العظيم، الذي هو مكتتب في الملأ الأعلى، في صحف مطهرة كقوله :﴿فِي صُحُفٍ مُكَرَّمَةٍ مَرْفُوعَةٍ مُطَهَّرَةٍ بِأَيْدِي سَفَرَةٍ كِرَامٍ بَرَرَةٍ﴾",
+     "english": "Then He explained the clear evidence by His saying: {98:2} He means Muhammad ﷺ and what he recites of the mighty Qur'an, which is written among the highest angels in purified pages, as in His saying: {80:13} {80:14} {80:15} {80:16}",
+     "source_entry": "98:2",
+     "volume": 8,
+     "pages": [
+      456
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "98:3",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿فِيهَا كُتُبٌ قَيِّمَةٌ﴾ قَالَ ابْنُ جَرِيرٍ: أَيْ فِي الصُّحُفِ الْمُطَهَّرَةِ كُتُبٌ مِنَ اللَّهِ قِيمَةٌ: عَادِلَةٌ مُسْتَقِيمَةٌ، لَيْسَ فِيهَا خَطَأٌ؛ لِأَنَّهَا مِنْ عِنْدِ اللَّهِ، عَزَّ وَجَلَّ.",
+     "english": "His saying: {98:3} Ibn Jarir said: That is, in the purified pages there are writings from Allah that are {98:3:17-24}: just and straight, with no mistake in them, because they are from Allah, the Mighty and Majestic.",
+     "source_entry": "98:1",
+     "volume": 8,
+     "pages": [
+      456
+     ]
+    },
+    {
+     "arabic": "وَقَالَ ابْنُ زَيْدٍ: ﴿فِيهَا كُتُبٌ قَيِّمَةٌ﴾ مُسْتَقِيمَةٌ مُعْتَدِلَةٌ.",
+     "english": "Ibn Zayd said: {98:3:0-33} means straight and balanced.",
+     "left_out_before": "a saying of Qatadah on 98:2",
+     "source_entry": "98:1",
+     "volume": 8,
+     "pages": [
+      456
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "98:4",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَمَا تَفَرَّقَ الَّذِينَ أُوتُوا الْكِتَابَ إِلا مِنْ بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ﴾ كقوله :﴿وَلا تَكُونُوا كَالَّذِينَ تَفَرَّقُوا وَاخْتَلَفُوا مِنْ بَعْدِ مَا جَاءَهُمُ الْبَيِّنَاتُ وَأُولَئِكَ لَهُمْ عَذَابٌ عَظِيمٌ﴾ [آل عمران: ١٠٥] يعني بذلك : أهل الكتب المنزلة على الأمم قبلنا، بعد ما أقام الله عليهم الحجج والبينات تفرقوا واختلفوا في الذي أراده الله من كتبهم، واختلفوا اختلافًا كثيرًا",
+     "english": "His saying: {98:4} is like His saying: {3:105} He means the people of the Books that were sent down to the nations before us. After Allah had set up the proofs and clear signs for them, they split and differed over what Allah meant in their Books, and they differed a great deal [...]",
+     "source_entry": "98:4",
+     "volume": 8,
+     "pages": [
+      457
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"The Jews split into seventy-one sects ... and this nation will split into seventy-three ...\" with the words \"what I and my Companions are upon\"",
+     "why": "one scholar grades the report with these last words weak",
+     "source": "Zubair Ali Zai on at-Tirmidhi 2641; Shakir and al-Albani there say hasan"
+    }
+   ]
+  },
+  {
+   "ayah": "98:5",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَمَا أُمِرُوا إِلا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ﴾ كقوله ﴿وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلا نُوحِي إِلَيْهِ أَنَّهُ لا إِلَهَ إِلا أَنَا فَاعْبُدُونِ﴾ [الأنبياء: ٢٥] ؛ ولهذا قال : حنفاء، أي : مُتَحنفين عن الشرك إلى التوحيد. كقوله :﴿وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَسُولا أَنِ اُعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ﴾ [النحل: ٣٦] وقد تقدم تقرير الحنيف في سورة \" الأنعام \" بما أغنى عن إعادته هاهنا. ﴿وَيُقِيمُوا الصَّلاةَ﴾ وهي أشرف عبادات البدن، ﴿وَيُؤْتُوا الزَّكَاةَ﴾ وهي الإحسان إلى الفقراء والمحاويج. ﴿وَذَلِكَ دِينُ الْقَيِّمَةِ﴾ أي : الملة القائمة العادلة، أو : الأمة المستقيمة المعتدلة. وقد استدل كثير من الأئمة، كالزهري والشافعي، بهذه الآية الكريمة على أن الأعمال داخلة في الإيمان ؛ ولهذا قال :﴿وَمَا أُمِرُوا إِلا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلاةَ وَيُؤْتُوا الزَّكَاةَ وَذَلِكَ دِينُ الْقَيِّمَةِ﴾",
+     "english": "His saying: {98:5:0-87} is like His saying: {21:25} This is why He said {98:5:89-107}, that is, turning away from shirk to tawhid [worship of Allah alone], as in His saying: {16:36:0-96} What a hanif is has already been explained in Surat al-An'am, so there is no need to repeat it here. {98:5:109-132}, which is the noblest act of worship of the body, {98:5:133-150}, which is doing good to the poor and the needy. {98:5:152-184} means: the upright and just religion, or: the straight and balanced nation. Many of the imams, such as az-Zuhri and ash-Shafi'i, took this noble ayah as proof that deeds are part of faith, for He said: {98:5}",
+     "source_entry": "98:5",
+     "volume": 8,
+     "pages": [
+      457
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "98:6",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَنْ مَآلِ الْفُجَّارِ، مِنْ كَفَرَةِ أَهْلِ الْكِتَابِ، وَالْمُشْرِكِينَ الْمُخَالِفِينَ لَكُتُبِ اللَّهِ الْمُنَزَّلَةِ وَأَنْبِيَاءِ اللَّهِ الْمُرْسَلَةِ: أَنَّهُمْ يَوْمَ الْقِيَامَةِ ﴿فِي نَارِ جَهَنَّمَ خَالِدِينَ فِيهَا﴾ أَيْ: مَاكِثِينَ، لَا يُحَوَّلُونَ عَنْهَا وَلَا يَزُولُونَ ﴿أُولَئِكَ هُمْ شَرُّ الْبَرِيَّةِ﴾ أَيْ: شَرُّ الْخَلِيقَةِ الَّتِي بَرَأَهَا اللَّهُ وَذَرَأَهَا.",
+     "english": "The Exalted tells of the end of the wicked, the disbelievers among the People of the Scripture and the polytheists, who went against the Books that Allah sent down and the prophets that He sent: on the Day of Resurrection they are {98:6:91-137}. That is, they stay in it, and do not move from it or leave it. {98:6:139-171} means: the worst of the creation that Allah made and brought into being.",
+     "source_entry": "98:8",
+     "volume": 8,
+     "pages": [
+      457
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "98:7",
+   "passages": [
+    {
+     "arabic": "ثم أخبر تعالى عن حال الأبرار - الذين آمنوا بقلوبهم، وعملوا الصالحات بأبدانهم - بأنهم خير البرية. وقد استدل بهذه الآية أبو هريرة وطائفة من العلماء، على تفضيل المؤمنين من البرية على الملائكة ؛ لقوله :﴿أُولَئِكَ هُمْ خَيْرُ الْبَرِيَّةِ﴾",
+     "english": "Then the Exalted told of the state of the righteous, who believed with their hearts and did righteous deeds with their bodies: that they are the best of creatures. Abu Hurayrah and a group of the scholars took this ayah as proof that the believers among the creatures are ranked above the angels, because of His saying: {98:7:58-90}",
+     "source_entry": "98:7",
+     "volume": 8,
+     "pages": [
+      457,
+      458
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Shall I not tell you of the best of creatures? A man who holds the reins of his horse in the way of Allah ...\" (Ahmad, from Abu Hurayrah)",
+     "why": "no grade was found for this wording, which comes through Abu Ma'shar",
+     "source": "Ibn Kathir, on 98:8"
+    }
+   ]
+  },
+  {
+   "ayah": "98:8",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ: ﴿جَزَاؤُهُمْ عِنْدَ رَبِّهِمْ﴾ أَيْ: يَوْمَ الْقِيَامَةِ، ﴿جَنَّاتُ عَدْنٍ تَجْرِي مِنْ تَحْتِهَا الأنْهَارُ خَالِدِينَ فِيهَا أَبَدًا﴾ أَيْ: بِلَا انْفِصَالٍ وَلَا انْقِضَاءٍ وَلَا فَرَاغٍ. ﴿رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ﴾ وَمَقَامُ رِضَاهُ عَنْهُمْ أَعْلَى مِمَّا أُوتُوهُ مِنَ النَّعِيمِ الْمُقِيمِ، ﴿وَرَضُوا عَنْهُ﴾ فِيمَا مَنَحَهُمْ مِنَ الْفَضْلِ الْعَمِيمِ. وَقَوْلُهُ: ﴿ذَلِكَ لِمَنْ خَشِيَ رَبَّهُ﴾ أَيْ: هَذَا الْجَزَاءُ حَاصِلٌ لِمَنْ خَشِيَ اللَّهَ وَاتَّقَاهُ حَقَّ تَقْوَاهُ، وَعَبَدَهُ كَأَنَّهُ يَرَاهُ، وَقَدْ عَلِمَ أَنَّهُ إِنْ لَمْ يَرَهُ فَإِنَّهُ يَرَاهُ.",
+     "english": "Then He said: {98:8:0-28}, that is, on the Day of Resurrection, {98:8:29-126}, that is, with no parting, no ending and no running out. {98:8:128-175}: His being pleased with them is a higher rank than the lasting bliss they were given. {98:8:158-175}: they are pleased with the all-embracing favor He granted them. {98:8:177-216} means: this reward comes to whoever fears Allah, is mindful of Him as He should be, and worships Him as if he sees Him, knowing that even if he does not see Him, He sees him.",
+     "source_entry": "98:8",
+     "volume": 8,
+     "pages": [
+      458
+     ]
+    }
+   ]
+  }
+ ]
+}

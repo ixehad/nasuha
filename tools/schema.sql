@@ -112,3 +112,28 @@ CREATE TABLE tafsir (
   covers   TEXT,
   PRIMARY KEY (book, lang, surah, ayah)
 ) WITHOUT ROWID;
+
+-- Passages of Tafsir Ibn Kathir whose English was translated by AI. They are kept out of
+-- `tafsir`, so that the app can never show them without their label.
+CREATE TABLE ibn_kathir (
+  surah    INTEGER NOT NULL,
+  ayah     INTEGER NOT NULL,
+  position INTEGER NOT NULL,
+  english  TEXT NOT NULL,              -- {2:255|words} are the Qur'an translation; ~word is a kept Arabic word
+  arabic   TEXT NOT NULL,              -- Ibn Kathir's words, unchanged
+  omitted  INTEGER NOT NULL,           -- 1 when something was left out before this passage
+  volume   INTEGER NOT NULL,           -- Dar Taybah edition
+  pages    TEXT NOT NULL,
+  PRIMARY KEY (surah, ayah, position)
+) WITHOUT ROWID;
+
+CREATE TABLE ibn_kathir_hadith (
+  surah    INTEGER NOT NULL,
+  ayah     INTEGER NOT NULL,
+  position INTEGER NOT NULL,
+  book     TEXT NOT NULL,
+  number   TEXT NOT NULL,
+  grade    TEXT NOT NULL CHECK (grade IN ('sahih', 'hasan')),
+  graders  TEXT NOT NULL,
+  PRIMARY KEY (surah, ayah, position)
+) WITHOUT ROWID;

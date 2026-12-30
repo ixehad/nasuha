@@ -1,0 +1,222 @@
+{
+ "surah": 102,
+ "ayahs": [
+  {
+   "ayah": "102:1",
+   "passages": [
+    {
+     "arabic": "شَغَلَكُمْ حُبُّ الدُّنْيَا وَنَعِيمُهَا وَزَهْرَتُهَا عَنْ طَلَبِ الْآخِرَةِ وَابْتِغَائِهَا، وَتَمَادَى بِكُمْ ذَلِكَ حَتَّى جَاءَكُمُ الْمَوْتُ وَزُرْتُمُ الْمَقَابِرَ، وَصِرْتُمْ مِنْ أَهْلِهَا؟!",
+     "english": "[He, the Exalted, is saying:] Love of this world, its comfort and its glitter has kept you busy, away from seeking the Hereafter and wanting it. It went on like that with you until death came to you and you visited the graves and became people of the graves!",
+     "source_entry": "102:1",
+     "volume": 8,
+     "pages": [
+      472
+     ]
+    },
+    {
+     "arabic": "انْتَهَيْتُ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عليه وسلم وَهُوَ يَقُولُ: \" ﴿أَلْهَاكُمُ التَّكَاثُرُ﴾ يَقُولُ ابْنُ آدَمَ: مَالِي مَالِي. وَهَلْ لَكَ مِنْ مَالِكَ إِلَّا مَا أَكَلْتَ فَأَفْنَيْتَ، أَوْ لَبِسْتَ فَأَبْلَيْتَ، أَوْ تَصَدَّقْتَ فَأَمْضَيْتَ؟",
+     "english": "['Abdullah ibn ash-Shikhkhir said:] I came to the Messenger of Allah ﷺ while he was saying: \"{102:1} The son of Adam says: My wealth, my wealth. But do you have anything of your wealth except what you ate and used up, or wore and wore out, or gave in charity and sent ahead?\"",
+     "left_out_before": "other sayings and reports on the same ayah",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "102:1",
+     "volume": 8,
+     "pages": [
+      472
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2958a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2958a"
+      }
+     ]
+    }
+   },
+   "left_out": [
+    {
+     "what": "It was revealed about two tribes of the Ansar who boasted to each other, even over their dead (Ibn Buraydah)",
+     "why": "no grade looked up yet; Ibn Buraydah was not a Companion",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "102:2",
+   "passages": [
+    {
+     "arabic": "وَالصَّحِيحُ أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿زُرْتُمُ الْمَقَابِرَ﴾ أَيْ: صِرْتُمْ إِلَيْهَا وَدُفِنْتُمْ فِيهَا، كَمَا جَاءَ فِي الصَّحِيحِ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عليه وسلم دَخَلَ عَلَى رَجُلٍ مِنَ الْأَعْرَابِ يَعُودُهُ، فَقَالَ: \"لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ\". فَقَالَ: قُلْتَ: طَهُور؟! بَلْ هِيَ حُمَّى تَفُورُ، عَلَى شَيْخٍ كَبِيرٍ، تُزيره الْقُبُورَ! قَالَ: \"فَنَعَم إِذًا\"",
+     "english": "What is right is that {102:2:6-30} means: you go to them and are buried in them, as has come in the Sahih, that the Messenger of Allah ﷺ went in to visit a sick man of the desert Arabs and said: \"No harm; [it is] a purification, if Allah wills.\" He said: \"You say a purification? No, it is a fever that boils over an old man and makes him visit the graves!\" He said: \"Then yes, so be it.\"",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "102:1",
+     "volume": 8,
+     "pages": [
+      473
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "5656",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 5656"
+      }
+     ]
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"We went on doubting about the punishment of the grave until this was revealed\" ('Ali)",
+     "why": "graded weak",
+     "source": "Shakir, al-Albani and Zubair Ali Zai on at-Tirmidhi 3355"
+    }
+   ]
+  },
+  {
+   "ayah": "102:3",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿كَلا سَوْفَ تَعْلَمُونَ ثُمَّ كَلا سَوْفَ تَعْلَمُونَ﴾ قال الحسن البصري : هذا وعيد بعد وعيد. وقال الضحاك :﴿كَلا سَوْفَ تَعْلَمُونَ﴾ يعني : الكفار. ﴿ثُمَّ كَلا سَوْفَ تَعْلَمُونَ﴾ يعني : أيها المؤمنون.",
+     "english": "{102:3} {102:4} Al-Hasan al-Basri said: This is a threat after a threat. Ad-Dahhak said: {102:3} means the disbelievers, and {102:4} means you, O believers.",
+     "source_entry": "102:3",
+     "volume": 8,
+     "pages": [
+      474
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "102:4",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿كَلا سَوْفَ تَعْلَمُونَ ثُمَّ كَلا سَوْفَ تَعْلَمُونَ﴾ قال الحسن البصري : هذا وعيد بعد وعيد. وقال الضحاك :﴿كَلا سَوْفَ تَعْلَمُونَ﴾ يعني : الكفار. ﴿ثُمَّ كَلا سَوْفَ تَعْلَمُونَ﴾ يعني : أيها المؤمنون.",
+     "english": "{102:3} {102:4} Al-Hasan al-Basri said: This is a threat after a threat. Ad-Dahhak said: {102:3} means the disbelievers, and {102:4} means you, O believers.",
+     "source_entry": "102:3",
+     "volume": 8,
+     "pages": [
+      474
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "102:5",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿كَلا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ﴾ أي : لو علمتم حق العلم، لما ألهاكم التكاثر عن طلب الدار الآخرة، حتى صرتم إلى المقابر.",
+     "english": "{102:5:0-48}: that is, if you truly knew, competing for more would not have kept you from seeking the home of the Hereafter, until you came to the graves.",
+     "source_entry": "102:5",
+     "volume": 8,
+     "pages": [
+      474
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "102:6",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿لَتَرَوُنَّ الْجَحِيمَ ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ﴾ هذا تفسير الوعيد المتقدم، وهو قوله :﴿كَلا سَوْفَ تَعْلَمُونَ ثُمَّ كَلا سَوْفَ تَعْلَمُونَ﴾ تَوعَّدَهم بهذا الحال، وهي رؤية النار",
+     "english": "Then He said: {102:6} {102:7} This explains the threat that came before, which is His saying: {102:3} {102:4} He threatened them with this state, which is seeing the Fire [...]",
+     "source_entry": "102:6",
+     "volume": 8,
+     "pages": [
+      474
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "When the Fire roars, every angel and prophet falls to his knees",
+     "why": "Ibn Kathir mentions it only as a report that is narrated",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "102:7",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿لَتَرَوُنَّ الْجَحِيمَ ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ﴾ هذا تفسير الوعيد المتقدم، وهو قوله :﴿كَلا سَوْفَ تَعْلَمُونَ ثُمَّ كَلا سَوْفَ تَعْلَمُونَ﴾ تَوعَّدَهم بهذا الحال، وهي رؤية النار",
+     "english": "Then He said: {102:6} {102:7} This explains the threat that came before, which is His saying: {102:3} {102:4} He threatened them with this state, which is seeing the Fire [...]",
+     "source_entry": "102:6",
+     "volume": 8,
+     "pages": [
+      474
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "102:8",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ﴾ أي : ثم لتسألن يومئذ عن شكر ما أنعم الله به عليكم، من الصحة والأمن والرزق وغير ذلك، ما إذا قابلتم به نعمه من شكره وعبادته.",
+     "english": "{102:8:0-53}: that is, then on that Day you will surely be asked about thanks for what Allah favored you with, of health, safety, provision and other things: how you met His favors with thanks to Him and worship of Him.",
+     "source_entry": "102:8",
+     "volume": 8,
+     "pages": [
+      474
+     ]
+    },
+    {
+     "arabic": "وقال علي بن أبي طلحة، عن ابن عباس :﴿ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ﴾ قال : النعيم : صحة الأبدان والأسماع والأبصار، يسأل الله العباد فيما استعملوها، وهو أعلم بذلك منهم، وهو قوله تعالى :﴿إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَئِكَ كَانَ عَنْهُ مَسْئُولا﴾",
+     "english": "'Ali ibn Abi Talhah said, from Ibn 'Abbas: {102:8:0-53}: The pleasure is the health of bodies, hearing and sight. Allah will ask His servants what they used them for, though He knows that better than they do. It is His saying: {17:36:55-143}",
+     "left_out_before": "many reports and sayings on what the pleasure is",
+     "source_entry": "102:8",
+     "volume": 8,
+     "pages": [
+      477
+     ]
+    },
+    {
+     "arabic": "قال رسول الله ﷺ :\" نعمتان مغبون فيهما كثير من الناس : الصحة والفراغ \" . ومعنى هذا : أنهم مقصرون في شكر هاتين النعمتين، لا يقومون بواجبهما، ومن لا يقوم بحق ما وجب عليه، فهو مغبون.",
+     "english": "[Ibn 'Abbas said that] the Messenger of Allah ﷺ said: \"There are two blessings in which many people lose out: health and free time.\" This means that they fall short in giving thanks for these two blessings and do not do what is due for them. Whoever does not do what is due from him has lost out.",
+     "left_out_before": "the names of the books and narrators",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "102:8",
+     "volume": 8,
+     "pages": [
+      478
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "6412",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6412"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

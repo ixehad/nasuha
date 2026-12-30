@@ -119,6 +119,92 @@ public struct TafsirExcerpt: Hashable, Sendable {
     public let covers: String?
 }
 
+/// One passage of Tafsir Ibn Kathir whose English was translated by AI.
+public struct KathirPassage: Hashable, Sendable {
+    /// The English with its marks; see `runs`.
+    public let english: String
+    /// Ibn Kathir's own words, unchanged.
+    public let arabic: String
+    /// True when something was left out before this passage.
+    public let followsOmission: Bool
+    public let volume: Int
+    /// "424" or "424–425", in the Dar Taybah edition.
+    public let pages: String
+
+    /// A piece of the English.
+    public enum Run: Hashable, Sendable {
+        case text(String)
+        /// Words of the published Qur'an translation, with the ayah they are from.
+        case quran(String, AyahKey)
+        /// An Arabic word kept in Latin letters, such as "as-Samad".
+        case arabicWord(String)
+    }
+
+    /// The English without its marks: `{2:255|words}` for the Qur'an and `~word` for a kept word.
+    public var runs: [Run] {
+        var out: [Run] = []
+        func addText(_ text: Substring) {
+            var rest = text
+            while let match = rest.firstMatch(of: #/~([\p{L}'’\-]+)/#) {
+                if match.range.lowerBound > rest.startIndex { out.append(.text(String(rest[..<match.range.lowerBound]))) }
+                out.append(.arabicWord(String(match.1)))
+                rest = rest[match.range.upperBound...]
+            }
+            if !rest.isEmpty { out.append(.text(String(rest))) }
+        }
+        var rest = english[...]
+        while let match = rest.firstMatch(of: #/\{(\d+):(\d+)\|([^{}]*)\}/#) {
+            addText(rest[..<match.range.lowerBound])
+            let words = match.3
+            if words.hasPrefix("~") {
+                out.append(.arabicWord(String(words.dropFirst())))
+            } else if let surah = Int(match.1), let ayah = Int(match.2) {
+                out.append(.quran(String(words), AyahKey(surah: surah, ayah: ayah)))
+            }
+            rest = rest[match.range.upperBound...]
+        }
+        addText(rest)
+        return out
+    }
+
+    public var plainEnglish: String {
+        runs.map { run in
+            switch run {
+            case .text(let s), .quran(let s, _), .arabicWord(let s): s
+            }
+        }.joined()
+    }
+}
+
+/// A hadith that the Ibn Kathir passages of an ayah quote, with the scholars who graded it.
+public struct KathirHadith: Hashable, Sendable {
+    public let book: String
+    public let number: String
+    public let grade: String
+    public let graders: String
+}
+
+/// The passages of Tafsir Ibn Kathir on one ayah. AI translated the English and no scholar has
+/// checked it yet, so it is a type of its own: it must never be shown without saying so.
+public struct KathirExplanation: Hashable, Sendable {
+    public let passages: [KathirPassage]
+    public let hadith: [KathirHadith]
+
+    /// Always "en": the only language there is.
+    public static let language = "en"
+    public static let book = "Tafsir Ibn Kathir"
+
+    /// "vol. 8, p. 424–425"; one entry for each place, without repeats.
+    public var locations: [String] {
+        var out: [String] = []
+        for passage in passages {
+            let place = "vol. \(passage.volume), p. \(passage.pages)"
+            if !out.contains(place) { out.append(place) }
+        }
+        return out
+    }
+}
+
 /// A curated set: one ayah with its context, story and timing.
 public struct AyahSet: Hashable, Sendable, Identifiable {
     public let id: String

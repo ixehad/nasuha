@@ -1,0 +1,660 @@
+{
+ "surah": 88,
+ "ayahs": [
+  {
+   "ayah": "88:1",
+   "passages": [
+    {
+     "arabic": "﴿هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ",
+     "english": "{88:1}",
+     "source_entry": "88:1",
+     "volume": 8,
+     "pages": [
+      384
+     ]
+    },
+    {
+     "arabic": "الْغَاشِيَةُ: مِنْ أَسْمَاءِ يَوْمِ الْقِيَامَةِ. قَالَهُ ابْنُ عَبَّاسٍ، وَقَتَادَةُ، وَابْنُ زَيْدٍ؛ لِأَنَّهَا تَغْشَى النَّاسَ وتَعُمّهم.",
+     "english": "{88:1:36-60} is one of the names of the Day of Resurrection. Ibn 'Abbas, Qatadah and Ibn Zayd said it. [It has this name] because it overwhelms people and covers them all.",
+     "left_out_before": "the ayahs that follow",
+     "source_entry": "88:1",
+     "volume": 8,
+     "pages": [
+      384
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The Prophet ﷺ passed by a woman reciting this ayah and said: \"Yes, it has come to me\" ('Amr ibn Maymun, in Ibn Abi Hatim)",
+     "why": "the link to the Prophet ﷺ is missing, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "88:2",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وُجُوهٌ يَوْمَئِذٍ خَاشِعَةٌ﴾ أَيْ: ذَلِيلَةٌ. قَالَهُ قَتَادَةُ. وَقَالَ ابْنُ عَبَّاسٍ: تَخْشَعُ وَلَا يَنْفَعُهَا عَمَلُهَا.",
+     "english": "His saying: {88:2} That is, humiliated. Qatadah said it. Ibn 'Abbas said: They will be humbled, and their deeds will not benefit them.",
+     "source_entry": "88:1",
+     "volume": 8,
+     "pages": [
+      384
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:3",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿عَامِلَةٌ نَاصِبَةٌ﴾ أي : قد عملت عملا كثيرا، ونصبت فيه، وصليت يوم القيامة نارا حامية.",
+     "english": "His saying: {88:3} That is, they worked a great deal and wore themselves out in it, and on the Day of Resurrection they will burn in an intensely hot Fire.",
+     "source_entry": "88:3",
+     "volume": 8,
+     "pages": [
+      384
+     ]
+    },
+    {
+     "arabic": "وعن عكرمة، والسدي :﴿عَامِلَةٌ﴾ في الدنيا بالمعاصي ﴿نَّاصِبَةٌ﴾ في النار بالعذاب والأغلال",
+     "english": "From 'Ikrimah and as-Suddi: {88:3:0-14} in this world at sins, {88:3:15-28} in the Fire, from the punishment and the shackles.",
+     "left_out_before": "two reports that are not used here",
+     "source_entry": "88:3",
+     "volume": 8,
+     "pages": [
+      385
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "'Umar ibn al-Khattab wept at the sight of a monk and recalled these ayahs (Abu 'Imran al-Jawni, in al-Barqani)",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Ibn 'Abbas named one community as the people meant here",
+     "why": "al-Bukhari mentions it with no chain, and no grade was found. It says who an ayah condemns.",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "88:4",
+   "passages": [
+    {
+     "arabic": "قال ابن عباس، والحسن، وقتادة :﴿تَصْلَى نَارًا حَامِيَةً﴾ أي : حارة شديدة الحر",
+     "english": "Ibn 'Abbas, al-Hasan and Qatadah said: {88:4} That is, hot, with an extreme heat.",
+     "source_entry": "88:4",
+     "volume": 8,
+     "pages": [
+      385
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:5",
+   "passages": [
+    {
+     "arabic": "﴿تُسْقَى مِنْ عَيْنٍ آنِيَةٍ﴾ أي : قد انتهى حَرّها وغليانها. قاله ابن عباس، ومجاهد، والحسن، والسّدي.",
+     "english": "{88:5} That is, its heat and its boiling have reached their limit. Ibn 'Abbas, Mujahid, al-Hasan and as-Suddi said it.",
+     "source_entry": "88:5",
+     "volume": 8,
+     "pages": [
+      385
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:6",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿لَيْسَ لَهُمْ طَعَامٌ إِلا مِنْ ضَرِيعٍ﴾ قال علي بن أبي طلحة، عن ابن عباس : شجر من نار. وقال سعيد بن جبير : هو الزقوم. وعنه : أنها الحجارة. وقال ابن عباس، ومجاهد، وعكرمة، وأبو الجوزاء، وقتادة : هو الشِّبرِقُ. قال قتادة : قريش تسميه في الربيع الشِّبرِقُ، وفي الصيف الضريع. قال عكرمة : وهو شجرة ذات شوك لاطئة بالأرض. وقال البخاري : قال مجاهد : الضريعُ نبتٌ يقال له : الشِّبرِقُ، يسميه أهل الحجاز : الضريعَ إذا يبس، وهو سم. وقال مَعْمَر، عن قتادة :﴿إِلا مِنْ ضَرِيعٍ﴾ هو الشِّبرِقُ، إذا يبس سُمّي الضريع.",
+     "english": "His saying: {88:6} 'Ali ibn Abi Talhah said, from Ibn 'Abbas: [They are] trees of fire. Sa'id ibn Jubayr said: It is az-Zaqqum. It is also reported from him that it is stones. Ibn 'Abbas, Mujahid, 'Ikrimah, Abu al-Jawza' and Qatadah said: It is ash-shibriq [a thorny desert plant]. Qatadah said: Quraysh call it ash-shibriq in the spring, and {88:6|~ad-dari'} in the summer. 'Ikrimah said: It is a thorny bush that lies flat on the ground. Al-Bukhari said: Mujahid said: {88:6|~Ad-dari'} is a plant called ash-shibriq. The people of the Hijaz call it {88:6|~ad-dari'} when it dries, and it is poison. Ma'mar said, from Qatadah: {88:6:31-68}: it is ash-shibriq. When it dries, it is called {88:6|~ad-dari'}.",
+     "source_entry": "88:5",
+     "volume": 8,
+     "pages": [
+      385
+     ]
+    },
+    {
+     "arabic": "وقال سعيد، عن قتادة :﴿لَيْسَ لَهُمْ طَعَامٌ إِلا مِنْ ضَرِيعٍ﴾ من شر الطعام وأبشعه وأخبثه.",
+     "english": "Sa'id said, from Qatadah: {88:6}: [this is] among the worst of food, the ugliest and the foulest.",
+     "source_entry": "88:6",
+     "volume": 8,
+     "pages": [
+      385
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:7",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿لا يُسْمِنُ وَلا يُغْنِي مِنْ جُوعٍ﴾ يعني : لا يحصل به مقصود، ولا يندفع به محذور.",
+     "english": "His saying: {88:7} It means that no purpose is gained by it, and no harm is kept away by it.",
+     "source_entry": "88:7",
+     "volume": 8,
+     "pages": [
+      385
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:8",
+   "passages": [
+    {
+     "arabic": "لَمَّا ذَكَرَ حَالَ الْأَشْقِيَاءِ، ثَنَّى بِذِكْرِ السُّعَدَاءِ فَقَالَ: ﴿وُجُوهٌ يَوْمَئِذٍ﴾ أَيْ: يَوْمَ الْقِيَامَةِ ﴿نَّاعِمَةٌ﴾ أَيْ: يُعْرَفُ النَّعِيمُ فِيهَا. وَإِنَّمَا حَصَل لَهَا ذَلِكَ بِسَعْيِهَا.",
+     "english": "When He had mentioned how the wretched will be, He went on to mention the happy ones, and said: {88:8:0-23}: that is, on the Day of Resurrection, {88:8:25-43}: that is, bliss will be seen in them. They have this only because of their effort.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:9",
+   "passages": [
+    {
+     "arabic": "وقال سفيان :﴿لِسَعْيِهَا رَاضِيَةٌ﴾ قد رضيت عملها.",
+     "english": "Sufyan said: {88:9}: they are pleased with their deeds.",
+     "source_entry": "88:9",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:10",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿فِي جَنَّةٍ عَالِيَةٍ﴾ أي : رفيعة بهية في الغرفات آمنون،",
+     "english": "His saying: {88:10} That is, high and splendid, where they are safe in the upper rooms.",
+     "source_entry": "88:10",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:11",
+   "passages": [
+    {
+     "arabic": "﴿لا تَسْمَعُ فِيهَا لاغِيَةً﴾ أي : لا يسمع في الجنة التي هم فيها كلمة لغو. كما قال :﴿لا يَسْمَعُونَ فِيهَا لَغْوًا إِلا سَلامًا﴾ [مريم: ٦٢] وقال :﴿لا لَغْوٌ فِيهَا وَلا تَأْثِيمٌ﴾ [الطور: ٢٣] وقال :﴿لا يَسْمَعُونَ فِيهَا لَغْوًا وَلا تَأْثِيمًا إِلا قِيلا سَلامًا سَلامًا﴾ [الواقعة: ٢٥، ٢٦]",
+     "english": "{88:11} That is, in the Garden where they are, not one idle word is heard. It is as He said: {19:62:0-69}. And He said: {52:23:52-104}. And He said: {56:25} {56:26}",
+     "source_entry": "88:11",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:12",
+   "passages": [
+    {
+     "arabic": "﴿فِيهَا عَيْنٌ جَارِيَةٌ﴾ أي : سارحة. وهذه نكرة في سياق الإثبات، وليس المراد بها عينا واحدة، وإنما هذا جنس، يعني : فيها عيون جاريات.",
+     "english": "{88:12} That is, flowing freely. This [word, \"a spring\",] is indefinite in a sentence that affirms something. It does not mean one single spring. It is the kind that is meant: in it are flowing springs.",
+     "source_entry": "88:12",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    },
+    {
+     "arabic": "قال النبي ﷺ :\" أنهار الجنة تفجر من تحت تلال - أو : من تحت جبال - المسك",
+     "english": "[Abu Hurayrah said:] The Prophet ﷺ said: \"The rivers of Paradise burst out from under hills - or: from under mountains - of musk.\"",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "88:12",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "at-Ta'liqat al-Hisan 'ala Sahih Ibn Hibban",
+     "number": "7365",
+     "numbering": "the number in this book (Ibn Hibban 7408)",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadithdujour.com, hadith 3683, which quotes at-Ta'liqat al-Hisan 7365"
+      }
+     ],
+     "match": "Ibn Hibban's text has \"come out\" where Ibn Kathir has \"burst out\". Another site gives al-Albani's grade as \"hasan sahih\", and that of Shu'ayb al-Arna'ut as \"its chain is hasan\" (Ibn Hibban 7408). All are accepting grades."
+    },
+    "h2": {
+     "book": "al-Jami' al-Kamil, chapter on the rivers of Paradise",
+     "number": "no number shown",
+     "numbering": "none",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Muhammad Diya' ar-Rahman al-A'zami",
+       "grade": "hasan",
+       "found": "surahquran.com/Alhadith-Sahih-6217.html, which traces it to Ibn Abi Hatim as quoted by Ibn Kathir here"
+      }
+     ],
+     "match": "Same report, through the same narrators."
+    }
+   }
+  },
+  {
+   "ayah": "88:13",
+   "passages": [
+    {
+     "arabic": "﴿فِيهَا سُرُرٌ مَرْفُوعَةٌ﴾ أي : عالية ناعمة كثيرة الفرش، مرتفعة السَّمْك، عليها الحور العين.",
+     "english": "{88:13} That is, high, soft, with much bedding, and raised far up. On them are the wide-eyed maidens of Paradise.",
+     "source_entry": "88:13",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "When a friend of Allah wants to sit on those high couches, they lower themselves for him",
+     "why": "Ibn Kathir gives it only as \"they said\", with no name",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "88:14",
+   "passages": [
+    {
+     "arabic": "﴿وَأَكْوَابٌ مَوْضُوعَةٌ﴾ يعني : أواني الشرب معدة مُرصدة لمن أرادها من أربابها،",
+     "english": "{88:14} It means drinking vessels, prepared and waiting for those of their owners who want them.",
+     "source_entry": "88:14",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:15",
+   "passages": [
+    {
+     "arabic": "﴿وَنَمَارِقُ مَصْفُوفَةٌ﴾ قال ابن عباس : النمارق : الوسائد. وكذا قال عكرمة، وقتادة، والضحاك، والسدي، والثوري، وغيرهم.",
+     "english": "{88:15} Ibn 'Abbas said: {88:15|~An-namariq} are cushions. 'Ikrimah, Qatadah, ad-Dahhak, as-Suddi, ath-Thawri and others said the same.",
+     "source_entry": "88:15",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:16",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَزَرَابِيُّ مَبْثُوثَةٌ﴾ قال ابن عباس : الزرابي : البسط. وكذا قال الضحاك، وغير واحد. ومعنى مبثوثة، أي : هاهنا وهاهنا لمن أراد الجلوس عليها.",
+     "english": "His saying: {88:16} Ibn 'Abbas said: {88:16|~Az-zarabi} are carpets. Ad-Dahhak and more than one other said the same. The meaning of {88:16:12-25} is: here and there, for whoever wants to sit on them.",
+     "source_entry": "88:16",
+     "volume": 8,
+     "pages": [
+      386
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Is there anyone who will roll up his sleeves for Paradise?\" (from Usamah ibn Zayd)",
+     "why": "graded weak",
+     "source": "al-Albani, 'Abdul-Baqi, Shu'ayb al-Arna'ut and Zubair Ali Zai on Ibn Majah 4332"
+    }
+   ]
+  },
+  {
+   "ayah": "88:17",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى آمِرًا عِبَادَهُ بِالنَّظَرِ فِي مَخْلُوقَاتِهِ الدَّالَّةِ عَلَى قُدْرَتِهِ وَعَظَمَتِهِ: ﴿أَفَلا يَنْظُرُونَ إِلَى الإبِلِ كَيْفَ خُلِقَتْ﴾ ؟ فَإِنَّهَا خَلق عَجِيبٌ، وَتَرْكِيبُهَا غَرِيبٌ، فَإِنَّهَا فِي غَايَةِ الْقُوَّةِ وَالشِّدَّةِ، وَهِيَ مَعَ ذَلِكَ تَلِينُ لِلْحَمْلِ الثَّقِيلِ، وَتَنْقَادُ لِلْقَائِدِ الضَّعِيفِ، وَتُؤْكَلُ، وَيُنْتَفَعُ بِوَبَرِهَا، وَيُشْرَبُ لَبَنُهَا. وَنُبِّهُوا بِذَلِكَ لِأَنَّ الْعَرَبَ غَالِبُ دَوَابِّهِمْ كَانَتِ الْإِبِلُ، وَكَانَ شُرَيْحٌ الْقَاضِي يَقُولُ: اخْرُجُوا بِنَا حَتَّى نَنْظُرَ إِلَى الْإِبِلِ كَيْفَ خُلِقَتْ، وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ؟",
+     "english": "The Exalted commands His servants to look at the things He created, which point to His power and His greatness: {88:17} It is a wonderful creature, and its build is remarkable. It is extremely strong and tough, and yet it yields to a heavy load and follows a weak person who leads it. It is eaten, its hair is used, and its milk is drunk. They were told to notice this because most of the animals of the Arabs were camels. Shurayh the judge used to say: Come out with us, so that we may look {88:17:22-58}, {88:18:0-33}.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      387
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:18",
+   "passages": [
+    {
+     "arabic": "وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ؟ أَيْ: كَيْفَ رَفَعَهَا اللَّهُ، عَزَّ وَجَلَّ، عَنِ الْأَرْضِ هَذَا الرَّفْعَ الْعَظِيمَ، كَمَا قَالَ تَعَالَى: ﴿أَفَلَمْ يَنْظُرُوا إِلَى السَّمَاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا وَزَيَّنَّاهَا وَمَا لَهَا مِنْ فُرُوجٍ﴾",
+     "english": "{88:18} That is, how Allah, the Mighty and Majestic, raised it above the earth, this great raising. It is as the Exalted said: {50:6}",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      387
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:19",
+   "passages": [
+    {
+     "arabic": "﴿وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ﴾ أَيْ: جُعِلَتْ مَنْصُوبَةً قَائِمَةً ثَابِتَةً رَاسِيَةً لِئَلَّا تَمِيدَ الْأَرْضُ بِأَهْلِهَا، وَجَعَلَ فِيهَا مَا جَعَلَ مِنَ الْمَنَافِعِ وَالْمَعَادِنِ.",
+     "english": "{88:19} That is, they were set upright, standing, firm and anchored, so that the earth would not sway with its people. And He put in them the benefits and the minerals that He put.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      387
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:20",
+   "passages": [
+    {
+     "arabic": "﴿وَإِلَى الأرْضِ كَيْفَ سُطِحَتْ﴾ ؟ أَيْ: كَيْفَ بُسِطَتْ وَمُدَّتْ وَمُهِّدَتْ، فنبَّه الْبَدَوِيَّ عَلَى الِاسْتِدْلَالِ بِمَا يُشَاهِدُهُ مِنْ بَعِيرِهِ الَّذِي هُوَ رَاكِبٌ عَلَيْهِ، وَالسَّمَاءِ الَّتِي فَوْقَ رَأْسِهِ، وَالْجَبَلِ الَّذِي تُجَاهَهُ، وَالْأَرْضِ الَّتِي تَحْتَهُ-عَلَى قُدْرَةِ خَالِقِ ذَلِكَ وَصَانِعِهِ، وَأَنَّهُ الرَّبُّ الْعَظِيمُ الْخَالِقُ الْمُتَصَرِّفُ الْمَالِكُ، وَأَنَّهُ الْإِلَهُ الَّذِي لَا يَسْتَحِقُّ الْعِبَادَةَ سِوَاهُ.",
+     "english": "{88:20} That is, how it was spread, stretched and levelled. So He made the man of the desert notice how to draw proof from what he sees: his camel that he rides, the sky above his head, the mountain facing him, and the earth beneath him. They point to the power of the One who created and made all this. He is the Great Lord, the Creator, the One who controls and owns [everything], and He is the God besides whom no one deserves worship.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      387
+     ]
+    },
+    {
+     "arabic": "وَهَكَذَا أَقْسَمَ \"ضِمَام\" فِي سُؤَالِهِ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+     "english": "This is how Dimam swore when he questioned the Messenger of Allah ﷺ:",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      386,
+      387,
+      388
+     ]
+    },
+    {
+     "arabic": "كُنَّا نُهِينَا أَنْ نَسْأَلَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ شَيْءٍ، فَكَانَ يُعْجِبُنَا أَنْ يَجِيءَ الرَّجُلُ مِنْ أَهْلِ الْبَادِيَةِ الْعَاقِلُ فَيَسْأَلُهُ وَنَحْنُ نَسْمَعُ، فَجَاءَ رَجُلٌ مِنْ أَهْلِ الْبَادِيَةِ فَقَالَ: يَا مُحَمَّدُ، إِنَّهُ أَتَانَا رسولُك فزعَم لَنَا أَنَّكَ تَزعُم أَنَّ اللَّهَ أَرْسَلَكَ. قَالَ: \"صَدَقَ\". قَالَ: فَمَنْ خَلَقَ السَّمَاءَ؟ قَالَ: \"اللَّهُ\". قَالَ: فَمَنْ خَلَقَ الْأَرْضَ؟ قَالَ: \"اللَّهُ\". قَالَ: فَمَنْ نَصَبَ هَذِهِ الْجِبَالَ وَجَعَلَ فِيهَا مَا جَعَلَ؟ قَالَ: \"اللَّهُ\". قَالَ: فَبِالَّذِي خَلَقَ السَّمَاءَ وَالْأَرْضَ وَنَصَبَ هَذِهِ الْجِبَالَ، آللهُ أَرْسَلَكَ؟ قَالَ: \"نَعَمْ\".",
+     "english": "[Anas said:] We had been told not to ask the Messenger of Allah ﷺ about anything. So we liked it when a sensible man from the people of the desert came and asked him while we listened. A man from the people of the desert came and said: \"O Muhammad, your messenger came to us and told us that you say that Allah sent you.\" [The Prophet ﷺ] said: \"He told the truth.\" [The man] said: \"Then who created the heaven?\" He said: \"Allah.\" [The man] said: \"Then who created the earth?\" He said: \"Allah.\" [The man] said: \"Then who set up these mountains and put in them what He put?\" He said: \"Allah.\" [The man] said: \"Then by the One who created the heaven and the earth and set up these mountains, did Allah send you?\" [The Prophet ﷺ] said: \"Yes.\" [...]",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      387
+     ]
+    },
+    {
+     "arabic": "قَالَ: ثُمَّ وَلَّى فَقَالَ: وَالَّذِي بَعَثَكَ بِالْحَقِّ لَا أَزِيدُ عَلَيْهِنَّ وَلَا أَنْقُصُ مِنْهُنَّ شَيْئًا. فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"إِنَّ صَدَقَ ليدخُلَنّ الْجَنَّةَ\".",
+     "english": "[Anas] said: Then [the man] turned to go and said: \"By the One who sent you with the truth, I will not add anything to them or take anything away from them.\" The Prophet ﷺ said: \"If he is truthful, he will surely enter Paradise.\"",
+     "left_out_before": "his questions about the five prayers, zakah and Hajj",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      388
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "12a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 12a"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sunan an-Nasa'i",
+     "number": "2091",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Abu Ghuddah",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 2091"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 2091"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih - agreed upon",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 2091"
+      }
+     ]
+    }
+   },
+   "left_out": [
+    {
+     "what": "The woman of the time of ignorance whose son threw himself from a mountain (from Ibn 'Umar, in Abu Ya'la)",
+     "why": "Ibn Kathir says: there is weakness in its chain",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "88:21",
+   "passages": [
+    {
+     "arabic": "وَقَوْلِهِ: ﴿فَذَكِّرْ إِنَّمَا أَنْتَ مُذَكِّرٌ. لَسْتَ عَلَيْهِمْ بِمُسَيْطِرٍ﴾ أَيْ: فَذَكِّرْ-يَا مُحَمَّدُ-النَّاسَ بِمَا أُرْسِلْتَ بِهِ إِلَيْهِمْ، فَإِنَّمَا عَلَيْكَ الْبَلَاغُ وَعَلَيْنَا الْحِسَابُ",
+     "english": "His saying: {88:21} {88:22} That is, O Muhammad, remind the people of what you were sent to them with. Your duty is only to convey it, and the reckoning is Ours.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      388
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:22",
+   "passages": [
+    {
+     "arabic": "﴿لَسْتَ عَلَيْهِمْ بِمُسَيْطِرٍ﴾ قَالَ ابْنُ عَبَّاسٍ، وَمُجَاهِدٌ، وَغَيْرُهُمَا: لَسْتَ عَلَيْهِمْ بِجَبَّارٍ. وَقَالَ ابْنُ زَيْدٍ: لَسْتَ بِالَّذِي تُكْرِهُهُمْ عَلَى الْإِيمَانِ.",
+     "english": "{88:22} Ibn 'Abbas, Mujahid and others said: You are not a tyrant over them. Ibn Zayd said: You are not the one who forces them to believe.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      388
+     ]
+    },
+    {
+     "arabic": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا: لَا إِلَهَ إِلَّا اللَّهُ، فَإِذَا قَالُوهَا عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللَّهِ عَزَّ وَجَلَّ\". ثُمَّ قَرَأَ: ﴿فَذَكِّرْ إِنَّمَا أَنْتَ مُذَكِّرٌ لَسْتَ عَلَيْهِمْ بِمُسَيْطِرٍ﴾",
+     "english": "[Jabir said:] The Messenger of Allah ﷺ said: \"I have been commanded to fight the people until they say: There is no god but Allah. When they say it, they have protected their blood and their wealth from me, except by its right, and their reckoning is with Allah, the Mighty and Majestic.\" Then he recited: {88:21} {88:22} [This passage speaks of a Muslim state at war with other powers. It is not a ruling for anyone's own case and gives no private person leave to fight; a scholar should be asked.]",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      388
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "21c",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 21c"
+      }
+     ],
+     "match": "Muslim's text of the recitation begins at \"you are only a reminder\"."
+    },
+    "h2": {
+     "book": "Jami' at-Tirmidhi",
+     "number": "3341",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Ahmad Muhammad Shakir",
+       "grade": "sahih mutawatir",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3341"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "sahih mutawatir",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3341"
+      },
+      {
+       "name": "Bashar Awad Maarouf",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3341"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih muslim",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3341"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ayah": "88:23",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿إِلا مَنْ تَوَلَّى وَكَفَرَ﴾ أَيْ: تَوَلَّى عَنِ الْعَمَلِ بِأَرْكَانِهِ، وَكَفَرَ بِالْحَقِّ بِجِنَانِهِ وَلِسَانِهِ. وَهَذِهِ كَقَوْلِهِ: ﴿فَلا صَدَّقَ وَلا صَلَّى وَلَكِنْ كَذَّبَ وَتَوَلَّى﴾",
+     "english": "His saying: {88:23} That is, he turns away from acting [on the truth] with his limbs, and disbelieves in the truth with his heart and his tongue. This is like His saying: {75:31} {75:32}",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      389
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:24",
+   "passages": [
+    {
+     "arabic": "وَلِهَذَا قَالَ: ﴿فَيُعَذِّبُهُ اللَّهُ الْعَذَابَ الأكْبَرَ﴾",
+     "english": "This is why He said: {88:24}",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      389
+     ]
+    },
+    {
+     "arabic": "أَنَّ أَبَا أُمَامَةَ الْبَاهِلِيَّ مَرَّ عَلَى خَالِدِ بْنِ يَزِيدَ بْنِ مُعَاوِيَةَ، فَسَأَلَهُ عَنْ أَلْيَنِ كَلِمَةٍ سَمِعَهَا مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وسلم يَقُولُ: \"أَلَا كُلُّكُمْ يَدْخُلُ الْجَنَّةَ، إِلَّا مَنْ شَرَد عَلَى اللَّهِ شَراد الْبَعِيرِ عَلَى أَهْلِهِ\".",
+     "english": "Abu Umamah al-Bahili passed by Khalid ibn Yazid ibn Mu'awiyah, who asked him about the gentlest words he had heard from the Messenger of Allah ﷺ. He said: I heard the Messenger of Allah ﷺ say: \"Truly, all of you will enter Paradise, except the one who runs away from Allah the way a camel runs away from its owners.\"",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      389
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Musnad Ahmad",
+     "number": "22226",
+     "numbering": "the number in the edition of Shu'ayb al-Arna'ut",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Shu'ayb al-Arna'ut and the editors with him",
+       "grade": "hasan",
+       "found": "hadithprophet.com/hadith-25787.html, which quotes the notes of that edition: \"its chain is hasan\""
+      }
+     ],
+     "match": "Same wording. The notes quote as-Sindi: the one who runs away means the disbeliever."
+    },
+    "h2": {
+     "book": "Sahih al-Jami'",
+     "number": "4570",
+     "numbering": "the number in this book",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "quran-tafsir.net/basheer/sura88-aya23.html, which quotes Sahih al-Jami' 4570"
+      }
+     ],
+     "match": "Same report. The page also quotes Ibn Hajar: \"its chain is good\"."
+    }
+   }
+  },
+  {
+   "ayah": "88:25",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿إِنَّ إِلَيْنَا إِيَابَهُمْ﴾ أَيْ: مَرْجِعَهُمْ وَمُنْقَلَبَهُمْ",
+     "english": "His saying: {88:25} That is, their coming back and their return.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      389
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "88:26",
+   "passages": [
+    {
+     "arabic": "﴿ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُمْ﴾ أَيْ: نَحْنُ نُحَاسِبُهُمْ عَلَى أَعْمَالِهِمْ وَنُجَازِيهِمْ بِهَا، إِنْ خَيْرًا فَخَيْرٌ، وَإِنْ شَرًا فَشَرٌّ.",
+     "english": "{88:26} That is, We will call them to account for their deeds and repay them for them: good for good, and evil for evil.",
+     "source_entry": "88:17",
+     "volume": 8,
+     "pages": [
+      389
+     ]
+    }
+   ]
+  }
+ ]
+}

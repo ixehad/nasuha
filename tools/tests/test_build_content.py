@@ -7,6 +7,7 @@ Running these tests also refreshes the Swift test fixture database.
 """
 
 import contextlib
+import hashlib
 import io
 import json
 import re
@@ -76,7 +77,7 @@ class GoodBuild(BuildTestCase):
         self.assertEqual(con.execute("SELECT version FROM translation_source WHERE key='fixture_en'").fetchone()[0], "9.9.9")
         self.assertEqual(con.execute("SELECT bismillah FROM surah WHERE number=2").fetchone()[0], "FIXTURE BISMILLAH")
         self.assertEqual(con.execute("SELECT revelation_order FROM surah WHERE number=2").fetchone()[0], 87)
-        self.assertEqual(con.execute("SELECT value FROM meta WHERE key='schema_version'").fetchone()[0], "1")
+        self.assertEqual(con.execute("SELECT value FROM meta WHERE key='schema_version'").fetchone()[0], "2")
         self.assertEqual(con.execute("PRAGMA journal_mode").fetchone()[0], "delete")
 
     def test_curated_topic_order_then_mushaf_order(self):
@@ -291,6 +292,81 @@ class RevelationOrder(BuildTestCase):
         build_content.build(self.src, self.out)
         con = sqlite3.connect(self.out)
         self.assertEqual(con.execute("SELECT value FROM meta WHERE key='chronology_source'").fetchone()[0], "cairo1924")
+
+
+class IbnKathir(BuildTestCase):
+    """The passages of Tafsir Ibn Kathir that AI translated."""
+
+    def rows(self, sql):
+        return sqlite3.connect(self.out).execute(sql).fetchall()
+
+    def change(self, old, new, seal=True):
+        folder = self.src / "ibn-kathir-en"
+        path = folder / "002.json"
+        text = path.read_text()
+        self.assertIn(old, text)
+        path.write_text(text.replace(old, new))
+        if seal:
+            (folder / "SHA256SUMS").write_text("".join(
+                f"{hashlib.sha256((folder / n).read_bytes()).hexdigest()}  {n}\n" for n in ("002.json", "translation.json")))
+
+    def test_words_are_filled_in_and_broken_sentences_joined(self):
+        build_content.build(self.src, self.out)
+        self.assertEqual(self.rows("SELECT * FROM ibn_kathir"), [
+            (2, 3, 0, "FIRST {2:3|FIXTURE en 2:3} and {2:4|FIXTURE} with ~kept, broken in two.", "AR 1 AR 2", 0, 1, "10–11"),
+            (2, 3, 1, "AFTER A GAP {2:3|~word}.", "AR 3", 1, 1, "12")])
+        self.assertEqual(self.rows("SELECT book, number, grade, graders FROM ibn_kathir_hadith"),
+                         [("Sahih Muslim", "1", "sahih", "Imam Muslim")])
+
+    def test_a_passage_that_ends_with_an_ayah_is_not_joined(self):
+        rows = [{"english": e, "arabic": "AR", "omitted": False, "volume": 1, "pages": [1]}
+                for e in ("He said: {2:3|Whole ayah.}", "A new sentence {2:3|goes on}", "after it.")]
+        self.assertEqual([r["english"] for r in build_content.ibn_kathir.join(rows)],
+                         ["He said: {2:3|Whole ayah.}", "A new sentence {2:3|goes on} after it."])
+
+    def test_never_mixed_with_published_explanations(self):
+        build_content.build(self.src, self.out)
+        self.assertEqual(self.rows("SELECT * FROM tafsir WHERE book = 'Tafsir Ibn Kathir'"), [])
+
+    def test_held_back_ayahs_are_left_out(self):
+        build_content.build(self.src, self.out)
+        self.assertEqual(self.rows("SELECT DISTINCT ayah FROM ibn_kathir"), [(3,)], "2:4 has a set but is held back")
+        (self.src / "ibn-kathir-en" / "held-back.txt").unlink()
+        build_content.build(self.src, self.out)
+        self.assertEqual(self.rows("SELECT DISTINCT ayah FROM ibn_kathir"), [(3,), (4,)])
+
+    def test_builds_without_the_folder(self):
+        shutil.rmtree(self.src / "ibn-kathir-en")
+        build_content.build(self.src, self.out)
+        self.assertEqual(self.rows("SELECT * FROM ibn_kathir"), [])
+
+    def test_changed_file(self):
+        self.change("in two.", "in three.", seal=False)
+        self.assertBuildFails(r"002.json: does not match SHA256SUMS")
+
+    def test_changed_translation(self):
+        path = self.src / "quranenc" / "fixture_en.json"
+        path.write_text(path.read_text().replace("FIXTURE en 2:5", "FIXTURE changed"))
+        self.assertBuildFails(r"surah 2 of fixture_en is not the text")
+
+    def test_place_that_does_not_exist(self):
+        self.change("{2:4:0-7}", "{2:4:0-700}")
+        self.assertBuildFails(r"2:3: no such place")
+
+    def test_weak_hadith(self):
+        self.change('"grade": "sahih"', '"grade": "weak"')
+        self.assertBuildFails(r"needs a number, a sahih or hasan grade")
+
+    def test_held_back_needs_a_reason(self):
+        (self.src / "ibn-kathir-en" / "held-back.txt").write_text("2:4\n")
+        self.assertBuildFails(r"needs an ayah and a reason")
+
+    def test_app_copy_is_whole(self):
+        folder = ROOT / "content-src" / "ibn-kathir-en"
+        self.assertEqual(len(list(folder.glob("[01][0-9][0-9].json"))), 114)
+        for line in (folder / "SHA256SUMS").read_text().splitlines():
+            digest, name = line.split()
+            self.assertEqual(hashlib.sha256((folder / name).read_bytes()).hexdigest(), digest, name)
 
 
 class NewSet(BuildTestCase):

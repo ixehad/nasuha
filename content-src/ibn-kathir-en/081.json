@@ -1,0 +1,915 @@
+{
+ "surah": 81,
+ "ayahs": [
+  {
+   "ayah": "81:1",
+   "passages": [
+    {
+     "arabic": "ابْنَ عُمَرَ يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"مَنْ سَرَّه أَنْ يَنْظُرَ إِلَى يَوْمِ الْقِيَامَةِ كَأَنَّهُ رأيُ عَيْنٍ فَلْيَقْرَأْ: \" إِذَا الشَّمْسُ كُوِّرَتْ \"، وَ \" وإذَا السَّمَاءُ انفَطَرَتْ \"، وَ \" إِذَا السَّمَاءُ انْشَقَّتْ",
+     "english": "Ibn 'Umar said: The Messenger of Allah ﷺ said: \"Whoever would be glad to look at the Day of Resurrection as if with his own eyes, let him recite: {81:1} and {82:1} and {84:1}\"",
+     "left_out_before": "from the introduction to the surah, after the names of the narrators",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      328
+     ]
+    },
+    {
+     "arabic": "قَالَ عَلِيُّ بْنُ أَبِي طَلْحَةَ، عَنِ ابْنِ عَبَّاسٍ: ﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾ يَعْنِي: أَظْلَمَتْ.",
+     "english": "'Ali ibn Abi Talhah said, from Ibn 'Abbas: {81:1} He means: it has gone dark.",
+     "left_out_before": "the ayahs that follow",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      328,
+      329
+     ]
+    },
+    {
+     "arabic": "وَقَالَ قَتَادَةُ: ذَهَبَ ضَوْءُهَا.",
+     "english": "Qatadah said: Its light has gone.",
+     "left_out_before": "other sayings, that it has vanished",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      328
+     ]
+    },
+    {
+     "arabic": "قَالَ ابْنُ جَرِيرٍ: وَالصَّوَابُ مِنَ الْقَوْلِ عِنْدَنَا فِي ذَلِكَ أَنَّ التَّكْوِيرَ جَمعُ الشَّيْءِ بَعْضِهِ إِلَى بَعْضٍ، وَمِنْهُ تَكْوِيرُ الْعِمَامَةِ [وَهُوَ لَفُّهَا عَلَى الرَّأْسِ، وَكَتَكْوِيرِ الْكَارِهِ، وَهِيَ] جَمْعُ الثِّيَابِ بَعْضُهَا إِلَى بَعْضٍ، فَمَعْنَى قَوْلِهِ: ﴿كُوَّرَتْ﴾ جَمْعُ بَعْضِهَا إِلَى بَعْضٍ، ثُمَّ لُفَّتْ فَرَمَى بِهَا، وإذا فعل بها ذلك ذهب ضوءها",
+     "english": "Ibn Jarir said: What is right in this, in our view, is that {81:1|~takwir} [the act behind {81:1:16-26}] is gathering one part of a thing to another. From it comes the {81:1|~takwir} of a turban, which is wrapping it round the head, and that of a bundle, which is gathering clothes together. So the meaning of His saying {81:1:16-26} is that one part of it is gathered to another, and then it is rolled up and thrown away. When that is done to it, its light goes.",
+     "left_out_before": "other sayings, that it has sunk, been thrown down or turned over",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      328
+     ]
+    },
+    {
+     "arabic": "عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"الشَّمْسُ وَالْقَمَرُ يُكَوَّرَانِ يَوْمَ الْقِيَامَةِ\"",
+     "english": "From Abu Hurayrah, from the Prophet ﷺ: \"The sun and the moon will be wrapped up on the Day of Resurrection.\"",
+     "left_out_before": "several reports, some of them not used here, and the names of the narrators",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      329
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Jami' at-Tirmidhi",
+     "number": "3333",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Ahmad Muhammad Shakir",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3333"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3333"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad hasan",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3333"
+      }
+     ],
+     "match": "The same report. At-Tirmidhi calls it hasan gharib, and says that Hisham ibn Yusuf and others reported it with surah 81 only, without surahs 82 and 84."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "3200",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 3200"
+      }
+     ]
+    }
+   },
+   "left_out": [
+    {
+     "what": "Allah will wrap up the sun, the moon and the stars in the sea, and a wind will set them on fire (from Ibn 'Abbas)",
+     "why": "one of its narrators is not named",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"It is wrapped up in Hell\" (from Ibn Yazid ibn Abi Maryam, from his father)",
+     "why": "no grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"The sun and the moon are two hamstrung bulls in the Fire\" (from Anas)",
+     "why": "Ibn Kathir calls it weak because of one of its narrators, Yazid ar-Raqashi",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"The sun and the moon are two lights in the Fire on the Day of Resurrection\" (from Abu Hurayrah, in al-Bazzar)",
+     "why": "its grade was not looked up, and al-Bukhari's wording does not have it",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "81:2",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا النُّجُومُ انْكَدَرَتْ﴾ أَيِ: انْتَثَرَتْ، كَمَا قَالَ تَعَالَى: ﴿وَإِذَا الْكَوَاكِبُ انْتَثَرَتْ﴾ [الِانْفِطَارِ: ٢]، وَأَصْلُ الِانْكِدَارِ: الِانْصِبَابُ.",
+     "english": "His saying: {81:2} That is, they have scattered, as the Exalted said: {82:2} The root of {81:2|~inkidar} [the act behind {81:2:19-35}] is pouring down.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      329
+     ]
+    },
+    {
+     "arabic": "وَهَكَذَا قَالَ مُجَاهِدٌ وَالرَّبِيعُ بْنُ خُثَيم ، وَالْحَسَنُ الْبَصْرِيُّ، وَأَبُو صَالِحٍ، وَحَمَّادُ بْنُ أَبِي سُلَيْمَانَ، وَالضَّحَّاكُ فِي قَوْلِهِ: ﴿وَإِذَا النُّجُومُ انْكَدَرَتْ﴾ ي: تَنَاثَرَتْ. وَقَالَ عَلِيُّ بْنُ أَبِي طَلْحَةَ، عَنِ ابْنِ عَبَّاسٍ: ﴿وَإِذَا النُّجُومُ انْكَدَرَتْ﴾ أَيْ: تَغَيَّرَتْ.",
+     "english": "Mujahid, ar-Rabi' ibn Khuthaym, al-Hasan al-Basri, Abu Salih, Hammad ibn Abi Sulayman and ad-Dahhak said the same about His saying {81:2}: that is, they have scattered. 'Ali ibn Abi Talhah said, from Ibn 'Abbas: {81:2} That is, they have changed.",
+     "left_out_before": "a long report that is not used here",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      330
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Six signs before the Day of Resurrection, beginning while people are in their markets (Ubayy ibn Ka'b)",
+     "why": "it describes the unseen in detail, and no grade was looked up",
+     "source": "Ibn Kathir, same passage, from Ibn Jarir"
+    },
+    {
+     "what": "\"They have fallen into Hell, and so has everyone who was worshipped besides Allah, except for 'Isa and his mother\" (from Yazid ibn Abi Maryam)",
+     "why": "no grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "81:3",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الْجِبَالُ سُيِّرَتْ﴾ أَيْ: زَالَتْ عَنْ أَمَاكِنِهَا ونُسِفت، فَتَرَكَتِ الْأَرْضَ قَاعًا صَفْصَفًا.",
+     "english": "His saying: {81:3} That is, they have gone from their places and been blown away, and the earth is left a flat, level plain.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      330
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:4",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الْعِشَارُ عُطِّلَتْ﴾ قَالَ عِكْرِمَةُ، وَمُجَاهِدٌ: عِشَارُ الْإِبِلِ. قَالَ مُجَاهِدٌ: ﴿عُطِّلَت﴾ تُرِكَتْ وسُيّبت. وَقَالَ أُبَيُّ بْنُ كَعْبٍ، وَالضَّحَّاكُ: أَهْمَلَهَا أَهْلُهَا: وَقَالَ الرَّبِيعُ بْنُ خُثَيم لَمْ تَحْلِبْ وَلَمْ تُصَرّ، تَخَلَّى مِنْهَا أَرْبَابُهَا. وَقَالَ الضَّحَّاكُ: تُرِكَتْ لَا رَاعِيَ لَهَا.",
+     "english": "His saying: {81:4} 'Ikrimah and Mujahid said: [They are] the pregnant camels. Mujahid said: {81:4:34-43}: they are left and let loose. Ubayy ibn Ka'b and ad-Dahhak said: Their owners have neglected them. Ar-Rabi' ibn Khuthaym said: They are not milked and their udders are not tied. Their owners have given them up. Ad-Dahhak said: They are left with no herder.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      330
+     ]
+    },
+    {
+     "arabic": "وَالْمَعْنَى فِي هَذَا كُلِّهِ مُتَقَارِبٌ. وَالْمَقْصُودُ أَنَّ الْعِشَارَ مِنَ الْإِبِلِ-وَهِيَ: خِيَارُهَا وَالْحَوَامِلُ مِنْهَا الَّتِي قَدْ وَصَلت فِي حَمْلِهَا إِلَى الشَّهْرِ الْعَاشِرِ-وَاحِدُهَا عُشَراء، وَلَا يَزَالُ ذَلِكَ اسْمُهَا حَتَّى تَضَعَ-قَدِ اشْتَغَلَ النَّاسُ عَنْهَا وَعَنْ كَفَالَتِهَا وَالِانْتِفَاعِ بِهَا، بَعْدَ مَا كَانُوا أَرْغَبَ شَيْءٍ فِيهَا، بِمَا دَهَمهم مِنَ الْأَمْرِ الْعَظِيمِ المُفظع الْهَائِلِ، وَهُوَ أَمْرُ الْقِيَامَةِ وَانْعِقَادُ أَسْبَابِهَا، وَوُقُوعِ مُقَدِّمَاتِهَا.",
+     "english": "The meaning in all of this is close. What is meant is that the {81:4|~'ishar} among camels are the best of them, and those that are in the tenth month of carrying their young. One of them is called \"'ushara'\", and that stays her name until she gives birth. People will be too busy to think of them, look after them or make use of them, though they used to want them more than anything. For the great, dreadful and terrifying matter will have come upon them: the matter of the Resurrection, the gathering of its causes and the coming of what goes before it.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      330
+     ]
+    },
+    {
+     "arabic": "وَقِيلَ: بَلْ يَكُونُ ذَلِكَ يَوْمَ الْقِيَامَةِ، يَرَاهَا أَصْحَابُهَا كَذَلِكَ وَلَا سَبِيلَ لَهُمْ إِلَيْهَا.",
+     "english": "It is also said: Rather, that will be on the Day of Resurrection. Their owners will see them like that, and will have no way to reach them.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      330
+     ]
+    },
+    {
+     "arabic": "وَرَجَّحَ أَنَّهَا الإبل، وعزاه إلى أكثر الناس . قُلْتُ: بَلْ لَا يُعْرَفُ عَنِ السَّلَفِ وَالْأَئِمَّةِ سِوَاهُ، وَاللَّهُ أَعْلَمُ.",
+     "english": "[Al-Qurtubi] held that they are camels, and said that this is the view of most people. I [Ibn Kathir] say: rather, no other view is known from the early Muslims and the imams, and Allah knows best.",
+     "left_out_before": "three other views on what the word means: clouds, land that is taxed, and homes",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      330,
+      331
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:5",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الْوُحُوشُ حُشِرَتْ﴾ أَيْ: جُمِعَتْ. كَمَا قَالَ تَعَالَى: ﴿وَمَا مِنْ دَابَّةٍ فِي الأرْضِ وَلا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلا أُمَمٌ أَمْثَالُكُمْ مَا فَرَّطْنَا فِي الْكِتَابِ مِنْ شَيْءٍ ثُمَّ إِلَى رَبِّهِمْ يُحْشَرُونَ﴾ [الْأَنْعَامِ: ٣٨]. قَالَ ابْنُ عَبَّاسٍ: يُحْشَرُ كُلُّ شَيْءٍ حَتَّى الذُّبَابُ.",
+     "english": "His saying: {81:5} That is, they are brought together, as the Exalted said: {6:38} Ibn 'Abbas said: Everything will be gathered, even the flies.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      331
+     ]
+    },
+    {
+     "arabic": "وَقَالَ عِكْرِمَةُ: حَشْرُهَا: مَوْتُهَا.",
+     "english": "'Ikrimah said: Their gathering is their death.",
+     "left_out_before": "names of others who said the same, and a like saying of Qatadah",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      331
+     ]
+    },
+    {
+     "arabic": "قَالَ ابْنُ جَرِيرٍ: وَالْأُولَى قَولُ مَنْ قَالَ: ﴿حُشِرَت﴾ جُمعت، قَالَ اللَّهُ تَعَالَى: ﴿وَالطَّيْرَ مَحْشُورَةً﴾ [ص: ١٩]، أَيْ: مَجْمُوعَةً.",
+     "english": "Ibn Jarir said: The better view is that of those who said: {81:5:29-37}: brought together. Allah, the Exalted, said: {38:19:0-28}, that is, gathered.",
+     "left_out_before": "reports of the same view from Ibn 'Abbas, and another view, that they are mixed together",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      331
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:6",
+   "passages": [
+    {
+     "arabic": "وَإِذَا الْبِحَارُ سُجِّرَتْ",
+     "english": "{81:6}",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      328
+     ]
+    },
+    {
+     "arabic": "وَقَالَ ابْنُ عَبَّاسٍ وَغَيْرُ وَاحِدٍ: يُرْسِلُ اللَّهُ عَلَيْهَا الدَّبُّورِ فَتُسَعِّرُهَا، وَتَصِيرُ نَارًا تَأَجَّجُ",
+     "english": "Ibn 'Abbas and others said: Allah will send the west wind over them, and it will set them ablaze, and they will become a blazing fire.",
+     "left_out_before": "a report that is not used here",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      331
+     ]
+    },
+    {
+     "arabic": "وَقَالَ مُجَاهِدٌ، وَالْحَسَنُ بْنُ مُسْلِمٍ: ﴿سُجِّرَت﴾ أُوقِدَتْ. وَقَالَ الْحَسَنُ: يَبِسَتْ. وَقَالَ الضَّحَّاكُ، وَقَتَادَةُ: غَاضَ مَاؤُهَا فَذَهَبَ وَلَمْ يُبْقِ فِيهَا قَطْرَةً. وَقَالَ الضَّحَّاكُ أَيْضًا: ﴿سُجِّرَتْ﴾ فُجِّرَتْ. وَقَالَ السُّدِّيُّ: فُتِحَتْ وَسُيِّرَتْ. وَقَالَ الرَّبِيعُ بْنُ خُثَيم ﴿سُجِّرَتْ﴾ فَاضَتْ.",
+     "english": "Mujahid and al-Hasan ibn Muslim said: {81:6:22-39}: they are kindled. Al-Hasan said: They have dried up. Ad-Dahhak and Qatadah said: Their water has sunk away and gone, and not a drop is left in them. Ad-Dahhak also said: {81:6|~Sujjirat} [the word behind {81:6:22-39}]: they have burst out. As-Suddi said: They have been opened and made to flow. Ar-Rabi' ibn Khuthaym said: {81:6|~Sujjirat}: they have overflowed.",
+     "left_out_before": "two reports that are not used here",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      332
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "'Ali asked a man of the Jews where Hell is, and he said: \"The sea\" (from Sa'id ibn al-Musayyab)",
+     "why": "what the man said comes from the reports of earlier peoples",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Under the sea are wells closed with copper, and on the Day of Resurrection it will be set ablaze (from Mu'awiyah ibn Sa'id)",
+     "why": "Ibn Kathir calls it a strange and odd report",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"Nobody should travel by sea except for hajj, 'umrah or fighting in the way of Allah, for under the sea is a fire\"",
+     "why": "graded weak or worse",
+     "source": "Al-Albani (made up) and Zubair Ali Zai (weak) on Abu Dawud 2489"
+    }
+   ]
+  },
+  {
+   "ayah": "81:7",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا النُّفُوسُ زُوِّجَتْ﴾ أَيْ: جُمِعَ كُلُّ شَكْلٍ إِلَى نَظِيرِهِ، كَقَوْلِهِ: ﴿احْشُرُوا الَّذِينَ ظَلَمُوا وَأَزْوَاجَهُمْ﴾",
+     "english": "His saying: {81:7} That is, each kind is brought together with its like, as in His saying: {37:22:31-76}",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      332
+     ]
+    },
+    {
+     "arabic": "قَالَ: سُئِلَ عُمَرُ عَنْ قَوْلِهِ تَعَالَى: ﴿وَإِذَا النُّفُوسُ زُوِّجَتْ﴾ فَقَالَ: يُقْرَنُ بَيْنَ الرَّجُلِ الصَّالِحِ مَعَ الرَّجُلِ الصَّالِحِ، وَيُقْرَنُ بَيْنَ الرَّجُلِ السُّوءِ مَعَ الرَّجُلِ السُّوءِ فِي النَّارِ، فَذَلِكَ تَزْوِيجُ الْأَنْفُسِ.",
+     "english": "[An-Nu'man ibn Bashir] said: 'Umar was asked about the saying of the Exalted: {81:7} He said: \"The righteous man will be joined with the righteous man, and the evil man will be joined with the evil man in the Fire. That is the pairing of the souls.\"",
+     "left_out_before": "a report that is not used here, and other wordings of what 'Umar said",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      332
+     ]
+    },
+    {
+     "arabic": "عَنْ مُجَاهِدٍ: ﴿وَإِذَا النُّفُوسُ زُوِّجَتْ﴾ قَالَ: الأمثال من الناس جمع بَيْنَهُمْ. وَكَذَا قَالَ الرَّبِيعُ بْنُ خُثَيم وَالْحَسَنُ، وَقَتَادَةُ. وَاخْتَارَهُ ابْنُ جَرِيرٍ، وَهُوَ الصَّحِيحُ.",
+     "english": "From Mujahid: {81:7} He said: People who are alike are brought together. Ar-Rabi' ibn Khuthaym, al-Hasan and Qatadah said the same. Ibn Jarir chose it, and it is what is right.",
+     "left_out_before": "another wording from 'Umar, and a saying with a chain that is not used",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      332,
+      333
+     ]
+    },
+    {
+     "arabic": "قَالَ أَبُو الْعَالِيَةِ، وَعِكْرِمَةُ، وَسَعِيدُ بْنُ جُبَيْرٍ، وَالشَّعْبِيُّ، وَالْحَسَنُ الْبَصْرِيُّ أَيْضًا فِي قَوْلِهِ: ﴿وَإِذَا النُّفُوسُ زُوِّجَتْ﴾ أَيْ: زُوِّجَتْ بِالْأَبْدَانِ.",
+     "english": "[Another view:] Abu al-'Aliyah, 'Ikrimah, Sa'id ibn Jubayr, ash-Sha'bi, and al-Hasan al-Basri too, said about His saying {81:7}: that is, they are paired with the bodies.",
+     "left_out_before": "a report that is not used here",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      333
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"They are those who are alike: each man with the people who did what he did\" (from an-Nu'man ibn Bashir, as words of the Prophet ﷺ)",
+     "why": "no grade was looked up, and Ibn Kathir then gives it as 'Umar's own words",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "A valley of water will flow from the foot of the Throne between the two blasts, and all that had decayed will grow from it (from Ibn 'Abbas)",
+     "why": "it describes the unseen in detail, and no grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "81:8",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الْمَوْءُودَةُ سُئِلَتْ بِأَيِّ ذَنْبٍ قُتِلَتْ﴾ هَكَذَا قِرَاءَةُ الْجُمْهُورِ: ﴿سُئلَت﴾ وَالْمَوْءُودَةُ هِيَ الَّتِي كَانَ أَهْلُ الْجَاهِلِيَّةِ يَدُسُّونَهَا فِي التُّرَابِ كَرَاهِيَةَ الْبَنَاتِ، فَيَوْمَ الْقِيَامَةِ تُسْأَلُ الْمَوْءُودَةُ عَلَى أَيِّ ذَنْبٍ قُتِلَتْ، لِيَكُونَ ذَلِكَ تَهْدِيدًا لِقَاتِلِهَا، فَإِذَا سُئِلَ الْمَظْلُومُ فَمَا ظَنُّ الظَّالِمِ إِذًا؟!",
+     "english": "His saying: {81:8} {81:9} This is how most reciters recite it: {81:8:41-49}. The girl buried alive is the one whom the people of the time before Islam used to put into the earth because they disliked having daughters. On the Day of Resurrection she will be asked for what sin she was killed, so that it will be a threat to the one who killed her. For if the one who was wronged is asked, then what does the wrongdoer expect?",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      333
+     ]
+    },
+    {
+     "arabic": "وَقَالَ عَلِيُّ بْنُ أَبِي طَلْحَةَ، عَنِ ابْنِ عَبَّاسٍ: ﴿وَإِذَا الْمَوْءُودَةُ سُئِلَتْ﴾ أَيْ: سَأَلَتْ. وَكَذَا قَالَ أَبُو الضُّحَى: \"سَأَلَتْ\" أَيْ: طَالَبَتْ بِدَمِهَا.",
+     "english": "'Ali ibn Abi Talhah said, from Ibn 'Abbas: {81:8} That is, she asked. Abu ad-Duha said the same: she asked, that is, she demanded [justice for] her blood.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      333
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"That is the hidden burying alive\", about withdrawal during intercourse (from Judamah bint Wahb)",
+     "why": "it is sound, in Sahih Muslim (1442), but it cannot be understood rightly without the other sound reports on the subject, which Ibn Kathir does not give here",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"The prophet is in Paradise, the martyr is in Paradise, the newborn is in Paradise, and the girl buried alive is in Paradise\" (from the uncle of Hasna' bint Mu'awiyah)",
+     "why": "graded weak by one scholar",
+     "source": "Zubair Ali Zai on Abu Dawud 2521; Al-Albani calls it sahih"
+    },
+    {
+     "what": "\"The one who buries alive and the one buried alive are in the Fire\" (from Salamah ibn Yazid and Ibn Mas'ud)",
+     "why": "graded sahih (Abu Dawud 4717, from Ibn Mas'ud), but its meaning needs the scholars' explanation, which Ibn Kathir does not give here",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Qays ibn 'Asim was told to free a slave for each daughter he had buried alive (from 'Umar)",
+     "why": "not settled: al-Bazzar says that one narrator was contradicted in it, and al-Haythami calls a narrator of one version weak",
+     "source": "Ibn Kathir, same passage, and al-Haythami as quoted in search results"
+    },
+    {
+     "what": "\"The girl buried alive is in Paradise\" (from al-Hasan)",
+     "why": "the Companion is missing from its chain",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "The children of the idolaters are in Paradise (words of Ibn 'Abbas)",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "81:9",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الْمَوْءُودَةُ سُئِلَتْ بِأَيِّ ذَنْبٍ قُتِلَتْ﴾ هَكَذَا قِرَاءَةُ الْجُمْهُورِ: ﴿سُئلَت﴾ وَالْمَوْءُودَةُ هِيَ الَّتِي كَانَ أَهْلُ الْجَاهِلِيَّةِ يَدُسُّونَهَا فِي التُّرَابِ كَرَاهِيَةَ الْبَنَاتِ، فَيَوْمَ الْقِيَامَةِ تُسْأَلُ الْمَوْءُودَةُ عَلَى أَيِّ ذَنْبٍ قُتِلَتْ، لِيَكُونَ ذَلِكَ تَهْدِيدًا لِقَاتِلِهَا، فَإِذَا سُئِلَ الْمَظْلُومُ فَمَا ظَنُّ الظَّالِمِ إِذًا؟!",
+     "english": "His saying: {81:8} {81:9} This is how most reciters recite it: {81:8:41-49}. The girl buried alive is the one whom the people of the time before Islam used to put into the earth because they disliked having daughters. On the Day of Resurrection she will be asked for what sin she was killed, so that it will be a threat to the one who killed her. For if the one who was wronged is asked, then what does the wrongdoer expect?",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      333
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:10",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الصُّحُفُ نُشِرَتْ﴾ قَالَ الضَّحَّاكُ: أُعْطِيَ كُلُّ إِنْسَانٍ صَحِيفَتَهُ بِيَمِينِهِ أَوْ بِشِمَالِهِ. وَقَالَ قَتَادَةُ: [صَحِيفَتُكَ] يَا ابْنَ آدَمَ، تُملى فِيهَا، ثُمَّ تُطْوَى، ثُمَّ تُنْشَرُ عَلَيْكَ يَوْمَ الْقِيَامَةِ، فَلْيَنْظُرْ رَجُلٌ مَاذَا يُمْلِي فِي صَحِيفَتِهِ.",
+     "english": "His saying: {81:10} Ad-Dahhak said: Every person is given his page in his right hand or in his left hand. Qatadah said: It is your page, son of Adam. You dictate into it [by what you do], then it is folded, then it is spread open before you on the Day of Resurrection. So let a man look at what he dictates into his page.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      335
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:11",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا السَّمَاءُ كُشِطَتْ﴾ قَالَ مُجَاهِدٌ: اجْتُذِبَتْ. وَقَالَ السُّدِّيُّ: كُشِفَتْ. وَقَالَ الضَّحَّاكُ: تَنْكَشِطُ فَتَذْهَبُ.",
+     "english": "His saying: {81:11} Mujahid said: it is pulled away. As-Suddi said: it is uncovered. Ad-Dahhak said: it is stripped off and goes.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      335
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:12",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الْجَحِيمُ سُعِّرَتْ﴾ قَالَ السُّدِّيُّ: أُحْمِيَتْ. وَقَالَ قَتَادَةُ: أُوقَدَتْ. قَالَ: وَإِنَّمَا يُسَعِّرُهَا غَضَبُ اللَّهِ وَخَطَايَا بَنِي آدَمَ.",
+     "english": "His saying: {81:12} As-Suddi said: it is made hot. Qatadah said: it is kindled. He said: What sets it ablaze is only the anger of Allah and the sins of the children of Adam.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      335
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:13",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَإِذَا الْجَنَّةُ أُزْلِفَتْ﴾ قَالَ الضَّحَّاكُ، وَأَبُو مَالِكٍ، وَقَتَادَةُ، وَالرَّبِيعُ بْنُ خُثَيم أَيْ: قَرُبَتْ إِلَى أَهْلِهَا.",
+     "english": "His saying: {81:13} Ad-Dahhak, Abu Malik, Qatadah and ar-Rabi' ibn Khuthaym said: That is, it is brought close to its people.",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      335
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:14",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿عَلِمَتْ نَفْسٌ مَا أَحْضَرَتْ﴾ هَذَا هُوَ الْجَوَابُ، أَيْ: إِذَا وَقَعَتْ هَذِهِ الْأُمُورُ حِينَئِذٍ تَعْلَمُ كُلُّ نَفْسٍ مَا عَمِلَتْ وَأُحْضِرَ ذَلِكَ لَهَا، كَمَا قَالَ تَعَالَى: ﴿يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَا عَمِلَتْ مِنْ خَيْرٍ مُحْضَرًا وَمَا عَمِلَتْ مِنْ سُوءٍ تَوَدُّ لَوْ أَنَّ بَيْنَهَا وَبَيْنَهُ أَمَدًا بَعِيدًا﴾ [آلِ عِمْرَانَ: ٣٠]. وَقَالَ تَعَالَى: ﴿يُنَبَّأُ الإنْسَانُ يَوْمَئِذٍ بِمَا قَدَّمَ وَأَخَّرَ﴾",
+     "english": "His saying: {81:14} This is the answer [to all the ayahs that begin with \"when\"]. That is, when these things happen, then every soul will know what it did, and that will be brought before it, as the Exalted said: {3:30:0-173} And the Exalted said: {75:13}",
+     "source_entry": "81:1",
+     "volume": 8,
+     "pages": [
+      335
+     ]
+    }
+   ],
+   "to_check": [
+    "A last report in this passage, about what 'Umar said when he reached this ayah (\"لهذا أجري الحديث\"), is left out because its meaning is not clear."
+   ]
+  },
+  {
+   "ayah": "81:15",
+   "passages": [
+    {
+     "arabic": "عَنْ عَمْرِو بْنِ حُرَيث قَالَ: صَلَّيْتُ خَلْفَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الصُّبْحَ، فَسَمِعْتُهُ يَقْرَأُ: ﴿فَلا أُقْسِمُ بِالْخُنَّسِ الْجَوَارِي الْكُنَّسِ وَاللَّيْلِ إِذَا عَسْعَسَ وَالصُّبْحِ إِذَا تَنَفَّسَ﴾",
+     "english": "From 'Amr ibn Hurayth, who said: I prayed the dawn prayer behind the Prophet ﷺ, and I heard him recite: {81:15} {81:16} {81:17} {81:18}",
+     "left_out_before": "the ayahs that follow, and the names of the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      336
+     ]
+    },
+    {
+     "arabic": "سَمِعْتُ خَالِدَ بْنَ عَرْعَرَةَ، سَمِعْتُ عَلِيًّا وَسُئِلَ عَنْ: ﴿فَلا أُقْسِمُ بِالْخُنَّسِ الْجَوَارِي الْكُنَّسِ﴾ فَقَالَ: هِيَ النُّجُومُ، تخنِس بِالنَّهَارِ وَتَكْنُسُ بِاللَّيْلِ",
+     "english": "Khalid ibn 'Ar'arah [said]: I heard 'Ali, when he was asked about {81:15} {81:16}. He said: \"They are the stars. They withdraw by day, and go to their places by night.\"",
+     "left_out_before": "a like report from 'Ali, and the names of the narrators",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      336
+     ]
+    },
+    {
+     "arabic": "وَهَذَا إِسْنَادٌ جَيِّدٌ صَحِيحٌ إِلَى خَالِدِ بْنِ عَرْعَرَةَ",
+     "english": "[Ibn Kathir says of the second report of this from Khalid:] This chain is good and sound as far as Khalid ibn 'Ar'arah.",
+     "left_out_before": "another report of the same",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      336
+     ]
+    },
+    {
+     "arabic": "وَكَذَا رُوي عَنِ ابْنِ عَبَّاسٍ، وَمُجَاهِدٍ، وَالْحَسَنِ، وَقَتَادَةَ، وَالسُّدِّيِّ، وَغَيْرِهِمْ: أَنَّهَا النُّجُومُ.",
+     "english": "The same was reported from Ibn 'Abbas, Mujahid, al-Hasan, Qatadah, as-Suddi and others: that they are the stars.",
+     "left_out_before": "a note on Khalid, about whom no judgment is reported, and another report from 'Ali",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      336
+     ]
+    },
+    {
+     "arabic": "وَقَالَ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ قَالَ: قَالَ عَبْدُ اللَّهِ: ﴿فَلا أُقْسِمُ بِالْخُنَّسِ﴾ قَالَ: بَقَرُ الْوَحْشِ.",
+     "english": "[A second view:] Al-A'mash said, from Ibrahim, who said: 'Abdullah [ibn Mas'ud] said: {81:15} He said: wild cattle.",
+     "left_out_before": "two sayings on why the stars have these names",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      337
+     ]
+    },
+    {
+     "arabic": "وَتَوَقَّفَ ابْنُ جَرِيرٍ فِي قَوْلِهِ: ﴿الْخُنَّسِ الْجَوَارِي الْكُنَّسِ﴾ هَلْ هُوَ النُّجُومُ، أَوِ الظِّبَاءُ وَبَقَرُ الْوَحْشِ؟ قَالَ: وَيُحْتَمَلُ أَنْ يَكُونَ الْجَمِيعُ مُرَادًا.",
+     "english": "Ibn Jarir did not decide about His saying [in these two ayahs] whether it is the stars, or gazelles and wild cattle. He said: It may be that all of them are meant.",
+     "left_out_before": "more reports of the second view, some of which name gazelles, and a talk between Ibrahim and Mujahid about both views",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      337
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "475",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 475"
+      }
+     ],
+     "match": "The same report, up to the words of ayah 16."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "456",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 456"
+      }
+     ],
+     "match": "A report from the same Companion, with ayah 17."
+    }
+   }
+  },
+  {
+   "ayah": "81:16",
+   "passages": [
+    {
+     "arabic": "سَمِعْتُ خَالِدَ بْنَ عَرْعَرَةَ، سَمِعْتُ عَلِيًّا وَسُئِلَ عَنْ: ﴿فَلا أُقْسِمُ بِالْخُنَّسِ الْجَوَارِي الْكُنَّسِ﴾ فَقَالَ: هِيَ النُّجُومُ، تخنِس بِالنَّهَارِ وَتَكْنُسُ بِاللَّيْلِ",
+     "english": "Khalid ibn 'Ar'arah [said]: I heard 'Ali, when he was asked about {81:15} {81:16}. He said: \"They are the stars. They withdraw by day, and go to their places by night.\"",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      336
+     ]
+    },
+    {
+     "arabic": "وَقَالَ بَعْضُ الْأَئِمَّةِ: إِنَّمَا قِيلَ لِلنُّجُومِ: \"الْخُنَّسُ\"، أَيْ: فِي حَالِ طُلُوعِهَا، ثُمَّ هِيَ جِوَارٌ فِي فَلَكِهَا، وَفِي حَالِ غَيْبُوبَتِهَا يُقَالُ لَهَا: \"كُنَّس\" مِنْ قَوْلِ الْعَرَبِ: أَوَى الظَّبْيُ إِلَى كنَاسة: إِذَا تَغَيَّبَ فِيهِ.",
+     "english": "One of the imams said: The stars are called {81:15|~khunnas} [the word behind {81:15:14-34}] only when they rise. Then they run in their orbit. When they are out of sight they are called {81:16|~kunnas} [the word behind {81:16:35-44}]. It is from what the Arabs say: \"The gazelle went to its {81:16|~kinas} [its shelter]\", when it hides in it.",
+     "left_out_before": "Ibn Kathir's remark that the chain is sound as far as Khalid, and names of others who said the same",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      337
+     ]
+    },
+    {
+     "arabic": "عَنِ ابْنِ عَبَّاسٍ: ﴿الْجَوَارِي الْكُنَّسِ﴾ قَالَ: الْبَقَرُ [الْوَحْشُ] تَكْنُسُ إِلَى الظِّلِّ.",
+     "english": "[A second view:] From Ibn 'Abbas: {81:16} He said: [wild] cattle, which take shelter in the shade.",
+     "left_out_before": "a like saying from Ibn Mas'ud, and the names of the narrators",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      336,
+      337
+     ]
+    },
+    {
+     "arabic": "وَتَوَقَّفَ ابْنُ جَرِيرٍ فِي قَوْلِهِ: ﴿الْخُنَّسِ الْجَوَارِي الْكُنَّسِ﴾ هَلْ هُوَ النُّجُومُ، أَوِ الظِّبَاءُ وَبَقَرُ الْوَحْشِ؟ قَالَ: وَيُحْتَمَلُ أَنْ يَكُونَ الْجَمِيعُ مُرَادًا.",
+     "english": "Ibn Jarir did not decide about His saying [in these two ayahs] whether it is the stars, or gazelles and wild cattle. He said: It may be that all of them are meant.",
+     "left_out_before": "more reports of the second view, some of which name gazelles, and a talk between Ibrahim and Mujahid about both views",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      337
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:17",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَاللَّيْلِ إِذَا عَسْعَسَ﴾ فِيهِ قَوْلَانِ: أَحَدُهُمَا: إِقْبَالُهُ بِظَلَامِهِ. قَالَ مُجَاهِدٌ: أَظْلَمَ. وَقَالَ سَعِيدُ بْنُ جُبَيْرٍ: إِذَا نَشَأَ. وَقَالَ الْحَسَنُ الْبَصْرِيُّ: إِذَا غَشى النَّاسَ.",
+     "english": "His saying: {81:17} There are two views on it. One of them is that it comes with its darkness. Mujahid said: it has gone dark. Sa'id ibn Jubayr said: when it begins. Al-Hasan al-Basri said: when it covers people.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      337
+     ]
+    },
+    {
+     "arabic": "عَنِ ابْنِ عَبَّاسٍ: ﴿إِذَا عَسْعَسَ﴾ إِذَا أَدْبَرَ. وَكَذَا قَالَ مُجَاهِدٌ، وَقَتَادَةُ، وَالضَّحَّاكُ، وَكَذَا قَالَ زَيْدُ بْنُ أَسْلَمَ، وَابْنُهُ عَبْدُ الرَّحْمَنِ: ﴿إِذَا عَسْعَسَ﴾ أَيْ: إِذَا ذَهَبَ فَتَوَلَّى.",
+     "english": "[The second view:] From Ibn 'Abbas: {81:17|~'As'asa} [the word behind {81:17:23-32}]: when it goes. Mujahid, Qatadah and ad-Dahhak said the same. Zayd ibn Aslam and his son 'Abd ar-Rahman also said: {81:17|~'As'asa}: that is, when it goes and turns away.",
+     "left_out_before": "the name of one more person who held the first view, and the names of the narrators",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      337
+     ]
+    },
+    {
+     "arabic": "وَقَدِ اخْتَارَ ابْنُ جَرِيرٍ أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿إِذَا عَسْعَسَ﴾ إِذَا أَدْبَرَ. قَالَ لِقَوْلِهِ: ﴿وَالصُّبْحِ إِذَا تَنَفَّسَ﴾ أَيْ: أَضَاءَ",
+     "english": "Ibn Jarir chose the view that what is meant by His saying {81:17|~'as'asa} is: when it goes. He said that it is because of His saying: {81:18} That is, it gives light.",
+     "left_out_before": "a report from 'Ali that supports this view",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      338
+     ]
+    },
+    {
+     "arabic": "وَعِنْدِي أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿عَسْعَسَ﴾ إِذَا أَقْبَلَ، وَإِنْ كَانَ يَصِحُّ اسْتِعْمَالُهُ فِي الْإِدْبَارِ، لَكِنَّ الْإِقْبَالَ هَاهُنَا أَنْسَبُ؛ كَأَنَّهُ أَقْسَمَ تَعَالَى بِاللَّيْلِ وَظَلَامِهِ إِذَا أَقْبَلَ، وَبِالْفَجْرِ وَضِيَائِهِ إِذَا أَشْرَقَ، كَمَا قَالَ: ﴿وَاللَّيْلِ إِذَا يَغْشَى وَالنَّهَارِ إِذَا تَجَلَّى﴾ [اللَّيْلِ: ١، ٢]، وَقَالَ: ﴿وَالضُّحَى وَاللَّيْلِ إِذَا سَجَى﴾ [الضُّحَى: ١، ٢]، وَقَالَ ﴿فَالِقُ الإصْبَاحِ وَجَعَلَ اللَّيْلَ سَكَنًا﴾ [الْأَنْعَامِ: ٩٦]، وَغَيْرُ ذَلِكَ مِنَ الْآيَاتِ. وَقَالَ كَثِيرٌ مِنْ عُلَمَاءِ الْأُصُولِ: إِنَّ لَفْظَةَ \"عَسْعَسَ\" تُسْتَعْمَلُ فِي الْإِقْبَالِ وَالْإِدْبَارِ عَلَى وَجْهِ الِاشْتِرَاكِ، فَعَلَى هَذَا يَصِحُّ أَنْ يُرَادَ كُلٌّ مِنْهُمَا، وَاللَّهُ أَعْلَمُ.",
+     "english": "In my view, what is meant by {81:17|~'as'asa} is: when it comes. It is correct to use it for its going too, but its coming fits better here. It is as if the Exalted swore by the night and its darkness when it comes, and by the dawn and its light when it shines, as He said: {92:1} {92:2} He said: {93:1} {93:2} He said: {6:96:8-63}, and other ayahs. Many scholars of the principles [of law] said that the word {81:17|~'as'asa} is used for both coming and going. So either of the two may rightly be meant, and Allah knows best.",
+     "left_out_before": "a line of poetry",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      338
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:18",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَالصُّبْحِ إِذَا تَنَفَّسَ﴾ قَالَ الضَّحَّاكُ: إِذَا طَلَعَ. وَقَالَ قَتَادَةُ: إِذَا أَضَاءَ وَأَقْبَلَ. وَقَالَ سَعِيدُ بْنُ جُبَيْرٍ: إِذَا نَشَأَ. وَهُوَ الْمَرْوِيُّ عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ. وَقَالَ ابْنُ جَرِيرٍ: يَعْنِي: وَضَوءُ النَّهَارِ إِذَا أَقْبَلَ وَتَبَيَّن.",
+     "english": "His saying: {81:18} Ad-Dahhak said: when it rises. Qatadah said: when it gives light and comes. Sa'id ibn Jubayr said: when it begins. That is also what is reported from 'Ali, may Allah be pleased with him. Ibn Jarir said: He means the light of day when it comes and becomes clear.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      338
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:19",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ﴾ يعني : أن هذا القرآن لتبليغُ رسول كريم، أي : ملك شريف حَسَن الخلق، بهي المنظر، وهو جبريل، عليه الصلاة والسلام. قاله ابن عباس، والشعبي، وميمون بن مِهْران، والحسن، وقتادة، والربيع بن أنس، وغيرهم.",
+     "english": "{81:19}: He means that this Qur'an is what a noble messenger conveys; that is, a noble angel, good in character and splendid to look at. He is Jibril, peace and blessings be upon him. This was said by Ibn 'Abbas, ash-Sha'bi, Maymun ibn Mihran, al-Hasan, Qatadah, ar-Rabi' ibn Anas and others.",
+     "source_entry": "81:19",
+     "volume": 8,
+     "pages": [
+      338
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:20",
+   "passages": [
+    {
+     "arabic": "﴿ذِي قُوَّةٍ﴾ كَقَوْلِهِ ﴿عَلَّمَهُ شَدِيدُ الْقُوَى ذُو مِرَّةٍ [فَاسْتَوَى] ﴾ [النَّجْمِ: ٥، ٦]، أَيْ: شَدِيدُ الخَلْق، شَدِيدُ الْبَطْشِ وَالْفِعْلِ، ﴿عِنْدَ ذِي الْعَرْشِ مَكِينٍ﴾ أَيْ: لَهُ مَكَانَةٌ عِنْدَ اللَّهِ عَزَّ وَجَلَّ وَمَنْزِلَةٌ رَفِيعَةٌ.",
+     "english": "{81:20:9-27}, like His saying: {53:5} {53:6} That is, [Jibril is] strong in build, and strong in striking and acting. {81:20:28-82}: that is, he has a standing and a high rank with Allah, the Mighty and Majestic.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      338
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Jibril enters seventy veils of light without asking leave (Abu Salih)",
+     "why": "it describes the unseen, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "81:21",
+   "passages": [
+    {
+     "arabic": "﴿مُطَاعٍ ثَمَّ﴾ أَيْ: لَهُ وَجَاهَةٌ، وَهُوَ مَسْمُوعُ الْقَوْلِ مُطَاعٌ فِي الْمَلَأِ الْأَعْلَى. قَالَ قَتَادَةُ: ﴿مُطَاعٍ ثَمَّ﴾ أَيْ: فِي السَّمَوَاتِ، يَعْنِي: لَيْسَ هُوَ مِنْ أَفْنَادِ الْمَلَائِكَةِ، بَلْ هُوَ مِنَ السَّادَةِ وَالْأَشْرَافِ، مُعتَنى بِهِ، انْتُخِبَ لِهَذِهِ الرِّسَالَةِ الْعَظِيمَةِ. وَقَوْلُهُ: ﴿أَمِينٍ﴾ صِفَةٌ لِجِبْرِيلَ بِالْأَمَانَةِ، وَهَذَا عَظِيمٌ جِدًّا أَنَّ الرَّبَّ عَزَّ وَجَلَّ يُزَكِّي عَبْدَهُ وَرَسُولَهُ الْمَلَكِيَّ جِبْرِيلَ كَمَا زَكَّى عَبْدَهُ وَرَسُولَهُ الْبَشَرِيَّ مُحَمَّدًا صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِقَوْلِهِ: ﴿وَمَا صَاحِبُكُمْ بِمَجْنُونٍ﴾",
+     "english": "{81:21:0-29}: that is, [Jibril] has honor. His word is listened to, and he is obeyed among the highest assembly [of angels]. Qatadah said: {81:21:0-29}: that is, in the heavens. He means: he is not one of the ordinary angels. Rather, he is one of the chiefs and nobles, given special care and chosen for this great message. His saying {81:21:34-45} describes Jibril as one who can be trusted. This is very great: that the Lord, the Mighty and Majestic, praises His servant and messenger from the angels, Jibril, as He praised His servant and messenger from mankind, Muhammad ﷺ, by His saying: {81:22}",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      339
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:22",
+   "passages": [
+    {
+     "arabic": "وَهَذَا عَظِيمٌ جِدًّا أَنَّ الرَّبَّ عَزَّ وَجَلَّ يُزَكِّي عَبْدَهُ وَرَسُولَهُ الْمَلَكِيَّ جِبْرِيلَ كَمَا زَكَّى عَبْدَهُ وَرَسُولَهُ الْبَشَرِيَّ مُحَمَّدًا صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِقَوْلِهِ: ﴿وَمَا صَاحِبُكُمْ بِمَجْنُونٍ﴾ قَالَ الشَّعْبِيُّ، وَمَيْمُونُ بْنُ مِهْرَانَ، وَأَبُو صَالِحٍ، وَمَنْ تَقَدَّمَ ذِكْرُهُمْ: الْمُرَادُ بِقَوْلِهِ: ﴿وَمَا صَاحِبُكُمْ بِمَجْنُونٍ﴾ يَعْنِي: مُحَمَّدًا صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+     "english": "This is very great: that the Lord, the Mighty and Majestic, praises His servant and messenger from the angels, Jibril, as He praised His servant and messenger from mankind, Muhammad ﷺ, by His saying: {81:22} Ash-Sha'bi, Maymun ibn Mihran, Abu Salih and those named before said: What is meant by His saying {81:22} is Muhammad ﷺ.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      339
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:23",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ تَعَالَى: ﴿وَلَقَدْ رَآهُ بِالأفُقِ الْمُبِينِ﴾ يَعْنِي: وَلَقَدْ رَأَى محمدٌ جِبْرِيلَ الَّذِي يَأْتِيهِ بِالرِّسَالَةِ عَنِ اللَّهِ عَزَّ وَجَلَّ عَلَى الصُّورَةِ الَّتِي خَلَقَهُ اللَّهُ عَلَيْهَا لَهُ سِتُّمِائَةُ جَنَاحٍ ﴿بِالأفُقِ الْمُبِينِ﴾ أَيِ: الْبَيِّنُ، وَهِيَ الرُّؤْيَةُ الْأَوْلَى الَّتِي كَانَتْ بِالْبَطْحَاءِ، وَهِيَ الْمَذْكُورَةُ فِي قَوْلِهِ: ﴿عَلَّمَهُ شَدِيدُ الْقُوَى ذُو مِرَّةٍ فَاسْتَوَى وَهُوَ بِالأفُقِ الأعْلَى ثُمَّ دَنَا فَتَدَلَّى فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَى فَأَوْحَى إَلَى عَبْدِهِ مَا أَوْحَى﴾",
+     "english": "The saying of the Exalted: {81:23} It means: Muhammad saw Jibril, who brings him the message from Allah, the Mighty and Majestic, in the form in which Allah created him, with six hundred wings, {81:23:44-64}: that is, the plain one. This is the first sight [of him], which was at al-Batha' [near Makkah]. It is the one mentioned in His saying: {53:5} {53:6} {53:7} {53:8} {53:9} {53:10}",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      339
+     ]
+    },
+    {
+     "arabic": "وَالظَّاهِرُ-وَاللَّهُ أَعْلَمُ-أَنَّ هَذِهِ السُّورَةَ نَزَلَتْ قَبْلَ لَيْلَةَ الْإِسْرَاءِ؛ لِأَنَّهُ لَمْ يَذْكُرْ فِيهَا إِلَّا هَذِهِ الرُّؤْيَةَ وَهِيَ الْأُولَى، وَأَمَّا الثَّانِيَةُ وَهِيَ الْمَذْكُورَةُ فِي قَوْلِهِ: ﴿وَلَقَدْ رَآهُ نزلَةً أُخْرَى عِنْدَ سِدْرَةِ الْمُنْتَهَى عِنْدَهَا جَنَّةُ الْمَأْوَى إِذْ يَغْشَى السِّدْرَةَ مَا يَغْشَى﴾ [النَّجْمِ: ١٣ -١٦]، فَتِلْكَ إِنَّمَا ذُكِرَتْ فِي سُورَةِ \"النَّجْمِ\"، وَقَدْ نَزَلَتْ بَعْدَ [سُورَةِ] الْإِسْرَاءِ.",
+     "english": "What seems clear, and Allah knows best, is that this surah was sent down before the Night Journey. For only this sight is mentioned in it, and it is the first. The second is the one mentioned in His saying: {53:13} {53:14} {53:15} {53:16} That one was mentioned only in surah an-Najm, which came down after [surah] al-Isra'.",
+     "left_out_before": "a sentence that seems to be broken off in the copy of the book used here",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      339
+     ]
+    }
+   ],
+   "to_check": [
+    "The sentence \"والدليل أن المراد بذلك جبريل، عليه السلام\" (\"the proof is that what is meant by it is Jibril\") seems to be broken off in the digital text. It is left out until the printed page is checked."
+   ]
+  },
+  {
+   "ayah": "81:24",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَمَا هُوَ عَلَى الْغَيْبِ بِضَنِينٍ﴾ أَيْ: وَمَا مُحَمَّدٌ عَلَى مَا أَنْزَلَهُ اللَّهُ إِلَيْهِ بِظَنِينٍ، أَيْ: بِمُتَّهَمٍ. وَمِنْهُمْ مَنْ قَرَأَ ذَلِكَ بِالضَّادِ، أَيْ: بِبَخِيلٍ، بَلْ يَبْذُلُهُ لِكُلِّ أَحَدٍ.",
+     "english": "His saying: {81:24} That is, Muhammad is not, in what Allah sent down to him, {81:24|~zanin} [the word in the other reading, with the letter za'; the translation of the ayah above follows the reading with dad], that is, someone who is suspected. Some of them recite it with [the letter] dad [{81:24|~danin}, the word behind {81:24:35-47}], that is, miserly. Rather, he gives it freely to everyone.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      339
+     ]
+    },
+    {
+     "arabic": "وَقَالَ قَتَادَةُ: كَانَ الْقُرْآنُ غَيْبًا، فَأَنْزَلَهُ اللَّهُ عَلَى مُحَمَّدٍ، فَمَا ضَنّ بِهِ عَلَى النَّاسِ، بَلْ بَلَّغه وَنَشَرَهُ وَبَذَلَهُ لِكُلِّ مَنْ أَرَادَهُ. وَكَذَا قَالَ عِكْرِمَةُ، وَابْنُ زَيْدٍ، وَغَيْرُ وَاحِدٍ. وَاخْتَارَ ابنُ جَرِيرٍ قِرَاءَةَ الضَّادِ . قُلْتُ: وَكِلَاهُمَا مُتَوَاتِرٌ، وَمَعْنَاهُ صَحِيحٌ كَمَا تَقَدَّمَ.",
+     "english": "Qatadah said: The Qur'an was unseen, and Allah sent it down to Muhammad. He did not keep it back from people. Rather, he conveyed it, spread it and gave it freely to everyone who wanted it. 'Ikrimah, Ibn Zayd and others said the same. Ibn Jarir chose the reading with dad. I [Ibn Kathir] say: both are reported by very many, and the meaning of each is sound, as came before.",
+     "left_out_before": "a saying that the two words mean the same",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      339
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:25",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَجِيمٍ﴾ أَيْ: وَمَا هَذَا الْقُرْآنُ بِقَوْلِ شَيْطَانٍ رَجِيمٍ، أَيْ: لَا يَقْدِرُ عَلَى حَمْلِهِ، وَلَا يُرِيدُهُ، وَلَا يَنْبَغِي لَهُ. كَمَا قَالَ: ﴿وَمَا تَنزلَتْ بِهِ الشَّيَاطِينُ وَمَا يَنْبَغِي لَهُمْ وَمَا يَسْتَطِيعُونَ إِنَّهُمْ عَنِ السَّمْعِ لَمَعْزُولُونَ﴾",
+     "english": "His saying: {81:25} That is, this Qur'an is not the word of an expelled devil: he is not able to carry it, does not want it, and it is not fitting for him. It is as He said: {26:210} {26:211} {26:212}",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      339
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:26",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿فَأَيْنَ تَذْهَبُونَ﴾ ؟ أَيْ: فَأَيْنَ تَذْهَبُ عُقُولُكُمْ فِي تَكْذِيبِكُمْ بِهَذَا الْقُرْآنِ، مَعَ ظُهُورِهِ وَوُضُوحِهِ، وَبَيَانِ كَوْنِهِ جَاءَ مِنْ عِنْدِ اللَّهِ عَزَّ وَجَلَّ",
+     "english": "His saying: {81:26} That is, where are your minds going, in denying this Qur'an, when it is so plain and clear, and it is evident that it came from Allah, the Mighty and Majestic?",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      340
+     ]
+    },
+    {
+     "arabic": "وَقَالَ قَتَادَةُ: ﴿فَأَيْنَ تَذْهَبُونَ﴾ أَيْ: عَنْ كِتَابِ اللَّهِ وَعَنْ طَاعَتِهِ.",
+     "english": "Qatadah said: {81:26} That is, away from the Book of Allah and from obeying Him.",
+     "left_out_before": "a story of what Abu Bakr said to the people of Banu Hanifah",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      340
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Abu Bakr said to the people of Banu Hanifah, after they recited some of what Musaylimah had made up: \"Where are your minds taken?\"",
+     "why": "given with no chain, and no grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "81:27",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿إِنْ هُوَ إِلا ذِكْرٌ لِلْعَالَمِينَ﴾ أَيْ: هَذَا الْقُرْآنُ ذِكْرٌ لِجَمِيعِ النَّاسِ، يَتَذَكَّرُونَ بِهِ وَيَتَّعِظُونَ",
+     "english": "His saying: {81:27} That is, this Qur'an is a reminder to all people. By it they remember and take heed.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      340
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:28",
+   "passages": [
+    {
+     "arabic": "﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ﴾ أَيْ: مَنْ أَرَادَ الْهِدَايَةَ فَعَلَيْهِ بِهَذَا الْقُرْآنِ، فَإِنَّهُ منجاةٌ لَهُ وَهِدَايَةٌ، وَلَا هِدَايَةَ فِيمَا سِوَاهُ",
+     "english": "{81:28} That is, whoever wants guidance must hold to this Qur'an, for it is a rescue and a guidance for him, and there is no guidance in anything else.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      340
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "81:29",
+   "passages": [
+    {
+     "arabic": "﴿وَمَا تَشَاءُونَ إِلا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ﴾ أَيْ: لَيْسَتِ الْمَشِيئَةُ مَوْكُولَةً إِلَيْكُمْ، فَمَنْ شَاءَ اهْتَدَى وَمَنْ شَاءَ ضَلَّ، بَلْ ذَلِكَ كُلُّهُ تَابِعٌ لِمَشِيئَةِ اللَّهِ عَزَّ وَجَلَّ رَبِّ الْعَالَمِينَ.",
+     "english": "{81:29} That is, the will is not left to you, so that whoever wills is guided and whoever wills goes astray. Rather, all of that follows the will of Allah, the Mighty and Majestic, Lord of the worlds.",
+     "source_entry": "81:15",
+     "volume": 8,
+     "pages": [
+      340
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "When ayah 81:28 came down, Abu Jahl said: \"It is up to us\", and Allah sent down this ayah (from Sulayman ibn Musa)",
+     "why": "the Companion is missing from its chain, and no other grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  }
+ ]
+}

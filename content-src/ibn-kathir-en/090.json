@@ -1,0 +1,853 @@
+{
+ "surah": 90,
+ "ayahs": [
+  {
+   "ayah": "90:1",
+   "passages": [
+    {
+     "arabic": "﴿لَا أُقْسِمُ بِهَذَا الْبَلَدِ",
+     "english": "{90:1}",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      402
+     ]
+    },
+    {
+     "arabic": "هَذَا قَسَمٌ مِنَ اللَّهِ عَزَّ وَجَلَّ بِمَكَّةَ أُمِّ الْقُرَى فِي حَالِ كَوْنِ السَّاكِنِ فِيهَا حَالًا؛ لِيُنَبِّهَ عَلَى عَظَمَةِ قَدْرِهَا فِي حَالِ إِحْرَامِ أَهْلِهَا. قَالَ خَصيف، عَنْ مُجَاهِدٍ: ﴿لَا أُقْسِمُ بِهَذَا الْبَلَدِ﴾ لَا رَدَّ عَلَيْهِمْ؛ أَقْسَمَ بِهَذَا الْبَلَدِ.",
+     "english": "This is an oath by Allah, the Mighty and Majestic. He swears by Makkah, the Mother of Cities, at a time when the one who is in it is free of restriction, to draw attention to how great its worth is when its people are in ihram [the state of pilgrimage]. Khusayf said, from Mujahid, about {90:1}: The {90:1|~La} [the word \"No\", with which the Arabic begins] is an answer to them [the deniers]. \"I swear by this city\" [is the oath].",
+     "left_out_before": "the ayahs that follow",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      402
+     ]
+    }
+   ],
+   "to_check": [
+    "The digital text has \"حالا\" (staying) where another copy has \"حلالا\" (free of restriction). The English follows the second, which fits \"when its people are in ihram\". The printed page must be checked.",
+    "A third copy (Arabic Wikisource, seen by the reviewer) also has \"حلالا\"."
+   ]
+  },
+  {
+   "ayah": "90:2",
+   "passages": [
+    {
+     "arabic": "وَقَالَ مُجَاهِدٌ: مَا أَصَبْتَ فِيهِ فَهُوَ حَلَالٌ لَكَ. وَقَالَ قَتَادَةُ: ﴿وَأَنْتَ حِلٌّ بِهَذَا الْبَلَدِ﴾ قَالَ: أَنْتَ بِهِ مِنْ غَيْرِ حَرَج وَلَا إِثْمٍ. وَقَالَ الْحَسَنُ الْبَصْرِيُّ: أَحَلَّهَا اللَّهُ لَهُ سَاعَةً مِنْ نَهَارٍ.",
+     "english": "[On the words {90:2:0-59}:] Mujahid said: Whatever you do in it is lawful for you. Qatadah said: {90:2:0-59}: you are in it with no blame and no sin. Al-Hasan al-Basri said: Allah made it lawful for him for an hour of one day.",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      402
+     ]
+    },
+    {
+     "arabic": "وَهَذَا الْمَعْنَى الَّذِي قَالُوهُ قَدْ وَرَد بِهِ الْحَدِيثُ الْمُتَّفَقُ عَلَى صِحَّتِهِ: \"إِنَّ هَذَا الْبَلَدَ حَرَّمَهُ اللَّهُ يَوْمَ خَلَقَ السَّمَوَاتِ وَالْأَرْضَ، فَهُوَ حَرَامٌ بحُرمَة اللَّهِ إِلَى يَوْمِ الْقِيَامَةِ، لَا يُعضَد شَجَرُهُ وَلَا يُخْتَلَى خَلَاهُ.",
+     "english": "This meaning that they gave has come in the hadith whose authenticity is agreed on. [In the report of Ibn 'Abbas:] \"Allah made this city sacred on the day He created the heavens and the earth, so it is sacred by the sanctity of Allah until the Day of Resurrection. Its trees are not to be cut, and its grass is not to be pulled up.\"",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      402
+     ]
+    },
+    {
+     "arabic": "وَإِنَّمَا أُحِلَّتْ لِي سَاعَةً مِنْ نَهَارٍ، وَقَدْ عَادَتْ حُرْمَتُهَا الْيَوْمَ كحرمتها بالأمس، ألا فليبلغ الشَّاهِدُ الْغَائِبَ\". وَفِي لَفْظٍ [آخَرَ] فَإِنْ أَحَدٌ تَرَخَّص بِقِتَالِ رَسُولِ اللَّهِ فَقُولُوا: إِنَّ اللَّهَ أَذِنَ لِرَسُولِهِ وَلَمْ يَأْذَنْ لَكُمْ\"",
+     "english": "[In the report of Abu Shurayh:] \"It was made lawful for me only for an hour of one day, and today its sanctity has returned as it was yesterday. Let the one who is present tell the one who is absent.\" In another wording: \"If anyone takes the fighting of the Messenger of Allah as permission [for himself], say: Allah gave permission to His Messenger, and He did not give permission to you.\"",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      402
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "1834",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1834"
+      }
+     ],
+     "match": "From Ibn 'Abbas. Al-Bukhari's text has \"its thorns\" where Ibn Kathir has \"its trees\". Ibn Kathir runs this together with the next report."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "104",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 104"
+      }
+     ],
+     "match": "From Abu Shurayh. Ibn Kathir runs it together with the report of Ibn 'Abbas; the two are kept apart here."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"It is lawful for you to [...] in it\" (from Ibn 'Abbas)",
+     "why": "the verb is doubtful: both digital copies have \"تقابل\" (face), where the meaning seems to need \"تقاتل\" (fight)",
+     "source": "Ibn Kathir, same passage"
+    }
+   ],
+   "to_check": [
+    "The verb in the saying of Ibn 'Abbas, \"تقابل\" or \"تقاتل\", needs the printed page.",
+    "A third copy (Arabic Wikisource, seen by the reviewer) has \"تقاتل\" (fight)."
+   ]
+  },
+  {
+   "ayah": "90:3",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَوَالِدٍ وَمَا وَلَدَ﴾",
+     "english": "His saying: {90:3}",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      402
+     ]
+    },
+    {
+     "arabic": "وَقَالَ مُجَاهِدٌ، وَأَبُو صَالِحٍ، وَقَتَادَةُ، وَالضَّحَّاكُ، وَسُفْيَانُ الثَّوْرِيُّ، وَسَعِيدُ بْنُ جُبَيْرٍ، وَالسُّدِّيُّ، وَالْحَسَنُ الْبَصْرِيُّ، وخُصيف، وَشُرَحْبِيلُ بْنُ سَعْدٍ وَغَيْرُهُمْ: يَعْنِي بِالْوَالِدِ آدَمَ، وَمَا وَلَدَ وَلَدَهُ. وَهَذَا الَّذِي ذَهَبَ إِلَيْهِ مُجَاهِدٌ وَأَصْحَابُهُ حَسَنٌ قَوِيٌّ؛ لِأَنَّهُ تَعَالَى لَمَّا أَقْسَمَ بِأُمِّ الْقُرَى وَهِيَ الْمَسَاكِنُ أَقْسَمَ بَعْدَهُ بِالسَّاكِنِ، وَهُوَ آدَمُ أَبُو الْبَشَرِ وَوَلَدُهُ. وَقَالَ أَبُو عِمْرَانَ الْجَوْنِيُّ: هُوَ إِبْرَاهِيمُ وَذُرِّيَّتُهُ. رَوَاهُ ابْنُ جَرِيرٍ، وَابْنُ أَبِي حَاتِمٍ. وَاخْتَارَ ابْنُ جَرِيرٍ أَنَّهُ عَامٌّ فِي كُلِّ وَالِدٍ وَوَلَدِهِ. وَهُوَ مُحْتَمَلٌ أَيْضًا.",
+     "english": "Mujahid, Abu Salih, Qatadah, ad-Dahhak, Sufyan ath-Thawri, Sa'id ibn Jubayr, as-Suddi, al-Hasan al-Basri, Khusayf, Shurahbil ibn Sa'd and others said: By {90:3:9-19} He means Adam, and {90:3:24-52} is his children. This view of Mujahid and those with him is good and strong. When the Exalted swore by the Mother of Cities, which is the dwelling place, He then swore by the one who dwells: Adam, the father of mankind, and his children. Abu 'Imran al-Jawni said: It is Ibrahim and his descendants. Ibn Jarir and Ibn Abi Hatim narrated it. Ibn Jarir chose that it is general, for every father and his children. That is possible too.",
+     "left_out_before": "two sayings that take the words to mean those who have children and those who cannot",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      403
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:4",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿لَقَدْ خَلَقْنَا الإنْسَانَ فِي كَبَدٍ﴾ رُوي عَنِ ابْنِ مَسْعُودٍ، وَابْنِ عَبَّاسٍ، وَعِكْرِمَةَ، وَمُجَاهِدٍ، وَإِبْرَاهِيمَ النَّخَعِيِّ، وخَيْثَمة، وَالضَّحَّاكِ، وَغَيْرِهِمْ: يَعْنِي مُنْتَصِبًا -زَادَ ابْنُ عَبَّاسٍ فِي رِوَايَةٍ عَنْهُ-فِي بَطْنِ أُمِّهِ. وَالْكَبَدُ: الِاسْتِوَاءُ وَالِاسْتِقَامَةُ. وَمَعْنَى هَذَا الْقَوْلِ: لَقَدْ خَلَقْنَا الْإِنْسَانَ سَوِيًّا مُسْتَقِيمًا كَقَوْلِهِ: ﴿يَا أَيُّهَا الإنْسَانُ مَا غَرَّكَ بِرَبِّكَ الْكَرِيمِ الَّذِي خَلَقَكَ فَسَوَّاكَ فَعَدَلَكَ﴾ [الِانْفِطَارِ: ٦، ٧]، وَكَقَوْلِهِ ﴿لَقَدْ خَلَقْنَا الإنْسَانَ فِي أَحْسَنِ تَقْوِيمٍ﴾",
+     "english": "His saying: {90:4} It is reported from Ibn Mas'ud, Ibn 'Abbas, 'Ikrimah, Mujahid, Ibrahim an-Nakha'i, Khaythamah, ad-Dahhak and others that {90:4|~kabad} [the word behind {90:4:35-43}] means: upright. In one report from him, Ibn 'Abbas added: in his mother's womb. {90:4|~Al-kabad} is [here] being straight and upright. This view means: We have created man well formed and upright, like His saying: {82:6} {82:7} And like His saying: {95:4}",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      403
+     ]
+    },
+    {
+     "arabic": "قَالَ مُجَاهِدٌ: ﴿فِي كَبَدٍ﴾ نُطْفَةٌ، ثُمَّ عَلَقَةٌ، ثُمَّ مُضْغَةٌ يَتَكَبَّدُ فِي الْخَلْقِ -قَالَ مُجَاهِدٌ: وَهُوَ كَقَوْلِهِ: ﴿حَمَلَتْهُ أُمُّهُ كُرْهًا وَوَضَعَتْهُ كُرْهًا﴾ وَأَرْضَعَتْهُ كُرْهًا، وَمَعِيشَتُهُ كُرْهٌ، فَهُوَ يُكَابِدُ ذَلِكَ. وَقَالَ سَعِيدُ بْنُ جُبَيْرٍ: ﴿لَقَدْ خَلَقْنَا الإنْسَانَ فِي كَبَدٍ﴾ فِي شِدَّةٍ وطَلَب مَعِيشَةٍ.",
+     "english": "Mujahid said: {90:4:30-43}: a drop, then a clinging clot, then a lump of flesh. He goes through toil as he is created. Mujahid said: It is like His saying: {46:15:63-135}. She nursed him with hardship, and his living is hardship, so he struggles with that. Sa'id ibn Jubayr said: {90:4}: in difficulty and in seeking a living.",
+     "left_out_before": "a saying whose narrators' names are unclear in the copy of the book used here",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      403
+     ]
+    },
+    {
+     "arabic": "وَقَالَ قَتَادَةُ: فِي مَشَقَّةٍ.",
+     "english": "Qatadah said: In toil.",
+     "left_out_before": "a saying of 'Ikrimah with a doubtful word",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      403
+     ]
+    },
+    {
+     "arabic": "قَالَ: يُكَابِدُ أَمْرًا مَنْ أَمْرِ الدُّنْيَا، وَأَمْرًا مَنْ أَمْرِ الْآخِرَةِ -وَفِي رِوَايَةٍ: يُكَابِدُ مضايق الدنيا وشدائد الآخرة.",
+     "english": "[Al-Hasan] said: He struggles with one matter of this world, and one matter of the Hereafter. In another report: He struggles with the tight places of this world and the hardships of the Hereafter.",
+     "left_out_before": "another report that it means upright, and the names of the narrators",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      403
+     ]
+    },
+    {
+     "arabic": "وَاخْتَارَ ابْنُ جَرِيرٍ أَنَّ الْمُرَادَ [بِذَلِكَ] مُكَابَدَةُ الْأُمُورِ وَمَشَاقِّهَا.",
+     "english": "Ibn Jarir chose that what is meant by this is struggling with matters and their hardships.",
+     "left_out_before": "a saying of Ibn Zayd",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      404
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "'Ikrimah: \"in difficulty and length\"",
+     "why": "\"طول\" (length) does not fit well and may be a copying mistake",
+     "source": "Ibn Kathir, same passage; both digital copies have it"
+    },
+    {
+     "what": "Ibn Zayd: Adam was created in the heaven, and that is called al-kabad",
+     "why": "no chain is given, and it has no support from the others",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Ibn 'Abbas: in the difficulty of being created, and he mentioned man's birth and his teeth growing",
+     "why": "the names of its narrators are unclear in the digital text",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "90:5",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أَيَحْسَبُ أَنْ لَنْ يَقْدِرَ عَلَيْهِ أَحَدٌ﴾ قَالَ الْحَسَنُ الْبَصْرِيُّ: يَعْنِي أَيَحْسَبُ أَنْ لَنْ يَقْدِرَ عَلَيْهِ أَحَدٌ يَأْخُذُ مَالَهُ. وَقَالَ قَتَادَةُ: ﴿أَيَحْسَبُ أَنْ لَنْ يَقْدِرَ عَلَيْهِ أَحَدٌ﴾ قَالَ: ابْنُ آدَمَ يَظُنُّ أَنْ لَنْ يُسأل عَنْ هَذَا الْمَالِ: مَنْ أَيْنَ اكْتَسَبَهُ؟ وَأَيْنَ أَنْفَقَهُ؟ وَقَالَ السُّدِّيُّ: ﴿أَيَحْسَبُ أَنْ لَنْ يَقْدِرَ عَلَيْهِ أَحَدٌ﴾ قَالَ: اللَّهُ عَزَّ وَجَلَّ.",
+     "english": "His saying: {90:5} Al-Hasan al-Basri said: It means, does he think that no one has the power to take his wealth? Qatadah said about {90:5}: The son of Adam thinks that he will not be asked about this wealth: where did he earn it, and what did he spend it on? As-Suddi said about {90:5}: [The One meant is] Allah, the Mighty and Majestic.",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      404
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:6",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿يَقُولُ أَهْلَكْتُ مَالا لُبَدًا﴾ أَيْ: يَقُولُ ابْنُ آدَمَ: أَنْفَقْتُ مَالًا لُبَدًا، أَيْ: كَثِيرًا. قَالَهُ مُجَاهِدٌ [وَالْحَسَنُ] وَقَتَادَةُ، وَالسُّدِّيُّ، وَغَيْرُهُمْ.",
+     "english": "His saying: {90:6} That is, the son of Adam says: I have spent wealth {90:6:30-42}: that is, a great deal. Mujahid, al-Hasan, Qatadah, as-Suddi and others said it.",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      404
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:7",
+   "passages": [
+    {
+     "arabic": "﴿أَيَحْسَبُ أَنْ لَمْ يَرَهُ أَحَدٌ﴾ قَالَ مُجَاهِدٌ: أَيْ أَيَحْسَبُ أَنْ لَمْ يَرَهُ اللَّهُ عَزَّ وَجَلَّ. وَكَذَا قَالَ غَيْرُهُ مِنَ السَّلَفِ.",
+     "english": "{90:7} Mujahid said: That is, does he think that Allah, the Mighty and Majestic, has not seen him? Others of the early Muslims said the same.",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      404
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:8",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أَلَمْ نَجْعَلْ لَهُ عَيْنَيْنِ﴾ أَيْ: يُبْصِرُ بِهِمَا",
+     "english": "His saying: {90:8} That is, he sees with them.",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      404
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"O son of Adam, I have given you great favours that you cannot count ...\" (Makhul, from the Prophet ﷺ, in Ibn 'Asakir)",
+     "why": "the link to the Prophet ﷺ is missing, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "90:9",
+   "passages": [
+    {
+     "arabic": "﴿وَلِسَانًا﴾ أَيْ: يَنْطِقُ بِهِ، فَيُعبر عَمَّا فِي ضَمِيرِهِ، ﴿وَشَفَتَيْنِ﴾ يَسْتَعِينُ بِهِمَا عَلَى الْكَلَامِ وَأَكْلِ الطَّعَامِ، وَجَمَالًا لِوَجْهِهِ وَفَمِهِ.",
+     "english": "{90:9:0-12}: that is, he speaks with it and expresses what is inside him. {90:9:13-25}: they help him to speak and to eat food, and they are a beauty for his face and his mouth.",
+     "source_entry": "90:1",
+     "volume": 8,
+     "pages": [
+      404
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"O son of Adam, I have given you great favours that you cannot count ...\" (Makhul, from the Prophet ﷺ, in Ibn 'Asakir)",
+     "why": "the link to the Prophet ﷺ is missing, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "90:10",
+   "passages": [
+    {
+     "arabic": "﴿وَهَدَيْنَاهُ النَّجْدَيْنِ﴾ قال سفيان الثوري، عن عاصم، عن زرّ، عن عبد الله - هو ابن مسعود - :﴿وَهَدَيْنَاهُ النَّجْدَيْنِ﴾ قال : الخير والشر. وكذا رُوي عن علي، وابن عباس، ومجاهد، وعكرمة، وأبي وائل، وأبي صالح، ومحمد بن كعب، والضحاك، وعطاء الخراساني في آخرين.",
+     "english": "{90:10} Sufyan ath-Thawri said, from 'Asim, from Zirr, from 'Abdullah, who is Ibn Mas'ud: {90:10}: good and evil. The same is reported from 'Ali, Ibn 'Abbas, Mujahid, 'Ikrimah, Abu Wa'il, Abu Salih, Muhammad ibn Ka'b, ad-Dahhak, 'Ata' al-Khurasani and others.",
+     "source_entry": "90:10",
+     "volume": 8,
+     "pages": [
+      404
+     ]
+    },
+    {
+     "arabic": "عن ابن عباس في قوله :﴿وَهَدَيْنَاهُ النَّجْدَيْنِ﴾ قال : الثديين. وروي عن الربيع بن خُثَيم وقتادة وأبي حازم، مثل ذلك.",
+     "english": "From Ibn 'Abbas, about His saying: {90:10}: {90:10|~an-najdayn} [the word behind {90:10:19-31}] are the two breasts [that feed a child]. The like of it is reported from ar-Rabi' ibn Khuthaym, Qatadah and Abu Hazim.",
+     "left_out_before": "a report that is not used here, and the names of the narrators",
+     "source_entry": "90:10",
+     "volume": 8,
+     "pages": [
+      405
+     ]
+    },
+    {
+     "arabic": "ثم قال : والصواب القول الأول. ونظير هذه الآية قوله :﴿إِنَّا خَلَقْنَا الإنْسَانَ مِنْ نُطْفَةٍ أَمْشَاجٍ نَبْتَلِيهِ فَجَعَلْنَاهُ سَمِيعًا بَصِيرًا إِنَّا هَدَيْنَاهُ السَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا﴾",
+     "english": "Then [Ibn Jarir] said: The right view is the first. What is similar to this ayah is His saying: {76:2} {76:3}",
+     "left_out_before": "who narrated it",
+     "source_entry": "90:10",
+     "volume": 8,
+     "pages": [
+      405
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"They are two paths. So why is the path of evil dearer to you than the path of good?\" (from Anas, and from al-Hasan and Qatadah)",
+     "why": "the chain from Anas rests on one narrator whom Ahmad, an-Nasa'i and al-Jawzajani call rejected in hadith; the others miss the link to the Prophet ﷺ",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "90:11",
+   "passages": [
+    {
+     "arabic": "﴿فَلا اقْتَحَمَ الْعَقَبَةَ",
+     "english": "{90:11}",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      405
+     ]
+    },
+    {
+     "arabic": "وَقَالَ الْحَسَنُ الْبَصْرِيُّ: ﴿فَلا اقْتَحَمَ الْعَقَبَةَ﴾ قَالَ: عَقَبَةٌ فِي جَهَنَّمَ. وَقَالَ قَتَادَةُ: إِنَّهَا قَحْمَةٌ شَدِيدَةٌ فَاقْتَحِمُوهَا بِطَاعَةِ اللَّهِ عَزَّ وَجَلَّ.",
+     "english": "Al-Hasan al-Basri said: {90:11}: a pass in Hell. Qatadah said: It is hard to break through, so break through it by obeying Allah, the Mighty and Majestic.",
+     "left_out_before": "the ayahs that follow, and two sayings that are not used here",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      405
+     ]
+    },
+    {
+     "arabic": "وَقَالَ ابْنُ زَيْدٍ: ﴿اقْتَحَمَ الْعَقَبَةَ﴾ أَيْ: أَفَلَا سَلَكَ الطَّرِيقَ الَّتِي فِيهَا النَّجَاةُ وَالْخَيْرُ.",
+     "english": "Ibn Zayd said: {90:11:15-48}: that is, why did he not take the road that has safety and good in it?",
+     "left_out_before": "a saying on the next ayah",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      406
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Ibn 'Umar: \"a mountain in Hell\"",
+     "why": "the narrator from him is given as \"'Atiyyah\" or \"Abu 'Atiyyah\", and no grade was found",
+     "source": "Ibn Kathir, same passage, and a second digital copy"
+    },
+    {
+     "what": "Ka'b al-Ahbar: \"seventy steps in Hell\"",
+     "why": "he was a source of Isra'iliyyat, and no support is given",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "90:12",
+   "passages": [
+    {
+     "arabic": "وَقَالَ قَتَادَةُ ﴿وَمَا أَدْرَاكَ مَا الْعَقَبَةُ﴾ ثُمَّ أَخْبَرَ عَنِ اقْتِحَامِهَا. فَقَالَ: ﴿فَكُّ رَقَبَةٍ أَوْ إِطْعَامٌ﴾ وَقَالَ ابْنُ زَيْدٍ: ﴿اقْتَحَمَ الْعَقَبَةَ﴾ أَيْ: أَفَلَا سَلَكَ الطَّرِيقَ الَّتِي فِيهَا النَّجَاةُ وَالْخَيْرُ. ثُمَّ بَيَّنَهَا فَقَالَ: ﴿وَمَا أَدْرَاكَ مَا الْعَقَبَةُ فَكُّ رَقَبَةٍ أَوْ إِطْعَامٌ﴾",
+     "english": "Qatadah said: {90:12} Then He told us how to break through it, and said: {90:13:6-28} {90:14:0-10}. Ibn Zayd said: {90:11:15-48}: that is, why did he not take the road that has safety and good in it? Then He made it clear, and said: {90:12} {90:13} {90:14:0-10}",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      405,
+      406
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:13",
+   "passages": [
+    {
+     "arabic": "قُرِئَ: ﴿فَكُّ رَقَبَةٍ﴾ بِالْإِضَافَةِ، وقُرئ عَلَى أَنَّهُ فِعْلٌ، وَفِيهِ ضَمِيرُ الْفَاعِلِ وَالرَّقَبَةُ مَفْعُولُهُ وَكِلْتَا الْقِرَاءَتَيْنِ مَعْنَاهُمَا مُتَقَارِبٌ.",
+     "english": "{90:13:6-28} is recited with the two words joined [\"the freeing of\"]. It is also recited as a verb [\"he freed\"], with the one who does it understood, and the slave as its object. The meanings of the two readings are close.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      406
+     ]
+    },
+    {
+     "arabic": "أَنَّهُ سَمِعَ أَبَا هُرَيرة يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"مَنْ أَعْتَقَ رَقَبَةً مُؤْمِنَةً أَعْتَقَ اللَّهُ بِكُلِّ إرْب مِنْهَا إِرْبًا مِنْهُ مِنَ النَّارِ",
+     "english": "[Sa'id ibn Marjanah] heard Abu Hurayrah say: The Messenger of Allah ﷺ said: \"Whoever frees a believing slave, Allah frees from the Fire a limb of his for every limb of the slave.\" [...]",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      406
+     ]
+    },
+    {
+     "arabic": "فَقَالَ عَلِيُّ بْنُ الْحُسَيْنِ: أنتَ سَمعتَ هَذَا مِنْ أَبِي هُرَيرة؟ فَقَالَ سَعِيدٌ: نَعَمْ. فَقَالَ عَلِيُّ بْنُ الْحُسَيْنِ لِغُلَامٍ لَهُ -أفْرَهَ غِلْمَانِهِ-: ادعُ مطْرَفًا. فَلَمَّا قَامَ بَيْنَ يَدَيْهِ قَالَ: اذْهَبْ فَأَنْتَ حُر لِوَجْهِ اللَّهِ.",
+     "english": "'Ali ibn al-Husayn said: \"Did you hear this from Abu Hurayrah?\" Sa'id said: \"Yes.\" So 'Ali ibn al-Husayn said to a servant of his, the ablest of his servants: \"Call Mutarrif.\" When he stood in front of him, he said: \"Go, for you are free, for the sake of Allah.\"",
+     "left_out_before": "the end of the hadith, which al-Bukhari and Muslim have in other words",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      406
+     ]
+    },
+    {
+     "arabic": "جَاءَ أَعْرَابِيٌّ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: يَا رَسُولَ اللَّهِ، عَلِّمْنِي عَمَلًا يُدْخِلُنِي الْجَنَّةَ. فَقَالَ: \"لَئِنْ كُنْتَ أقصرتَ الْخُطْبَةَ لَقَدْ أَعْرَضْتَ الْمَسْأَلَةَ. أَعْتِقِ النَّسَمَةَ، وَفُكَّ الرَّقَبَةَ\". فَقَالَ: يَا رَسُولَ اللَّهِ، أَوَلَيْسَتَا بِوَاحِدَةٍ؟ قَالَ: \"لَا إِنَّ عِتْقَ النَّسَمَةِ أَنْ تَنْفَرِدَ بِعِتْقِهَا، وَفَكَّ الرَّقَبَةِ أَنْ تُعِينَ فِي عِتْقِهَا. وَالْمِنْحَةُ الْوَكُوفُ، وَالْفَيْءُ عَلَى ذِي الرَّحِمِ الظَّالِمِ؛ فَإِنْ لَمْ تُطِق ذَلِكَ فَأَطْعِمِ الجائعَ، واسْقِ الظَّمْآنَ، وَأْمُرْ بِالْمَعْرُوفِ، وَانْهَ عَنِ الْمُنْكَرِ، فَإِنْ لَمْ تُطِقْ ذَلِكَ فَكُفَّ لِسَانَكَ إِلَّا مِنَ الْخَيْرِ\"",
+     "english": "[Al-Bara' ibn 'Azib said:] A man from the desert came to the Messenger of Allah ﷺ and said: \"O Messenger of Allah, teach me a deed that will bring me into Paradise.\" He said: \"You have used few words, but you have asked about something wide. Free a person, and release a slave.\" He said: \"O Messenger of Allah, are they not the same?\" He said: \"No. To free a person is to free him on your own. To release a slave is to help in freeing him. [Also] lend an animal that gives much milk, and be kind to a relative who wrongs you. If you cannot do that, feed the hungry, give the thirsty a drink, tell people to do good, and forbid evil. If you cannot do that, hold your tongue from everything but good.\"",
+     "left_out_before": "more reports on freeing slaves, and the names of the narrators",
+     "hadith": [
+      "h3",
+      "h4"
+     ],
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      408
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "1509a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 1509a"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "2517",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 2517"
+      }
+     ],
+     "match": "The same event in other words. Al-Bukhari adds that he had been offered ten thousand dirhams or a thousand dinars for him."
+    },
+    "h3": {
+     "book": "Musnad Ahmad",
+     "number": "18647",
+     "numbering": "the number in the edition of Shu'ayb al-Arna'ut",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Shu'ayb al-Arna'ut",
+       "grade": "sahih",
+       "found": "surahquran.com/Hadith-113695.html, which quotes his grade: \"its chain is sahih\""
+      }
+     ],
+     "match": "Same report, almost the same wording."
+    },
+    "h4": {
+     "book": "Sahih at-Targhib",
+     "number": "951",
+     "numbering": "the number in this book",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "surahquran.com/Hadith-100960.html, which quotes Sahih at-Targhib 951"
+      }
+     ],
+     "match": "A shorter wording of the same report."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"Free a slave for him ...\" (from Wathilah ibn al-Asqa')",
+     "why": "graded weak",
+     "source": "al-Albani, 'Abdul-Hamid and Shu'ayb al-Arna'ut on Abu Dawud 3964; Zubair Ali Zai calls its chain hasan"
+    }
+   ],
+   "to_check": [
+    "Is \"the ablest of his servants\" the one who was told to call Mutarrif, or Mutarrif himself? The Arabic can be read both ways. For a reader of Arabic."
+   ]
+  },
+  {
+   "ayah": "90:14",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أَوْ إِطْعَامٌ فِي يَوْمٍ ذِي مَسْغَبَةٍ﴾ قَالَ ابْنُ عَبَّاسٍ: ذِي مَجَاعَةٍ. وَكَذَا قَالَ عِكْرِمَةُ، وَمُجَاهِدٌ، وَالضَّحَّاكُ، وَقَتَادَةُ، وَغَيْرُ وَاحِدٍ. والسَّغَب: هُوَ الْجُوعُ. وَقَالَ إِبْرَاهِيمُ النَّخَعِي: فِي يومٍ الطعامُ فِيهِ عزيزٌ. وَقَالَ قَتَادَةُ: فِي يَوْمٍ يُشتهى فِيهِ الطَّعَامُ.",
+     "english": "His saying: {90:14} Ibn 'Abbas said: [a day] of famine. 'Ikrimah, Mujahid, ad-Dahhak, Qatadah and more than one other said the same. {90:14|~As-saghab} is hunger. Ibrahim an-Nakha'i said: On a day when food is scarce. Qatadah said: On a day when food is longed for.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      408
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:15",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿يَتِيمًا﴾ أَيْ: أَطْعِمْ فِي مِثْلِ هَذَا الْيَوْمِ يَتِيمًا، ﴿ذَا مَقْرَبَةٍ﴾ أَيْ: ذَا قَرَابَةٍ مِنْهُ. قَالَهُ ابْنُ عَبَّاسٍ، وَعِكْرِمَةُ، وَالْحَسَنُ، وَالضَّحَّاكُ، وَالسُّدِّيُّ.",
+     "english": "His saying: {90:15:0-9}: that is, feed an orphan on a day like this, {90:15:10-30}: that is, one who is related to him. Ibn 'Abbas, 'Ikrimah, al-Hasan, ad-Dahhak and as-Suddi said it.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      408
+     ]
+    },
+    {
+     "arabic": "سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: \"الصَّدَقَةُ عَلَى الْمِسْكِينِ صَدَقَةٌ، وَعَلَى ذِي الرَّحِمِ اثْنَتَانِ، صَدَقَةٌ وَصِلَةٌ\".",
+     "english": "[Salman ibn 'Amir said:] I heard the Messenger of Allah ﷺ say: \"Charity to a poor person is charity. To a relative it is two things: charity, and keeping the ties of family.\"",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      408
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sunan an-Nasa'i",
+     "number": "2582",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Abu Ghuddah",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 2582"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 2582"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 2582"
+      }
+     ],
+     "match": "The digital text of Ibn Kathir calls the Companion \"Sulayman\"; an-Nasa'i has Salman."
+    },
+    "h2": {
+     "book": "Sunan Ibn Majah",
+     "number": "1844",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 1844"
+      },
+      {
+       "name": "Muhammad Fouad Abd al-Baqi",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 1844"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih lighairihi",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 1844"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 1844"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ayah": "90:16",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ﴾ أَيْ: فَقِيرًا مُدقعًا لَاصِقًا بِالتُّرَابِ، وَهُوَ الدَّقْعَاءُ أَيْضًا. قَالَ ابْنُ عَبَّاسٍ: ﴿ذَا مَتْرَبَةٍ﴾ هُوَ الْمَطْرُوحُ فِي الطَّرِيقِ الَّذِي لَا بَيْتَ لَهُ، وَلَا شَيْءَ يَقِيهِ مِنَ التُّرَابِ -وَفِي رِوَايَةٍ: هُوَ الَّذِي لَصِقَ بِالدَّقْعَاءِ مِنَ الْفَقْرِ وَالْحَاجَةِ، لَيْسَ لَهُ شَيْءٌ -وَفِي رِوَايَةٍ عَنْهُ: هُوَ الْبَعِيدُ التُّرْبَةِ. قَالَ ابْنُ أَبِي حَاتِمٍ: يَعْنِي الْغَرِيبَ عَنْ وَطَنِهِ. وَقَالَ عِكْرِمَةُ: هُوَ الْفَقِيرُ الْمَدْيُونُ الْمُحْتَاجُ. وَقَالَ سَعِيدُ بْنُ جُبَيْرٍ: هُوَ الَّذِي لَا أَحَدَ لَهُ. وَقَالَ ابْنُ عَبَّاسٍ، وَسَعِيدٌ، وَقَتَادَةُ، وَمُقَاتِلُ بْنُ حَيَّانَ: هُوَ ذُو الْعِيَالِ. وَكُلُّ هَذِهِ قَرِيبَةُ الْمَعْنَى.",
+     "english": "His saying: {90:16} That is, someone utterly poor, clinging to the dust, which is also called ad-daq'a'. Ibn 'Abbas said: {90:16|~Matrabah} [the word behind {90:16:21-27}, which comes from the word for dust] is the one thrown out on the road, who has no house and nothing to protect him from the dust. In another report: He is the one who clings to the bare ground from poverty and need, and has nothing. In another report from him: He is the one far from his soil. Ibn Abi Hatim said: He means the stranger away from his homeland. 'Ikrimah said: He is the poor person who is in debt and in need. Sa'id ibn Jubayr said: He is the one who has no one. Ibn 'Abbas, Sa'id, Qatadah and Muqatil ibn Hayyan said: He is the one with a family to support. All of these are close in meaning.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      408
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:17",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿ثُمَّ كَانَ مِنَ الَّذِينَ آمَنُوا﴾ أَيْ: ثُمَّ هُوَ مَعَ هذه الأوصاف الجميلة الطاهرة مؤمنٌ بِقَلْبِهِ، مُحْتَسِبٌ ثَوَابَ ذَلِكَ عِنْدَ اللَّهِ عَزَّ وَجَلَّ. كَمَا قَالَ تَعَالَى: ﴿وَمَنْ أَرَادَ الآخِرَةَ وَسَعَى لَهَا سَعْيَهَا وَهُوَ مُؤْمِنٌ فَأُولَئِكَ كَانَ سَعْيُهُمْ مَشْكُورًا﴾ [الْإِسْرَاءِ: ١٩] وَقَالَ ﴿مَنْ عَمِلَ صَالِحًا مِنْ ذَكَرٍ أَوْ أُنْثَى وَهُوَ مُؤْمِنٌ﴾ الْآيَةَ",
+     "english": "His saying: {90:17:0-39}: that is, along with these beautiful and pure qualities, he believes in his heart and hopes for the reward of that from Allah, the Mighty and Majestic. It is as the Exalted said: {17:19} And He said: {16:97:0-74} [to the end of] the ayah.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِ﴾ أَيْ: كَانَ مِنَ الْمُؤْمِنِينَ الْعَامِلِينَ صَالِحًا، الْمُتَوَاصِينَ بِالصَّبْرِ عَلَى أَذَى النَّاسِ، وَعَلَى الرَّحْمَةِ بِهِمْ.",
+     "english": "His saying: {90:17:40-113}: that is, he was one of the believers who do righteous deeds, and who advise one another to be patient when people hurt them, and to be merciful to them.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    },
+    {
+     "arabic": "كَمَا جَاءَ فِي الْحَدِيثِ: \"الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ، ارْحَمُوا مَنْ فِي الْأَرْضِ يَرْحَمُكُمْ مَنْ فِي السَّمَاءِ\"",
+     "english": "It is as the hadith says: \"Those who show mercy are shown mercy by the Most Merciful. Show mercy to those on the earth, and the One who is in the heaven will show mercy to you.\"",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    },
+    {
+     "arabic": "وَفِي الْحَدِيثِ الْآخَرِ: \"لَا يَرْحَم اللهُ مَنْ لَا يَرْحَم النَّاسَ\"",
+     "english": "And in the other hadith: \"Allah does not show mercy to one who does not show mercy to people.\"",
+     "hadith": [
+      "h3"
+     ],
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    },
+    {
+     "arabic": "قَالَ: \"مَنْ لَمْ يَرْحم صَغِيرَنَا ويَعْرِف حَقَّ كَبِيرِنَا، فَلَيْسَ مِنَّا\"",
+     "english": "['Abdullah ibn 'Amr narrated from the Prophet ﷺ, who] said: \"Whoever does not show mercy to our young, and know the right of our old, is not one of us.\"",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h4"
+     ],
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Jami' at-Tirmidhi",
+     "number": "1924",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Ahmad Muhammad Shakir",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 1924"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 1924"
+      },
+      {
+       "name": "Bashar Awad Maarouf",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 1924"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad hasan",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 1924"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sunan Abi Dawud",
+     "number": "4941",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4941"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4941"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih lighairihi",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4941"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad hasan",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4941"
+      }
+     ]
+    },
+    "h3": {
+     "book": "Sahih al-Bukhari",
+     "number": "7376",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 7376"
+      }
+     ]
+    },
+    "h4": {
+     "book": "Sunan Abi Dawud",
+     "number": "4943",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4943"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4943"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4943"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "hasan",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4943"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ayah": "90:18",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أُولَئِكَ أَصْحَابُ الْمَيْمَنَةِ﴾ أَيِ: الْمُتَّصِفُونَ بِهَذِهِ الصِّفَاتِ مِنْ أَصْحَابِ الْيَمِينِ.",
+     "english": "His saying: {90:18} That is, those who have these qualities are among the companions of the right.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:19",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ: ﴿وَالَّذِينَ كَفَرُوا بِآيَاتِنَا هُمْ أَصْحَابُ الْمَشْأَمَةِ﴾ أَيْ: أَصْحَابُ الشِّمَالِ",
+     "english": "Then He said: {90:19} That is, the companions of the left hand.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "90:20",
+   "passages": [
+    {
+     "arabic": "﴿عَلَيْهِمْ نَارٌ مُؤْصَدَةٌ﴾ أَيْ: مُطْبَقَةٌ عَلَيْهِمْ، فَلَا مَحِيدَ لَهُمْ عَنْهَا، وَلَا خُرُوجَ لَهُمْ مِنْهَا.",
+     "english": "{90:20} That is, it is shut over them. They have no way to turn from it and no way out of it.",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    },
+    {
+     "arabic": "قَالَ ابْنُ عَبَّاسٍ: مُغْلَقَةُ الْأَبْوَابِ. وَقَالَ مُجَاهِدٌ: أَصَدَ الْبَابَ بِلُغَةِ قُرَيْشٍ: أَيْ أَغْلَقَهُ.",
+     "english": "Ibn 'Abbas said: Its doors are locked. Mujahid said: \"Asada al-bab\", in the language of Quraysh, means: he locked the door.",
+     "left_out_before": "a list of those who said that it means shut",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    },
+    {
+     "arabic": "وَقَالَ الضَّحَّاكُ: ﴿مُؤْصَدَةٌ﴾ حَيْطٌ لَا بَابَ لَهُ. وَقَالَ قَتَادَةُ: ﴿مُؤْصَدَةٌ﴾ مُطْبِقَةٌ فَلَا ضَوْءَ فِيهَا وَلَا فُرَج، وَلَا خُرُوجَ مِنْهَا آخِرَ الْأَبَدِ.",
+     "english": "Ad-Dahhak said: {90:20:23-32}: a wall with no door. Qatadah said: {90:20:23-32}: shut, with no light in it, no opening, and no way out of it, for ever.",
+     "left_out_before": "a note that a hadith on this comes at surah 104",
+     "source_entry": "90:11",
+     "volume": 8,
+     "pages": [
+      409
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Abu 'Imran al-Jawni on how the tyrants will be chained and never rest, sleep or drink",
+     "why": "he describes the unseen with no source, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  }
+ ]
+}

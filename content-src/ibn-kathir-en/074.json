@@ -1,0 +1,1167 @@
+{
+ "surah": 74,
+ "ayahs": [
+  {
+   "ayah": "74:1",
+   "passages": [
+    {
+     "arabic": "ثَبَتَ فِي صَحِيحِ الْبُخَارِيِّ [مِنْ حَدِيثِ يَحْيَى بْنِ أَبِي كَثِيرٍ عَنْ أَبِي سَلَمَةَ] عَنْ جَابِرٍ أَنَّهُ كَانَ يَقُولُ: أَوَّلُ شَيْءٍ نَزَلَ مِنَ الْقُرْآنِ: ﴿يَا أَيُّهَا الْمُدَّثِّرُ﴾ وَخَالَفَهُ الْجُمْهُورُ فَذَهَبُوا إِلَى أَنَّ أَوَّلَ الْقُرْآنِ نُزُولًا قَوْلُهُ تَعَالَى: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾",
+     "english": "It is established in Sahih al-Bukhari, from the hadith of Yahya ibn Abi Kathir, from Abu Salamah, from Jabir, that he used to say: The first thing that was sent down of the Qur'an was {74:1} Most [scholars] differed from him, and held that the first of the Qur'an to be sent down was the saying of the Exalted: {96:1}",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "74:1",
+     "volume": 8,
+     "pages": [
+      261
+     ]
+    },
+    {
+     "arabic": "وَهَذَا السِّيَاقُ هُوَ الْمَحْفُوظُ، وَهُوَ يَقْتَضِي أَنَّهُ قَدْ نَزَلَ الْوَحْيُ قَبْلَ هَذَا، لِقَوْلِهِ: \"فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ\"",
+     "english": "This telling [the second wording] is the one that is preserved. It requires that revelation had come down before this, because of his saying: \"There was the angel who had come to me at Hira'.\"",
+     "left_out_before": "two wordings of Jabir's report, from al-Bukhari and Muslim; in the second, the Prophet ﷺ tells of the pause in the revelation",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "74:1",
+     "volume": 8,
+     "pages": [
+      262
+     ]
+    },
+    {
+     "arabic": "ثُمَّ إِنَّهُ حَصَلَ بَعْدَ هَذَا فَتْرَةٌ، ثُمَّ نَزَلَ الْمَلَكُ بَعْدَ هَذَا. وَوَجْهُ الْجَمْعِ أَنَّ أَوَّلَ شَيْءٍ نَزَلَ بَعْدَ فَتْرَةِ الْوَحْيِ هَذِهِ السُّورَةُ",
+     "english": "Then, after this, there was a pause, and then the angel came down after this. The way to bring [the two views] together is that the first thing to be sent down after the pause in the revelation was this surah.",
+     "left_out_before": "that this was Gabriel, when he came with the first ayahs of surah 96",
+     "source_entry": "74:1",
+     "volume": 8,
+     "pages": [
+      262
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4922",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4922"
+      }
+     ],
+     "match": "The saying of Jabir, in a longer report."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "4926",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4926"
+      }
+     ],
+     "match": "The Prophet's words about the angel, in the report of the pause in the revelation."
+    }
+   },
+   "left_out": [
+    {
+     "what": "The full account of how these ayahs were sent down (al-Bukhari 4922 and 4926, Muslim 161)",
+     "why": "sound, but this collection already tells it from al-Bukhari 4926 in a published translation",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Another story: al-Walid ibn al-Mughirah gave a meal, Quraysh agreed to say \"magic\", and the Prophet ﷺ was saddened and covered himself (from Ibn 'Abbas)",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage, from at-Tabarani"
+    }
+   ]
+  },
+  {
+   "ayah": "74:2",
+   "passages": [
+    {
+     "arabic": "فقوله ﴿قُمْ فَأَنْذِرْ﴾ أي : شمر عن ساق العزم، وأنذر الناس. وبهذا حصل الإرسال، كما حصل بالأول النبوة.",
+     "english": "His saying: {74:2} That is, get ready with firm resolve, and warn people. By this he [the Prophet ﷺ] was sent as a messenger, as by the first [revelation] he was made a prophet.",
+     "source_entry": "74:2",
+     "volume": 8,
+     "pages": [
+      262
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:3",
+   "passages": [
+    {
+     "arabic": "﴿وَرَبَّكَ فَكَبِّرْ﴾ أي : عظم.",
+     "english": "{74:3} That is, declare His greatness.",
+     "source_entry": "74:3",
+     "volume": 8,
+     "pages": [
+      262
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:4",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَثِيَابَكَ فَطَهِّرْ﴾ قال الأجلح الكندي، عن عكرمة، عن ابن عباس : أنه أتاه رجل فسأله عن هذه الآية :﴿وَثِيَابَكَ فَطَهِّرْ﴾ قال : لا تلبسها على معصية ولا على غَدْرَة.",
+     "english": "His saying: {74:4} Al-Ajlah al-Kindi said, from 'Ikrimah, from Ibn 'Abbas: a man came to him and asked him about this ayah, {74:4} He said: Do not wear them while disobeying or being treacherous.",
+     "source_entry": "74:4",
+     "volume": 8,
+     "pages": [
+      262
+     ]
+    },
+    {
+     "arabic": "وقال ابن جريج، عن عطاء، عن ابن عباس [ في هذه الآية ] ﴿وَثِيَابَكَ فَطَهِّرْ﴾ قال : في كلام العرب : نَقِي الثياب. وفي رواية بهذا الإسناد : فطهر من الذنوب. وكذا قال إبراهيم، الشعبي، وعطاء. وقال الثوري، عن رجل، عن عطاء، عن ابن عباس في هذه الآية :﴿وَثِيَابَكَ فَطَهِّرْ﴾ قال : من الإثم. وكذا قال إبراهيم النخعي. وقال مجاهد :﴿وَثِيَابَكَ فَطَهِّرْ﴾ قال : نفسك، ليس ثيابه. وفي رواية عنه :﴿وَثِيَابَكَ فَطَهِّرْ﴾ عملك فأصلح، وكذا قال أبو رَزِين. وقال في رواية أخرى :﴿وَثِيَابَكَ فَطَهِّرْ﴾ أي : لست بكاهن ولا ساحر، فأعرض عما قالوا. وقال قتادة :﴿وَثِيَابَكَ فَطَهِّرْ﴾ أي : طهرها من المعاصي، وكانت العرب تسمي الرجل إذا نكث ولم يف بعهد الله إنه لَمُدنَس الثياب. وإذا وفى وأصلح : إنه لمطهر الثياب. وقال عكرمة، والضحاك : لا تلبسها على معصية.",
+     "english": "Ibn Jurayj said, from 'Ata', from Ibn 'Abbas, about this ayah, {74:4}: he said: [It is] as in the speech of the Arabs: a man \"of clean clothes\". In another report with this chain: so purify [yourself] from sins. Ibrahim, ash-Sha'bi and 'Ata' said the same. Ath-Thawri said, from a man, from 'Ata', from Ibn 'Abbas, about this ayah, {74:4}: he said: from sin. Ibrahim an-Nakha'i said the same. Mujahid said: {74:4}: he said: yourself; it does not mean clothes. In another report from him: {74:4}: set your deeds right. Abu Razin said the same. In another report he [Mujahid] said: {74:4}: that is, you are not a soothsayer or a magician, so turn away from what they say. Qatadah said: {74:4}: that is, purify them from acts of disobedience. When a man broke his word and did not keep his covenant with Allah, the Arabs used to say that his clothes were soiled. When he kept it and did right, they said that his clothes were pure. 'Ikrimah and ad-Dahhak said: Do not wear them while disobeying.",
+     "left_out_before": "a line of poetry",
+     "source_entry": "74:4",
+     "volume": 8,
+     "pages": [
+      263
+     ]
+    },
+    {
+     "arabic": "وقال محمد بن سيرين :﴿وَثِيَابَكَ فَطَهِّرْ﴾ أي : اغسلها بالماء. وقال ابن زيد : كان المشركون لا يتطهرون، فأمره الله أن يتطهر، وأن يطهر ثيابه. وهذا القول اختاره ابن جرير، وقد تشمل الآية جميع ذلك مع طهارة القلب",
+     "english": "Muhammad ibn Sirin said: {74:4}: that is, wash them with water. Ibn Zayd said: The idolaters did not purify themselves, so Allah commanded him to purify himself and to purify his clothes. Ibn Jarir chose this view. The ayah may include all of that, together with purity of the heart.",
+     "left_out_before": "a line of poetry, and a report through al-'Awfi from Ibn 'Abbas about clothes from unlawful earnings",
+     "source_entry": "74:4",
+     "volume": 8,
+     "pages": [
+      263
+     ]
+    },
+    {
+     "arabic": "وقال سعيد بن جبير :﴿وَثِيَابَكَ فَطَهِّرْ﴾ وقلبك ونيتك فطهر. وقال محمد بن كعب القرظي، والحسن البصري : وخُلقَك فَحسّن.",
+     "english": "Sa'id ibn Jubayr said: {74:4}: purify your heart and your intention. Muhammad ibn Ka'b al-Qurazi and al-Hasan al-Basri said: make your character good.",
+     "left_out_before": "that the Arabs also use the word \"clothes\" for the heart, with lines of poetry",
+     "source_entry": "74:4",
+     "volume": 8,
+     "pages": [
+      264
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:5",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَالرُّجْزَ فَاهْجُرْ﴾ قال علي بن أبي طلحة، عن ابن عباس :﴿وَالرُّجْزَ﴾ وهو الأصنام، فاهجر. وكذا قال مجاهد، وعكرمة، وقتادة، والزهري، وابن زيد : إنها الأوثان. وقال إبراهيم، والضحاك :﴿وَالرُّجْزَ فَاهْجُرْ﴾ أي : اترك المعصية. وعلى كل تقدير فلا يلزم تلبسه بشيء من ذلك، كقوله :﴿يَا أَيُّهَا النَّبِيُّ اتَّقِ اللَّهَ وَلا تُطِعِ الْكَافِرِينَ وَالْمُنَافِقِينَ﴾ [الأحزاب: ١] ﴿وَقَالَ مُوسَى لأخِيهِ هَارُونَ اخْلُفْنِي فِي قَوْمِي وَأَصْلِحْ وَلا تَتَّبِعْ سَبِيلَ الْمُفْسِدِينَ﴾ [الأعراف: ١٤٢].",
+     "english": "His saying: {74:5} 'Ali ibn Abi Talhah said, from Ibn 'Abbas: {74:5|~ar-rujz} [the word behind {74:5:4-17}] is the idols, so avoid them. Mujahid, 'Ikrimah, Qatadah, az-Zuhri and Ibn Zayd said the same: it is the idols. Ibrahim and ad-Dahhak said: {74:5}: that is, leave disobedience. On either view, it does not follow that he [the Prophet ﷺ] was involved in any of that. It is like His saying: {33:1:0-74} It is also like: {7:142:156-290}",
+     "source_entry": "74:5",
+     "volume": 8,
+     "pages": [
+      264
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:6",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَلا تَمْنُنْ تَسْتَكْثِرُ﴾ قال ابن عباس : لا تعط العطية تلتمس أكثر منها. وكذا قال عكرمة، ومجاهد، وعطاء، وطاوس، وأبو الأحوص، وإبراهيم النخعي، والضحاك، وقتادة، والسدي، وغيرهم.",
+     "english": "His saying: {74:6} [One view:] Ibn 'Abbas said: Do not give a gift, seeking more than it. 'Ikrimah, Mujahid, 'Ata', Tawus, Abu al-Ahwas, Ibrahim an-Nakha'i, ad-Dahhak, Qatadah, as-Suddi and others said the same.",
+     "source_entry": "74:6",
+     "volume": 8,
+     "pages": [
+      264
+     ]
+    },
+    {
+     "arabic": "وقال الحسن البصري : لا تمنن بعملك على ربك تستكثره. وكذا قال الربيع بن أنس، واختاره ابن جرير. وقال خصيف، عن مجاهد في قوله :﴿وَلا تَمْنُنْ تَسْتَكْثِرُ﴾ قال : لا تضعف أن تستكثر من الخير، قال تمنن في كلام العرب : تضعف. وقال ابن زيد : لا تمنن بالنبوة على الناس، تستكثرهم بها، تأخذ عليه عوضا من الدنيا. فهذه أربعة أقوال، والأظهر القول الأول، والله أعلم.",
+     "english": "[A second view:] Al-Hasan al-Basri said: Do not count your deeds as a favor to your Lord, thinking them to be much. Ar-Rabi' ibn Anas said the same, and Ibn Jarir chose it. [A third view:] Khusayf said, from Mujahid, of His saying {74:6}: Do not grow too weak to do much good. He said: In the speech of the Arabs, {74:6|~tamnun} [the word behind {74:6:11-23}] means to grow weak. [A fourth view:] Ibn Zayd said: Do not count prophethood as a favor to people, seeking much from them by it, and taking something of this world in return for it. These are four views. The first view is the most apparent, and Allah knows best.",
+     "left_out_before": "another way of reciting this ayah, reported from Ibn Mas'ud",
+     "source_entry": "74:6",
+     "volume": 8,
+     "pages": [
+      264
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:7",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَلِرَبِّكَ فَاصْبِرْ﴾ أي : اجعل صبرك على أذاهم لوجه ربك عز وجل، قاله مجاهد. وقال إبراهيم النخعي : اصبر عطيتك لله تعالى.",
+     "english": "His saying: {74:7} That is, let your patience with the harm they do to you be for the sake of your Lord, the Mighty and Majestic. Mujahid said it. Ibrahim an-Nakha'i said: Be patient about what you give, for the sake of Allah, the Exalted.",
+     "source_entry": "74:7",
+     "volume": 8,
+     "pages": [
+      264
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:8",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿فَإِذَا نُقِرَ فِي النَّاقُورِ فَذَلِكَ يَوْمَئِذٍ يَوْمٌ عَسِيرٌ عَلَى الْكَافِرِينَ غَيْرُ يَسِيرٍ﴾ قال ابن عباس، ومجاهد والشعبي، وزيد بن أسلم، والحسن، وقتادة، والضحاك، والربيع بن أنس، والسدي، وابن زيد :﴿النَّاقُورِ﴾ الصور. قال مجاهد : وهو كهيئة القرن.",
+     "english": "His saying: {74:8} {74:9} {74:10} Ibn 'Abbas, Mujahid, ash-Sha'bi, Zayd ibn Aslam, al-Hasan, Qatadah, ad-Dahhak, ar-Rabi' ibn Anas, as-Suddi and Ibn Zayd said: {74:8|~an-naqur} [the word behind {74:8:9-20}] is the Sur [the trumpet that is blown on the Last Day]. Mujahid said: It has the shape of a horn.",
+     "source_entry": "74:8",
+     "volume": 8,
+     "pages": [
+      264
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"How can I be at ease, when the one with the horn has put it to his mouth?\" (from Ibn 'Abbas)",
+     "why": "the chain here is through 'Atiyyah al-'Awfi; for the same words from Abu Sa'id the graders differ: Ahmad Shakir and Al-Albani call it sahih, and Zubair Ali Zai calls it weak",
+     "source": "Ibn Kathir, same passage; at-Tirmidhi 2431"
+    }
+   ]
+  },
+  {
+   "ayah": "74:9",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿فَذَلِكَ يَوْمَئِذٍ يَوْمٌ عَسِيرٌ﴾ أي : شديد.",
+     "english": "His saying: {74:9} That is, severe.",
+     "source_entry": "74:9",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:10",
+   "passages": [
+    {
+     "arabic": "﴿عَلَى الْكَافِرِينَ غَيْرُ يَسِيرٍ﴾ أي : غير سهل عليهم. كما قال تعالى ﴿يَقُولُ الْكَافِرُونَ هَذَا يَوْمٌ عَسِرٌ﴾",
+     "english": "{74:10} That is, it will not be easy for them, as the Exalted said: {54:8:32-85}",
+     "source_entry": "74:10",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "A story that Zurarah ibn Awfa, the judge of Basra, recited these ayahs in prayer, gave a cry and died",
+     "why": "it is about a later person, and no grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "74:11",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى مُتَوَعِّدًا لِهَذَا الْخَبِيثِ الَّذِي أَنْعَمَ اللَّهُ عَلَيْهِ بِنِعَمِ الدُّنْيَا، فَكَفَرَ بِأَنْعُمِ اللَّهِ، وَبَدَّلَهَا كُفْرًا، وَقَابَلَهَا بِالْجُحُودِ بِآيَاتِ اللَّهِ وَالِافْتِرَاءِ عَلَيْهَا، وَجَعَلَهَا مِنْ قَوْلِ الْبَشَرِ. وَقَدْ عَدَّدَ اللَّهُ عَلَيْهِ نعَمه حَيْثُ قَالَ: ﴿ذَرْنِي وَمَنْ خَلَقْتُ وَحِيدًا﴾ أَيْ: خَرَجَ مِنْ بَطْنِ أُمِّهِ وَحْدَهُ لَا مَالَ لَهُ وَلَا وَلَدَ",
+     "english": "The Exalted says this as a threat to this wicked man, to whom Allah gave the blessings of this world. But he was ungrateful for the blessings of Allah, and exchanged them for disbelief. He met them by denying the ayahs of Allah and inventing lies against them, and he made them out to be the word of a human being. Allah counted His blessings to him, where He said: {74:11} That is, he came out of his mother's womb alone, with no wealth and no child.",
+     "source_entry": "74:18",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    },
+    {
+     "arabic": "وَهَذَا الْمَذْكُورُ فِي هَذَا السِّيَاقِ هُوَ: الْوَلِيدُ بْنُ الْمُغِيرَةِ الْمَخْزُومِيُّ، أَحَدُ رُؤَسَاءِ قُرَيْشٍ -لَعَنَهُ اللَّهُ",
+     "english": "The one mentioned in this passage is al-Walid ibn al-Mughirah al-Makhzumi, one of the chiefs of Quraysh, may Allah curse him.",
+     "left_out_before": "the explanation of ayahs 12 to 25",
+     "source_entry": "74:18",
+     "volume": 8,
+     "pages": [
+      267
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The story of al-Walid ibn al-Mughirah: he heard the Qur'an, praised it, and then called it magic to please his people (from Ibn 'Abbas and from 'Ikrimah), and the ayahs came down about him",
+     "why": "graders differ: al-Hakim calls it sahih by the standard of al-Bukhari, and adh-Dhahabi agreed (al-Mustadrak 3914), but the editors' note on that page says that it is disputed whether the chain is connected, and that the broken one is more correct. Al-Wadi'i is also reported to call the story weak (his book was not opened)",
+     "source": "Ibn Kathir at 74:18; en.tohed.com/hadith/mustadrak-hakim/3914/; web search summaries of pages on dorar.net, which were not opened"
+    }
+   ]
+  },
+  {
+   "ayah": "74:12",
+   "passages": [
+    {
+     "arabic": "ثم رزقه الله، ﴿مَالا مَمْدُودًا﴾ أي : واسعًا كثيرًا قيل : ألف دينار. وقيل : مائة ألف دينار. وقيل : أرضا يستغلها. وقيل غير ذلك.",
+     "english": "[He came into the world with nothing.] Then Allah provided for him {74:12:22-38}: that is, wide and plentiful. It is said: a thousand dinars. It is said: a hundred thousand dinars. It is said: land that he used for its produce. Other things are said too.",
+     "source_entry": "74:12",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:13",
+   "passages": [
+    {
+     "arabic": "وجعل له ﴿وَبَنِينَ شُهُودًا﴾ قال مجاهد : لا يغيبون، أي : حضورا عنده لا يسافرون في التجارات، بل مَواليهم وأجراؤهم يتولون ذلك عنهم وهم قعود عند أبيهم، يتمتع بهم ويتَمَلَّى بهم. وكانوا - فيما ذكره السدي، وأبو مالك، وعاصم بن عمر بن قتادة - ثلاثة عشر. وقال ابن عباس، ومجاهد : كانوا عشرة. وهذا أبلغ في النعمة [ وهو إقامتهم عنده ].",
+     "english": "And He gave him {74:13} Mujahid said: they are not away. That is, they are present with him and do not travel for trade. Rather, their freedmen and hired men see to that for them, while they sit with their father. He enjoys them and delights in them. According to what as-Suddi, Abu Malik and 'Asim ibn 'Umar ibn Qatadah mentioned, there were thirteen of them. Ibn 'Abbas and Mujahid said: there were ten. This, their staying with him, makes the blessing all the greater.",
+     "source_entry": "74:13",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:14",
+   "passages": [
+    {
+     "arabic": "﴿وَمَهَّدْتُ لَهُ تَمْهِيدًا﴾ أي : مكنته من صنوف المال والأثاث وغير ذلك،",
+     "english": "{74:14} That is, I gave him the use of all kinds of wealth, furnishings and other things.",
+     "source_entry": "74:14",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:15",
+   "passages": [
+    {
+     "arabic": "﴿ثُمَّ يَطْمَعُ أَنْ أَزِيدَ كَلا إِنَّهُ كَانَ لآيَاتِنَا عَنِيدًا﴾ أي : معاندا، وهو الكفر على نعمه بعد العلم.",
+     "english": "{74:15} {74:16} That is, stubborn. This is to be ungrateful for His blessings after knowing them.",
+     "source_entry": "74:15",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:16",
+   "passages": [
+    {
+     "arabic": "﴿ثُمَّ يَطْمَعُ أَنْ أَزِيدَ كَلا إِنَّهُ كَانَ لآيَاتِنَا عَنِيدًا﴾ أي : معاندا، وهو الكفر على نعمه بعد العلم.",
+     "english": "{74:15} {74:16} That is, stubborn. This is to be ungrateful for His blessings after knowing them.",
+     "source_entry": "74:15",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:17",
+   "passages": [
+    {
+     "arabic": "قال الله :﴿سَأُرْهِقُهُ صَعُودًا﴾",
+     "english": "Allah said: {74:17}",
+     "source_entry": "74:17",
+     "volume": 8,
+     "pages": [
+      265
+     ]
+    },
+    {
+     "arabic": "وقال مجاهد :﴿سَأُرْهِقُهُ صَعُودًا﴾ أي : مشقة من العذاب. وقال قتادة : عذابا لا راحة فيه. واختاره ابن جرير.",
+     "english": "Mujahid said: {74:17}: that is, hardship from the punishment. Qatadah said: a punishment with no rest in it. Ibn Jarir chose this.",
+     "left_out_before": "two hadiths and two sayings that it is a mountain or a rock in Hell, not used here",
+     "source_entry": "74:17",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "It is a mountain of fire that the disbeliever climbs for seventy years and then falls down (from Abu Sa'id)",
+     "why": "graders differ: Ahmad Shakir and Al-Albani call it weak; Zubair Ali Zai and Bashar Awad Maarouf call it hasan; Ibn Kathir himself says that one route is strange and objectionable",
+     "source": "at-Tirmidhi 2576 and 3326"
+    },
+    {
+     "what": "It is a mountain of fire on which his hands and feet melt and come back (from Abu Sa'id)",
+     "why": "the chain is through 'Atiyyah al-'Awfi",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "It is a rock in Hell over which he is dragged (Ibn 'Abbas), or a smooth rock that he must climb (as-Suddi)",
+     "why": "details of the unseen, with no full chain given",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "74:18",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿إِنَّهُ فَكَّرَ وَقَدَّرَ﴾ أَيْ: إِنَّمَا أَرْهَقْنَاهُ صُعُودًا، أَيْ: قَرَّبْنَاهُ مِنَ الْعَذَابِ الشَّاقِّ؛ لِبُعْدِهِ عَنِ الْإِيمَانِ، لِأَنَّهُ فَكَّرَ وَقَدَّرَ، أَيْ: تَرَوَّى مَاذَا يَقُولُ فِي الْقُرْآنِ حِينَ سُئل عَنِ الْقُرْآنِ، فَفَكَّرَ مَاذَا يَخْتَلِقُ مِنَ الْمَقَالِ، ﴿وَقَدَّرَ﴾ أَيْ: تَرَوَّى",
+     "english": "His saying: {74:18} That is, the only reason We covered him with arduous torment, meaning that We brought him near to the hard punishment, was that he was far from faith, for he thought and deliberated. That is, he turned over in his mind what he would say about the Qur'an when he was asked about it, and he thought about what words he could make up. {74:18:19-34}: that is, he turned it over in his mind.",
+     "source_entry": "74:18",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:19",
+   "passages": [
+    {
+     "arabic": "﴿فَقُتِلَ كَيْفَ قَدَّرَ ثُمَّ قُتِلَ كَيْفَ قَدَّرَ﴾ دعاء عليه،",
+     "english": "{74:19} {74:20} This calls down ruin on him.",
+     "source_entry": "74:19",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:20",
+   "passages": [
+    {
+     "arabic": "﴿فَقُتِلَ كَيْفَ قَدَّرَ ثُمَّ قُتِلَ كَيْفَ قَدَّرَ﴾ دعاء عليه،",
+     "english": "{74:19} {74:20} This calls down ruin on him.",
+     "source_entry": "74:19",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:21",
+   "passages": [
+    {
+     "arabic": "﴿ثُمَّ نَظَرَ﴾ أي : أعاد النظرة والتروي.",
+     "english": "{74:21} That is, he looked at it again and turned it over in his mind.",
+     "source_entry": "74:21",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:22",
+   "passages": [
+    {
+     "arabic": "﴿ثُمَّ عَبَسَ﴾ أي : قبض بين عينيه وقطب، ﴿وَبَسَرَ﴾ أي : كلح وكره",
+     "english": "{74:22:0-15}: that is, he drew his brows together and knitted them. {74:22:16-27}: that is, he grimaced and showed dislike.",
+     "source_entry": "74:22",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:23",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿ثُمَّ أَدْبَرَ وَاسْتَكْبَرَ﴾ أي : صُرف عن الحق، ورجع القهقرى مستكبرا عن الانقياد للقرآن،",
+     "english": "His saying: {74:23} That is, he was turned away from the truth and went back on his heels, too proud to submit to the Qur'an.",
+     "source_entry": "74:23",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:24",
+   "passages": [
+    {
+     "arabic": "﴿فَقَالَ إِنْ هَذَا إِلا سِحْرٌ يُؤْثَرُ فَقَالَ إِنْ هَذَا إِلا سِحْرٌ يُؤْثَرُ﴾ أي : هذا سحر ينقله محمد عن غيره عمن قبله ويحكيه عنهم",
+     "english": "{74:24} That is, this is magic that Muhammad passes on from others who came before him, and repeats on their authority.",
+     "source_entry": "74:24",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The story of al-Walid ibn al-Mughirah: he heard the Qur'an, praised it, and then called it magic to please his people (from Ibn 'Abbas and from 'Ikrimah), and the ayahs came down about him",
+     "why": "graders differ: al-Hakim calls it sahih by the standard of al-Bukhari, and adh-Dhahabi agreed (al-Mustadrak 3914), but the editors' note on that page says that it is disputed whether the chain is connected, and that the broken one is more correct. Al-Wadi'i is also reported to call the story weak (his book was not opened)",
+     "source": "Ibn Kathir at 74:18; en.tohed.com/hadith/mustadrak-hakim/3914/; web search summaries of pages on dorar.net, which were not opened"
+    }
+   ]
+  },
+  {
+   "ayah": "74:25",
+   "passages": [
+    {
+     "arabic": "وَلِهَذَا قَالَ: ﴿إِنْ هَذَا إِلا قَوْلُ الْبَشَرِ﴾ أَيْ: لَيْسَ بِكَلَامِ اللَّهِ.",
+     "english": "[He had said that it was magic passed on from others.] That is why he said: {74:25} That is, it is not the speech of Allah.",
+     "source_entry": "74:18",
+     "volume": 8,
+     "pages": [
+      266
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The story of al-Walid ibn al-Mughirah: he heard the Qur'an, praised it, and then called it magic to please his people (from Ibn 'Abbas and from 'Ikrimah), and the ayahs came down about him",
+     "why": "graders differ: al-Hakim calls it sahih by the standard of al-Bukhari, and adh-Dhahabi agreed (al-Mustadrak 3914), but the editors' note on that page says that it is disputed whether the chain is connected, and that the broken one is more correct. Al-Wadi'i is also reported to call the story weak (his book was not opened)",
+     "source": "Ibn Kathir at 74:18; en.tohed.com/hadith/mustadrak-hakim/3914/; web search summaries of pages on dorar.net, which were not opened"
+    }
+   ]
+  },
+  {
+   "ayah": "74:26",
+   "passages": [
+    {
+     "arabic": "قال الله عز وجل :﴿سَأُصْلِيهِ سَقَرَ﴾ أي : سأغمره فيها من جميع جهاته.",
+     "english": "Allah, the Mighty and Majestic, said: {74:26} That is, I will cover him in it from all his sides.",
+     "source_entry": "74:26",
+     "volume": 8,
+     "pages": [
+      267
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:27",
+   "passages": [
+    {
+     "arabic": "ثم قال ﴿وَمَا أَدْرَاكَ مَا سَقَرُ﴾ ؟ وهذا تهويل لأمرها وتفخيم.",
+     "english": "Then He said: {74:27} This is to show how fearful and how grave it is.",
+     "source_entry": "74:27",
+     "volume": 8,
+     "pages": [
+      268
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:28",
+   "passages": [
+    {
+     "arabic": "ثم فسر ذلك بقوله :﴿لا تُبْقِي وَلا تَذَرُ﴾ أي : تأكل لحومهم وعروقهم وعَصَبهم وجلودهم، ثم تبدل غير ذلك، وهم في ذلك لا يموتون ولا يحيون، قاله ابن بريدة وأبو سنان وغيرهما.",
+     "english": "Then He explained that by His saying: {74:28} That is, it eats their flesh, their veins, their sinews and their skins, and then these are changed for others. In that they neither die nor live. Ibn Buraydah, Abu Sinan and others said it.",
+     "source_entry": "74:28",
+     "volume": 8,
+     "pages": [
+      268
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:29",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿لَوَّاحَةٌ لِلْبَشَرِ﴾ قال مجاهد : أي للجلد، وقال أبو رَزين : تلفح الجلد لفحة فتدعه أسود من الليل.",
+     "english": "His saying: {74:29} Mujahid said: {74:29|~al-bashar} [the word behind {74:29:28-37}] means the skin. Abu Razin said: It scorches the skin once and leaves it blacker than the night.",
+     "source_entry": "74:29",
+     "volume": 8,
+     "pages": [
+      268
+     ]
+    },
+    {
+     "arabic": "وقال قتادة :﴿لَوَّاحَةٌ لِلْبَشَرِ﴾ أي : حراقة للجلد. وقال ابن عباس : تحرق بشرة الإنسان.",
+     "english": "Qatadah said: {74:29}: that is, burning the skin. Ibn 'Abbas said: It burns the outer skin of man.",
+     "left_out_before": "a saying from Zayd ibn Aslam about their bodies",
+     "source_entry": "74:29",
+     "volume": 8,
+     "pages": [
+      268
+     ]
+    }
+   ],
+   "to_check": [
+    "Zayd ibn Aslam's words, \"تلوح أجسادهم عليها\", can be read in more than one way, so they are left out until a person who reads Arabic has looked at them."
+   ]
+  },
+  {
+   "ayah": "74:30",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿عَلَيْهَا تِسْعَةَ عَشَرَ﴾ أي : من مقدمي الزبانية، عظيم خلقهم، غليظ خلقهم.",
+     "english": "His saying: {74:30} That is, of the leaders of the angels who punish. They are huge in build and stern in nature.",
+     "source_entry": "74:30",
+     "volume": 8,
+     "pages": [
+      268
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "This ayah came down when some of the Jews asked how many keepers Hell has (from al-Bara' and from Jabir)",
+     "why": "the hadith of Jabir is graded weak; no grade was found for that of al-Bara'",
+     "source": "Ahmad Shakir, Al-Albani and Zubair Ali Zai on at-Tirmidhi 3327; Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "74:31",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى: ﴿وَمَا جَعَلْنَا أَصْحَابَ النَّارِ﴾ أَيْ: خُزَّانها، ﴿إِلا مَلائِكَةً﴾ أَيْ: [زَبَانِيَةً] غِلَاظًا شِدَادًا. وَذَلِكَ رَدٌّ عَلَى مُشْرِكِي قُرَيْشٍ حِينَ ذَكَرَ عَدَدَ الْخَزَنَةِ",
+     "english": "The Exalted says: {74:31:0-44}: that is, its guardians, {74:31:45-58}: that is, stern and severe angels who punish. This is an answer to the idolaters of Quraysh, when the number of the keepers was mentioned.",
+     "source_entry": "74:31",
+     "volume": 8,
+     "pages": [
+      269
+     ]
+    },
+    {
+     "arabic": "أَيْ: شَدِيدِي الخَلْق لَا يُقَاوَمُونَ وَلَا يُغَالَبُونَ.",
+     "english": "That is, they are mighty in build, and cannot be resisted or overcome.",
+     "left_out_before": "what Abu Jahl said about overpowering them, and the ayah again",
+     "source_entry": "74:31",
+     "volume": 8,
+     "pages": [
+      269
+     ]
+    },
+    {
+     "arabic": "﴿وَمَا جَعَلْنَا عِدَّتَهُمْ إِلا فِتْنَةً لِلَّذِينَ كَفَرُوا﴾ أَيْ: إِنَّمَا ذَكَرْنَا عِدَّتَهُمْ أَنَّهُمْ تسعةَ عشرَ اخْتِبَارًا منَّا لِلنَّاسِ، ﴿لِيَسْتَيْقِنَ الَّذِينَ أُوتُوا الْكِتَابَ﴾ أَيْ: يَعْلَمُونَ أَنَّ هَذَا الرَّسُولَ حَقٌّ؛ فَإِنَّهُ نَطَقَ بِمُطَابَقَةِ مَا بِأَيْدِيهِمْ مِنَ الْكُتُبِ السَّمَاوِيَّةِ الْمُنَزَّلَةِ عَلَى الْأَنْبِيَاءِ قَبْلَهُ. ﴿وَيَزْدَادَ الَّذِينَ آمَنُوا إِيمَانًا﴾ أَيْ: إِلَى إِيمَانِهِمْ. بِمَا يَشْهَدُونَ مِنْ صِدْقِ إِخْبَارِ نَبِيِّهِمْ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، ﴿وَلا يَرْتَابَ الَّذِينَ أُوتُوا الْكِتَابَ وَالْمُؤْمِنُونَ وَلِيَقُولَ الَّذِينَ فِي قُلُوبِهِمْ مَرَضٌ﴾ أَيْ: مِنَ الْمُنَافِقِينَ ﴿وَالْكَافِرُونَ مَاذَا أَرَادَ اللَّهُ بِهَذَا مَثَلا﴾ ؟ أَيْ: يَقُولُونَ: مَا الْحِكْمَةُ فِي ذِكْرِ هَذَا هَاهُنَا؟ قَالَ اللَّهُ تَعَالَى: ﴿كَذَلِكَ يُضِلُّ اللَّهُ مَنْ يَشَاءُ وَيَهْدِي مَنْ يَشَاءُ﴾ أَيْ: مِنْ مِثْلِ هَذَا وَأَشْبَاهِهِ يَتَأَكَّدُ الْإِيمَانُ فِي قُلُوبِ أَقْوَامٍ، وَيَتَزَلْزَلُ عِنْدَ آخَرِينَ، وَلَهُ الْحِكْمَةُ الْبَالِغَةُ، وَالْحُجَّةُ الدَّامِغَةُ.",
+     "english": "{74:31:60-136}: that is, We only mentioned that their number is nineteen to test people, {74:31:139-196}: that is, they will know that this Messenger is true, for he spoke in agreement with the heavenly books they have, which were sent down to the prophets before him. {74:31:197-247}: that is, added to their faith, by what they see of the truth of what their Prophet Muhammad ﷺ tells. {74:31:248-379}: that is, of the hypocrites, {74:31:380-458} That is, they say: What is the wisdom in mentioning this here? Allah, the Exalted, said: {74:31:459-525} That is, by the like of this, faith grows firm in the hearts of some people and is shaken in others. His is the far-reaching wisdom and the decisive proof.",
+     "left_out_before": "what a strong man of Quraysh boasted, and a story that he wrestled with the Prophet ﷺ",
+     "source_entry": "74:31",
+     "volume": 8,
+     "pages": [
+      269
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَمَا يَعْلَمُ جُنُودَ رَبِّكَ إِلا هُوَ﴾ أَيْ: مَا يَعْلَمُ عَدَدَهُمْ وَكَثْرَتَهُمْ إِلَّا هُوَ تَعَالَى، لِئَلَّا يَتَوَهَّمَ مُتَوَهِّمٌ أَنَّهُمْ تِسْعَةَ عَشَرَ فَقَطْ",
+     "english": "His saying: {74:31:526-578} That is, no one knows their number and how many they are except Him, the Exalted. This is so that no one should imagine that they are only nineteen.",
+     "source_entry": "74:31",
+     "volume": 8,
+     "pages": [
+      270
+     ]
+    },
+    {
+     "arabic": "وَقَدْ ثَبَتَ فِي حَدِيثِ الْإِسْرَاءِ الْمَرْوِيِّ فِي الصَّحِيحَيْنِ وَغَيْرِهِمَا. عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ فِي صِفَةِ الْبَيْتِ الْمَعْمُورِ الَّذِي فِي السَّمَاءِ السَّابِعَةِ: \"فَإِذَا هُوَ يَدْخُلُهُ فِي كُلَّ يَوْمٍ سَبْعُونَ أَلْفَ مَلَكٍ، لَا يَعُودُونَ إِلَيْهِ آخِرَ مَا عَلَيْهِمْ\"",
+     "english": "It is established in the hadith of the Night Journey, related in the two Sahihs and elsewhere, that the Messenger of Allah ﷺ said, describing the Much-Visited House, which is in the seventh heaven: \"Seventy thousand angels enter it every day, and they never return to it.\"",
+     "left_out_before": "an answer to philosophers and others who held that view",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "74:31",
+     "volume": 8,
+     "pages": [
+      270
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَمَا هِيَ إِلا ذِكْرَى لِلْبَشَرِ﴾ قَالَ مُجَاهِدٌ وَغَيْرُ وَاحِدٍ: ﴿وَمَا هِيَ﴾ أَيِ: النَّارُ الَّتِي وصفت، ﴿إِلا ذِكْرَى لِلْبَشَرِ﴾",
+     "english": "His saying: {74:31:579-648} Mujahid and others said: {74:31:579-585}: that is, the Fire that was described, {74:31:614-648}",
+     "left_out_before": "many reports about how many angels there are and how they worship",
+     "source_entry": "74:31",
+     "volume": 8,
+     "pages": [
+      272
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "3207",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 3207"
+      }
+     ],
+     "match": "The same meaning, in the long hadith of the Night Journey, from Malik ibn Sa'sa'ah: they pray in it, and when they go out they do not return."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "162a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 162a"
+      }
+     ],
+     "match": "The same meaning, from Anas, in the long hadith of the Night Journey."
+    }
+   },
+   "left_out": [
+    {
+     "what": "What Abu Jahl said, that ten of them could surely overpower one keeper, and the boast of a strong man of Quraysh that he would deal with seventeen",
+     "why": "no chain is given",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"The heaven creaks, and it has every right to creak: there is no space in it of four fingers without an angel prostrating\" (from Abu Dharr)",
+     "why": "graded hasan by Ahmad Shakir, Al-Albani, Bashar Awad Maarouf and Zubair Ali Zai (at-Tirmidhi 2312); left out only for length",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Other reports about the angels and their worship (from Jabir, Hakim ibn Hizam, 'A'ishah, Ibn Mas'ud, al-'Ala' ibn Sa'd and an unnamed Companion)",
+     "why": "left out for length; no grades were found in this work, except that Ibn Kathir says there is no harm in the last chain and calls those of 'A'ishah and al-'Ala' very strange",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "'Umar, the man who would not get up to pray, and what the angels of each heaven say (from Ibn 'Umar)",
+     "why": "Ibn Kathir calls it very strange and severely objectionable",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "74:32",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿كَلا وَالْقَمَرِ وَاللَّيْلِ إِذْ أَدْبَرَ﴾ أي : ولى،",
+     "english": "Then He said: {74:32} {74:33} That is, it turns away.",
+     "source_entry": "74:32",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:33",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿كَلا وَالْقَمَرِ وَاللَّيْلِ إِذْ أَدْبَرَ﴾ أي : ولى،",
+     "english": "Then He said: {74:32} {74:33} That is, it turns away.",
+     "source_entry": "74:32",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:34",
+   "passages": [
+    {
+     "arabic": "﴿وَالصُّبْحِ إِذَا أَسْفَرَ﴾ أي : أشرق،",
+     "english": "{74:34} That is, it shines.",
+     "source_entry": "74:34",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:35",
+   "passages": [
+    {
+     "arabic": "﴿إِنَّهَا لإحْدَى الْكُبَرِ﴾ أي : العظائم، يعني : النار، قاله ابن عباس، ومجاهد، وقتادة، والضحاك، وغير واحد من السلف.",
+     "english": "{74:35} That is, the mighty things. It means the Fire. Ibn 'Abbas, Mujahid, Qatadah, ad-Dahhak and others of the early Muslims said it.",
+     "source_entry": "74:35",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:36",
+   "passages": [
+    {
+     "arabic": "﴿نَذِيرًا لِلْبَشَرِ لِمَنْ شَاءَ مِنْكُمْ أَنْ يَتَقَدَّمَ أَوْ يَتَأَخَّرَ﴾ أي : لمن شاء أن يقبل النّذارة ويهتدي للحق، أو يتأخر عنها ويولي ويردها.",
+     "english": "{74:36} {74:37} That is, to whoever wills to accept the warning and be guided to the truth, or to stay back from it, turn away and reject it.",
+     "source_entry": "74:36",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:37",
+   "passages": [
+    {
+     "arabic": "﴿نَذِيرًا لِلْبَشَرِ لِمَنْ شَاءَ مِنْكُمْ أَنْ يَتَقَدَّمَ أَوْ يَتَأَخَّرَ﴾ أي : لمن شاء أن يقبل النّذارة ويهتدي للحق، أو يتأخر عنها ويولي ويردها.",
+     "english": "{74:36} {74:37} That is, to whoever wills to accept the warning and be guided to the truth, or to stay back from it, turn away and reject it.",
+     "source_entry": "74:36",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:38",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى مُخْبِرًا أَنَّ: ﴿كُلُّ نَفْسٍ بِمَا كَسَبَتْ رَهِينَةٌ﴾ أَيْ: مُعْتَقَلَةٌ بِعَمَلِهَا يَوْمَ الْقِيَامَةِ، قَالَهُ ابْنُ عَبَّاسٍ وَغَيْرُهُ",
+     "english": "The Exalted says, telling us that: {74:38} That is, held by its deeds on the Day of Resurrection. Ibn 'Abbas and others said it.",
+     "source_entry": "74:48",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:39",
+   "passages": [
+    {
+     "arabic": "﴿إِلا أَصْحَابَ الْيَمِينِ﴾ فَإِنَّهُمْ ﴿فِي جَنَّاتٍ يَتَسَاءَلُونَ عَنِ الْمُجْرِمِينَ﴾ أَيْ: يَسْأَلُونَ الْمُجْرِمِينَ",
+     "english": "[Every soul is held by its deeds.] {74:39:0-34}, for they are {74:40:14-48} {74:41:0-19}. [Ibn Kathir reads this differently:] That is, they ask the criminals.",
+     "source_entry": "74:48",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:40",
+   "passages": [
+    {
+     "arabic": "﴿إِلا أَصْحَابَ الْيَمِينِ﴾ فَإِنَّهُمْ ﴿فِي جَنَّاتٍ يَتَسَاءَلُونَ عَنِ الْمُجْرِمِينَ﴾ أَيْ: يَسْأَلُونَ الْمُجْرِمِينَ وَهُمْ فِي الْغُرُفَاتِ وَأُولَئِكَ فِي الدِّرْكَاتِ قَائِلِينَ لَهُمْ: ﴿مَا سَلَكَكُمْ فِي سَقَرَ",
+     "english": "{74:39:0-34}, for they are {74:40:14-48} {74:41:0-19}. [Ibn Kathir reads this differently:] That is, they ask the criminals, while they are in the high chambers and those others are in the depths, saying to them: {74:42:19-45}",
+     "source_entry": "74:48",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:41",
+   "passages": [
+    {
+     "arabic": "أي : يسألون المجرمين وهم في الغرفات وأولئك في الدركات قائلين لهم :﴿مَا سَلَكَكُمْ فِي سَقَرَ قَالُوا لَمْ نَكُ مِنَ الْمُصَلِّينَ وَلَمْ نَكُ نُطْعِمُ الْمِسْكِينَ﴾ أي : ما عبدنا ربنا ولا أحسنا إلى خلقه من جنسنا،",
+     "english": "[About the people of the Garden:] They ask the criminals, while they are in the high chambers and those others are in the depths, saying to them: {74:42:19-45} {74:43} {74:44} That is, we did not worship our Lord, and we did not do good to His creatures of our own kind.",
+     "source_entry": "74:40",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:42",
+   "passages": [
+    {
+     "arabic": "أي : يسألون المجرمين وهم في الغرفات وأولئك في الدركات قائلين لهم :﴿مَا سَلَكَكُمْ فِي سَقَرَ قَالُوا لَمْ نَكُ مِنَ الْمُصَلِّينَ وَلَمْ نَكُ نُطْعِمُ الْمِسْكِينَ﴾ أي : ما عبدنا ربنا ولا أحسنا إلى خلقه من جنسنا،",
+     "english": "[About the people of the Garden:] They ask the criminals, while they are in the high chambers and those others are in the depths, saying to them: {74:42:19-45} {74:43} {74:44} That is, we did not worship our Lord, and we did not do good to His creatures of our own kind.",
+     "source_entry": "74:40",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:43",
+   "passages": [
+    {
+     "arabic": "أي : يسألون المجرمين وهم في الغرفات وأولئك في الدركات قائلين لهم :﴿مَا سَلَكَكُمْ فِي سَقَرَ قَالُوا لَمْ نَكُ مِنَ الْمُصَلِّينَ وَلَمْ نَكُ نُطْعِمُ الْمِسْكِينَ﴾ أي : ما عبدنا ربنا ولا أحسنا إلى خلقه من جنسنا،",
+     "english": "[About the people of the Garden:] They ask the criminals, while they are in the high chambers and those others are in the depths, saying to them: {74:42:19-45} {74:43} {74:44} That is, we did not worship our Lord, and we did not do good to His creatures of our own kind.",
+     "source_entry": "74:40",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:44",
+   "passages": [
+    {
+     "arabic": "أي : يسألون المجرمين وهم في الغرفات وأولئك في الدركات قائلين لهم :﴿مَا سَلَكَكُمْ فِي سَقَرَ قَالُوا لَمْ نَكُ مِنَ الْمُصَلِّينَ وَلَمْ نَكُ نُطْعِمُ الْمِسْكِينَ﴾ أي : ما عبدنا ربنا ولا أحسنا إلى خلقه من جنسنا،",
+     "english": "[About the people of the Garden:] They ask the criminals, while they are in the high chambers and those others are in the depths, saying to them: {74:42:19-45} {74:43} {74:44} That is, we did not worship our Lord, and we did not do good to His creatures of our own kind.",
+     "source_entry": "74:40",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:45",
+   "passages": [
+    {
+     "arabic": "﴿وَكُنَّا نَخُوضُ مَعَ الْخَائِضِينَ﴾ أي : نتكلم فيما لا نعلم. وقال قتادة : كلما غوى غاو غوينا معه،",
+     "english": "{74:45} That is, we used to speak about what we did not know. Qatadah said: Whenever someone went astray, we went astray with him.",
+     "source_entry": "74:45",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:46",
+   "passages": [
+    {
+     "arabic": "﴿وَكُنَّا نُكَذِّبُ بِيَوْمِ الدِّينِ حَتَّى أَتَانَا الْيَقِينُ﴾ يَعْنِي: الْمَوْتَ. كَقَوْلِهِ: ﴿وَاعْبُدْ رَبَّكَ حَتَّى يَأْتِيَكَ الْيَقِينُ﴾ [الْحِجْرِ: ٩٩] وَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"أما هُوَ -يَعْنِي عُثْمَانَ بْنَ مَظْعُونٍ-فَقَدْ جَاءَهُ الْيَقِينُ",
+     "english": "{74:46} {74:47:0-36}: it means death, as in His saying: {15:99} The Messenger of Allah ﷺ said: \"As for him\", meaning 'Uthman ibn Maz'un, \"the certainty has come to him [...].\"",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "74:48",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "1243",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1243"
+      }
+     ],
+     "match": "The same words about 'Uthman ibn Maz'un, without \"from his Lord\", from Umm al-'Ala'."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"from his Lord\", the last words of the hadith about 'Uthman ibn Maz'un",
+     "why": "they are not in al-Bukhari 1243. Musnad Ahmad 27457 has them, but no named scholar's grade was found for that wording",
+     "source": "Ibn Kathir, same passage; en.tohed.com/hadith/musnad-ahmad/27457"
+    }
+   ]
+  },
+  {
+   "ayah": "74:47",
+   "passages": [
+    {
+     "arabic": "﴿وَكُنَّا نُكَذِّبُ بِيَوْمِ الدِّينِ حَتَّى أَتَانَا الْيَقِينُ﴾ يَعْنِي: الْمَوْتَ. كَقَوْلِهِ: ﴿وَاعْبُدْ رَبَّكَ حَتَّى يَأْتِيَكَ الْيَقِينُ﴾ [الْحِجْرِ: ٩٩] وَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"أما هُوَ -يَعْنِي عُثْمَانَ بْنَ مَظْعُونٍ-فَقَدْ جَاءَهُ الْيَقِينُ",
+     "english": "{74:46} {74:47:0-36}: it means death, as in His saying: {15:99} The Messenger of Allah ﷺ said: \"As for him\", meaning 'Uthman ibn Maz'un, \"the certainty has come to him [...].\"",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "74:48",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "1243",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1243"
+      }
+     ],
+     "match": "The same words about 'Uthman ibn Maz'un, without \"from his Lord\", from Umm al-'Ala'."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"from his Lord\", the last words of the hadith about 'Uthman ibn Maz'un",
+     "why": "they are not in al-Bukhari 1243. Musnad Ahmad 27457 has them, but no named scholar's grade was found for that wording",
+     "source": "Ibn Kathir, same passage; en.tohed.com/hadith/musnad-ahmad/27457"
+    }
+   ]
+  },
+  {
+   "ayah": "74:48",
+   "passages": [
+    {
+     "arabic": "قَالَ اللَّهُ تَعَالَى: ﴿فَمَا تَنْفَعُهُمْ شَفَاعَةُ الشَّافِعِينَ﴾ أَيْ: مَنْ كَانَ مُتَّصِفًا بِهَذِهِ الصِّفَاتِ فَإِنَّهُ لَا تَنْفَعُهُ يَوْمَ الْقِيَامَةِ شَفَاعَةُ شَافِعٍ فِيهِ؛ لِأَنَّ الشَّفَاعَةَ إِنَّمَا تُنْجِعُ إِذَا كَانَ الْمَحَلُّ قَابِلًا فَأَمَّا مَنْ وَافَى اللَّهَ كَافِرًا يَوْمَ الْقِيَامَةِ فَإِنَّهُ لَهُ النَّارُ لَا مَحَالَةَ، خَالِدًا فِيهَا.",
+     "english": "Allah, the Exalted, said: {74:48} That is, the intercession of an intercessor will not benefit, on the Day of Resurrection, anyone who has these qualities. For intercession only works when the one it is for is fit to receive it. As for the one who comes to Allah on the Day of Resurrection as a disbeliever, the Fire is surely for him, and he will stay in it forever.",
+     "source_entry": "74:48",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:49",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿فَمَا لَهُمْ عَنِ التَّذْكِرَةِ مُعْرِضِينَ﴾ أي : فما لهؤلاء الكفرة الذين قبلك مما تدعوهم إليه وتذكرهم به معرضين،",
+     "english": "Then the Exalted said: {74:49} That is, what is the matter with these disbelievers who are before you, that they turn away from what you call them to and remind them of?",
+     "source_entry": "74:49",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:50",
+   "passages": [
+    {
+     "arabic": "﴿كَأَنَّهُمْ حُمُرٌ مُسْتَنْفِرَةٌ فَرَّتْ مِنْ قَسْوَرَةٍ﴾ أي : كأنهم في نفارهم عن الحق، وإعراضهم عنه حُمُر من حمر الوحش إذا فرت ممن يريد صيدها من أسد، قاله أبو هريرة، وابن عباس - في رواية - عنه وزيد بن أسلم، وابنه عبد الرحمن. أو : رام، وهو رواية عن ابن عباس، وهو قول الجمهور.",
+     "english": "{74:50} {74:51} That is, when they flee from the truth and turn away from it, they are like wild donkeys when they flee from one who wants to hunt them: from a lion, as said by Abu Hurayrah, by Ibn 'Abbas in one report from him, by Zayd ibn Aslam and by his son 'Abd ar-Rahman; or from an archer, which is [another] report from Ibn 'Abbas, and is the view of most.",
+     "source_entry": "74:50",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "A saying that the word for the lion is Ethiopic, with its names in other languages (from Ibn 'Abbas)",
+     "why": "it comes through 'Ali ibn Zayd, no grade was looked up, and the digital wording is unclear",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "74:51",
+   "passages": [
+    {
+     "arabic": "﴿كَأَنَّهُمْ حُمُرٌ مُسْتَنْفِرَةٌ فَرَّتْ مِنْ قَسْوَرَةٍ﴾ أي : كأنهم في نفارهم عن الحق، وإعراضهم عنه حُمُر من حمر الوحش إذا فرت ممن يريد صيدها من أسد، قاله أبو هريرة، وابن عباس - في رواية - عنه وزيد بن أسلم، وابنه عبد الرحمن. أو : رام، وهو رواية عن ابن عباس، وهو قول الجمهور.",
+     "english": "{74:50} {74:51} That is, when they flee from the truth and turn away from it, they are like wild donkeys when they flee from one who wants to hunt them: from a lion, as said by Abu Hurayrah, by Ibn 'Abbas in one report from him, by Zayd ibn Aslam and by his son 'Abd ar-Rahman; or from an archer, which is [another] report from Ibn 'Abbas, and is the view of most.",
+     "source_entry": "74:50",
+     "volume": 8,
+     "pages": [
+      273
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "A saying that the word for the lion is Ethiopic, with its names in other languages (from Ibn 'Abbas)",
+     "why": "it comes through 'Ali ibn Zayd, no grade was looked up, and the digital wording is unclear",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "74:52",
+   "passages": [
+    {
+     "arabic": "﴿بَلْ يُرِيدُ كُلُّ امْرِئٍ مِنْهُمْ أَنْ يُؤْتَى صُحُفًا مُنَشَّرَةً﴾ أي : بل يريد كل واحد من هؤلاء المشركين أن ينزل عليه كتابًا كما أنزل على النبي. قاله مجاهد وغيره، كقوله :﴿وَإِذَا جَاءَتْهُمْ آيَةٌ قَالُوا لَنْ نُؤْمِنَ حَتَّى نُؤْتَى مِثْلَ مَا أُوتِيَ رُسُلُ اللَّهِ اللَّهُ أَعْلَمُ حَيْثُ يَجْعَلُ رِسَالَتَهُ﴾ [الأنعام: ١٢٤]، وفي رواية عن قتادة : يريدون أن يؤتوا براءة بغير عمل.",
+     "english": "{74:52} That is, every one of these idolaters wants a book to be sent down to him, as one was sent down to the Prophet. Mujahid and others said it. It is like His saying: {6:124:0-209} In a report from Qatadah: they want to be given a release without any deeds.",
+     "source_entry": "74:52",
+     "volume": 8,
+     "pages": [
+      274
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:53",
+   "passages": [
+    {
+     "arabic": "فقوله :﴿كَلا بَلْ لا يَخَافُونَ الآخِرَةَ﴾ أي : إنما أفسدهم عدم إيمانهم بها، وتكذيبهم بوقوعها.",
+     "english": "His saying: {74:53} That is, what corrupted them was only that they did not believe in it and denied that it will happen.",
+     "source_entry": "74:53",
+     "volume": 8,
+     "pages": [
+      274
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:54",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿كَلا إِنَّهُ تَذْكِرَةٌ﴾ أي : حقا إن القرآن تذكرة،",
+     "english": "Then the Exalted said: {74:54} That is, truly the Qur'an is a reminder.",
+     "source_entry": "74:54",
+     "volume": 8,
+     "pages": [
+      274
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:55",
+   "passages": [
+    {
+     "arabic": "﴿فَمَنْ شَاءَ ذَكَرَهُ وَمَا يَذْكُرُونَ إِلا أَنْ يَشَاءَ اللَّه﴾ كقوله ﴿وَمَا تَشَاءُونَ إِلا أَنْ يَشَاءَ﴾ [الإنسان: ٣٠].",
+     "english": "{74:55} {74:56:0-51} This is like His saying: {76:30:0-44}",
+     "source_entry": "74:55",
+     "volume": 8,
+     "pages": [
+      274
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "74:56",
+   "passages": [
+    {
+     "arabic": "﴿فَمَنْ شَاءَ ذَكَرَهُ وَمَا يَذْكُرُونَ إِلا أَنْ يَشَاءَ اللَّه﴾ كقوله ﴿وَمَا تَشَاءُونَ إِلا أَنْ يَشَاءَ﴾ [الإنسان: ٣٠]. وقوله :﴿هُوَ أَهْلُ التَّقْوَى وَأَهْلُ الْمَغْفِرَةِ﴾ أي : هو أهل أن يُخاف منه، وهو أهل أن يَغفر ذنب من تاب إليه وأناب. قاله قتادة.",
+     "english": "{74:55} {74:56:0-51} This is like His saying: {76:30:0-44} His saying: {74:56:52-113} That is, He is worthy of being feared, and He is worthy of forgiving the sin of the one who repents to Him and turns back to Him. Qatadah said it.",
+     "source_entry": "74:56",
+     "volume": 8,
+     "pages": [
+      274
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Your Lord said: I am worthy of being feared, so let no god be set up beside Me; whoever fears to set up a god beside Me, I am worthy of forgiving him\" (from Anas)",
+     "why": "graded weak",
+     "source": "Ahmad Shakir, Al-Albani and Zubair Ali Zai on at-Tirmidhi 3328; Al-Albani, Shuaib Al Arnaut and Zubair Ali Zai on Ibn Majah 4299"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "surah": 86,
+ "ayahs": [
+  {
+   "ayah": "86:1",
+   "passages": [
+    {
+     "arabic": "﴿وَالسَّمَاءِ وَالطَّارِقِ",
+     "english": "{86:1}",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      374
+     ]
+    },
+    {
+     "arabic": "يُقْسِمُ تَعَالَى بِالسَّمَاءِ وَمَا جَعَلَ فِيهَا مِنَ الْكَوَاكِبِ النَّيِّرَةِ؛ وَلِهَذَا قَالَ: ﴿وَالسَّمَاءِ وَالطَّارِقِ﴾",
+     "english": "The Exalted swears by the sky and by the shining stars that He placed in it. That is why He said: {86:1}",
+     "left_out_before": "the ayahs that follow",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      374
+     ]
+    },
+    {
+     "arabic": "قَالَ قَتَادَةُ وَغَيْرُهُ: إِنَّمَا سُمِّيَ النَّجْمُ طَارِقًا؛ لِأَنَّهُ إِنَّمَا يُرَى بِاللَّيْلِ وَيَخْتَفِي بِالنَّهَارِ. وَيُؤَيِّدُهُ مَا جَاءَ فِي الْحَدِيثِ الصَّحِيحِ: نَهَى أَنْ يَطْرُقَ الرَّجُلُ أَهْلَهُ طُرُوقًا أَيْ: يَأْتِيَهُمْ فجأة بالليل.",
+     "english": "Qatadah and others said: The star is called {86:1|~Tariq} [the word behind {86:1:15-26}, one who comes by night] only because it is seen at night and is hidden by day. This is supported by what has come in the sound hadith: [the Prophet ﷺ] forbade that a man come to his family {86:1|~turuqan}, that is, that he come to them suddenly at night.",
+     "left_out_before": "the next two ayahs, given in their own places",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      374
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "5243",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 5243"
+      }
+     ],
+     "match": "The same report in other words."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "715",
+     "numbering": "Muhammad Fu'ad 'Abd al-Baqi",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 4969"
+      }
+     ],
+     "match": "The same report in other words. The open dataset has it under 4969, which is its own number. The number 715 is from hadeethenc.com/ar/browse/hadith/65544, seen in search results; the letter after it was not checked."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"By the sky and the knocker\", heard from the Prophet ﷺ when he sought the help of Thaqif (from Khalid al-'Adwani)",
+     "why": "its grade was not looked up; it does not explain the ayah",
+     "source": "Ibn Kathir, introduction to the surah"
+    },
+    {
+     "what": "\"Except one who comes by night with good, O Most Merciful\"",
+     "why": "its grade was not settled: the grades found were for other reports of it",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "86:2",
+   "passages": [
+    {
+     "arabic": "يُقْسِمُ تَعَالَى بِالسَّمَاءِ وَمَا جَعَلَ فِيهَا مِنَ الْكَوَاكِبِ النَّيِّرَةِ؛ وَلِهَذَا قَالَ: ﴿وَالسَّمَاءِ وَالطَّارِقِ﴾ ثُمَّ قَالَ ﴿وَمَا أَدْرَاكَ مَا الطَّارِقُ﴾ ثُمَّ فَسَّرَهُ بِقَوْلِهِ: ﴿النَّجْمُ الثَّاقِبُ﴾",
+     "english": "The Exalted swears by the sky and by the shining stars that He placed in it. That is why He said: {86:1} Then He said: {86:2} Then He explained it by His saying: {86:3}",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      374
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:3",
+   "passages": [
+    {
+     "arabic": "ثُمَّ فَسَّرَهُ بِقَوْلِهِ: ﴿النَّجْمُ الثَّاقِبُ﴾ قَالَ قَتَادَةُ وَغَيْرُهُ: إِنَّمَا سُمِّيَ النَّجْمُ طَارِقًا؛ لِأَنَّهُ إِنَّمَا يُرَى بِاللَّيْلِ وَيَخْتَفِي بِالنَّهَارِ.",
+     "english": "Then He explained [what the knocker is] by His saying: {86:3} Qatadah and others said: The star is called {86:1|~Tariq} [the word behind {86:1:15-26}, one who comes by night] only because it is seen at night and is hidden by day.",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      374
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿الثَّاقِبُ﴾ قَالَ ابْنُ عَبَّاسٍ: الْمُضِيءُ. وَقَالَ السُّدِّيُّ: يَثْقُبُ الشَّيَاطِينَ إِذَا أُرْسِلَ عَلَيْهَا. وَقَالَ عِكْرِمَةُ: هُوَ مُضِيءٌ وَمُحْرِقٌ لِلشَّيْطَانِ.",
+     "english": "His saying: {86:3:10-18}: Ibn 'Abbas said: [It means] shining. As-Suddi said: It pierces the devils when it is sent against them. 'Ikrimah said: It is shining, and it burns the devil.",
+     "left_out_before": "hadiths about coming by night, given at 86:1",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      375
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:4",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿إِنْ كُلُّ نَفْسٍ لَمَّا عَلَيْهَا حَافِظٌ﴾ أَيْ: كُلُّ نَفْسٍ عَلَيْهَا مِنَ اللَّهِ حَافِظٌ يَحْرُسُهَا مِنَ الْآفَاتِ، كَمَا قَالَ تَعَالَى: ﴿لَهُ مُعَقِّبَاتٌ مِنْ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ يَحْفَظُونَهُ مِنْ أَمْرِ اللَّهِ﴾ الْآيَةَ",
+     "english": "His saying: {86:4} That is, over every soul there is a protector from Allah who guards it from harm, as the Exalted said: {13:11:0-109} [to the end of] the ayah.",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      375
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:5",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿فَلْيَنْظُرِ الإنْسَانُ مِمَّ خُلِقَ﴾ تَنْبِيهٌ لِلْإِنْسَانِ عَلَى ضَعْفِ أَصْلِهِ الَّذِي خُلق مِنْهُ، وَإِرْشَادٌ لَهُ إِلَى الِاعْتِرَافِ بِالْمَعَادِ؛ لِأَنَّ مَنْ قَدَرَ عَلَى البَدَاءة فَهُوَ قَادِرٌ عَلَى الْإِعَادَةِ بِطَرِيقِ الْأَوْلَى، كَمَا قَالَ: ﴿وَهُوَ الَّذِي يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ وَهُوَ أَهْوَنُ عَلَيْهِ﴾",
+     "english": "His saying: {86:5} This makes man aware of how weak the origin is from which he was created, and guides him to admit that there is a return [to life]. For the One who was able to begin is all the more able to repeat, as He said: {30:27:0-87}",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      375
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:6",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿خُلِقَ مِنْ مَاءٍ دَافِقٍ﴾ يَعْنِي: الْمَنِيُّ؛ يَخْرُجُ دَفقًا مِنَ الرَّجُلِ وَمِنَ الْمَرْأَةِ، فَيَتَوَلَّدُ مِنْهُمَا الْوَلَدُ بِإِذْنِ اللَّهِ، عَزَّ وَجَلَّ",
+     "english": "His saying: {86:6} That is, semen. It comes out in a gush from the man and from the woman, and the child is born from both of them by the permission of Allah, the Mighty and Majestic.",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      375
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:7",
+   "passages": [
+    {
+     "arabic": "﴿يَخْرُجُ مِنْ بَيْنِ الصُّلْبِ وَالتَّرَائِبِ﴾ يَعْنِي: صُلْبَ الرَّجُلِ وَتَرَائِبَ الْمَرْأَةِ، وَهُوَ صَدْرُهَا.",
+     "english": "{86:7} That is, the backbone of the man and the {86:7|~tara'ib} [the word behind {86:7:39-47}] of the woman, which is her chest.",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      375
+     ]
+    },
+    {
+     "arabic": "سَمِعْتُ الْحَكَمَ ذَكَرَ عَنِ ابْنِ عَبَّاسٍ: ﴿يَخْرُجُ مِنْ بَيْنِ الصُّلْبِ وَالتَّرَائِبِ﴾ قَالَ: هَذِهِ التَّرَائِبُ. وَوَضَعَ يَدَهُ عَلَى صَدْرِهِ.",
+     "english": "[Mis'ar said:] I heard al-Hakam mention from Ibn 'Abbas, about {86:7}, that he said: \"These are the {86:7|~tara'ib}\", and he put his hand on his chest.",
+     "left_out_before": "a like saying of Ibn 'Abbas and others, and the names of the narrators",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      375
+     ]
+    },
+    {
+     "arabic": "وَعَنْ مُجَاهِدٍ: التَّرَائِبُ مَا بَيْنَ الْمَنْكِبَيْنِ إِلَى الصَّدْرِ.",
+     "english": "From Mujahid: The {86:7|~tara'ib} are what is between the shoulders and the chest.",
+     "left_out_before": "two sayings from Ibn 'Abbas on the place of a woman's necklace and between her breasts",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      375
+     ]
+    },
+    {
+     "arabic": "وَعَنْ قَتَادَةَ: ﴿يَخْرُجُ مِنْ بَيْنِ الصُّلْبِ وَالتَّرَائِبِ﴾ مِنْ بَيْنِ صُلْبِهِ وَنَحْرِهِ.",
+     "english": "From Qatadah: {86:7} from between his backbone and his upper chest.",
+     "left_out_before": "other sayings on which part of the body it is",
+     "source_entry": "86:1",
+     "volume": 8,
+     "pages": [
+      374,
+      375
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:8",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿إِنَّهُ عَلَى رَجْعِهِ لَقَادِرٌ﴾ فيه قولان : أحدهما : على رجع هذا الماء الدافق إلى مقره الذي خرج منه لقادر على ذلك. قاله مجاهد، وعكرمة، وغيرهما. والقول الثاني : إنه على رجع هذا الإنسان المخلوق من ماء دافق، أي : إعادته وبعثه إلى الدار الآخرة لقادر ؛ لأن من قدر على البدء قدر على الإعادة. وقد ذكر الله، عز وجل، هذا الدليل في القرآن في غير ما موضع، وهذا القول قال به الضحاك، واختاره ابن جرير، ولهذا قال :﴿يَوْمَ تُبْلَى السَّرَائِرُ﴾",
+     "english": "His saying: {86:8} There are two views on it. One of them is: He is able to return this gushing fluid to the place that it came from. Mujahid, 'Ikrimah and others said it. The second view is: He is able to return this man who was created from a gushing fluid, that is, to restore him and raise him to life for the home of the Hereafter. For the One who was able to begin is able to repeat. Allah, the Mighty and Majestic, has mentioned this proof in more than one place in the Qur'an. Ad-Dahhak held this view, and Ibn Jarir chose it. That is why He said: {86:9}",
+     "source_entry": "86:8",
+     "volume": 8,
+     "pages": [
+      375,
+      376
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:9",
+   "passages": [
+    {
+     "arabic": "ولهذا قال :﴿يَوْمَ تُبْلَى السَّرَائِرُ﴾",
+     "english": "That is why He said: {86:9}",
+     "source_entry": "86:8",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    },
+    {
+     "arabic": "أي : يوم القيامة تبلى فيه السرائر، أي : تظهر وتبدو، ويبقى السر علانية والمكنون مشهورا.",
+     "english": "That is, on the Day of Resurrection the secrets will be put on trial. They will appear and be seen, and what was secret will be in the open and what was hidden will be known to all.",
+     "source_entry": "86:9",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    },
+    {
+     "arabic": "وقد ثبت في الصحيحين، عن ابن عمر : أن رسول الله ﷺ قال :\" يرفع لكل غادر لواء",
+     "english": "It is established in the two Sahihs, from Ibn 'Umar, that the Messenger of Allah ﷺ said: \"For every betrayer a banner will be raised [...]",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "86:9",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    },
+    {
+     "arabic": "يقال : هذه غَدْرَةُ فلان بن فلان",
+     "english": "It will be said: 'This is the betrayal of so-and-so, son of so-and-so.'\"",
+     "left_out_before": "two words on where the banner is placed. They are not in Ibn 'Umar's report in the two Sahihs. Muslim has them from Abu Sa'id (1738).",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "86:9",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "1735a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 1735a"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "6178",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6178"
+      }
+     ],
+     "match": "The same report in other words."
+    }
+   }
+  },
+  {
+   "ayah": "86:10",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿فَمَا لَهُ﴾ أي : الإنسان يوم القيامة ﴿مِنْ قُوَّةٍ﴾ أي : في نفسه ﴿وَلا نَاصِرٍ﴾ أي : من خارج منه، أي : لا يقدر على أن ينقذ نفسه من عذاب الله، ولا يستطيع له أحد ذلك.",
+     "english": "His saying: {86:10:0-29}: that is, man on the Day of Resurrection, {86:10:30-38}: that is, in himself, {86:10:39-52}: that is, from outside himself. He will not be able to save himself from the punishment of Allah, and nobody will be able to do that for him.",
+     "source_entry": "86:10",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:11",
+   "passages": [
+    {
+     "arabic": "﴿وَالسَّمَاءِ ذَاتِ الرَّجْعِ",
+     "english": "{86:11}",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    },
+    {
+     "arabic": "قَالَ ابْنُ عَبَّاسٍ: الرَّجْعُ: الْمَطَرُ. وَعَنْهُ: هُوَ السَّحَابُ فِيهِ الْمَطَرُ. وَعَنْهُ: ﴿وَالسَّمَاءِ ذَاتِ الرَّجْعِ﴾ تُمْطِرُ ثُمَّ تُمْطِرُ. وَقَالَ قَتَادَةُ: تُرْجِعُ رِزْقَ الْعِبَادِ كُلَّ عَامٍ، وَلَوْلَا ذَلِكَ لَهَلَكُوا وَهَلَكَتْ مَوَاشِيهِمْ. وَقَالَ ابْنُ زَيْدٍ: تَرْجِعُ نُجُومُهَا وَشَمْسُهَا وَقَمَرُهَا، يَأْتِينَ مِنْ هَاهُنَا.",
+     "english": "Ibn 'Abbas said: {86:11|~Ar-raj'} [the word behind {86:11:17-27}] is the rain. Also from him: It is the clouds that have rain in them. Also from him: {86:11}: it rains, and then it rains [again]. Qatadah said: It sends back the provision of the servants every year. Were it not for that, they would perish and their livestock would perish. Ibn Zayd said: It sends back its stars, its sun and its moon. They come from here.",
+     "left_out_before": "the ayahs that follow",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:12",
+   "passages": [
+    {
+     "arabic": "﴿وَالأرْضِ ذَاتِ الصَّدْعِ﴾ قَالَ ابْنُ عَبَّاسٍ: هُوَ انْصِدَاعُهَا عَنِ النَّبَاتِ. وَكَذَا قَالَ سَعِيدُ بْنُ جُبَير وَعِكْرِمَةُ، وَأَبُو مَالِكٍ، وَالضَّحَّاكُ، وَالْحَسَنُ، وَقَتَادَةُ، وَالسُّدِّيُّ، وَغَيْرُ وَاحِدٍ.",
+     "english": "{86:12} Ibn 'Abbas said: [This is] its splitting open to let the plants out. Sa'id ibn Jubayr, 'Ikrimah, Abu Malik, ad-Dahhak, al-Hasan, Qatadah, as-Suddi and others said the same.",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:13",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿إِنَّهُ لَقَوْلٌ فَصْلٌ﴾ قَالَ ابْنُ عَبَّاسٍ: حَقٌّ. وَكَذَا قَالَ قَتَادَةُ. وَقَالَ آخَرُ: حُكْمٌ عَدْلٌ.",
+     "english": "His saying: {86:13} Ibn 'Abbas said: [It is] true. Qatadah said the same. Another said: [It is] a just judgement.",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:14",
+   "passages": [
+    {
+     "arabic": "﴿وَمَا هُوَ بِالْهَزْلِ﴾ أَيْ: بَلْ هُوَ حَقٌّ جَدٌّ.",
+     "english": "{86:14} That is, rather, it is true and in earnest.",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ],
+   "to_check": [
+    "A second digital copy does not have the word \"true\" (حق) in the same place. Check the printed page."
+   ]
+  },
+  {
+   "ayah": "86:15",
+   "passages": [
+    {
+     "arabic": "ثُمَّ أَخْبَرَ عَنِ الْكَافِرِينَ بِأَنَّهُمْ يُكَذِّبُونَ بِهِ وَيَصُدُّونَ عَنْ سَبِيلِهِ، فَقَالَ: ﴿إِنَّهُمْ يَكِيدُونَ كَيْدًا﴾ أَيْ: يَمْكُرُونَ بِالنَّاسِ فِي دَعْوَتِهِمْ إِلَى خِلَافِ الْقُرْآنِ.",
+     "english": "Then He told of the disbelievers, that they deny [the Qur'an] and turn [people] away from its path. He said: {86:15} That is, they scheme against people by calling them to what goes against the Qur'an.",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:16",
+   "passages": [
+    {
+     "arabic": "وَأَكِيدُ كَيْدًا فَمَهِّلِ الْكَافِرِينَ أَمْهِلْهُمْ رُوَيْدًا",
+     "english": "{86:16} {86:17}",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    },
+    {
+     "arabic": "ثُمَّ قَالَ: ﴿فَمَهِّلِ الْكَافِرِينَ﴾ أَيْ: أَنْظِرْهُمْ وَلَا تَسْتَعْجِلْ لَهُمْ، ﴿أَمْهِلْهُمْ رُوَيْدًا﴾ أَيْ: قَلِيلًا. أَيْ: وَتَرَى مَاذَا أُحِلَّ بِهِمْ مِنَ الْعَذَابِ وَالنَّكَالِ وَالْعُقُوبَةِ وَالْهَلَاكِ، كَمَا قَالَ: ﴿نُمَتِّعُهُمْ قَلِيلا ثُمَّ نَضْطَرُّهُمْ إِلَى عَذَابٍ غَلِيظٍ﴾",
+     "english": "Then He said: {86:17:0-34}: that is, give them time and do not seek to hurry [punishment] for them. {86:17:36-53}: that is, for a little. That is, you will see what He brings down on them of torment, exemplary punishment, penalty and ruin, as He said: {31:24}",
+     "left_out_before": "the explanation of the ayahs before; Ibn Kathir gives no separate explanation of 86:16",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "86:17",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ: ﴿فَمَهِّلِ الْكَافِرِينَ﴾ أَيْ: أَنْظِرْهُمْ وَلَا تَسْتَعْجِلْ لَهُمْ، ﴿أَمْهِلْهُمْ رُوَيْدًا﴾ أَيْ: قَلِيلًا. أَيْ: وَتَرَى مَاذَا أُحِلَّ بِهِمْ مِنَ الْعَذَابِ وَالنَّكَالِ وَالْعُقُوبَةِ وَالْهَلَاكِ، كَمَا قَالَ: ﴿نُمَتِّعُهُمْ قَلِيلا ثُمَّ نَضْطَرُّهُمْ إِلَى عَذَابٍ غَلِيظٍ﴾",
+     "english": "Then He said: {86:17:0-34}: that is, give them time and do not seek to hurry [punishment] for them. {86:17:36-53}: that is, for a little. That is, you will see what He brings down on them of torment, exemplary punishment, penalty and ruin, as He said: {31:24}",
+     "source_entry": "86:11",
+     "volume": 8,
+     "pages": [
+      376
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "surah": 2,
+ "ayahs": [
+  {
+   "ayah": "2:2",
+   "passages": [
+    {
+     "arabic": "AR",
+     "english": "NOT IN THE APP.",
+     "source_entry": "2:3",
+     "volume": 1,
+     "pages": [
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "2:3",
+   "passages": [
+    {
+     "arabic": "AR 1",
+     "english": "FIRST {2:3} and {2:4:0-7} with ~kept, broken",
+     "source_entry": "2:3",
+     "volume": 1,
+     "pages": [
+      10
+     ]
+    },
+    {
+     "arabic": "AR 2",
+     "english": "in two.",
+     "source_entry": "2:3",
+     "volume": 1,
+     "pages": [
+      11
+     ]
+    },
+    {
+     "arabic": "AR 3",
+     "english": "AFTER A GAP {2:3|~word}.",
+     "left_out_before": "a report",
+     "source_entry": "2:3",
+     "volume": 1,
+     "pages": [
+      12
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "1",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim",
+       "grade": "sahih",
+       "found": "FIXTURE"
+      }
+     ],
+     "match": "FIXTURE"
+    }
+   }
+  },
+  {
+   "ayah": "2:4",
+   "passages": [
+    {
+     "arabic": "AR",
+     "english": "HELD BACK.",
+     "source_entry": "2:3",
+     "volume": 1,
+     "pages": [
+      13
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "surah": 100,
+ "ayahs": [
+  {
+   "ayah": "100:1",
+   "passages": [
+    {
+     "arabic": "يُقْسِمُ تَعَالَى بِالْخَيْلِ إِذَا أُجْرِيَتْ فِي سَبِيلِهِ فَعَدت وضَبَحت، وَهُوَ: الصَّوْتُ الَّذِي يُسْمَعُ مِنَ الْفَرَسِ حِينَ تَعْدُو.",
+     "english": "The Exalted swears by horses when they are made to run in His cause, so that they gallop and pant. That is the sound heard from a horse when it gallops.",
+     "source_entry": "100:10",
+     "volume": 8,
+     "pages": [
+      465
+     ]
+    },
+    {
+     "arabic": "وَقَدْ قَالَ بِقَوْلِ عَلِيٍّ: إِنَّهَا الْإِبِلُ جَمَاعَةً. مِنْهُمْ: إِبْرَاهِيمُ، وَعُبَيْدُ بْنُ عُمَيْرٍ وَبِقَوْلِ ابْنِ عَبَّاسٍ آخَرُونَ، مِنْهُمْ: مُجَاهِدٌ وَعِكْرِمَةُ، وَعَطَاءٌ وَقَتَادَةُ، وَالضَّحَّاكُ. وَاخْتَارَهُ ابْنُ جَرِيرٍ.",
+     "english": "A group held the view of 'Ali, that they are camels, among them Ibrahim and 'Ubayd ibn 'Umayr. Others held the view of Ibn 'Abbas [that they are horses], among them Mujahid, 'Ikrimah, 'Ata', Qatadah and ad-Dahhak. Ibn Jarir chose this [that they are horses].",
+     "left_out_before": "reports of what 'Ali and Ibn 'Abbas said to each other about this",
+     "source_entry": "100:10",
+     "volume": 8,
+     "pages": [
+      466
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Ibn 'Abbas took back his view after 'Ali spoke to him (Ibn Abi Hatim and Ibn Jarir)",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "It was revealed about horsemen of whom nothing was heard for a month (al-Bazzar, from Ibn 'Abbas)",
+     "why": "Ibn Kathir calls it very gharib, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "100:2",
+   "passages": [
+    {
+     "arabic": "﴿فَالْمُورِيَاتِ قَدْحًا﴾ يعني : اصطكاك نعالها للصخر فتقدح منه النار.",
+     "english": "{100:2} That is, their hooves strike the rocks, and fire sparks from them.",
+     "source_entry": "100:2",
+     "volume": 8,
+     "pages": [
+      465,
+      466
+     ]
+    },
+    {
+     "arabic": "وقال ابن جرير : والصواب الأول ؛ أنها الخيل حين تقدح بحوافرها.",
+     "english": "Ibn Jarir said: What is correct is the first view, that they are horses when they strike sparks with their hooves.",
+     "left_out_before": "other views, such as that it means fires lit at night, or at Muzdalifah",
+     "source_entry": "100:2",
+     "volume": 8,
+     "pages": [
+      466
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "100:3",
+   "passages": [
+    {
+     "arabic": "﴿فَالْمُغِيرَاتِ صُبْحًا﴾ يعني : الإغارة وقت الصباح، كما كان رسول الله ﷺ يغير صباحًا ويتسمّع أذانا، فإن سمع وإلا أغار.",
+     "english": "{100:3} That is, attacking at the time of morning, as the Messenger of Allah ﷺ used to attack in the morning. He would listen for a call to prayer. If he heard it [he held back], and if not, he attacked.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "100:3",
+     "volume": 8,
+     "pages": [
+      465
+     ]
+    },
+    {
+     "arabic": "قال ابن عباس، ومجاهد، وقتادة : يعني إغارة الخيل صبحًا في سبيل الله. وقال من فسرها بالإبل : هو الدفع صبحا من المزدلفة إلى منى.",
+     "english": "Ibn 'Abbas, Mujahid and Qatadah said: It means the horses' attack in the morning in the cause of Allah. Those who explained it as camels said: It is setting off in the morning from Muzdalifah to Mina.",
+     "left_out_before": "sayings on 100:1 and 100:2",
+     "source_entry": "100:3",
+     "volume": 8,
+     "pages": [
+      466
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "382",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 382"
+      }
+     ],
+     "match": "Ibn Kathir gives the meaning of this hadith. Muslim has \"when dawn broke\"."
+    }
+   }
+  },
+  {
+   "ayah": "100:4",
+   "passages": [
+    {
+     "arabic": "﴿فَأَثَرْنَ بِهِ نَقْعًا﴾ يعني : غبارًا في [ مكان ] معترك الخيول.",
+     "english": "{100:4} That is, dust in the place where the horses clash.",
+     "source_entry": "100:4",
+     "volume": 8,
+     "pages": [
+      465
+     ]
+    },
+    {
+     "arabic": "وقالوا كلهم في قوله :﴿فَأَثَرْنَ بِهِ نَقْعًا﴾ هو : المكان الذي إذا حلت فيه أثارت به الغبار، إما في حج أو غزو.",
+     "english": "All of them [those who said horses and those who said camels] said about His saying {100:4}: [\"Thereby\" points to] the place: when they come to it, they stir up the dust in it, whether in hajj or in battle.",
+     "left_out_before": "sayings on 100:1 to 100:3",
+     "source_entry": "100:4",
+     "volume": 8,
+     "pages": [
+      466
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "100:5",
+   "passages": [
+    {
+     "arabic": "﴿فَوَسَطْنَ بِهِ جَمْعًا﴾ أي : توسطن ذلك المكان كُلُّهن جمع.",
+     "english": "{100:5} That is, they were in the middle of that place, all of them together.",
+     "source_entry": "100:5",
+     "volume": 8,
+     "pages": [
+      465
+     ]
+    },
+    {
+     "arabic": "وعطاء، وعكرمة، وقتادة، والضحاك : يعني جَمَع الكفار من العدو.",
+     "english": "'Ata', 'Ikrimah, Qatadah and ad-Dahhak said: [\"Collectively\" is \"jam'\" in Arabic. Here] it means the gathered force of the enemy, the disbelievers.",
+     "left_out_before": "a chain back to Ibn 'Abbas that is not used here",
+     "source_entry": "100:5",
+     "volume": 8,
+     "pages": [
+      466
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "100:6",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿إِنَّ الإنْسَانَ لِرَبِّهِ لَكَنُودٌ﴾ هذا هو المقسم عليه، بمعنى أنه لنعم ربه لجحود كفور. قال ابن عباس، ومجاهد، وإبراهيم النَّخعِي، وأبو الجوزاء، وأبو العالية، وأبو الضحى، وسعيد بن جبير، ومحمد بن قيس، والضحاك، والحسن، وقتادة، والربيع بن أنس، وابن زيد : الكنود : الكفور. قال الحسن : هو الذي يعد المصائب، وينسى نعم ربه.",
+     "english": "His saying: {100:6} This is what the oath is about. It means that he denies the favors of his Lord and is thankless for them. Ibn 'Abbas, Mujahid, Ibrahim an-Nakha'i, Abul-Jawza', Abul-'Aliyah, Abud-Duha, Sa'id ibn Jubayr, Muhammad ibn Qays, ad-Dahhak, al-Hasan, Qatadah, ar-Rabi' ibn Anas and Ibn Zayd said: \"Al-kanud\" [{100:6:32-42}] is the thankless one. Al-Hasan said: He is the one who counts misfortunes and forgets the favors of his Lord.",
+     "source_entry": "100:6",
+     "volume": 8,
+     "pages": [
+      467
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"The thankless one is he who eats alone, beats his slave and holds back his help\" (Ibn Abi Hatim, from Abu Umamah)",
+     "why": "Ibn Kathir calls the chain weak",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "100:7",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَإِنَّهُ عَلَى ذَلِكَ لَشَهِيدٌ﴾ قال قتادة وسفيان الثوري : وإن الله على ذلك لشهيد. ويحتمل أن يعود الضمير على الإنسان، قاله محمد بن كعب القرظي، فيكون تقديره : وإن الإنسان على كونه كنودا لشهيد، أي : بلسان حاله، أي : ظاهر ذلك عليه في أقواله وأفعاله، كما قال تعالى :﴿مَا كَانَ لِلْمُشْرِكِينَ أَنْ يَعْمُرُوا مَسَاجِدَ اللَّهِ شَاهِدِينَ عَلَى أَنْفُسِهِمْ بِالْكُفْرِ﴾ [التوبة: ١٧]",
+     "english": "His saying: {100:7} Qatadah and Sufyan ath-Thawri said: And indeed Allah is a witness to that. It may also be that the word \"he\" goes back to man, as Muhammad ibn Ka'b al-Qurazi said. Then it means: and indeed man is a witness to his own thanklessness, that is, by his very state. It shows on him in his words and deeds, as the Exalted said: {9:17:0-116}",
+     "source_entry": "100:7",
+     "volume": 8,
+     "pages": [
+      467
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "100:8",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ﴾ أي : وإنه لحب الخير - وهو : المال - لشديد. وفيه مذهبان : أحدهما : أن المعنى : وإنه لشديد المحبة للمال. والثاني : وإنه لحريص بخيل ؛ من محبة المال. وكلاهما صحيح.",
+     "english": "{100:8}: that is, in his love of good, which is wealth, he is intense. There are two views about it. One is that the meaning is: he is intense in his love of wealth. The second is: he is greedy and miserly, out of love of wealth. Both are correct.",
+     "source_entry": "100:8",
+     "volume": 8,
+     "pages": [
+      467
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "100:9",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى مُزَهِّدا في الدنيا، ومُرَغِّبًا في الآخرة، ومنبهًا على ما هو كائن بعد هذه الحال، وما يستقبله الإنسان من الأهوال :﴿أَفَلا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ﴾ أي : أخرج ما فيها من الأموات.",
+     "english": "Then the Exalted said, to make people want less of this world and long for the Hereafter, and to wake them to what comes after this state and to the terrors that man will meet: {100:9} That is, when the dead in them are brought out.",
+     "source_entry": "100:9",
+     "volume": 8,
+     "pages": [
+      467
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "100:10",
+   "passages": [
+    {
+     "arabic": "﴿أَفَلا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ﴾ أَيْ: أُخْرِجَ مَا فِيهَا مِنَ الْأَمْوَاتِ، ﴿وَحُصِّلَ مَا فِي الصُّدُورِ﴾ قَالَ ابْنُ عَبَّاسٍ وَغَيْرُهُ: يَعْنِي أَبْرَزَ وَأَظْهَرَ مَا كَانُوا يُسِرُّونَ فِي نُفُوسِهِمْ",
+     "english": "{100:9} That is, when the dead in them are brought out. {100:10} Ibn 'Abbas and others said: It means that what they used to hide in themselves is brought out and made plain.",
+     "source_entry": "100:10",
+     "volume": 8,
+     "pages": [
+      467
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "100:11",
+   "passages": [
+    {
+     "arabic": "﴿إِنَّ رَبَّهُمْ بِهِمْ يَوْمَئِذٍ لَخَبِيرٌ﴾ أَيْ: لَعَالِمٌ بِجَمِيعِ مَا كَانُوا يَصْنَعُونَ وَيَعْمَلُونَ، مُجَازِيهِمْ عَلَيْهِ أَوْفَرَ الْجَزَاءِ، وَلَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ.",
+     "english": "{100:11} That is, He knows all that they used to do, and will repay them for it with the fullest repayment, and He does not wrong anyone by as much as an atom's weight.",
+     "source_entry": "100:10",
+     "volume": 8,
+     "pages": [
+      467
+     ]
+    }
+   ]
+  }
+ ]
+}

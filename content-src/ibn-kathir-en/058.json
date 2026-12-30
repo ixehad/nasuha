@@ -1,0 +1,1102 @@
+{
+ "surah": 58,
+ "ayahs": [
+  {
+   "ayah": "58:1",
+   "passages": [
+    {
+     "arabic": "عَنْ عَائِشَةَ قَالَتْ: الْحَمْدُ لِلَّهِ الَّذِي وَسع سَمْعُهُ الْأَصْوَاتَ، لَقَدْ جَاءَتِ المجادلةُ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تُكَلِّمُهُ وَأَنَا فِي نَاحِيَةِ الْبَيْتِ، مَا أَسْمَعُ مَا تَقُولُ، فَأَنْزَلَ اللَّهُ، عَزَّ وَجَلَّ: ﴿قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا﴾ إِلَى آخَرِ الْآيَةِ",
+     "english": "From 'A'ishah, who said: \"Praise be to Allah, whose hearing takes in all voices. The woman who pleaded came to the Prophet ﷺ to speak to him while I was in a corner of the house, and I did not hear what she was saying. Then Allah, the Mighty and Majestic, sent down: {58:1:0-120}\", to the end of the ayah.",
+     "left_out_before": "the names of the narrators from Imam Ahmad",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "58:1",
+     "volume": 8,
+     "pages": [
+      34
+     ]
+    },
+    {
+     "arabic": "عَنْ عَائِشَةَ، أَنَّهَا قَالَتْ: تَبَارَكَ الَّذِي أَوْعَى سَمْعُهُ كُلَّ شَيْءٍ، إِنِّي لَأَسْمَعُ كَلَامَ خَوْلَةَ بِنْتِ ثَعْلَبَةَ، وَيَخْفَى عَلَيَّ بَعْضُهُ، وَهِيَ تَشْتَكِي زَوْجَهَا إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَهِيَ تَقُولُ: يَا رَسُولَ اللَّهِ، أَكَلَ شَبَابِي، ونَثَرت لَهُ بَطْنِي، حَتَّى إِذَا كَبُرَت سِنِّي، وَانْقَطَعَ وَلَدِي، ظَاهَر مِنِّي، اللَّهُمَّ إِنِّي أَشْكُو إِلَيْكَ. قَالَتْ: فَمَا بَرِحَتْ حَتَّى نَزَلَ جِبْرِيلُ بِهَذِهِ الْآيَةِ: ﴿قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا﴾ وَقَالَ وَزَوْجُهَا أَوْسُ بْنُ الصَّامِتِ.",
+     "english": "From 'A'ishah, who said: \"Blessed is He whose hearing holds everything. I could hear the words of Khawlah bint Tha'labah, though some of them were hidden from me, while she complained of her husband to the Messenger of Allah ﷺ. She was saying: 'Messenger of Allah, he used up my youth, and I bore him many children. Now that I am old and can have no more children, he has pronounced zihar on me [likened me to his mother, to make me forbidden to him]. O Allah, I complain to You!' She had not left before Jibril came down with this ayah: {58:1:0-120}.\" He [the narrator] said: Her husband was Aws ibn as-Samit.",
+     "left_out_before": "the names of others who related it, and the names of the narrators from Ibn Abi Hatim",
+     "hadith": [
+      "h3",
+      "h4"
+     ],
+     "source_entry": "58:1",
+     "volume": 8,
+     "pages": [
+      34
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sunan Ibn Majah",
+     "number": "188",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 188"
+      },
+      {
+       "name": "Muhammad Fouad Abd al-Baqi",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 188"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 188"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 188"
+      }
+     ],
+     "match": "The same hadith, from 'A'ishah, with small differences in wording."
+    },
+    "h2": {
+     "book": "Sunan an-Nasa'i",
+     "number": "3460",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Abu Ghuddah",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 3460"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 3460"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 3460"
+      }
+     ],
+     "match": "The same meaning, from 'A'ishah, which names the woman as Khawlah."
+    },
+    "h3": {
+     "book": "Sunan Ibn Majah",
+     "number": "2063",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2063"
+      },
+      {
+       "name": "Muhammad Fouad Abd al-Baqi",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2063"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2063"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 2063"
+      }
+     ],
+     "match": "The same hadith, from 'A'ishah, with small differences in wording. The last sentence, which names her husband, is not in it."
+    },
+    "h4": {
+     "book": "Sunan Abi Dawud",
+     "number": "2219",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 2219"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 2219"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 2219"
+      }
+     ],
+     "match": "This report, from Hisham ibn 'Urwah, names Aws ibn as-Samit as the husband, which is the last sentence here. It calls the woman Jamilah."
+    }
+   },
+   "left_out": [
+    {
+     "what": "How Khawlah stopped 'Umar on the road, and he said: \"This is a woman whose complaint Allah heard from above seven heavens\"",
+     "why": "Ibn Kathir says that its chain is broken",
+     "source": "Ibn Kathir, 58:2"
+    },
+    {
+     "what": "That Aws had a sickness that came and went, and pronounced zihar when it was strong ('Urwah)",
+     "why": "no Companion is named as the source",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "58:2",
+   "passages": [
+    {
+     "arabic": "فَقَوْلُهُ تَعَالَى: ﴿الَّذِينَ يُظَاهِرُونَ مِنْكُمْ مِنْ نِسَائِهِمْ﴾ أَصْلُ الظِّهَارِ مُشْتَقٌّ مِنَ الظَّهْرِ، وَذَلِكَ أَنَّ الْجَاهِلِيَّةَ كَانُوا إِذَا تَظَاهَرَ أَحَدٌ مِنِ امْرَأَتِهِ قَالَ لَهَا: أَنْتِ عليَّ كَظَهْرِ أُمِّي، ثُمَّ فِي الشَّرْعِ كَانَ الظِّهَارُ فِي سَائِرِ الْأَعْضَاءِ قِيَاسًا عَلَى الظَّهْرِ، وَكَانَ الظِّهَارُ عِنْدَ الْجَاهِلِيَّةِ طَلَاقًا، فَأَرْخَصَ اللَّهُ لِهَذِهِ الْأُمَّةِ وَجَعَلَ فِيهِ كَفَّارَةً، وَلَمْ يَجْعَلْهُ طَلَاقًا كَمَا كَانُوا يَعْتَمِدُونَهُ فِي جَاهِلِيَّتِهِمْ. هَكَذَا قَالَ غَيْرُ وَاحِدٍ مِنَ السَّلَفِ.",
+     "english": "His saying, the Exalted: {58:2:0-66}: the word zihar comes from zahr, the back. That is because in the time of ignorance, when a man pronounced it on his wife, he said to her: \"You are to me like my mother's back.\" Then in the law of Islam, zihar came to hold for the other parts of the body too, by comparison with the back. In the time of ignorance zihar was a divorce. Allah made it easier for this ummah: He set an expiation for it and did not make it a divorce, as they had held it to be in their time of ignorance. More than one of the early Muslims said this.",
+     "left_out_before": "reports on what this was sent down about, for which see the ayah before",
+     "source_entry": "58:2",
+     "volume": 8,
+     "pages": [
+      37
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿مَا هُنَّ أُمَّهَاتِهِمْ إِنْ أُمَّهَاتُهُمْ إِلا اللائِي وَلَدْنَهُمْ﴾ أَيْ: لَا تَصِيرُ الْمَرْأَةُ بِقَوْلِ الرَّجُلِ: \"أَنْتِ عليَّ كَأُمِّي\" أَوْ \"مِثْلُ أُمِّي\" أَوْ \"كَظَهْرِ أُمِّي\" وَمَا أَشْبَهَ ذَلِكَ، لَا تَصِيرُ أُمَّهُ بِذَلِكَ، إِنَّمَا أُمُّهُ الَّتِي وَلَدَتْهُ؛ وَلِهَذَا قَالَ: ﴿وَإِنَّهُمْ لَيَقُولُونَ مُنْكَرًا مِنَ الْقَوْلِ وَزُورًا﴾ أَيْ: كَلَامًا فَاحِشًا بَاطِلًا ﴿وَإِنَّ اللَّهَ لَعَفُوٌّ غَفُورٌ﴾ أَيْ: عَمَّا كَانَ مِنْكُمْ فِي حَالِ الْجَاهِلِيَّةِ. وَهَكَذَا أَيْضًا عَمَّا خَرَجَ مِنْ سَبْقِ اللِّسَانِ، وَلَمْ يَقْصِدْ إِلَيْهِ الْمُتَكَلِّمُ",
+     "english": "His saying: {58:2:69-167}: that is, a woman does not become a man's mother when he says to her: \"You are to me like my mother\", or \"the same as my mother\", or \"like my mother's back\", or anything like that. His mother is only the one who gave birth to him. That is why He said: {58:2:169-239}: that is, words that are foul and false. {58:2:241-285}: that is, of what you did in the time of ignorance, and likewise of what slips from the tongue without the speaker meaning it. [This passage is not a ruling for anyone's own case; a scholar should be asked.]",
+     "left_out_before": "sayings on what zihar was before Islam, and what scholars drew from the words \"among you\" and \"their wives\"",
+     "source_entry": "58:2",
+     "volume": 8,
+     "pages": [
+      39
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "The long story of Khuwaylah bint Tha'labah, in her own words",
+     "why": "the graders differ: al-Albani calls it hasan, Zubair Ali Zai calls it weak. The shorter reports at the ayah before are sahih",
+     "source": "Abu Dawud 2214, hadith-api open dataset"
+    },
+    {
+     "what": "The story of Salamah ibn Sakhr, who pronounced zihar for the month of Ramadan",
+     "why": "the graders differ: al-Albani calls it sahih or hasan, Zubair Ali Zai calls it weak",
+     "source": "at-Tirmidhi 3299, Abu Dawud 2213, hadith-api open dataset"
+    },
+    {
+     "what": "Two other tellings of the story of Aws and his wife, from Ibn 'Abbas",
+     "why": "Ibn Kathir calls the chain of one of them good and strong and its wording strange. No other named scholar's grade was looked up for either",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "That a man called his wife \"my sister\", and the Prophet ﷺ said: \"Is she your sister?\"",
+     "why": "all the graders looked up call it weak",
+     "source": "Abu Dawud 2210, hadith-api open dataset"
+    }
+   ]
+  },
+  {
+   "ayah": "58:3",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَالَّذِينَ يُظَاهِرُونَ مِنْ نِسَائِهِمْ ثُمَّ يَعُودُونَ لِمَا قَالُوا﴾ اختلف السلف والأئمة في المراد بقوله :﴿ثُمَّ يَعُودُونَ لِمَا قَالُوا﴾ فقال بعض الناس : العود هو أن يعود إلى لفظ الظهار فيكرره، وهذا القول باطل",
+     "english": "His saying: {58:3:0-91}: the early Muslims and the imams differed about what is meant by {58:3:66-91}. Some people said: To go back is to go back to the words of zihar and repeat them. This view is false.",
+     "source_entry": "58:3",
+     "volume": 8,
+     "pages": [
+      39
+     ]
+    },
+    {
+     "arabic": "وقال الشافعي : هو أن يمسكها بعد الظهار زمانًا يمكنه أن يطلق فيه فلا يطلق. وقال أحمد بن حنبل : هو أن يعود إلى الجماع أو يعزم عليه فلا تحل له حتى يكفر بهذه الكفارة. وقد حكي عن مالك : أنه العزم على الجماع أو الإمساك وعنه أنه الجماع. وقال أبو حنيفة : هو أن يعود إلى الظهار بعد تحريمه، ورفع ما كان عليه أمر الجاهلية، فمتى تظاهر الرجل من امرأته فقد حرمها تحريمًا لا يرفعه إلا الكفارة. وإليه ذهب أصحابه، والليث بن سعد.",
+     "english": "Ash-Shafi'i said: It is that he keeps her after the zihar for a time in which he could have divorced her, and does not divorce her. Ahmad ibn Hanbal said: It is that he goes back to intimacy or resolves on it. She is not lawful for him until he makes this expiation. It is told of Malik that it is to resolve on intimacy or on keeping her, and also from him that it is intimacy itself. Abu Hanifah said: It is that he goes back to zihar after it was forbidden and the way of the time of ignorance was lifted. So whenever a man pronounces zihar on his wife, he has made her forbidden to him in a way that only the expiation lifts. His companions and al-Layth ibn Sa'd held this too.",
+     "left_out_before": "the names of those who held this view",
+     "source_entry": "58:3",
+     "volume": 8,
+     "pages": [
+      39
+     ]
+    },
+    {
+     "arabic": "وقوله :﴿فَتَحْرِيرُ رَقَبَةٍ﴾ أي : فإعتاق رقبة كاملة من قبل أن يتماسا",
+     "english": "His saying: {58:3:94-137}: that is, setting a whole slave free {58:3:138-167}.",
+     "left_out_before": "sayings on these words and on \"before they touch one another\", and a hadith on a man who did not wait for the expiation",
+     "source_entry": "58:3",
+     "volume": 8,
+     "pages": [
+      40
+     ]
+    },
+    {
+     "arabic": "وقوله :﴿ذَلِكُمْ تُوعَظُونَ بِهِ﴾ أي : تزجرون به﴿وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ﴾ أي : خبير بما يصلحكم، عليم بأحوالكم.",
+     "english": "His saying: {58:3:169-208}: that is, by which you are held back. {58:3:210-243}: that is, He is aware of what sets you right and knows your states. [This passage is not a ruling for anyone's own case; a scholar should be asked.]",
+     "left_out_before": "whether the slave has to be a believer, and another telling of that hadith",
+     "source_entry": "58:3",
+     "volume": 8,
+     "pages": [
+      41
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "That a man was with his wife before he had made the expiation, and the Prophet ﷺ told him not to come near her until he had done what Allah commanded (Ibn 'Abbas)",
+     "why": "not left out for weakness: al-Albani calls it hasan. Ibn Kathir reports that an-Nasa'i held the version without a Companion to be more right. It belongs with a scholar's explanation",
+     "source": "at-Tirmidhi 1199, hadith-api open dataset"
+    }
+   ]
+  },
+  {
+   "ayah": "58:4",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿فَمَنْ لَمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ مِنْ قَبْلِ أَنْ يَتَمَاسَّا فَمَنْ لَمْ يَسْتَطِعْ فَإِطْعَامُ سِتِّينَ مِسْكِينًا﴾ وقد تقدمت الأحاديث الواردة بهذا على الترتيب، كما ثبت في الصحيحين في قصة الذي جامع امرأته في رمضان.",
+     "english": "His saying: {58:4:0-171} The hadiths that came with this, in this order, have been given before, as it is also established in the two Sahihs in the story of the man who was with his wife [during the day] in Ramadan.",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "58:4",
+     "volume": 8,
+     "pages": [
+      41
+     ]
+    },
+    {
+     "arabic": "﴿ذَلِكَ لِتُؤْمِنُوا بِاللَّهِ وَرَسُولِهِ﴾ أي : شرعنا هذا لهذا. وقوله :﴿وَتِلْكَ حُدُودُ اللَّهِ﴾ أي : محارمه فلا تنتهكوها. وقوله :﴿وَلِلْكَافِرِينَ عَذَابٌ أَلِيمٌ﴾ أي : الذين لم يؤمنوا ولا التزموا بأحكام هذه الشريعة، لا تعتقدوا أنهم ناجون من البلاء، كلا ليس الأمر كما زعموا، بل لهم عذاب أليم، أي : في الدنيا والآخرة.",
+     "english": "{58:4:172-238}: that is, We made this law for this. His saying: {58:4:240-279}: that is, what He has forbidden, so do not violate it. His saying: {58:4:281-329}: that is, those who did not believe and did not hold to the rulings of this law. Do not think that they are safe from affliction. No, it is not as they claimed. Rather, for them is a painful punishment, that is, in this world and the Hereafter. [This passage is not a ruling for anyone's own case; a scholar should be asked.]",
+     "source_entry": "58:4",
+     "volume": 8,
+     "pages": [
+      41
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "1936",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1936"
+      }
+     ],
+     "match": "The hadith that Ibn Kathir points to, from Abu Hurayrah: the Prophet ﷺ asked the man first about freeing a slave, then about fasting two months in a row, then about feeding sixty poor people."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "1111a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 1111a"
+      }
+     ],
+     "match": "The same hadith, from Abu Hurayrah."
+    }
+   }
+  },
+  {
+   "ayah": "58:5",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَمَّنْ شَاقُّوا اللَّهَ وَرَسُولَهُ وَعَانَدُوا شَرْعَهُ ﴿كُبِتُوا كَمَا كُبِتَ الَّذِينَ مِنْ قَبْلِهِمْ﴾ أَيْ: أُهِينُوا وَلُعِنُوا وَأُخْزُوا، كَمَا فُعِلَ بِمَنْ أَشْبَهَهُمْ مِمَّنْ قَبْلَهُمْ ﴿وَقَدْ أَنزلْنَا آيَاتٍ بَيِّنَاتٍ﴾ أَيْ: وَاضِحَاتٍ لَا يُخَالِفُهَا وَلَا يُعَانِدُهَا إِلَّا كَافِرٌ فَاجِرٌ مُكَابِرٌ، ﴿وَلِلْكَافِرِينَ عَذَابٌ مُهِينٌ﴾ أَيْ: فِي مُقَابَلَةِ مَا اسْتَكْبَرُوا عَنِ اتِّبَاعِ شَرْعِ اللَّهِ، وَالِانْقِيَادِ لَهُ، وَالْخُضُوعِ لَدَيْهِ.",
+     "english": "The Exalted tells of those who opposed Allah and His Messenger and stubbornly resisted His law: {58:5:49-92}: that is, they were humbled, cursed and disgraced, as was done to those like them who came before them. {58:5:94-150}: that is, clear ones, which no one goes against or resists but a disbeliever, wicked and arrogant. {58:5:152-204}: that is, in return for being too proud to follow the law of Allah, to submit to it and to be humble before Him.",
+     "source_entry": "58:7",
+     "volume": 8,
+     "pages": [
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:6",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿يَوْمَ يَبْعَثُهُمُ اللَّهُ جَمِيعًا﴾ وذلك يوم القيامة، يجمع الله الأولين والآخرين في صعيد واحد، ﴿فَيُنَبِّئُهُمْ بِمَا عَمِلُوا﴾ أي : يخبرهم بالذي صنعوا من خير وشر﴿أَحْصَاهُ اللَّهُ وَنَسُوهُ﴾ أي : ضبطه الله وحفظه عليهم، وهم قد نسوا ما كانوا عليه، ﴿وَاللَّهُ عَلَى كُلِّ شَيْءٍ شَهِيدٌ﴾ أي : لا يغيب عنه شيء، ولا يخفى ولا ينسى شيئًا.",
+     "english": "Then He said: {58:6:0-45}: that is the Day of Resurrection. Allah will gather the first and the last on one plain, {58:6:46-78}: that is, He will tell them of the good and the evil that they did. {58:6:80-125}: that is, Allah kept it exactly and preserved it against them, and they had forgotten what they used to do. {58:6:127-165}: that is, nothing is absent from Him, nothing is hidden, and He does not forget anything.",
+     "source_entry": "58:6",
+     "volume": 8,
+     "pages": [
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:7",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ تَعَالَى مُخْبِرًا عَنْ إِحَاطَةِ عِلْمِهِ بِخَلْقِهِ وَاطِّلَاعِهِ عَلَيْهِمْ، وَسَمَاعِهِ كَلَامَهُمْ، وَرُؤْيَتِهِ مَكَانَهُمْ حَيْثُ كَانُوا وَأَيْنَ كَانُوا، فَقَالَ: ﴿أَلَمْ تَرَ أَنَّ اللَّهَ يَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الأرْضِ مَا يَكُونُ مِنْ نَجْوَى ثَلاثَةٍ﴾",
+     "english": "Then the Exalted said, telling that His knowledge takes in all His creation, that He looks over them, hears their words and sees their place, in whatever place and wherever they are: {58:7:0-135}",
+     "source_entry": "58:7",
+     "volume": 8,
+     "pages": [
+      41
+     ]
+    },
+    {
+     "arabic": "أَيْ: مِنْ سِرِّ ثَلَاثَةٍ ﴿إِلا هُوَ رَابِعُهُمْ وَلا خَمْسَةٍ إِلا هُوَ سَادِسُهُمْ وَلا أَدْنَى مِنْ ذَلِكَ وَلا أَكْثَرَ إِلا هُوَ مَعَهُمْ أَيْنَ مَا كَانُوا﴾ أَيْ: يَطَّلِعُ عَلَيْهِمْ يَسْمَعُ كَلَامَهُمْ وَسِرَّهُمْ وَنَجْوَاهُمْ، وَرُسُلُهُ أَيْضًا مَعَ ذَلِكَ تَكْتُبُ مَا يَتَنَاجَوْنَ بِهِ، مَعَ عِلْمِ اللَّهِ وَسَمْعِهِ لَهُمْ، كَمَا قَالَ: ﴿أَلَمْ يَعْلَمُوا أَنَّ اللَّهَ يَعْلَمُ سِرَّهُمْ وَنَجْوَاهُمْ وَأَنَّ اللَّهَ عَلامُ الْغُيُوبِ﴾ [التَّوْبَةِ: ٧٨] وَقَالَ ﴿أَمْ يَحْسَبُونَ أَنَّا لَا نَسْمَعُ سِرَّهُمْ وَنَجْوَاهُمْ بَلَى وَرُسُلُنَا لَدَيْهِمْ يَكْتُبُونَ﴾ [الزُّخْرُفِ: ٨٠] ؛ وَلِهَذَا حَكَى غَيْرُ وَاحِدٍ الْإِجْمَاعَ عَلَى أَنَّ الْمُرَادَ بِهَذِهِ الْآيَةِ مَعِيَّةُ عِلْمِ اللَّهِ تَعَالَى وَلَا شَكَّ فِي إِرَادَةِ ذَلِكَ وَلَكِنَّ سَمْعَهُ أَيْضًا مَعَ عِلْمِهِ مُحِيطٌ بِهِمْ، وَبَصَرَهُ نَافِذٌ فِيهِمْ، فَهُوَ، سُبْحَانَهُ، مُطَّلِعٌ عَلَى خَلْقِهِ، لَا يَغِيبُ عَنْهُ مِنْ أُمُورِهِمْ شَيْءٌ. ثُمَّ قَالَ: ﴿ثُمَّ يُنَبِّئُهُمْ بِمَا عَمِلُوا يَوْمَ الْقِيَامَةِ إِنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ﴾ قَالَ الْإِمَامُ أَحْمَدُ: افْتَتَحَ الْآيَةَ بِالْعِلْمِ، وَاخْتَتَمَهَا بِالْعِلْمِ.",
+     "english": "That is, in the secret talk of three, {58:7:136-319}: that is, He looks over them, and hears their words, their secrets and their private talk. His messengers [the angels] also write down what they say to each other in private, while Allah also knows it and hears them, as He said: {9:78} And He said: {43:80} That is why more than one scholar has told of agreement that what is meant by this ayah is that He is with them by His knowledge. There is no doubt that this is meant. But His hearing too, along with His knowledge, takes them in, and His sight reaches through them. So He, glory be to Him, looks over His creation, and nothing of their affairs is absent from Him. Then He said: {58:7:321-431} Imam Ahmad said: He opened the ayah with knowledge and closed it with knowledge.",
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:8",
+   "passages": [
+    {
+     "arabic": "قَالَ ابْنُ أَبِي نَجِيح، عَنْ مُجَاهِدٍ [فِي قَوْلِهِ] ﴿أَلَمْ تَرَ إِلَى الَّذِينَ نُهُوا عَنِ النَّجْوَى﴾ قَالَ: الْيَهُودُ وَكَذَا قَالَ مُقَاتِلُ بْنُ حَيَّانَ",
+     "english": "Ibn Abi Najih said, from Mujahid, on His saying {58:8:0-74}: \"The Jews.\" Muqatil ibn Hayyan said the same.",
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      42
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَيَتَنَاجَوْنَ بِالإثْمِ وَالْعُدْوَانِ وَمَعْصِيَتِ الرَّسُولِ﴾ أَيْ: يَتَحَدَّثُونَ فِيمَا بَيْنَهُمْ بِالْإِثْمِ، وَهُوَ مَا يَخْتَصُّ بِهِمْ، وَالْعُدْوَانُ، وَهُوَ مَا يَتَعَلَّقُ بِغَيْرِهِمْ، وَمِنْهُ مَعْصِيَةُ الرَّسُولِ وَمُخَالَفَتُهُ، يُصِرون عَلَيْهَا وَيَتَوَاصَوْنَ بِهَا.",
+     "english": "His saying: {58:8:157-245}: that is, they talk among themselves about sin, which concerns only themselves, and about aggression, which touches others. Part of it is disobeying the Messenger and going against him, which they persist in and urge on each other.",
+     "left_out_before": "what Muqatil adds, and a hadith with a chain that Ibn Kathir says has weak narrators in it",
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      43
+     ]
+    },
+    {
+     "arabic": "عَنْ عَائِشَةَ قَالَتْ: دَخَلَ عَلَيَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَهُودُ فَقَالُوا: السَّامُ عَلَيْكَ يَا أَبَا الْقَاسِمِ. فَقَالَتْ عَائِشَةُ: وَعَلَيْكُمُ السام و [اللعنة] قَالَتْ: فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"يَا عَائِشَةُ، إِنَّ اللَّهَ لَا يُحِبُّ الْفُحْشَ وَلَا التَّفَحُّشَ\". قُلْتُ: أَلَا تَسْمَعُهُمْ يَقُولُونَ: السام عليك؟ فقال رسول الله: \"أو ما سَمِعْتِ أَقُولُ وَعَلَيْكُمْ؟ \". فَأَنْزَلَ اللَّهُ: ﴿وَإِذَا جَاءُوكَ حَيَّوْكَ بِمَا لَمْ يُحَيِّكَ بِهِ اللَّهُ﴾",
+     "english": "From 'A'ishah, who said: Some Jews came in to the Messenger of Allah ﷺ and said: \"Sam [death] be upon you, Abu al-Qasim.\" 'A'ishah said: \"And upon you be death [and the curse]!\" She said: The Messenger of Allah ﷺ said: \"'A'ishah, Allah does not love foul speech or making oneself speak foully.\" I said: \"Do you not hear them say: 'Death be upon you'?\" The Messenger of Allah said: \"Did you not hear me say: 'And upon you'?\" So Allah sent down: {58:8:247-339}.",
+     "left_out_before": "the names of the narrators from Ibn Abi Hatim",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      43
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَيَقُولُونَ فِي أَنْفُسِهِمْ لَوْلا يُعَذِّبُنَا اللَّهُ بِمَا نَقُولُ﴾ أَيْ: يَفْعَلُونَ هَذَا، وَيَقُولُونَ مَا يُحَرِّفُونَ مِنَ الْكَلَامِ وَإِيهَامِ السَّلَامِ، وَإِنَّمَا هُوَ شَتْمٌ فِي الْبَاطِنِ، وَمَعَ هَذَا يَقُولُونَ فِي أَنْفُسِهِمْ: لَوْ كَانَ هَذَا نبِيًّا لَعَذَّبَنَا اللَّهُ بِمَا نَقُولُ لَهُ فِي الْبَاطِنِ؛ لَأَنَّ اللَّهَ يَعْلَمُ مَا نُسِرُّهُ، فَلَوْ كَانَ هَذَا نَبِيَّا حَقًّا لأوشك أن يُعَاجِلَنَا اللَّهُ بِالْعُقُوبَةِ فِي الدُّنْيَا، فَقَالَ اللَّهُ تَعَالَى: ﴿حَسْبُهُمْ جَهَنَّمُ﴾ أَيْ: جَهَنَّمُ كِفَايَتُهُمْ فِي الدَّارِ الْآخِرَةِ ﴿يَصْلَوْنَهَا فَبِئْسَ الْمَصِيرُ﴾",
+     "english": "His saying: {58:8:340-365} {58:8:367-412} That is, they do this, twisting their words and making them sound like a greeting of peace, when in secret it is only an insult. Even so, they say among themselves: \"If this man were a prophet, Allah would punish us for what we say to him in secret, for Allah knows what we hide. If he were truly a prophet, Allah would soon punish us in this world.\" So Allah, the Exalted, said: {58:8:414-441}: that is, Hell is enough for them in the home of the Hereafter, {58:8:443-508}",
+     "left_out_before": "another wording of this hadith, and a hadith of Anas on the same",
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      43,
+      44
+     ]
+    },
+    {
+     "arabic": "عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو؛ أَنَّ الْيَهُودَ كَانُوا يَقُولُونَ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: سَامٌ عَلَيْكَ، ثُمَّ يَقُولُونَ فِي أَنْفُسِهِمْ: ﴿لَوْلا يُعَذِّبُنَا اللَّهُ بِمَا نَقُولُ﴾ ؟، فَنَزَلَتْ هَذِهِ الْآيَةُ: ﴿وَإِذَا جَاءُوكَ حَيَّوْكَ بِمَا لَمْ يُحَيِّكَ بِهِ اللَّهُ وَيَقُولُونَ فِي أَنْفُسِهِمْ لَوْلا يُعَذِّبُنَا اللَّهُ بِمَا نَقُولُ حَسْبُهُمْ جَهَنَّمُ يَصْلَوْنَهَا فَبِئْسَ الْمَصِيرُ﴾ إِسْنَادٌ حسن ولم يخرجوه",
+     "english": "From 'Abdullah ibn 'Amr: The Jews used to say to the Messenger of Allah ﷺ: \"Sam [death] be upon you.\" Then they said among themselves: {58:8:367-412} So this ayah was sent down: {58:8:247-365} {58:8:367-412} {58:8:414-508} [Ibn Kathir says:] A hasan chain, and they [the authors of the main books] did not relate it.",
+     "left_out_before": "the names of the narrators from Imam Ahmad",
+     "hadith": [
+      "h3"
+     ],
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      44
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2165c",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2165c"
+      }
+     ],
+     "match": "The same story, from 'A'ishah, with small differences in wording."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "2165d",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2165d"
+      }
+     ],
+     "match": "The words on foul speech, and that the ayah was then sent down, from 'A'ishah."
+    },
+    "h3": {
+     "book": "Musnad Ahmad",
+     "number": "6589",
+     "numbering": "edition of ar-Risalah",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Shu'ayb al-Arna'ut",
+       "grade": "sahih",
+       "found": "hadithprophet.com/hadith-10890.html"
+      }
+     ],
+     "match": "He says: \"Sahih, and this chain is hasan.\" Ibn Kathir also calls its chain hasan."
+    }
+   },
+   "left_out": [
+    {
+     "what": "What Muqatil adds, that the Jews whispered when a believer passed so that he feared for his life",
+     "why": "no Companion is named as the source",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"Shall I not tell you what I fear for you more ...? Hidden shirk\" (Abu Sa'id)",
+     "why": "Ibn Kathir says that this chain has weak narrators in it. A shorter form, Ibn Majah 4204, is called hasan by al-Albani, but it does not mention private talk",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "Anas's hadith on a Jew who said \"death be upon you\", and how to answer",
+     "why": "not left out for weakness: al-Albani calls it sahih. Two hadiths on this are enough here",
+     "source": "at-Tirmidhi 3301, hadith-api open dataset"
+    },
+    {
+     "what": "That the hypocrites said this too (Ibn 'Abbas)",
+     "why": "the chain is that of al-'Awfi, which is weak",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "58:9",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ اللَّهُ مُؤدّبًا عِبَادَهُ الْمُؤْمِنِينَ أَلَّا يَكُونُوا مِثْلَ الْكَفَرَةِ وَالْمُنَافِقِينَ: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَنَاجَيْتُمْ فَلا تَتَنَاجَوْا بِالإثْمِ وَالْعُدْوَانِ وَمَعْصِيَتِ الرَّسُولِ﴾ أَيْ: كَمَا يَتَنَاجَى بِهِ الْجَهَلَةُ مِنْ كَفَرَةِ أَهْلِ الْكِتَابِ وَمَنْ مَالأهم عَلَى ضَلَالِهِمْ مِنَ الْمُنَافِقِينَ، ﴿وَتَنَاجَوْا بِالْبِرِّ وَالتَّقْوَى وَاتَّقُوا اللَّهَ الَّذِي إِلَيْهِ تُحْشَرُونَ﴾ أَيْ: فَيُخْبِرُكُمْ بِجَمِيعِ أَعْمَالِكُمْ وَأَقْوَالِكُمُ الَّتِي أَحْصَاهَا عَلَيْكُمْ، وَسَيَجْزِيكُمْ بِهَا.",
+     "english": "Then Allah said, teaching His believing servants not to be like the disbelievers and the hypocrites: {58:9:0-128}: that is, as the ignorant among the disbelievers of the People of the Book talk in private, along with those of the hypocrites who support them in their going astray. {58:9:129-217}: that is, He will then tell you of all your deeds and words, which He has counted against you, and He will repay you for them.",
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      44
+     ]
+    },
+    {
+     "arabic": "عَنْ صَفْوَانَ بْنِ مُحْرِز قَالَ: كُنْتُ آخِذًا بِيَدِ ابْنِ عُمَرَ، إِذْ عَرَضَ لَهُ رَجُلٌ فَقَالَ: كَيْفَ سَمِعْتَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ فِي النَّجْوَى يَوْمَ الْقِيَامَةِ؟ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: \"إِنَّ اللَّهَ يُدْنِي الْمُؤْمِنَ فَيَضَعُ عَلَيْهِ كَنَفه وَيَسْتُرُهُ مِنَ النَّاسِ، وَيُقَرِّرُهُ بِذُنُوبِهِ، وَيَقُولُ لَهُ: أَتَعْرِفُ ذَنْبَ كَذَا؟ أَتَعْرِفُ ذَنْبَ كَذَا؟ أَتَعْرِفُ ذَنْبَ كَذَا؟ حَتَّى إِذَا قَرّره بِذُنُوبِهِ وَرَأَى فِي نَفْسِهِ أَنْ قَدْ هَلَكَ، قَالَ: فَإِنِّي قَدْ سَتَرْتُهَا عَلَيْكَ فِي الدُّنْيَا، وَأَنَا أَغْفِرُهَا لَكَ الْيَوْمَ. ثُمَّ يُعْطَى كتابَ حَسَنَاتِهِ، وَأَمَّا الْكُفَّارُ وَالْمُنَافِقُونَ فَيَقُولُ الْأَشْهَادِ: هَؤُلَاءِ الَّذِينَ كَذَبُوا عَلَى رَبِّهِمْ، أَلَا لَعْنَةُ اللَّهِ عَلَى الظَّالِمِينَ\".",
+     "english": "From Safwan ibn Muhriz, who said: I was holding the hand of Ibn 'Umar when a man came up to him and said: \"What did you hear the Messenger of Allah ﷺ say about the private talk [of Allah with His servant] on the Day of Resurrection?\" He said: I heard the Messenger of Allah ﷺ say: \"Allah will bring the believer near, put His cover over him and screen him from the people. He will make him admit his sins, and will say to him: 'Do you know this sin? Do you know this sin? Do you know this sin?' When He has made him admit his sins, and he sees in himself that he is ruined, He will say: 'I covered them for you in the world, and I forgive you them today.' Then he will be given the book of his good deeds. As for the disbelievers and the hypocrites, the witnesses will say: 'These are the ones who lied against their Lord. The curse of Allah is upon the wrongdoers!'\"",
+     "left_out_before": "the names of the narrators from Imam Ahmad",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "58:8",
+     "volume": 8,
+     "pages": [
+      44
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "2441",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 2441"
+      }
+     ],
+     "match": "The same hadith, from Safwan ibn Muhriz, from Ibn 'Umar, with small differences in wording."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "2768",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2768"
+      }
+     ],
+     "match": "The same meaning, from Safwan ibn Muhriz, from Ibn 'Umar."
+    }
+   }
+  },
+  {
+   "ayah": "58:10",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿إِنَّمَا النَّجْوَى مِنَ الشَّيْطَانِ لِيَحْزُنَ الَّذِينَ آمَنُوا وَلَيْسَ بِضَارِّهِمْ شَيْئًا إِلا بِإِذْنِ اللَّهِ وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ﴾ أي : إنما النجوى - وهي المُسَارّة - حيث يتوهم مؤمن بها سوءًا﴿مِنَ الشَّيْطَانِ لِيَحْزُنَ الَّذِينَ آمَنُوا﴾ يعني : إنما يصدر هذا من المتناجين عن تسويل الشيطان وتزيينه، ﴿لِيَحْزُنَ الَّذِينَ آمَنُوا﴾ أي : ليسوءهم، وليس ذلك بضارهم شيئًا إلا بإذن الله، ومن أحس من ذلك شيئًا فليستعذ بالله وليتوكل على الله، فإنه لا يضره شيء بإذن الله. وقد وردت السنة بالنهي عن التناجي حيث يكون في ذلك تأذٍ على مؤمن",
+     "english": "Then the Exalted said: {58:10} That is, private conversation, which is to whisper, when a believer imagines something bad from it, {58:10:21-82}: He means that it comes from those who whisper only because Satan tempts them to it and makes it look good. {58:10:40-82}: that is, to make them feel bad, and that does not harm them at all except by permission of Allah. Whoever feels anything of this should seek refuge with Allah and rely on Allah, for nothing will harm him, by permission of Allah. The Sunnah has forbidden talking in private when that hurts a believer.",
+     "source_entry": "58:10",
+     "volume": 8,
+     "pages": [
+      44
+     ]
+    },
+    {
+     "arabic": "عن عبد الله بن مسعود قال : قال رسول الله ﷺ :\" إذا كنتم ثلاثة فلا يتناجَينَّ اثنان دون صاحبهما، فإن ذلك يحزنه \". وأخرجاه من حديث الأعمش",
+     "english": "From 'Abdullah ibn Mas'ud: The Messenger of Allah ﷺ said: \"When you are three, let not two talk in private without their companion, for that makes him sad.\" The two of them [al-Bukhari and Muslim] related it from the hadith of al-A'mash.",
+     "left_out_before": "the names of the narrators from Imam Ahmad",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "58:10",
+     "volume": 8,
+     "pages": [
+      45
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2184a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2184a"
+      }
+     ],
+     "match": "The same meaning, from 'Abdullah ibn Mas'ud, which adds \"until you mix with the people\"."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "6290",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6290"
+      }
+     ],
+     "match": "The same meaning, from 'Abdullah ibn Mas'ud, which adds \"until you mix with the people\"."
+    }
+   },
+   "left_out": [
+    {
+     "what": "The same words from Ibn 'Umar, with \"except with his permission\"",
+     "why": "not left out for weakness: a shorter form is in Sahih Muslim. The words on permission were not found in the books looked up",
+     "source": "Muslim 2183, hadith-api open dataset"
+    }
+   ]
+  },
+  {
+   "ayah": "58:11",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى مُؤَدِّبًا عِبَادَهُ الْمُؤْمِنِينَ، وَآمِرًا لَهُمْ أَنْ يُحْسِنَ بَعْضُهُمْ إِلَى بَعْضٍ فِي الْمَجَالِسِ: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قِيلَ لَكُمْ تَفَسَّحُوا فِي الْمَجَالِسِ﴾ وَقُرِئَ ﴿فِي الْمَجْلِسِ﴾ ﴿فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ﴾ وَذَلِكَ أَنَّ الْجَزَاءَ مِنْ جِنْسِ الْعَمَلِ، كَمَا جَاءَ فِي الْحَدِيثِ الصَّحِيحِ: \"مَنْ بَنَى لِلَّهِ مَسْجِدًا بَنَى اللَّهُ لَهُ بَيْتًا فِي الْجَنَّةِ\" وَفِي الْحَدِيثِ الْآخَرِ: \"وَمَنْ يَسَّر عَلَى مُعْسِر يَسَّر اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالْآخِرَةِ، [وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ فِي الدُّنْيَا وَالْآخِرَةِ] وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ\" وَلِهَذَا أَشْبَاهٌ كَثِيرَةٌ؛ وَلِهَذَا قَالَ: ﴿فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ﴾. قَالَ قَتَادَةُ: نَزَلَتْ هَذِهِ الْآيَةُ فِي مَجَالِسِ الذِّكْرِ",
+     "english": "The Exalted says, teaching His believing servants and commanding them to be good to one another in gatherings: {58:11:0-76}: this has also been recited as \"in the assembly\". {58:11:78-125} That is because the repayment is of the same kind as the deed, as came in the sahih hadith: \"Whoever builds a mosque for Allah, Allah will build for him a house in Paradise.\" In the other hadith: \"Whoever makes things easy for one who is in difficulty, Allah will make things easy for him in this world and the Hereafter. Whoever covers a Muslim, Allah will cover him in this world and the Hereafter. Allah helps the servant as long as the servant helps his brother.\" There are many more like this. That is why He said: {58:11:78-125} Qatadah said: This ayah was sent down about the gatherings of remembrance.",
+     "hadith": [
+      "h1",
+      "h2",
+      "h3"
+     ],
+     "source_entry": "58:11",
+     "volume": 8,
+     "pages": [
+      45
+     ]
+    },
+    {
+     "arabic": "عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: \"لَا يُقِيمُ الرَّجُلُ الرَّجُلَ مِنْ مَجْلِسِهِ فَيَجْلِسَ فِيهِ، وَلَكِنْ تَفَسَّحُوا وتَوسَّعوا\". وَأَخْرَجَاهُ فِي الصَّحِيحَيْنِ مِنْ حَدِيثِ نَافِعٍ، بِهِ",
+     "english": "From Ibn 'Umar: The Messenger of Allah ﷺ said: \"A man should not make another man get up from his place and then sit in it. Rather, make space and make room.\" The two of them [al-Bukhari and Muslim] related it in the two Sahihs from the hadith of Nafi'.",
+     "left_out_before": "the rest of what Qatadah says, a report from Muqatil ibn Hayyan on what the ayah was sent down about, and the names of the narrators from Imam Ahmad and ash-Shafi'i",
+     "hadith": [
+      "h4",
+      "h5"
+     ],
+     "source_entry": "58:11",
+     "volume": 8,
+     "pages": [
+      46
+     ]
+    },
+    {
+     "arabic": "وَقَالَ قَتَادَةُ: ﴿وَإِذَا قِيلَ انْشُزُوا فَانْشُزُوا﴾ أَيْ: إِذَا دُعِيتُمْ إِلَى خَيْرٍ فَأَجِيبُوا. وَقَالَ مُقَاتِلُ [بْنُ حَيَّانَ] إِذَا دُعِيتُمْ إِلَى الصَّلَاةِ فَارْتَفِعُوا إِلَيْهَا.",
+     "english": "Qatadah said: {58:11:126-168}: that is, when you are called to something good, answer. Muqatil said: When you are called to the prayer, rise to it.",
+     "left_out_before": "hadiths on places in a gathering and in prayer, what scholars said about standing up for someone, and the view that the ayah is about places in battle",
+     "source_entry": "58:11",
+     "volume": 8,
+     "pages": [
+      48
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ﴾ أَيْ: لَا تَعْتَقِدُوا أَنَّهُ إِذَا فَسَح أَحَدٌ مِنْكُمْ لِأَخِيهِ إِذَا أَقْبَلَ، أَوْ إِذَا أُمِرَ بِالْخُرُوجِ فَخَرَجَ، أَنْ يَكُونَ ذَلِكَ نَقْصًا فِي حَقِّهِ، بَلْ هُوَ رِفْعَةٌ وَمَزِيَّةٌ عِنْدَ اللَّهِ، وَاللَّهُ تَعَالَى لَا يُضَيِّعُ ذَلِكَ لَهُ، بَلْ يَجْزِيهِ بِهَا فِي الدُّنْيَا وَالْآخِرَةِ، فَإِنَّ مَنْ تَوَاضَعَ لِأَمْرِ اللَّهِ رَفَع اللَّهُ قَدْرَهُ، ونَشَر ذِكْرَهُ؛ وَلِهَذَا قَالَ: ﴿يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ﴾ أَيْ: خَبِيرٌ بِمَنْ يَسْتَحِقُّ ذَلِكَ وَبِمَنْ لَا يَسْتَحِقُّهُ.",
+     "english": "His saying: {58:11:170-302}: that is, do not think that when one of you makes space for his brother who comes, or is told to leave and leaves, this takes anything from his right. Rather, it is a raising in rank and a merit with Allah. Allah, the Exalted, does not let it go to waste, but repays him for it in this world and the Hereafter. For whoever humbles himself for the command of Allah, Allah raises his rank and makes him well spoken of. That is why He said: {58:11:170-302}: that is, aware of who deserves that and who does not.",
+     "left_out_before": "a saying of 'Abd ar-Rahman ibn Zayd on leaving the house of the Prophet ﷺ when told to",
+     "source_entry": "58:11",
+     "volume": 8,
+     "pages": [
+      48
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "533a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 533a"
+      }
+     ],
+     "match": "The first hadith, from 'Uthman ibn 'Affan, with small differences in wording."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "450",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 450"
+      }
+     ],
+     "match": "The first hadith, from 'Uthman ibn 'Affan, with \"the like of it in Paradise\"."
+    },
+    "h3": {
+     "book": "Sahih Muslim",
+     "number": "2699a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2699a"
+      }
+     ],
+     "match": "The second hadith, from Abu Hurayrah, as part of a longer one."
+    },
+    "h4": {
+     "book": "Sahih al-Bukhari",
+     "number": "6270",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6270"
+      }
+     ],
+     "match": "The same meaning, from Ibn 'Umar, told as what the Prophet ﷺ forbade."
+    },
+    "h5": {
+     "book": "Sahih Muslim",
+     "number": "2177a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2177a"
+      }
+     ],
+     "match": "The first sentence, from Ibn 'Umar."
+    }
+   },
+   "left_out": [
+    {
+     "what": "'Umar and the governor of Makkah who left a freed slave in charge because he knew the Qur'an, with \"Allah raises some people by this Book and lowers others by it\"",
+     "why": "not left out for weakness: it is in Sahih Muslim. The passage is long enough without it",
+     "source": "Muslim 817, hadith-api open dataset"
+    },
+    {
+     "what": "That the ayah was sent down on a Friday, when the Prophet ﷺ made some people get up for the men of Badr (Muqatil ibn Hayyan)",
+     "why": "no Companion is named as the source",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "That no one was dearer to the Companions than the Prophet ﷺ, and yet they did not stand up for him",
+     "why": "the graders differ: at-Tirmidhi, Ahmad Shakir and Zubair Ali Zai call it sahih or hasan, the open dataset gives weak for al-Albani",
+     "source": "at-Tirmidhi 2754, hadith-api open dataset"
+    },
+    {
+     "what": "The other hadiths on standing up, on who stands next to the Prophet ﷺ in prayer, on straight rows, on three men who came to his gathering, and on not sitting between two people",
+     "why": "not left out for weakness: most of them are in the Sahihs or graded sahih or hasan. The passage is long enough without them",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "58:12",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى آمِرًا عِبَادَهُ الْمُؤْمِنِينَ إِذَا أَرَادَ أَحَدُهُمْ أَنْ يُنَاجِيَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَيُّ: يُسَارُّهُ فِيمَا بَيْنَهُ وَبَيْنَهُ، أَنْ يُقَدِّمَ بَيْنَ يَدَيْ ذَلِكَ صَدَقَةً تُطَهِّرُهُ وَتُزَكِّيهِ وَتُؤَهِّلُهُ لِأَنْ يَصْلُحَ لِهَذَا الْمَقَامِ؛ وَلِهَذَا قَالَ: ﴿ذَلِكَ خَيْرٌ لَكُمْ وَأَطْهَرُ﴾ ثُمَّ قَالَ: ﴿فَإِنْ لَمْ تَجِدُوا﴾ أَيْ: إِلَّا مِنْ عَجَزَ عَنْ ذَلِكَ لِفَقْدِهِ ﴿فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾ فَمَا أَمَرَ بِهَا إِلَّا مَنْ قَدَرَ عَلَيْهَا.",
+     "english": "The Exalted says, commanding His believing servants: when one of them wants to talk in private with the Messenger of Allah ﷺ, that is, to speak with him in secret between the two of them, he should first give a charity that cleanses him, purifies him and makes him fit for this standing. That is why He said: {58:12:121-154} Then He said: {58:12:155-186}: that is, except for one who is not able to do that, because he is poor. {58:12:189-233}: so He commanded it only for those who were able to do it.",
+     "source_entry": "58:12",
+     "volume": 8,
+     "pages": [
+      49
+     ]
+    },
+    {
+     "arabic": "وقال علي بن أبي طلحة، عن ابن عباس قوله :﴿فَقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً﴾ وذلك أن المسلمين أكثروا المسائل على رسول الله ﷺ حتى شقوا عليه، فأراد الله أن يخفف عن نبيه، عليه السلام. فلما قال ذلك صبر كثير من الناس وكفوا عن المسألة، فأنزل الله بعد هذا :﴿أَأَشْفَقْتُمْ أَنْ تُقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً فَإِذْ لَمْ تَفْعَلُوا وَتَابَ اللَّهُ عَلَيْكُمْ فَأَقِيمُوا الصَّلاةَ وَآتُوا الزَّكَاةَ﴾ فوسع الله عليهم ولم يضيق.",
+     "english": "'Ali ibn Abi Talhah said, from Ibn 'Abbas, on His saying {58:12:77-119}: That was because the Muslims asked the Messenger of Allah ﷺ so many questions that they made it hard for him. Allah wanted to make things lighter for His Prophet, peace be upon him. When He said that, many people held back and stopped asking. Then after this Allah sent down: {58:13:0-159}. So Allah made it wide for them and did not make it narrow.",
+     "left_out_before": "reports on 'Ali, which are not used here, and a report through a weak chain",
+     "source_entry": "58:13",
+     "volume": 8,
+     "pages": [
+      51
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "That the Prophet ﷺ asked 'Ali how much the charity should be, and 'Ali said that the people could not bear a dinar",
+     "why": "all the graders looked up call it weak",
+     "source": "at-Tirmidhi 3300, hadith-api open dataset"
+    },
+    {
+     "what": "That no one acted on this ayah but 'Ali (Mujahid, and 'Ali through Mujahid)",
+     "why": "no named scholar's grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "58:13",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿أَأَشْفَقْتُمْ أَنْ تُقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَاتٍ﴾ أي : أخفتم من استمرار هذا الحكم عليكم من وجوب الصدقة قبل مناجاة الرسول، ﴿فَإِذْ لَمْ تَفْعَلُوا وَتَابَ اللَّهُ عَلَيْكُمْ فَأَقِيمُوا الصَّلاةَ وَآتُوا الزَّكَاةَ وَأَطِيعُوا اللَّهَ وَرَسُولَهُ وَاللَّهُ خَبِيرٌ بِمَا تَعْمَلُونَ﴾. فنسخ وجوب ذلك عنهم",
+     "english": "Then He said: {58:13:0-62} That is, were you afraid that this ruling would go on for you, that charity is a duty before talking in private with the Messenger? {58:13:63-228} So He lifted from them the duty to do that.",
+     "source_entry": "58:13",
+     "volume": 8,
+     "pages": [
+      49
+     ]
+    },
+    {
+     "arabic": "وقال عكرمة والحسن البصري في قوله :﴿فَقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً﴾ نسختها الآية التي بعدها﴿أَأَشْفَقْتُمْ أَنْ تُقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً﴾ إلى آخرها.",
+     "english": "'Ikrimah and al-Hasan al-Basri said on His saying {58:12:77-119}: The ayah after it replaced its ruling: {58:13:0-62} to its end.",
+     "left_out_before": "reports on 'Ali, and a report through a weak chain. A saying of Ibn 'Abbas is given at the ayah before",
+     "source_entry": "58:13",
+     "volume": 8,
+     "pages": [
+      51
+     ]
+    },
+    {
+     "arabic": "وقال مَعْمَر، عن قتادة :﴿إِذَا نَاجَيْتُمُ الرَّسُولَ فَقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً﴾ إنها منسوخة : ما كانت إلا ساعة من نهار.",
+     "english": "Ma'mar said, from Qatadah: {58:12:25-119}: Its ruling was lifted. It lasted only an hour of a day.",
+     "left_out_before": "a saying of Qatadah and Muqatil ibn Hayyan on why it was sent down",
+     "source_entry": "58:13",
+     "volume": 8,
+     "pages": [
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:14",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى مُنْكِرًا عَلَى الْمُنَافِقِينَ فِي مُوَالَاتِهِمُ الْكُفَّارَ فِي الْبَاطِنِ، وَهُمْ فِي نَفْسِ الْأَمْرِ لَا مَعَهُمْ وَلَا مَعَ الْمُؤْمِنِينَ، كَمَا قَالَ تَعَالَى: ﴿مُذَبْذَبِينَ بَيْنَ ذَلِكَ لَا إِلَى هَؤُلاءِ وَلا إِلَى هَؤُلاءِ وَمَنْ يُضْلِلِ اللَّهُ فَلَنْ تَجِدَ لَهُ سَبِيلا﴾ [النِّسَاءِ: ١٤٣] وَقَالَ هَا هُنَا: ﴿أَلَمْ تَرَ إِلَى الَّذِينَ تَوَلَّوْا قَوْمًا غَضِبَ اللَّهُ عَلَيْهِمْ﴾ يعني: الْيَهُودَ، الَّذِينَ كَانَ الْمُنَافِقُونَ يُمَالِئُونَهُمْ وَيُوَالُونَهُمْ فِي الْبَاطِنِ. ثُمَّ قَالَ: ﴿مَا هُمْ مِنْكُمْ وَلا مِنْهُمْ﴾ أَيْ: هَؤُلَاءِ الْمُنَافِقُونَ، لَيْسُوا فِي الْحَقِيقَةِ لَا مِنْكُمْ أَيُّهَا الْمُؤْمِنُونَ، وَلَا مِنَ الَّذِينَ تَوَلَّوْهُمْ وَهُمُ الْيَهُودُ. ثُمَّ قَالَ: ﴿وَيَحْلِفُونَ عَلَى الْكَذِبِ وَهُمْ يَعْلَمُونَ﴾ يَعْنِي: الْمُنَافِقِينَ يَحْلِفُونَ عَلَى الْكَذِبِ وَهُمْ عَالِمُونَ بِأَنَّهُمْ كَاذِبُونَ فِيمَا حَلَفُوا، وَهِيَ الْيَمِينُ الْغَمُوسُ، وَلَا سِيَّمَا فِي مِثْلِ حَالِهِمُ اللَّعِينِ، عِيَاذًا بِاللَّهِ مِنْهُ فَإِنَّهُمْ كَانُوا إِذَا لَقُوا الَّذِينَ آمَنُوا قَالُوا: آمَنَّا، وَإِذَا جَاءُوا الرَّسُولَ حَلَفُوا بِاللَّهِ [لَهُ] أَنَّهُمْ مُؤْمِنُونَ، وَهُمْ فِي ذَلِكَ يَعْلَمُونَ أَنَّهُمْ يَكْذِبُونَ فِيمَا حَلَفُوا بِهِ؛ لِأَنَّهُمْ لَا يَعْتَقِدُونَ صِدْقَ مَا قَالُوهُ، وَإِنْ كَانَ فِي نَفْسِ الْأَمْرِ مُطَابِقًا؛ وَلِهَذَا شَهِدَ اللَّهُ بِكَذِبِهِمْ فِي أَيْمَانِهِمْ وَشَهَادَتِهِمْ لِذَلِكَ.",
+     "english": "The Exalted says, blaming the hypocrites for secretly taking the disbelievers as allies, while in truth they were neither with them nor with the believers, as the Exalted said: {4:143} Here He said: {58:14:0-91} He means the Jews, whom the hypocrites used to help and secretly take as allies. Then He said: {58:14:92-127}: that is, these hypocrites are in truth neither of you, believers, nor of those they took as allies, who are the Jews. Then He said: {58:14:129-188} He means that the hypocrites swear to a lie while they know that they are lying in what they swear. That is the oath that plunges its owner into sin, above all in a state as cursed as theirs, and we seek refuge with Allah from it. For when they met those who believed, they said: \"We believe.\" When they came to the Messenger, they swore to him by Allah that they were believers, knowing that they lied in what they swore, because they did not believe that what they said was true, though what they said was true in itself. That is why Allah bore witness that they lied in their oaths and in their testimony to it.",
+     "source_entry": "58:14",
+     "volume": 8,
+     "pages": [
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:15",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ: ﴿أَعَدَّ اللَّهُ لَهُمْ عَذَابًا شَدِيدًا إِنَّهُمْ سَاءَ مَا كَانُوا يَعْمَلُونَ﴾ أَيْ: أَرْصَدَ اللَّهُ لَهُمْ عَلَى هَذَا الصَّنِيعِ الْعَذَابَ الْأَلِيمَ عَلَى أَعْمَالِهِمُ السَّيِّئَةِ، وَهِيَ مُوَالَاةُ الْكَافِرِينَ وَنُصْحُهُمْ، وَمُعَادَاةُ الْمُؤْمِنِينَ وَغِشُّهُمْ",
+     "english": "Then He said: {58:15} That is, for this conduct Allah has the painful punishment waiting for them, for their evil deeds: taking the disbelievers as allies and wishing them well, and being enemies of the believers and deceiving them.",
+     "source_entry": "58:14",
+     "volume": 8,
+     "pages": [
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:16",
+   "passages": [
+    {
+     "arabic": "وَلِهَذَا قَالَ تَعَالَى ﴿اتَّخَذُوا أَيْمَانَهُمْ جُنَّةً فَصَدُّوا عَنْ سَبِيلِ اللَّهِ﴾ أَيْ: أَظْهَرُوا الْإِيمَانَ وَأَبْطَنُوا الْكُفْرَ، وَاتَّقَوْا بِالْأَيْمَانِ الْكَاذِبَةِ، فَظَنَّ كَثِيرٌ مِمَّنْ لَا يَعْرِفُ حَقِيقَةَ أَمْرِهِمْ صِدْقَهُمْ فَاغْتَرَّ بِهِمْ، فَحَصَلَ بِهَذَا صَدٌّ عَنْ سَبِيلِ اللَّهِ لِبَعْضِ النَّاسِ ﴿فَلَهُمْ عَذَابٌ مُهِينٌ﴾ أَيْ: فِي مُقَابَلَةِ مَا امْتَهَنُوا مِنَ الْحَلِفِ بِاسْمِ اللَّهِ الْعَظِيمِ فِي الْأَيْمَانِ الْكَاذِبَةِ الْحَانِثَةِ.",
+     "english": "That is why the Exalted said: {58:16:0-88}: that is, they showed faith and hid disbelief, and protected themselves with false oaths. Many who did not know what they were really like thought that they were truthful and were deceived by them. In this way some people were turned away from the way of Allah. {58:16:90-130}: that is, in return for having made light of swearing by the name of Allah, the Great, in false and broken oaths.",
+     "source_entry": "58:14",
+     "volume": 8,
+     "pages": [
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:17",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ: ﴿لَنْ تُغْنِيَ عَنْهُمْ أَمْوَالُهُمْ وَلا أَوْلادُهُمْ مِنَ اللَّهِ شَيْئًا﴾ أَيْ: لَنْ يَدْفَعَ ذَلِكَ عَنْهُمْ بَأْسًا إِذَا جَاءَهُمْ، ﴿أُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ﴾",
+     "english": "Then He said: {58:17:0-74} That is, that will not keep any harm away from them when it comes to them. {58:17:75-146}.",
+     "source_entry": "58:14",
+     "volume": 8,
+     "pages": [
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:18",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿يَوْمَ يَبْعَثُهُمُ اللَّهُ جَمِيعًا﴾ أي : يحشرهم يوم القيامة عن آخرهم فلا يغادر منهم أحدًا، ﴿فَيَحْلِفُونَ لَهُ كَمَا يَحْلِفُونَ لَكُمْ وَيَحْسَبُونَ أَنَّهُمْ عَلَى شَيْءٍ﴾ أي : يحلفون بالله عز وجل، أنهم كانوا على الهدى والاستقامة، كما كانوا يحلفون للناس في الدنيا ؛ لأن من عاش على شيء مات عليه وبعث عليه، ويعتقدون أن ذلك ينفعهم عند الله كما كان ينفعهم عند الناس، فيجرون عليهم الأحكام الظاهرة ؛ ولهذا قال :﴿وَيَحْسَبُونَ أَنَّهُمْ عَلَى شَيْءٍ﴾ أي : حلفهم ذلك لربهم، عز وجل. ثم قال منكرًا عليهم حسبانهم﴿أَلا إِنَّهُمْ هُمُ الْكَاذِبُونَ﴾ فأكد الخبر عنهم بالكذب.",
+     "english": "Then He said: {58:18:0-40}: that is, He will gather them on the Day of Resurrection to the last one and leave none of them out. {58:18:42-137}: that is, they will swear by Allah, the Mighty and Majestic, that they were on guidance and the straight way, as they used to swear to people in this world. For whoever lives on something dies on it and is raised on it. They will believe that this will help them with Allah as it used to help them with people, who judged them by what showed. That is why He said: {58:18:90-137}: that is, because of that oath of theirs to their Lord, the Mighty and Majestic. Then He said, rejecting what they thought: {58:18:139-184} So He stressed the news that they lie.",
+     "source_entry": "58:18",
+     "volume": 8,
+     "pages": [
+      52
+     ]
+    },
+    {
+     "arabic": "أن ابن عباس حدثه : أن النبي ﷺ كان في ظل حجرة من حُجَره، وعنده نفر من المسلمين قد كان يَقلصُ عنهم الظل، قال :\" إنه سيأتيكم إنسان ينظر بعيني شيطان، فإذا أتاكم فلا تكلموه \". فجاء رجل أزرق، فدعاه رسول الله ﷺ فكلمه، فقال :\" علام تشتمني أنت وفلان وفلان ؟ \" - نفر دعاهم بأسمائهم - قال : فانطلق الرجل فدعاهم، فحلفوا له واعتذروا إليه، قال فأنزل الله، عز وجل :﴿فَيَحْلِفُونَ لَهُ كَمَا يَحْلِفُونَ لَكُمْ وَيَحْسَبُونَ أَنَّهُمْ عَلَى شَيْءٍ أَلا إِنَّهُمْ هُمُ الْكَاذِبُونَ﴾.",
+     "english": "Ibn 'Abbas told him [Sa'id ibn Jubayr] that the Prophet ﷺ was in the shade of one of his rooms, and some Muslims were with him, and the shade was drawing away from them. He said: \"A person will come to you who looks with the eyes of a devil. When he comes to you, do not speak to him.\" Then a blue-eyed man came. The Messenger of Allah ﷺ called him and spoke to him. He said: \"Why do you insult me, you and So-and-so and So-and-so?\" He named some people by their names. The man went and called them, and they swore to him and made excuses to him. So Allah, the Mighty and Majestic, sent down: {58:18:42-184}",
+     "left_out_before": "the names of the narrators from Ibn Abi Hatim",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "58:18",
+     "volume": 8,
+     "pages": [
+      52
+     ]
+    },
+    {
+     "arabic": "وحال هؤلاء كما أخبر الله تعالى عن المشركين حيث يقول :﴿ثُمَّ لَمْ تَكُنْ فِتْنَتُهُمْ إِلا أَنْ قَالُوا وَاللَّهِ رَبِّنَا مَا كُنَّا مُشْرِكِينَ انْظُرْ كَيْفَ كَذَبُوا عَلَى أَنْفُسِهِمْ وَضَلَّ عَنْهُمْ مَا كَانُوا يَفْتَرُونَ﴾",
+     "english": "[Ibn Kathir says:] These people are as Allah, the Exalted, told of those who associate others with Him, where He says: {6:23} {6:24}",
+     "left_out_before": "the names of others who related it, and that its chain is good",
+     "source_entry": "58:18",
+     "volume": 8,
+     "pages": [
+      53
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Musnad Ahmad",
+     "number": "3277",
+     "numbering": "edition of ar-Risalah",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Shu'ayb al-Arna'ut",
+       "grade": "hasan",
+       "found": "hadithprophet.com/hadith-7697.html"
+      }
+     ],
+     "match": "The same story, from Ibn 'Abbas, with small differences in wording. He calls its chain hasan. Ibn Kathir calls the chain good. Ahmad Shakir and Muqbil al-Wadi'i are reported to call it sahih."
+    }
+   },
+   "to_check": [
+    "That Muqbil al-Wadi'i and Ahmad Shakir call it sahih comes from a search summary; the pages were not opened."
+   ]
+  },
+  {
+   "ayah": "58:19",
+   "passages": [
+    {
+     "arabic": "ثم قال :﴿اسْتَحْوَذَ عَلَيْهِمُ الشَّيْطَانُ فَأَنْسَاهُمْ ذِكْرَ اللَّهِ﴾ أي : استحوذ على قلوبهم الشيطان حتى أنساهم أن يذكروا الله عز وجل، وكذلك يصنع بمن استحوذ عليه ؛ ولهذا قال أبو داود : حدثنا أحمد ابن يونس، حدثنا زائدة، حدثنا السائب بن حُبَيش، عن مَعْدان بن أبي طلحة اليَعْمُري، عن أبي الدرداء : سمعت رسول الله ﷺ يقول :\" ما من ثلاثة في قرية ولا بَدْو، لا تقام فيهم الصلاة إلا قد استحوذ عليهم الشيطان، فعليك بالجماعة، فإنما يأكل الذئب القاصية \". قال زائدة : قال السائب : يعني الصلاة في الجماعة. ثم قال تعالى :﴿أُولَئِكَ حِزْبُ الشَّيْطَانِ﴾ يعني : الذين استحوذ عليهم الشيطان فأنساهم ذكر الله. ثم قال تعالى :﴿أَلا إِنَّ حِزْبَ الشَّيْطَانِ هُمُ الْخَاسِرُونَ﴾.",
+     "english": "Then He said: {58:19:0-70} That is, Satan has overcome their hearts, so that he made them forget to remember Allah, the Mighty and Majestic. This is what he does to those he has overcome. That is why Abu Dawud said, [through his chain,] from Abu ad-Darda': I heard the Messenger of Allah ﷺ say: \"There are not three people in a village or in the desert among whom the prayer is not held, but Satan has overcome them. So hold to the congregation, for the wolf eats only the sheep that strays far off.\" Za'idah said: As-Sa'ib said: He means the prayer in congregation. Then the Exalted said: {58:19:71-100} He means those whom Satan has overcome and made to forget the remembrance of Allah. Then the Exalted said: {58:19:101-162}",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "58:19",
+     "volume": 8,
+     "pages": [
+      53
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sunan Abi Dawud",
+     "number": "547",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "hasan",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 547"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "hasan",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 547"
+      },
+      {
+       "name": "Shuaib Al Arnaut",
+       "grade": "hasan",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 547"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 547"
+      }
+     ],
+     "match": "The same hadith, from Abu ad-Darda'."
+    },
+    "h2": {
+     "book": "Sunan an-Nasa'i",
+     "number": "847",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Abu Ghuddah",
+       "grade": "hasan",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 847"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "hasan",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 847"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad sahih",
+       "found": "hadith-api open dataset, Sunan an-Nasa'i 847"
+      }
+     ],
+     "match": "The same hadith, from Abu ad-Darda', with small differences in wording."
+    }
+   }
+  },
+  {
+   "ayah": "58:20",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى مُخْبِرًا عَنِ الْكُفَّارِ الْمُعَانِدِينَ الْمُحَادِّينَ لِلَّهِ وَرَسُولِهِ، يَعْنِي: الَّذِينَ هُمْ فِي حَدٍّ وَالشَّرْعُ فِي حَدٍّ، أَيْ: مُجَانِبُونَ لِلْحَقِّ مُشَاقُّونَ لَهُ، هُمْ فِي نَاحِيَةٍ وَالْهُدَى فِي نَاحِيَةٍ، ﴿أُولَئِكَ فِي الأذَلِّينَ﴾ أَيْ: فِي الْأَشْقِيَاءِ الْمُبْعَدِينَ الْمَطْرُودِينَ عَنِ الصَّوَابِ، الْأَذَلِّينَ فِي الدُّنْيَا وَالْآخِرَةِ.",
+     "english": "The Exalted says, telling of the stubborn disbelievers who oppose Allah and His Messenger. He means those who stand on one side while the law [of Allah] is on another: that is, they keep away from the truth and are set against it. They are in one place and guidance is in another. {58:20:54-90}: that is, among the wretched, who are sent far off and driven away from what is right, the most humbled in this world and the Hereafter.",
+     "source_entry": "58:22",
+     "volume": 8,
+     "pages": [
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:21",
+   "passages": [
+    {
+     "arabic": "﴿كَتَبَ اللَّهُ لأغْلِبَنَّ أَنَا وَرُسُلِي﴾ أي : قد حكم وكتب في كتابه الأول وقَدَره الذي لا يُخالَف ولا يُمانع، ولا يبدل، بأن النصرة له ولكتابه ورسله وعباده المؤمنين في الدنيا والآخرة، وأن العاقبة للمتقين، كما قال تعالى :﴿إِنَّا لَنَنْصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا وَيَوْمَ يَقُومُ الأشْهَادُ يَوْمَ لا يَنْفَعُ الظَّالِمِينَ مَعْذِرَتُهُمْ وَلَهُمُ اللَّعْنَةُ وَلَهُمْ سُوءُ الدَّارِ﴾[غافر: ٥١، ٥٢] وقال ها هنا﴿كَتَبَ اللَّهُ لأغْلِبَنَّ أَنَا وَرُسُلِي إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ﴾ أي : كتب القوي العزيز أنه الغالب لأعدائه، وهذا قدر محكم وأمر مبرم، أن العاقبة والنصرة للمؤمنين في الدنيا والآخرة.",
+     "english": "{58:21:0-34} {58:21:36-80} That is, He has judged and written in His first Book and in His decree, which cannot be gone against, held back or changed, that help is for Him, His Book, His messengers and His believing servants in this world and the Hereafter, and that the good outcome is for those who are mindful of Him, as the Exalted said: {40:51} {40:52} Here He said: {58:21:0-34} {58:21:36-80} {58:21:82-129} That is, the Powerful, the Exalted in Might has written that He overcomes His enemies. This is a firm decree and a settled matter: the good outcome and the help are for the believers in this world and the Hereafter.",
+     "source_entry": "58:21",
+     "volume": 8,
+     "pages": [
+      53,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "58:22",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ تَعَالَى: ﴿لَا تَجِدُ قَوْمًا يُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الآخِرِ يُوَادُّونَ مَنْ حَادَّ اللَّهَ وَرَسُولَهُ وَلَوْ كَانُوا آبَاءَهُمْ أَوْ أَبْنَاءَهُمْ أَوْ إِخْوَانَهُمْ أَوْ عَشِيرَتَهُمْ﴾ أَيْ: لَا يُوَادُّونَ الْمُحَادِّينَ وَلَوْ كَانُوا مِنَ الْأَقْرَبِينَ، كَمَا قَالَ تَعَالَى: ﴿لَا يَتَّخِذِ الْمُؤْمِنُونَ الْكَافِرِينَ أَوْلِيَاءَ مِنْ دُونِ الْمُؤْمِنِينَ وَمَنْ يَفْعَلْ ذَلِكَ فَلَيْسَ مِنَ اللَّهِ فِي شَيْءٍ إِلا أَنْ تَتَّقُوا مِنْهُمْ تُقَاةً وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ﴾ [آلِ عِمْرَانَ: ٢٨] الْآيَةَ، وَقَالَ تَعَالَى: ﴿قُلْ إِنْ كَانَ آبَاؤُكُمْ وَأَبْنَاؤُكُمْ وَإِخْوَانُكُمْ وَأَزْوَاجُكُمْ وَعَشِيرَتُكُمْ وَأَمْوَالٌ اقْتَرَفْتُمُوهَا وَتِجَارَةٌ تَخْشَوْنَ كَسَادَهَا وَمَسَاكِنُ تَرْضَوْنَهَا أَحَبَّ إِلَيْكُمْ مِنَ اللَّهِ وَرَسُولِهِ وَجِهَادٍ فِي سَبِيلِهِ فَتَرَبَّصُوا حَتَّى يَأْتِيَ اللَّهُ بِأَمْرِهِ وَاللَّهُ لَا يَهْدِي الْقَوْمَ الْفَاسِقِينَ﴾",
+     "english": "Then the Exalted said: {58:22:0-209} That is, they do not give affection to those who oppose Him, even if these are among the nearest relatives, as the Exalted said: {3:28:0-266}. And the Exalted said: {9:24}",
+     "source_entry": "58:22",
+     "volume": 8,
+     "pages": [
+      54
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أُولَئِكَ كَتَبَ فِي قُلُوبِهِمُ الإيمَانَ وَأَيَّدَهُمْ بِرُوحٍ مِنْهُ﴾ أَيْ: مَنِ اتَّصَفَ بِأَنَّهُ لَا يُوَادُّ مَنْ حَادَ اللَّهَ وَرَسُولَهُ وَلَوْ كَانَ أَبَاهُ أَوْ أَخَاهُ، فَهَذَا مِمَّنْ كَتَبَ اللَّهُ فِي قَلْبِهِ الْإِيمَانَ، أَيْ: كَتَبَ لَهُ السَّعَادَةَ وَقَرَّرَهَا فِي قلبه وزين الإيمان في بصيرته. وَقَالَ السُّدِّيُّ: ﴿كَتَبَ فِي قُلُوبِهِمُ الإيمَانَ﴾ جَعَلَ فِي قُلُوبِهِمُ الْإِيمَانَ. وَقَالَ ابْنُ عَبَّاسٍ: ﴿وَأَيَّدَهُمْ بِرُوحٍ مِنْهُ﴾ أَيْ: قَوَّاهُمْ.",
+     "english": "His saying: {58:22:210-298}: that is, whoever has this quality, that he gives no affection to those who oppose Allah and His Messenger, even if it were his father or his brother, is one of those in whose heart Allah has written faith. That is, He has written happiness for him, settled it in his heart and made faith beautiful to his inner sight. As-Suddi said: {58:22:218-258}: He put faith in their hearts. Ibn 'Abbas said: {58:22:259-298}: that is, He made them strong.",
+     "left_out_before": "reports that the ayah was sent down about Abu 'Ubaydah and other Companions at Badr, and what Abu Bakr and 'Umar advised about the captives of Badr",
+     "source_entry": "58:22",
+     "volume": 8,
+     "pages": [
+      54
+     ]
+    },
+    {
+     "arabic": "وَفِي قَوْلِهِ: ﴿رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ﴾ سِرٌّ بَدِيعٌ، وَهُوَ أَنَّهُ لَمَّا سَخِطُوا عَلَى الْقَرَائِبِ وَالْعَشَائِرِ فِي اللَّهِ عَوَّضَهُمُ اللَّهُ بِالرِّضَا عَنْهُمْ، وَأَرْضَاهُمْ عَنْهُ بِمَا أَعْطَاهُمْ مِنَ النَّعِيمِ الْمُقِيمِ، وَالْفَوْزِ الْعَظِيمِ، وَالْفَضْلِ الْعَمِيمِ. وَقَوْلُهُ: ﴿أُولَئِكَ حِزْبُ اللَّهِ أَلا إِنَّ حِزْبَ اللَّهِ هُمُ الْمُفْلِحُونَ﴾ أَيْ: هَؤُلَاءِ حزبُ اللَّهِ، أَيْ: عِبَادُ اللَّهِ وَأَهْلُ كَرَامَتِهِ. وَقَوْلُهُ: ﴿أَلا إِنَّ حِزْبَ اللَّهِ هُمُ الْمُفْلِحُونَ﴾ تَنْوِيهٌ بِفَلَاحِهِمْ وَسَعَادَتِهِمْ وَنَصْرِهِمْ فِي الدُّنْيَا وَالْآخِرَةِ، فِي مُقَابَلَةِ مَا أَخْبَرَ عَنْ أُولَئِكَ بِأَنَّهُمْ حِزْبُ الشَّيْطَانِ. ثُمَّ قَالَ: ﴿أَلا إِنَّ حِزْبَ الشَّيْطَانِ هُمُ الْخَاسِرُونَ﴾",
+     "english": "In His saying {58:22:391-448} there is a wonderful secret. When they were angry with relatives and kin for the sake of Allah, Allah gave them in return that He is pleased with them, and He made them pleased with Him by the lasting bliss, the great triumph and the wide favor that He gave them. His saying: {58:22:451-541}: that is, these are the party of Allah, that is, the servants of Allah and those He honors. His saying: {58:22:481-541} praises their success, their happiness and the help given to them in this world and the Hereafter, against what He told of those others, that they are the party of Satan. Then He said: {58:19:101-162}",
+     "left_out_before": "that He has explained the gardens of Paradise and His being pleased with them before",
+     "source_entry": "58:22",
+     "volume": 8,
+     "pages": [
+      55
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "That the ayah was sent down about Abu 'Ubaydah, who killed his father at Badr, and that its words are about Abu Bakr, Mus'ab, 'Umar, Hamzah, 'Ali and 'Ubaydah ibn al-Harith (Sa'id ibn 'Abd al-'Aziz and others)",
+     "why": "no Companion is named as the source",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"Allah loves those who are hidden, mindful of Him and innocent ...\", in a letter of Abu Hazim",
+     "why": "the narrator is not named for certain in the chain that Ibn Kathir gives, and no named scholar's grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "\"O Allah, do not give a wicked person any favor over me ...\" (al-Hasan)",
+     "why": "no Companion is named as the source",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "The advice of Abu Bakr and 'Umar on the captives of Badr, and that those who loved Allah would have fought their own kin",
+     "why": "Ibn Kathir gives it with no chain and no source here, and no grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  }
+ ]
+}

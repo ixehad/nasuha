@@ -4,7 +4,7 @@ import SwiftUI
 /// Everything shown for one ayah, in reading order: the ayah and its translation, the recitation,
 /// where and when it was revealed, the explanation, the story of its revelation, a way into the
 /// surah, and the sources. Used on Home and on the Ayah screen. Every text comes from the content
-/// database unchanged.
+/// database unchanged. Only the English of Tafsir Ibn Kathir was translated by AI, and it says so.
 struct AyahBody: View {
     @Environment(RecitationPlayer.self) private var player
     @Environment(\.openURL) private var openURL
@@ -23,6 +23,8 @@ struct AyahBody: View {
     @State private var openNotes: Set<String> = []
     /// Languages whose explanation the reader opened after finding none in their own.
     @State private var openOtherLanguages: Set<String> = []
+    @State private var showsKathir = false
+    @State private var showsKathirArabic = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 28) {
@@ -299,7 +301,131 @@ struct AyahBody: View {
             if !languagesWithoutExplanation.isEmpty || offersOtherLanguages {
                 missingExplanation
             }
+            if let kathir = detail.kathir {
+                kathirCard(kathir)
+            }
         }
+    }
+
+    /// Tafsir Ibn Kathir, closed until the reader opens it. The label stays in view either way.
+    private func kathirCard(_ kathir: KathirExplanation) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            VStack(alignment: .leading, spacing: 6) {
+                Text(verbatim: KathirExplanation.book)
+                    .font(.headline)
+                    .foregroundStyle(Palette.ink)
+                    .accessibilityAddTraits(.isHeader)
+                Label("Translated by AI. No scholar has checked it yet.", systemImage: "exclamationmark.circle")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Palette.dawnInk)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 6)
+                    .background(Palette.dawnTint, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+            }
+            if showsKathir {
+                ForEach(Array(kathir.passages.enumerated()), id: \.offset) { _, passage in
+                    kathirPassage(passage)
+                }
+                if !kathir.hadith.isEmpty {
+                    kathirHadith(kathir.hadith)
+                }
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Chosen passages. The mark […] shows where something is left out. Words in [brackets] were added to help the reader.")
+                    Text("For learning, not a ruling. For a ruling, ask a qualified scholar.")
+                }
+                .font(.caption)
+                .foregroundStyle(Palette.muted)
+                cardButton(showsKathirArabic ? "Hide the Arabic" : "Show the Arabic", isOpen: showsKathirArabic) {
+                    showsKathirArabic.toggle()
+                }
+            }
+            cardButton(showsKathir ? "Hide Tafsir Ibn Kathir" : "Read Tafsir Ibn Kathir", isOpen: showsKathir) {
+                showsKathir.toggle()
+            }
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).stroke(Palette.line, lineWidth: 1))
+    }
+
+    private func kathirPassage(_ passage: KathirPassage) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            if passage.followsOmission {
+                Text(verbatim: "[…]")
+                    .font(.footnote)
+                    .foregroundStyle(Palette.muted)
+                    .accessibilityLabel("Something is left out here")
+            }
+            Text(Self.kathirText(passage, today: detail.ayahSet.ayah))
+                .font(.callout)
+                .lineSpacing(3)
+                .foregroundStyle(Palette.ink)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .environment(\.locale, Locale(identifier: KathirExplanation.language))
+            if showsKathirArabic {
+                Text(verbatim: passage.arabic)
+                    .font(.callout)
+                    .lineSpacing(8)
+                    .foregroundStyle(Palette.ink2)
+                    .multilineTextAlignment(.leading)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .environment(\.layoutDirection, .rightToLeft)
+                    .environment(\.locale, Locale(identifier: "ar"))
+            }
+        }
+    }
+
+    private func kathirHadith(_ hadith: [KathirHadith]) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text("Hadith in this explanation")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(Palette.ink2)
+            ForEach(Array(hadith.enumerated()), id: \.offset) { _, item in
+                Text(verbatim: "\(item.book) \(item.number) (\(item.grade)): \(item.graders)")
+                    .font(.caption)
+                    .foregroundStyle(Palette.muted)
+            }
+        }
+    }
+
+    private func cardButton(_ title: LocalizedStringKey, isOpen: Bool, action: @escaping () -> Void) -> some View {
+        Button {
+            withAnimation(.snappy(duration: 0.2), action)
+        } label: {
+            Label(title, systemImage: isOpen ? "chevron.up" : "chevron.down")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(Palette.accent)
+                .frame(minHeight: 44, alignment: .leading)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+    }
+
+    /// The Qur'an's words in the accent ink, with their ayah when they are from another one.
+    private static func kathirText(_ passage: KathirPassage, today: AyahKey) -> AttributedString {
+        var out = AttributedString()
+        for run in passage.runs {
+            switch run {
+            case .text(let text):
+                out += AttributedString(text)
+            case .arabicWord(let word):
+                var piece = AttributedString(word)
+                piece.inlinePresentationIntent = .emphasized
+                out += piece
+            case .quran(let words, let key):
+                // Quotation marks of our own around the published words, unless the passage has them already.
+                let isQuoted = out.characters.last.map { "\"“‘".contains($0) } ?? false
+                var piece = AttributedString(isQuoted ? words : "“\(words)”")
+                piece.foregroundColor = Palette.tintInk
+                out += piece
+                if key != today {
+                    var place = AttributedString(" (\(key.description))")
+                    place.foregroundColor = Palette.muted
+                    out += place
+                }
+            }
+        }
+        return out
     }
 
     /// One explanation, exactly as published, with its book.
@@ -686,6 +812,12 @@ struct AyahBody: View {
         }
         if !books.isEmpty {
             rows.append(ReferenceRow(id: "tafsir", title: String(localized: "Explanation"), lines: [books.joined(separator: " · ")]))
+        }
+        if let kathir = detail.kathir {
+            rows.append(ReferenceRow(
+                id: "kathir", title: KathirExplanation.book,
+                lines: [String(localized: "Dar Taybah edition: \(kathir.locations.joined(separator: "; "))")],
+                note: String(localized: "Translated by AI. No scholar has checked it yet.")))
         }
         var text: [String] = []
         if let credit = detail.textCredit, !credit.isEmpty { text.append(credit) }

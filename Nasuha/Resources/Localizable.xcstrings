@@ -2780,17 +2780,6 @@
         }
       }
     },
-    "Every story, translation and explanation comes from a named, well-known book.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "প্রতিটি ঘটনা, অনুবাদ ও ব্যাখ্যা নাম উল্লেখ করা সুপরিচিত কিতাব থেকে নেওয়া।"
-          }
-        }
-      }
-    },
     "Exalted in degrees": {
       "extractionState": "manual",
       "localizations": {
@@ -4331,17 +4320,6 @@
         }
       }
     },
-    "Nasuha is made in Dhaka, Bangladesh, for the sake of Allah. Every word comes from the named sources, unchanged. The app is free and its code is public: anyone can read it, report a mistake or help add a language.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "নাসূহা বাংলাদেশের ঢাকায় আল্লাহর সন্তুষ্টির জন্য তৈরি। প্রতিটি কথা উল্লেখ করা উৎস থেকে অপরিবর্তিতভাবে নেওয়া। অ্যাপটি বিনামূল্যে এবং এর কোড উন্মুক্ত: যে কেউ তা পড়তে, ভুল জানাতে বা নতুন ভাষা যোগ করতে সাহায্য করতে পারেন।"
-          }
-        }
-      }
-    },
     "Nasuha is safe for all ages and collects nothing from anyone, including children.": {
       "extractionState": "manual",
       "localizations": {
@@ -4470,17 +4448,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "রাতের নামায (কিয়ামুল লাইল)"
-          }
-        }
-      }
-    },
-    "No AI writes the content": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "কোনো এআই কনটেন্ট লেখে না"
           }
         }
       }
@@ -7587,17 +7554,6 @@
         }
       }
     },
-    "Translations are shown exactly as published, with their version.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "অনুবাদ যেভাবে প্রকাশিত ঠিক সেভাবেই, সংস্করণসহ দেখানো হয়।"
-          }
-        }
-      }
-    },
     "Translator's footnotes": {
       "extractionState": "manual",
       "localizations": {
@@ -9361,6 +9317,182 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "%@ ভাষার ব্যাখ্যা লুকান"
+          }
+        }
+      }
+    },
+    "Translations of the Qur'an are shown exactly as published, with their version.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "কুরআনের অনুবাদ যেভাবে প্রকাশিত ঠিক সেভাবেই, সংস্করণসহ দেখানো হয়।"
+          }
+        }
+      }
+    },
+    "Translated by AI. No scholar has checked it yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এআই দিয়ে অনূদিত। কোনো আলেম এখনো এটি যাচাই করেননি।"
+          }
+        }
+      }
+    },
+    "Chosen passages. The mark […] shows where something is left out. Words in [brackets] were added to help the reader.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "বাছাই করা অংশ। […] চিহ্নের জায়গায় কিছু বাদ আছে। [বন্ধনীর] শব্দগুলো পাঠকের সুবিধার জন্য যোগ করা।"
+          }
+        }
+      }
+    },
+    "For learning, not a ruling. For a ruling, ask a qualified scholar.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এটি শেখার জন্য, ফতোয়া নয়। ফতোয়ার জন্য যোগ্য আলেমকে জিজ্ঞাসা করুন।"
+          }
+        }
+      }
+    },
+    "Hide the Arabic": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আরবি লুকান"
+          }
+        }
+      }
+    },
+    "Show the Arabic": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "আরবি দেখুন"
+          }
+        }
+      }
+    },
+    "Hide Tafsir Ibn Kathir": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তাফসির ইবনে কাসির লুকান"
+          }
+        }
+      }
+    },
+    "Read Tafsir Ibn Kathir": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তাফসির ইবনে কাসির পড়ুন"
+          }
+        }
+      }
+    },
+    "Something is left out here": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এখানে কিছু বাদ আছে"
+          }
+        }
+      }
+    },
+    "Hadith in this explanation": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এই ব্যাখ্যার হাদিস"
+          }
+        }
+      }
+    },
+    "Dar Taybah edition: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "দার তাইবাহ সংস্করণ: %@"
+          }
+        }
+      }
+    },
+    "AI only translates one book": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "এআই শুধু একটি বই অনুবাদ করে"
+          }
+        }
+      }
+    },
+    "Only the English of Tafsir Ibn Kathir is translated by AI, from the Arabic. It is marked every time, and no scholar has checked it yet. Everything else is copied from named, well-known books.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "শুধু তাফসির ইবনে কাসিরের ইংরেজি অংশ আরবি থেকে এআই দিয়ে অনূদিত। প্রতিবার তা উল্লেখ করা থাকে, আর কোনো আলেম এখনো তা যাচাই করেননি। বাকি সব নাম উল্লেখ করা সুপরিচিত বই থেকে নেওয়া।"
+          }
+        }
+      }
+    },
+    "Tafsir Ibn Kathir · translated by AI": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "তাফসির ইবনে কাসির · এআই দিয়ে অনূদিত"
+          }
+        }
+      }
+    },
+    "English: CC BY 4.0. No scholar has checked it yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ইংরেজি: CC BY 4.0। কোনো আলেম এখনো এটি যাচাই করেননি।"
+          }
+        }
+      }
+    },
+    "Nasuha is made in Dhaka, Bangladesh, for the sake of Allah. The app is free and its code is public: anyone can read it, report a mistake or help add a language.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "নাসূহা বাংলাদেশের ঢাকায় আল্লাহর সন্তুষ্টির জন্য তৈরি। অ্যাপটি বিনামূল্যে এবং এর কোড উন্মুক্ত: যে কেউ তা পড়তে, ভুল জানাতে বা নতুন ভাষা যোগ করতে সাহায্য করতে পারেন।"
           }
         }
       }

@@ -46,6 +46,8 @@ public struct AyahDetail: Hashable, Sendable, Identifiable {
     /// Explanations of this ayah in languages the reader hasn't chosen, Arabic last. The Ayah screen
     /// offers them when there is no explanation in a reading language.
     public let otherTafsir: [TafsirExcerpt]
+    /// Passages of Tafsir Ibn Kathir translated by AI, for people who read English. Nil when there are none.
+    public let kathir: KathirExplanation?
     /// Other ayahs of the same surah, within the wider range, that have their own story of revelation.
     public let nearbyStories: [StoryPointer]
     public let contentVersion: String
@@ -147,6 +149,7 @@ public struct AyahDetailLoader {
             storySteps: steps, oneLine: oneLine,
             tafsir: try store.tafsir(for: set.ayah, languages: shownLanguages),
             otherTafsir: otherTafsir,
+            kathir: languages.contains(KathirExplanation.language) ? try store.kathir(for: set.ayah) : nil,
             nearbyStories: nearbyStories,
             contentVersion: meta.contentVersion, textCredit: meta.values["tanzil_credit"])
     }

@@ -1,0 +1,137 @@
+{
+ "surah": 111,
+ "ayahs": [
+  {
+   "ayah": "111:1",
+   "passages": [
+    {
+     "arabic": "أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَرَجَ إِلَى الْبَطْحَاءِ، فَصَعِدَ الْجَبَلَ فَنَادَى: \"يَا صَبَاحَاهَ\". فَاجْتَمَعَتْ إِلَيْهِ قُرَيْشٌ، فَقَالَ: \"أَرَأَيْتُمْ إِنْ حَدثتكم أَنَّ الْعَدُوَّ مُصبحكم أَوْ مُمْسيكم، أَكَنْتُمْ تُصَدِّقُونِي؟ \". قَالُوا: نَعَمْ. قَالَ: \"فَإِنِّي نذيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٌ شَدِيدٍ\". فَقَالَ أَبُو لَهَبٍ: أَلِهَذَا جَمَعْتَنَا؟ تَبًّا لَكَ. فَأَنْزَلَ اللَّهُ: ﴿تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ﴾ إِلَى آخِرِهَا",
+     "english": "[Ibn 'Abbas said] that the Prophet ﷺ went out to al-Batha' [the open valley of Makkah], climbed the mountain and called out: \"Ya sabahah!\" [a cry of alarm]. So Quraysh gathered to him, and he said: \"Tell me, if I told you that the enemy would come upon you in the morning or in the evening, would you believe me?\" They said: \"Yes.\" He said: \"Then I am a warner to you before a severe punishment.\" Abu Lahab said: \"Is it for this that you gathered us? May you be ruined!\" So Allah revealed {111:1}, to its end.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "111:1",
+     "volume": 8,
+     "pages": [
+      514
+     ]
+    },
+    {
+     "arabic": "تَبًّا لَكَ سَائِرَ الْيَوْمِ. أَلِهَذَا جَمَعْتَنَا؟ فَأَنْزَلَ اللَّهُ: ﴿تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ﴾ . الْأَوَّلُ دُعَاءٌ عَلَيْهِ، وَالثَّانِي خَبَرٌ عَنْهُ.",
+     "english": "[In another report Abu Lahab said:] \"May you be ruined for the rest of the day! Is it for this that you gathered us?\" So Allah revealed: {111:1} The first [part of the ayah] is a prayer against him, and the second tells what became of him.",
+     "left_out_before": "words about Abu Lahab shaking his hands, for which no grade was found",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "111:1",
+     "volume": 8,
+     "pages": [
+      514
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4972",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4972"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "4770",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4770"
+      }
+     ],
+     "match": "The same words of Abu Lahab."
+    }
+   }
+  },
+  {
+   "ayah": "111:2",
+   "passages": [
+    {
+     "arabic": "قال ابن عباس وغيره :﴿وَمَا كَسَبَ﴾ يعني : ولده.",
+     "english": "Ibn 'Abbas and others said: {111:2:33-53} means his children.",
+     "source_entry": "111:2",
+     "volume": 8,
+     "pages": [
+      515
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "Abu Lahab said he would ransom himself with his wealth and children (Ibn Mas'ud)",
+     "why": "Ibn Kathir gives it with no chain, as \"it was mentioned\"",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "111:3",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿سَيَصْلَى نَارًا ذَاتَ لَهَبٍ﴾ أي : ذات شرر ولهيب وإحراق شديد.",
+     "english": "{111:3}: that is, one with sparks, flames and fierce burning.",
+     "source_entry": "111:3",
+     "volume": 8,
+     "pages": [
+      515
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "111:4",
+   "passages": [
+    {
+     "arabic": "وَكَانَتْ زَوْجَتُهُ مِنْ سَادَاتِ نِسَاءِ قُرَيْشٍ، وَهِيَ: أُمُّ جَمِيلٍ، وَاسْمُهَا أَرْوَى بنتُ حَرْبِ بْنِ أُمَيَّةَ، وَهِيَ أُخْتُ أَبِي سُفْيَانَ. وَكَانَتْ عَوْنًا لِزَوْجِهَا عَلَى كُفْرِهِ وَجُحُودِهِ وَعِنَادِهِ؛ فَلِهَذَا تَكُونُ يَوْمَ الْقِيَامَةِ عَونًا عَلَيْهِ فِي عَذَابِهِ فِي نَارِ جَهَنَّمَ. وَلِهَذَا قَالَ: ﴿حَمَّالَةَ الْحَطَبِ فِي جِيدِهَا حَبْلٌ مِنْ مَسَدٍ﴾ يَعْنِي: تَحْمِلُ الْحَطَبَ فَتُلْقِي عَلَى زَوْجِهَا، لِيَزْدَادَ عَلَى مَا هُوَ فِيهِ، وَهِيَ مُهَيَّأة لِذَلِكَ مُسْتَعِدَّةٌ لَهُ.",
+     "english": "His wife was one of the leading women of Quraysh. She was Umm Jamil, and her name was Arwa bint Harb ibn Umayyah, the sister of Abu Sufyan. She used to help her husband in his disbelief, denial and stubbornness, so on the Day of Resurrection she will help in his punishment in the Fire of Hell. This is why He said: {111:4:25-49} {111:5} He means that she carries the firewood and throws it on her husband, to add to what he is already in, and she is made ready and prepared for that.",
+     "source_entry": "111:1",
+     "volume": 8,
+     "pages": [
+      515
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "111:5",
+   "passages": [
+    {
+     "arabic": "قَالَ مُجَاهِدٌ، وَعُرْوَةُ: مِنْ مَسد النَّارِ.",
+     "english": "Mujahid and 'Urwah said: [The rope is] of the twisted fiber of the Fire.",
+     "source_entry": "111:1",
+     "volume": 8,
+     "pages": [
+      515
+     ]
+    },
+    {
+     "arabic": "وَقَالَ الْجَوْهَرِيُّ: المَسَدُ: اللِّيفُ. والمَسَد أَيْضًا: حَبْلٌ مِنْ لِيفٍ أَوْ خُوصٍ، وَقَدْ يَكُونُ مِنْ جُلُودِ الْإِبِلِ أَوْ أَوْبَارِهَا، وَمَسَدْتُ الْحَبْلَ أمسدُهُ مَسْدًا: إِذَا أجْدتُ فَتله",
+     "english": "Al-Jawhari said: \"al-masad\" is palm fiber. \"Al-masad\" is also a rope of palm fiber or palm leaves, and it may be of camel hide or camel hair. [The verb is used] when you twist a rope well.",
+     "left_out_before": "sayings on the wife's deeds and on the rope",
+     "source_entry": "111:1",
+     "volume": 8,
+     "pages": [
+      516
+     ]
+    }
+   ]
+  }
+ ]
+}

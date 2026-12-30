@@ -16,6 +16,7 @@ Config/Signing.local.xcconfig
 # Downloaded or imported by tools/fetch_sources.py. Fetch them again instead of committing copies.
 content-src/tanzil/*.xml
 content-src/quranenc/*.json
+content-src/quranpedia/*.json*
 content-src/qul/*.json
 content-src/qul/*.zip
 

@@ -1,0 +1,178 @@
+{
+ "surah": 105,
+ "ayahs": [
+  {
+   "ayah": "105:1",
+   "passages": [
+    {
+     "arabic": "هَذِهِ مِنَ النِّعَمِ الَّتِي امْتَنَّ اللَّهُ بِهَا عَلَى قُرَيْشٍ، فِيمَا صَرَفَ عَنْهُمْ مِنْ أَصْحَابِ الْفِيلِ، الَّذِينَ كَانُوا قَدْ عَزَمُوا عَلَى هَدْمِ الْكَعْبَةِ وَمَحْوِ أَثَرِهَا مِنَ الْوُجُودِ، فَأَبَادَهُمُ اللَّهُ، وَأَرْغَمَ آنَافَهُمْ، وَخَيَّبَ سَعْيَهُمْ، وَأَضَلَّ عَمَلَهُمْ، وَرَدهم بِشَرِّ خَيْبَةٍ. وَكَانُوا قَوْمًا نَصَارَى، وَكَانَ دِينُهُمْ إِذْ ذَاكَ أَقْرَبَ حَالًا مِمَّا كَانَ عَلَيْهِ قُرَيْشٌ مِنْ عِبَادَةِ الْأَوْثَانِ. وَلَكِنْ كَانَ هَذَا مِنْ بَابِ الْإِرْهَاصِ وَالتَّوْطِئَةِ لِمَبْعَثِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَإِنَّهُ فِي ذَلِكَ الْعَامِ وُلِدَ عَلَى أَشْهَرِ الْأَقْوَالِ، وَلِسَانُ حَالِ الْقَدَرِ يَقُولُ: لَمْ نَنْصُرْكُمْ -يَا مَعْشَرَ قُرَيْشٍ-عَلَى الْحَبَشَةِ لِخَيْرِيَّتِكُمْ عَلَيْهِمْ، وَلَكِنْ صِيَانَةً لِلْبَيْتِ الْعَتِيقِ الَّذِي سَنُشَرِّفُهُ وَنُعَظِّمُهُ وَنُوَقِّرُهُ بِبَعْثَةِ النَّبِيِّ الْأُمِّيِّ مُحَمَّدٍ، صَلَوَاتُ اللَّهِ وَسَلَامُهُ عَلَيْهِ خَاتَمِ الْأَنْبِيَاءِ.",
+     "english": "This is among the blessings which Allah bestowed upon Quraysh, in that He turned away from them the People of the Elephant, who had resolved to demolish the Ka'bah and erase every trace of it. So Allah destroyed them, humbled them, made their effort fail and their work go to waste, and turned them back in the worst disappointment. They were a Christian people, and their religion at that time was nearer [to the truth] than the idol worship that Quraysh were upon. But this was a sign beforehand and a preparation for the sending of the Messenger of Allah ﷺ, for he was born in that very year according to the best known of the views. It is as if the decree itself were saying: We did not help you, O people of Quraysh, against the Abyssinians because you were better than them, but to protect the Ancient House which We shall honor, exalt, and venerate through the sending of the unlettered Prophet Muhammad, may the blessings and peace of Allah be upon him, the seal of the prophets.",
+     "source_entry": "105:1",
+     "volume": 8,
+     "pages": [
+      483
+     ]
+    },
+    {
+     "arabic": "وفي الصحيحين أن رسول الله ﷺ قال يوم فتح مكة :\" إن الله حبس عن مكة الفيل، وسَلَّط عليها رسوله والمؤمنين، وإنه قد عادت حرمتها اليوم كحرمتها بالأمس، ألا فليبلغ الشاهد الغائب",
+     "english": "In the two Sahihs it is reported that the Messenger of Allah ﷺ said on the day Makkah was conquered: \"Allah held back the elephant from Makkah, and gave His Messenger and the believers power over it. Today its sanctity has returned as its sanctity was yesterday. Let the one who is present tell the one who is absent.\"",
+     "left_out_before": "the long story of the army, from books of history, and what Ibn Kathir says about the words of 105:3–5",
+     "hadith": [
+      "h1",
+      "h2",
+      "h3"
+     ],
+     "source_entry": "105:3",
+     "volume": 8,
+     "pages": [
+      490
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "2434",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 2434"
+      }
+     ],
+     "match": "Bukhari and Muslim have the opening words; Ibn Kathir gives the report in short form."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "1355a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 1355a"
+      }
+     ]
+    },
+    "h3": {
+     "book": "Sahih al-Bukhari",
+     "number": "1832",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1832"
+      }
+     ],
+     "match": "From Abu Shurayh. It has \"its sanctity has returned today as its sanctity was yesterday, and let the one who is present tell the one who is absent\". Ibn Kathir quotes the two parts as one report."
+    }
+   },
+   "left_out": [
+    {
+     "what": "The story of Abrahah and his army, from Ibn Ishaq and others",
+     "why": "history without a hadith grade",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "'A'ishah saw the elephant's driver and its keeper blind and crippled in Makkah (Ibn Ishaq)",
+     "why": "no grade looked up yet",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "105:2",
+   "passages": [
+    {
+     "arabic": "والمعنى : أن الله، سبحانه وتعالى، أهلكهم ودمرهم، وردهم بكيدهم وغيظهم لم ينالوا خيرًا، وأهلك عامتهم",
+     "english": "The meaning is that Allah, glorified and exalted, destroyed them and wiped them out, and turned them back with their plot and their rage, having gained no good. And He destroyed most of them [...]",
+     "source_entry": "105:3",
+     "volume": 8,
+     "pages": [
+      488
+     ]
+    }
+   ],
+   "to_check": [
+    "The next words, \"ولم يرجع منهم بخير إلا وهو جريح\", look like a copying mistake (perhaps مخبر, \"to tell of it\"). Two digital copies agree, so the printed page must be checked. The words are left out until then."
+   ]
+  },
+  {
+   "ayah": "105:3",
+   "passages": [
+    {
+     "arabic": "الأبابيل الجماعات، ولم تتكلم العرب بواحدة.",
+     "english": "[Ibn Hisham said:] \"Ababil\" means groups, and the Arabs did not use a singular form of it.",
+     "source_entry": "105:3",
+     "volume": 8,
+     "pages": [
+      487
+     ]
+    },
+    {
+     "arabic": "وقال ابن عباس، والضحاك : أبابيل يتبع بعضها بعضًا. وقال الحسن البصري، وقتادة : الأبابيل : الكثيرة. وقال مجاهد : أبابيل : شتى متتابعة مجتمعة. وقال ابن زيد : الأبابيل : المختلفة، تأتي من هاهنا، ومن هاهنا، أتتهم من كل مكان.",
+     "english": "Ibn 'Abbas and ad-Dahhak said: \"ababil\" means one following another. Al-Hasan al-Basri and Qatadah said: \"ababil\" means many. Mujahid said: \"ababil\" means of different kinds, following one another, gathered together. Ibn Zayd said: \"ababil\" means various, coming from here and from there; they came at them from every place.",
+     "left_out_before": "a saying with the same meaning, and what Ibn Hisham says about the words of 105:4–5",
+     "source_entry": "105:3",
+     "volume": 8,
+     "pages": [
+      487
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "What the birds looked like (Ibn 'Abbas, 'Ikrimah, 'Ubayd ibn 'Umayr)",
+     "why": "Ibn Kathir calls some of these chains sound, but the descriptions differ and none is from the Prophet ﷺ",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "105:4",
+   "passages": [
+    {
+     "arabic": "وأما السجيل، فأخبرني يونس النحوي وأبو عبيدة أنه عند العرب : الشديد الصلب. قال : وذكر بعض المفسرين أنهما كلمتان بالفارسية، جعلتهما العرب كلمة واحدة، وإنما هو سنج وجل، يعني بالسنج : الحجر، والجل : الطين. يقول : الحجارة من هذين الجنسين : الحجر والطين.",
+     "english": "As for \"sijjil\" [the word translated {105:4:29-38}], [Ibn Hisham said:] Yunus the grammarian and Abu 'Ubaydah told me that to the Arabs it means hard and solid. He said: Some of the commentators mentioned that it is two words in Persian which the Arabs made into one word: \"sanj\" and \"jill\". By \"sanj\" is meant stone, and by \"jill\" clay. He says: the stones are of these two kinds, stone and clay.",
+     "source_entry": "105:3",
+     "volume": 8,
+     "pages": [
+      487
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "105:5",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ﴾ قال سعيد بن جبير : يعني التبن الذي تسميه العامة : هبور. وفي رواية عن سعيد : ورق الحنطة. وعنه أيضا : العصف : التبن. والمأكول : القصيل يجز للدواب. وكذلك قال الحسن البصري. وعن ابن عباس : العصف : القشرة التي على الحبة، كالغلاف على الحنطة.",
+     "english": "{105:5}: Sa'id ibn Jubayr said: He means the straw that the common people call \"habbur\". In another report from Sa'id: the leaves of wheat. And also from him: \"'asf\" is straw, and what is eaten is the green crop that is cut for animals. Al-Hasan al-Basri said the same. And from Ibn 'Abbas: \"'asf\" is the husk that is on the grain, like the covering on wheat.",
+     "source_entry": "105:3",
+     "volume": 8,
+     "pages": [
+      488
+     ]
+    },
+    {
+     "arabic": "والمعنى : أن الله، سبحانه وتعالى، أهلكهم ودمرهم، وردهم بكيدهم وغيظهم لم ينالوا خيرًا، وأهلك عامتهم",
+     "english": "The meaning is that Allah, glorified and exalted, destroyed them and wiped them out, and turned them back with their plot and their rage, having gained no good. And He destroyed most of them [...]",
+     "left_out_before": "one more saying about the same word",
+     "source_entry": "105:3",
+     "volume": 8,
+     "pages": [
+      488
+     ]
+    }
+   ],
+   "to_check": [
+    "The next words, \"ولم يرجع منهم بخير إلا وهو جريح\", look like a copying mistake (perhaps مخبر, \"to tell of it\"). Two digital copies agree, so the printed page must be checked. The words are left out until then."
+   ]
+  }
+ ]
+}

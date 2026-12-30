@@ -1,0 +1,352 @@
+{
+ "surah": 99,
+ "ayahs": [
+  {
+   "ayah": "99:1",
+   "passages": [
+    {
+     "arabic": "قَالَ ابْنُ عَبَّاسٍ: ﴿إِذَا زُلْزِلَتِ الأرْضُ زِلْزَالَهَا﴾ أَيْ: تَحَرَّكَتْ مِنْ أَسْفَلِهَا. ﴿وَأَخْرَجَتِ الأرْضُ أَثْقَالَهَا﴾ يَعْنِي: أَلْقَتْ مَا فِيهَا مِنَ الْمَوْتَى. قَالَهُ غَيْرُ وَاحِدٍ مِنَ السَّلَفِ. وَهَذِهِ كَقَوْلِهِ تَعَالَى: ﴿يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ إِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظِيمٌ﴾",
+     "english": "Ibn 'Abbas said: {99:1} That is, it moves from its lowest part. {99:2} That is, it throws out the dead that are in it. More than one of the early generations said this. This is like His saying, the Exalted: {22:1} [...]",
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      460
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "This surah equals half, or a quarter, of the Qur'an (at-Tirmidhi)",
+     "why": "graded weak by some",
+     "source": "al-Albani and Zubair Ali Zai on at-Tirmidhi 2893; Zubair Ali Zai on 2894"
+    },
+    {
+     "what": "A man asked for one surah that holds everything, and was taught this one (Abu Dawud 1399)",
+     "why": "graded weak by some",
+     "source": "al-Albani on Abu Dawud 1399; al-Arna'ut there says hasan"
+    }
+   ]
+  },
+  {
+   "ayah": "99:2",
+   "passages": [
+    {
+     "arabic": "﴿وَأَخْرَجَتِ الأرْضُ أَثْقَالَهَا﴾ يَعْنِي: أَلْقَتْ مَا فِيهَا مِنَ الْمَوْتَى. قَالَهُ غَيْرُ وَاحِدٍ مِنَ السَّلَفِ. وَهَذِهِ كَقَوْلِهِ تَعَالَى: ﴿يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ إِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظِيمٌ﴾ [الْحَجُّ: ١] وَكَقَوْلِهِ ﴿وَإِذَا الْأَرْضُ مُدَّتْ وَأَلْقَتْ مَا فِيهَا وَتَخَلَّتْ﴾ [الِانْشِقَاقِ: ٣، ٤]. وَقَالَ مُسْلِمٌ فِي صَحِيحِهِ: حَدَّثَنَا وَاصِلُ بْنُ عَبْدِ الْأَعْلَى، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيل، عَنْ أَبِيهِ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيرة قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"تَقيء الْأَرْضُ أَفْلَاذَ كَبِدِهَا أَمْثَالَ الْأُسْطُوَانِ مِنَ الذَّهَبِ وَالْفِضَّةِ، فَيَجِيءُ الْقَاتِلُ فَيَقُولُ: فِي هَذَا قَتَلْتُ، وَيَجِيءُ الْقَاطِعُ فَيَقُولُ: فِي هَذَا قَطَعتُ رَحِمِي، وَيَجِيءُ السَّارِقُ فَيَقُولُ: فِي هَذَا قُطِعت يَدِي، ثُمَّ يَدَعُونه فَلَا يَأْخُذُونَ مِنْهُ شَيْئًا\"",
+     "english": "{99:2} That is, it throws out the dead that are in it. More than one of the early generations said this. This is like His saying, the Exalted: {22:1} and like His saying: {84:3} {84:4}. Muslim said in his Sahih, from Abu Hurayrah, that the Messenger of Allah ﷺ said: \"The earth will bring up pieces of its liver, like columns of gold and silver. The killer will come and say: It was for this that I killed. The one who cut family ties will come and say: It was for this that I cut my family ties. The thief will come and say: It was for this that my hand was cut off. Then they will leave it, and take nothing of it.\"",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      460
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "1013",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 1013"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ayah": "99:3",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَقَالَ الإنْسَانُ مَا لَهَا﴾ أَيْ: اسْتَنْكَرَ أَمْرَهَا بَعْدَ مَا كَانَتْ قَارَّةً سَاكِنَةً ثَابِتَةً، وَهُوَ مُسْتَقِرٌّ عَلَى ظَهْرِهَا، أَيْ: تَقَلَّبَتِ الْحَالُ، فَصَارَتْ مُتَحَرِّكَةً مُضْطَرِبَةً، قَدْ جَاءَهَا مِنْ أَمْرِ اللَّهِ مَا قَدْ أُعِدَّ لَهَا مِنَ الزِّلْزَالِ الَّذِي لَا مَحِيدَ لَهَا عَنْهُ، ثُمَّ أَلْقَتْ مَا فِي بَطْنِهَا مِنَ الْأَمْوَاتِ مِنَ الْأَوَّلِينَ وَالْآخِرِينَ، وَحِينَئِذٍ اسْتَنْكَرَ النَّاسُ أَمْرَهَا وَتَبَدَّلَتِ الْأَرْضُ غَيْرَ الْأَرْضِ وَالسَّمَوَاتُ، وَبَرَزُوا لِلَّهِ الْوَاحِدِ الْقَهَّارِ.",
+     "english": "His saying: {99:3} That is, he finds it strange, after it had been settled, still and firm while he rested on its surface. The state of things has turned over, and it has begun to move and shake. By Allah's command there has come to it the earthquake He prepared for it, from which it has no escape. Then it throws out the dead in its belly, from the first people to the last. At that time people find it strange, and {14:48:24-94}, and they come out before {14:48:148-178}.",
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      460
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "99:4",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا﴾ أي : تحدث بما عمل العاملون على ظهرها.",
+     "english": "His saying: {99:4} That is, it will tell what people did on its surface.",
+     "source_entry": "99:4",
+     "volume": 8,
+     "pages": [
+      460
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Do you know what its news is? ...\" that the earth will bear witness to what each person did (at-Tirmidhi, from Abu Hurayrah)",
+     "why": "graded weak by all three scholars found, though at-Tirmidhi calls it hasan sahih gharib",
+     "source": "Shakir, al-Albani and Zubair Ali Zai on at-Tirmidhi 3353"
+    },
+    {
+     "what": "\"Be careful of the earth, for it is your mother ...\" (at-Tabarani)",
+     "why": "comes through Ibn Lahi'ah, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "99:5",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿بِأَنَّ رَبَّكَ أَوْحَى لَهَا﴾ قَالَ الْبُخَارِيُّ: أَوْحَى لَهَا وَأَوْحَى إِلَيْهَا، وَوَحَى لَهَا وَوَحَى إِلَيْهَا: وَاحِدٌ وَكَذَا قَالَ ابْنُ عَبَّاسٍ: ﴿أَوْحَى لَهَا﴾ أَيْ: أَوْحَى إِلَيْهَا. وَالظَّاهِرُ أَنَّ هَذَا مُضَمَّن [بِمَعْنَى] أَذِنَ لَهَا.",
+     "english": "His saying: {99:5} Al-Bukhari said: \"Awha laha\" and \"awha ilayha\", and \"waha laha\" and \"waha ilayha\", are one [in meaning: He inspired it]. Ibn 'Abbas said the same: {99:5|~awha} laha means: He inspired it. What appears is that this holds the meaning that He gave it permission.",
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      461
+     ]
+    },
+    {
+     "arabic": "وَقَالَ مُجَاهِدٌ: ﴿أَوْحَى لَهَا﴾ أَيْ: أَمَرَهَا. وَقَالَ القُرَظي: أَمَرَهَا أَنْ تَنْشَقَّ عَنْهُمْ.",
+     "english": "Mujahid said: {99:5|~awha} laha means: He commanded it. Al-Qurazi said: He commanded it to split open and let them out.",
+     "left_out_before": "another saying from Ibn 'Abbas",
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      461
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "99:6",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا﴾ أَيْ: يَرْجِعُونَ عَنْ مَوَاقِفِ الْحِسَابِ، ﴿أَشْتَاتًا﴾ أَيْ: أَنْوَاعًا وَأَصْنَافًا، مَا بَيْنَ شَقِيٍّ وَسَعِيدٍ، مَأْمُورٍ بِهِ إِلَى الْجَنَّةِ، وَمَأْمُورٍ بِهِ إِلَى النَّارِ. قَالَ ابْنُ جُرَيْجٍ: يَتَصَدَّعُونَ أَشْتَاتًا فَلَا يَجْتَمِعُونَ آخِرُ مَا عَلَيْهِمْ. وَقَالَ السُّدِّي: ﴿أَشْتَاتًا﴾ فِرَقًا. وَقَوْلُهُ تَعَالَى: ﴿لِيُرَوْا أَعْمَالَهُمْ﴾ أَيْ: لِيَعْمَلُوا وَيُجَازُوا بِمَا عَمِلُوهُ فِي الدُّنْيَا، مِنْ خَيْرٍ وَشَرٍّ.",
+     "english": "His saying: {99:6:0-60}, that is, they go back from the places of reckoning {99:6:33-60}, that is, in kinds and types: some wretched and some happy, some ordered to Paradise and some ordered to the Fire. Ibn Jurayj said: They split up and part, and do not come together again after that. As-Suddi said: {99:6:33-60} means in groups. His saying, the Exalted: {99:6:61-100} means: so that they [...] are repaid for what they did in this world, good or bad.",
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      461
+     ]
+    }
+   ],
+   "to_check": [
+    "The digital text has \"ليعملوا ويجازوا\". The first word may be a copying mistake for \"ليعلموا\" (so that they are told). Two digital copies agree, so the printed page must be checked. The word is left out until then."
+   ]
+  },
+  {
+   "ayah": "99:7",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ تَعَالَى: ﴿لِيُرَوْا أَعْمَالَهُمْ﴾ أَيْ: لِيَعْمَلُوا وَيُجَازُوا بِمَا عَمِلُوهُ فِي الدُّنْيَا، مِنْ خَيْرٍ وَشَرٍّ. وَلِهَذَا قَالَ: ﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ﴾",
+     "english": "His saying, the Exalted: {99:6:61-100} means: so that they [...] are repaid for what they did in this world, good or bad. This is why He said: {99:7} {99:8}",
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      460,
+      461,
+      462
+     ]
+    },
+    {
+     "arabic": "فسُئل رسول الله ﷺ عن الحُمُر، فقال :\" ما أنزل الله فيها شيئًا إلا هذه الآية الفاذة الجامعة :﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ﴾",
+     "english": "[Abu Hurayrah said:] The Messenger of Allah ﷺ was asked about donkeys, and he said: \"Allah has not sent down anything about them except this one ayah, which stands alone and takes in everything: {99:7} {99:8}\"",
+     "left_out_before": "the first part of the hadith, on keeping horses",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "99:7",
+     "volume": 8,
+     "pages": [
+      461,
+      462,
+      463
+     ]
+    },
+    {
+     "arabic": "وفي صحيح البخاري، عن عَدي مرفوعا :\" اتقوا النار ولو بِشِقِّ تمرة، ولو بكلمة طيبة",
+     "english": "In Sahih al-Bukhari, from 'Adi, from the Prophet ﷺ: \"Guard yourselves against the Fire, even with half a date, even with a good word.\"",
+     "left_out_before": "a report of a man for whom these two ayahs were enough",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "99:7",
+     "volume": 8,
+     "pages": [
+      462
+     ]
+    },
+    {
+     "arabic": "يا نساء المؤمنات، لا تحقرن جارة لجارتها ولو فِرْسَنَ شاة \" يعني : ظلفها.",
+     "english": "[In the Sahih also:] \"O believing women, let no neighbor look down on [a gift to] her neighbor, even if it is a sheep's foot\" [the word used is \"firsin\"], meaning its hoof.",
+     "left_out_before": "a report on small acts of kindness",
+     "hadith": [
+      "h3"
+     ],
+     "source_entry": "99:7",
+     "volume": 8,
+     "pages": [
+      462
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4962",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4962"
+      }
+     ],
+     "match": "Al-Bukhari has \"sent down to me\"."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "6023",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 6023"
+      }
+     ],
+     "match": "Al-Bukhari has \"if you do not find that, then with a good word\". Ibn Kathir shortens it."
+    },
+    "h3": {
+     "book": "Sahih al-Bukhari",
+     "number": "2566",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 2566"
+      }
+     ],
+     "match": "Al-Bukhari has \"O Muslim women\"."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"Do not look down on any good deed, even if you pour from your bucket into the vessel of one who asks for water ...\" as a hadith of the Sahih",
+     "why": "Muslim 2626 has it without the bucket, so this wording was not found in the Sahih",
+     "source": "Sahih Muslim 2626"
+    },
+    {
+     "what": "It was revealed when some people thought small gifts brought no reward and small sins no blame (Sa'id ibn Jubayr)",
+     "why": "the chain stops before any Companion and comes through Ibn Lahi'ah, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ],
+   "to_check": [
+    "A word from 99:6 is left out until the printed page is checked; see 99:6."
+   ]
+  },
+  {
+   "ayah": "99:8",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ تَعَالَى: ﴿لِيُرَوْا أَعْمَالَهُمْ﴾ أَيْ: لِيَعْمَلُوا وَيُجَازُوا بِمَا عَمِلُوهُ فِي الدُّنْيَا، مِنْ خَيْرٍ وَشَرٍّ. وَلِهَذَا قَالَ: ﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ﴾",
+     "english": "His saying, the Exalted: {99:6:61-100} means: so that they [...] are repaid for what they did in this world, good or bad. This is why He said: {99:7} {99:8}",
+     "source_entry": "99:1",
+     "volume": 8,
+     "pages": [
+      460,
+      461,
+      462
+     ]
+    },
+    {
+     "arabic": "أن عائشة أخبرته : أن النبي ﷺ كان يقول :\" يا عائشة، إياك ومحقرات الذنوب، فإن لها من الله طالبا",
+     "english": "'A'ishah said that the Prophet ﷺ used to say: \"O 'A'ishah, beware of the sins that people think are small, for there is one from Allah who will ask about them.\"",
+     "left_out_before": "many reports, most of them on 99:7",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "99:7",
+     "volume": 8,
+     "pages": [
+      463
+     ]
+    },
+    {
+     "arabic": "عن عبد الله بن مسعود ؛ أن رسول الله ﷺ قال :\" إياكم ومحقرات الذنوب، فإنهن يجتمعن على الرجل حتى يهلكنه \". وإن رسول الله ﷺ ضرب لهن مثلا كمثل قوم نزلوا أرض فلاة، فحضر صَنيع القوم، فجعل الرجل ينطلق فيجيء بالعود، والرجل يجيء بالعود، حتى جمعوا سوادا، وأجَّجوا نارًا، وأنضجوا ما قذفوا فيها.",
+     "english": "From 'Abdullah ibn Mas'ud: The Messenger of Allah ﷺ said: \"Beware of the sins that people think are small, for they gather on a man until they destroy him.\" The Messenger of Allah ﷺ gave an example of them: people who stopped in an empty land. When it was time to make their food, one man went and brought a stick, and another brought a stick, until they had gathered a pile. They lit a fire and cooked what they threw into it.",
+     "left_out_before": "reports about Abu Bakr and others when the surah came down",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "99:7",
+     "volume": 8,
+     "pages": [
+      464
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sunan Ibn Majah",
+     "number": "4243",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 4243"
+      },
+      {
+       "name": "Muhammad Fouad Abd al-Baqi",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 4243"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Ibn Majah 4243"
+      }
+     ],
+     "match": "Ibn Majah has \"deeds\" where Ibn Kathir, from Ahmad, has \"sins\"."
+    },
+    "h2": {
+     "book": "Musnad Ahmad",
+     "number": "3818",
+     "numbering": "al-Arna'ut edition",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Shu'ayb al-Arna'ut",
+       "grade": "hasan",
+       "found": "his notes on the Musnad, 3818, as quoted on dorar.net and seen in search results"
+      }
+     ],
+     "match": "The same hadith. His exact words are hasan li-ghayrihi, that is, hasan because of other reports."
+    }
+   },
+   "left_out": [
+    {
+     "what": "Abu Bakr stopped eating when this ayah came down (Ibn Jarir, from Anas and others)",
+     "why": "the routes differ, some stop before any Companion, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ],
+   "to_check": [
+    "A word from 99:6 is left out until the printed page is checked; see 99:6."
+   ]
+  }
+ ]
+}

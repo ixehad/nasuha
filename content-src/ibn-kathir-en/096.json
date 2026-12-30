@@ -1,0 +1,579 @@
+{
+ "surah": 96,
+ "ayahs": [
+  {
+   "ayah": "96:1",
+   "passages": [
+    {
+     "arabic": "عَنْ عَائِشَةَ قَالَتْ: أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنَ الْوَحْيِ الرُّؤْيَا الصَّادِقَةُ فِي النَّوْمِ، فَكَانَ لَا يَرَى رُؤْيَا إِلَّا جَاءَتْ مِثْلَ فَلَق الصُّبْحِ. ثُمَّ حُبب إِلَيْهِ الْخَلَاءُ، فَكَانَ يَأْتِي حِرَاءَ فَيَتَحَنَّثُ فِيهِ -وَهُوَ: التَّعَبُّدُ-اللَّيَالِي ذواتَ الْعَدَدِ، وَيَتَزَوَّدُ لِذَلِكَ ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ فَتُزَوِّد لِمَثْلِهَا حَتَّى فَجَأه الْحَقُّ وَهُوَ فِي غَارِ حِرَاءَ، فَجَاءَهُ الْمَلَكُ فِيهِ فَقَالَ: اقْرَأْ. قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"فَقُلْتُ: مَا أَنَا بِقَارِئٍ\". قَالَ: \"فَأَخَذَنِي فَغَطَّني حَتَّى بَلَغَ مِنِّي الْجُهْدُ ثُمَّ أَرْسَلَنِي، فَقَالَ: اقْرَأْ. فَقُلْتُ: مَا أَنَا بِقَارِئٍ. فَغَطَّني الثَّانِيَةَ حَتَّى بَلَغَ مِنِّي الْجُهْدُ، ثُمَّ أَرْسَلَنِي فَقَالَ: اقْرَأْ. فَقُلْتُ: مَا أَنَا بِقَارِئٍ. فَغَطَّنِي الثَّالِثَةَ حَتَّى بَلَغَ مِنِّي الْجُهْدُ، ثُمَّ أَرْسَلَنِي فَقَالَ: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾ حَتَّى بَلَغَ: ﴿مَا لَمْ يَعْلَمْ﴾",
+     "english": "From 'A'ishah, who said: The first of the revelation that came to the Messenger of Allah ﷺ was true dreams in his sleep. He never saw a dream without it coming true like the breaking of dawn. Then being alone was made dear to him. He would go to Hira' and worship there for a number of nights, and take food for that. Then he would go back to Khadijah, and she would give him food for as many again, until the truth came to him suddenly while he was in the cave of Hira'. The angel came to him there and said: \"Recite!\" The Messenger of Allah ﷺ said: \"I said: I am not one who recites.\" He said: \"He took me and pressed me until I could bear no more, then he let me go and said: Recite! I said: I am not one who recites. He pressed me a second time until I could bear no more, then he let me go and said: Recite! I said: I am not one who recites. He pressed me a third time until I could bear no more, then he let me go and said: {96:1}\", until he reached {96:5:11-34}",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:1",
+     "volume": 8,
+     "pages": [
+      436
+     ]
+    },
+    {
+     "arabic": "فَأَوَّلُ شَيْءٍ [نَزَلَ] مِنَ الْقُرْآنِ هَذِهِ الْآيَاتُ الْكَرِيمَاتُ الْمُبَارَكَاتُ وهُنَّ أَوَّلُ رَحْمَةٍ رَحم اللَّهُ بِهَا الْعِبَادَ، وَأَوَّلُ نِعْمَةٍ أَنْعَمَ اللَّهُ بِهَا عَلَيْهِمْ.",
+     "english": "So the first of the Qur'an that came down is these noble and blessed ayahs. They are the first mercy that Allah showed His servants, and the first favor that He gave them.",
+     "left_out_before": "the rest of the hadith: Khadijah's words to him, Waraqah, and the pause in revelation",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4953",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4953"
+      }
+     ]
+    }
+   },
+   "left_out": [
+    {
+     "what": "That the Prophet ﷺ went out to throw himself from the mountains during the pause in revelation",
+     "why": "the narrator himself says \"as it has reached us\", with no chain, and al-Bukhari 4953 does not have it",
+     "source": "Ibn Kathir, same passage; Sahih al-Bukhari 4953"
+    }
+   ]
+  },
+  {
+   "ayah": "96:2",
+   "passages": [
+    {
+     "arabic": "وَفِيهَا التَّنْبِيهُ عَلَى ابْتِدَاءِ خَلْقِ الْإِنْسَانِ مِنْ عَلَقَةٍ، وَأَنَّ مِنْ كَرَمه تَعَالَى أَنْ عَلّم الْإِنْسَانَ مَا لَمْ يَعْلَمْ، فَشَرَّفَهُ وَكَرَّمَهُ بِالْعِلْمِ",
+     "english": "In them [the first ayahs revealed] is a reminder of how the creation of man began, from a clinging clot, and that it is part of the generosity of the Exalted that He taught man what he did not know. He honored him and raised him by knowledge. [...]",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "96:3",
+   "passages": [
+    {
+     "arabic": "وَفِيهَا التَّنْبِيهُ عَلَى ابْتِدَاءِ خَلْقِ الْإِنْسَانِ مِنْ عَلَقَةٍ، وَأَنَّ مِنْ كَرَمه تَعَالَى أَنْ عَلّم الْإِنْسَانَ مَا لَمْ يَعْلَمْ، فَشَرَّفَهُ وَكَرَّمَهُ بِالْعِلْمِ، وَهُوَ الْقَدْرُ الَّذِي امْتَازَ بِهِ أَبُو الْبَرِيَّةِ آدَمُ عَلَى الْمَلَائِكَةِ، وَالْعِلْمُ تَارَةً يَكُونُ فِي الْأَذْهَانِ، وَتَارَةً يَكُونُ فِي اللِّسَانِ، وَتَارَةً يَكُونُ فِي الْكِتَابَةِ بِالْبَنَانِ، ذِهْنِيٌّ وَلَفْظِيٌّ وَرَسْمِيٌّ، وَالرَّسْمِيُّ يَسْتَلْزِمُهُمَا مِنْ غَيْرِ عَكْسٍ، فَلِهَذَا قَالَ: ﴿اقْرَأْ وَرَبُّكَ الأكْرَمُ الَّذِي عَلَّمَ بِالْقَلَمِ عَلَّمَ الإنْسَانَ مَا لَمْ يَعْلَمْ﴾",
+     "english": "In them [the first ayahs revealed] is a reminder of how the creation of man began, from a clinging clot, and that it is part of the generosity of the Exalted that He taught man what he did not know. He honored him and raised him by knowledge. This is what set Adam, the father of mankind, apart from the angels. Knowledge is sometimes in the mind, sometimes on the tongue, and sometimes in writing with the fingers. It is of the mind, of speech, and of writing, and the written kind needs the other two, while they do not need it. This is why He said: {96:3} {96:4} {96:5}",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Tie knowledge down by writing\" and \"Whoever acts on what he knows, Allah gives him knowledge of what he did not know\"",
+     "why": "Ibn Kathir gives them as sayings with no names or chains, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "96:4",
+   "passages": [
+    {
+     "arabic": "وَفِيهَا التَّنْبِيهُ عَلَى ابْتِدَاءِ خَلْقِ الْإِنْسَانِ مِنْ عَلَقَةٍ، وَأَنَّ مِنْ كَرَمه تَعَالَى أَنْ عَلّم الْإِنْسَانَ مَا لَمْ يَعْلَمْ، فَشَرَّفَهُ وَكَرَّمَهُ بِالْعِلْمِ، وَهُوَ الْقَدْرُ الَّذِي امْتَازَ بِهِ أَبُو الْبَرِيَّةِ آدَمُ عَلَى الْمَلَائِكَةِ، وَالْعِلْمُ تَارَةً يَكُونُ فِي الْأَذْهَانِ، وَتَارَةً يَكُونُ فِي اللِّسَانِ، وَتَارَةً يَكُونُ فِي الْكِتَابَةِ بِالْبَنَانِ، ذِهْنِيٌّ وَلَفْظِيٌّ وَرَسْمِيٌّ، وَالرَّسْمِيُّ يَسْتَلْزِمُهُمَا مِنْ غَيْرِ عَكْسٍ، فَلِهَذَا قَالَ: ﴿اقْرَأْ وَرَبُّكَ الأكْرَمُ الَّذِي عَلَّمَ بِالْقَلَمِ عَلَّمَ الإنْسَانَ مَا لَمْ يَعْلَمْ﴾",
+     "english": "In them [the first ayahs revealed] is a reminder of how the creation of man began, from a clinging clot, and that it is part of the generosity of the Exalted that He taught man what he did not know. He honored him and raised him by knowledge. This is what set Adam, the father of mankind, apart from the angels. Knowledge is sometimes in the mind, sometimes on the tongue, and sometimes in writing with the fingers. It is of the mind, of speech, and of writing, and the written kind needs the other two, while they do not need it. This is why He said: {96:3} {96:4} {96:5}",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Tie knowledge down by writing\" and \"Whoever acts on what he knows, Allah gives him knowledge of what he did not know\"",
+     "why": "Ibn Kathir gives them as sayings with no names or chains, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "96:5",
+   "passages": [
+    {
+     "arabic": "وَفِيهَا التَّنْبِيهُ عَلَى ابْتِدَاءِ خَلْقِ الْإِنْسَانِ مِنْ عَلَقَةٍ، وَأَنَّ مِنْ كَرَمه تَعَالَى أَنْ عَلّم الْإِنْسَانَ مَا لَمْ يَعْلَمْ، فَشَرَّفَهُ وَكَرَّمَهُ بِالْعِلْمِ، وَهُوَ الْقَدْرُ الَّذِي امْتَازَ بِهِ أَبُو الْبَرِيَّةِ آدَمُ عَلَى الْمَلَائِكَةِ، وَالْعِلْمُ تَارَةً يَكُونُ فِي الْأَذْهَانِ، وَتَارَةً يَكُونُ فِي اللِّسَانِ، وَتَارَةً يَكُونُ فِي الْكِتَابَةِ بِالْبَنَانِ، ذِهْنِيٌّ وَلَفْظِيٌّ وَرَسْمِيٌّ، وَالرَّسْمِيُّ يَسْتَلْزِمُهُمَا مِنْ غَيْرِ عَكْسٍ، فَلِهَذَا قَالَ: ﴿اقْرَأْ وَرَبُّكَ الأكْرَمُ الَّذِي عَلَّمَ بِالْقَلَمِ عَلَّمَ الإنْسَانَ مَا لَمْ يَعْلَمْ﴾",
+     "english": "In them [the first ayahs revealed] is a reminder of how the creation of man began, from a clinging clot, and that it is part of the generosity of the Exalted that He taught man what he did not know. He honored him and raised him by knowledge. This is what set Adam, the father of mankind, apart from the angels. Knowledge is sometimes in the mind, sometimes on the tongue, and sometimes in writing with the fingers. It is of the mind, of speech, and of writing, and the written kind needs the other two, while they do not need it. This is why He said: {96:3} {96:4} {96:5}",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Tie knowledge down by writing\" and \"Whoever acts on what he knows, Allah gives him knowledge of what he did not know\"",
+     "why": "Ibn Kathir gives them as sayings with no names or chains, and no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "96:6",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَنِ الْإِنْسَانِ أَنَّهُ ذُو فَرَحٍ وَأَشَرٍ وَبَطَرٍ وَطُغْيَانٍ، إِذَا رَأَى نَفْسَهُ قَدِ اسْتَغْنَى وَكَثُرَ مَالُهُ. ثُمَّ تَهدده وَتَوَعَّدَهُ وَوَعَظَهُ فَقَالَ: ﴿إِنَّ إِلَى رَبِّكَ الرُّجْعَى﴾ أَيْ: إِلَى اللَّهِ الْمَصِيرُ وَالْمَرْجِعُ، وَسَيُحَاسِبُكَ عَلَى مَالِكِ: مِنْ أَيْنَ جَمَعْتَهُ؟ وَفِيمَ صَرَفْتَهُ؟",
+     "english": "The Exalted tells us that man becomes gleeful, insolent, ungrateful and overbearing when he sees that he has no needs and has much wealth. Then He threatened him, warned him and admonished him, and said: {96:8} That is, the end and the return is to Allah, and He will bring you to account for your wealth: where did you gather it from, and what did you spend it on?",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "96:7",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَنِ الْإِنْسَانِ أَنَّهُ ذُو فَرَحٍ وَأَشَرٍ وَبَطَرٍ وَطُغْيَانٍ، إِذَا رَأَى نَفْسَهُ قَدِ اسْتَغْنَى وَكَثُرَ مَالُهُ. ثُمَّ تَهدده وَتَوَعَّدَهُ وَوَعَظَهُ فَقَالَ: ﴿إِنَّ إِلَى رَبِّكَ الرُّجْعَى﴾ أَيْ: إِلَى اللَّهِ الْمَصِيرُ وَالْمَرْجِعُ، وَسَيُحَاسِبُكَ عَلَى مَالِكِ: مِنْ أَيْنَ جَمَعْتَهُ؟ وَفِيمَ صَرَفْتَهُ؟",
+     "english": "The Exalted tells us that man becomes gleeful, insolent, ungrateful and overbearing when he sees that he has no needs and has much wealth. Then He threatened him, warned him and admonished him, and said: {96:8} That is, the end and the return is to Allah, and He will bring you to account for your wealth: where did you gather it from, and what did you spend it on?",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "96:8",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَنِ الْإِنْسَانِ أَنَّهُ ذُو فَرَحٍ وَأَشَرٍ وَبَطَرٍ وَطُغْيَانٍ، إِذَا رَأَى نَفْسَهُ قَدِ اسْتَغْنَى وَكَثُرَ مَالُهُ. ثُمَّ تَهدده وَتَوَعَّدَهُ وَوَعَظَهُ فَقَالَ: ﴿إِنَّ إِلَى رَبِّكَ الرُّجْعَى﴾ أَيْ: إِلَى اللَّهِ الْمَصِيرُ وَالْمَرْجِعُ، وَسَيُحَاسِبُكَ عَلَى مَالِكِ: مِنْ أَيْنَ جَمَعْتَهُ؟ وَفِيمَ صَرَفْتَهُ؟",
+     "english": "The Exalted tells us that man becomes gleeful, insolent, ungrateful and overbearing when he sees that he has no needs and has much wealth. Then He threatened him, warned him and admonished him, and said: {96:8} That is, the end and the return is to Allah, and He will bring you to account for your wealth: where did you gather it from, and what did you spend it on?",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      437
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"Two who are hungry are never filled: the one who seeks knowledge and the one who seeks this world\" (Ibn Mas'ud's own words, and also as a hadith)",
+     "why": "no grade was found",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "96:9",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿أَرَأَيْتَ الَّذِي يَنْهَى عَبْدًا إِذَا صَلَّى﴾ نزلت في أبي جهل، لعنه الله، توعد النبي ﷺ على الصلاة عند البيت، فوعظه الله تعالى بالتي هي أحسن أولا فقال :﴿أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَى﴾ أي : فما ظنك إن كان هذا الذي تنهاه على الطريق المستقيمة في فعله، أو ﴿أَمَرَ بِالتَّقْوَى﴾ بقوله، وأنت تزجره وتتوعده على صلاته ؛ ولهذا قال :﴿أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى﴾ أي : أما علم هذا الناهي لهذا المهتدي أن الله يراه ويسمع كلامه، وسيجازيه على فعله أتم الجزاء.",
+     "english": "Then the Exalted said: {96:9} {96:10} It was revealed about Abu Jahl, may Allah curse him. He threatened the Prophet ﷺ for praying at the House. Allah, the Exalted, first admonished him in the best way, and said: {96:11} That is: what do you think, if this man whom you forbid is on the straight path in what he does, {96:12:0-24} by what he says, while you scold him and threaten him for his prayer? This is why He said: {96:14} That is: does this man who forbids the rightly guided one not know that Allah sees him and hears his words, and will repay him in full for what he does?",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:9",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    },
+    {
+     "arabic": "قَالَ أَبُو جَهْلٍ: هَلْ يعفِّر مُحَمَّدٌ وَجْهَهُ بَيْنَ أَظْهُرِكُمْ؟ قَالُوا: نَعَمْ. قَالَ: فَقَالَ: وَاللَّاتِ وَالْعُزَّى لَئِنْ رَأَيْتُهُ يُصَلِّي كَذَلِكَ لَأَطَأَنَّ عَلَى رَقَبَتِهِ ولأعفِّرن وَجْهَهُ فِي التُّرَابِ، فَأَتَى رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يُصَلي لِيَطَأَ عَلَى رَقَبَتِهِ، قَالَ: فَمَا فَجأهم مِنْهُ إِلَّا وَهُوَ يَنْكِصُ عَلَى عَقِبَيْهِ وَيَتَّقِي بِيَدَيْهِ، قَالَ: فَقِيلَ لَهُ: مَا لَكَ؟ فَقَالَ: إِنَّ بَيْنِي وَبَيْنَهُ خَنْدقا مِنْ نَارٍ وهَولا وَأَجْنِحَةً. قَالَ: فَقَالَ رَسُولُ اللَّهِ: \"لَوْ دَنَا مِنِّي لَاخْتَطَفَتْهُ الْمَلَائِكَةُ عُضْوًا عُضْوًا\". قَالَ: وَأَنْزَلَ اللَّهُ -لَا أَدْرِي فِي حَدِيثِ أَبِي هُرَيْرَةَ أَمْ لَا-: ﴿كَلا إِنَّ الإنْسَانَ لَيَطْغَى﴾ إِلَى آخِرِ السُّورَةِ.",
+     "english": "[Abu Hurayrah said:] Abu Jahl said: \"Does Muhammad put his face in the dust among you?\" They said: \"Yes.\" He said: \"By al-Lat and al-'Uzza, if I see him praying like that, I will step on his neck and rub his face in the dust.\" He came to the Messenger of Allah ﷺ while he was praying, to step on his neck. All at once they saw him going back on his heels and shielding himself with his hands. They said to him: \"What is wrong with you?\" He said: \"Between me and him is a trench of fire, and terror, and wings.\" The Messenger of Allah [ﷺ] said: \"If he had come near me, the angels would have torn him away limb by limb.\" [The narrator] said: And Allah revealed (I do not know whether this is in the hadith of Abu Hurayrah or not): {96:6}, to the end of the surah.",
+     "left_out_before": "explanations of 96:15 to 96:18, and other reports about Abu Jahl, and the explanation of 96:1 to 96:8, which is shown with those ayahs, except for what is named there as left out",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      439
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   },
+   "left_out": [
+    {
+     "what": "It was revealed when Abu Jahl boasted of how many supporters he had (at-Tirmidhi 3349, from Ibn 'Abbas)",
+     "why": "one scholar grades it weak",
+     "source": "Zubair Ali Zai on at-Tirmidhi 3349; at-Tirmidhi, Shakir and al-Albani call it sahih"
+    }
+   ]
+  },
+  {
+   "ayah": "96:10",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿أَرَأَيْتَ الَّذِي يَنْهَى عَبْدًا إِذَا صَلَّى﴾ نزلت في أبي جهل، لعنه الله، توعد النبي ﷺ على الصلاة عند البيت، فوعظه الله تعالى بالتي هي أحسن أولا فقال :﴿أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَى﴾ أي : فما ظنك إن كان هذا الذي تنهاه على الطريق المستقيمة في فعله، أو ﴿أَمَرَ بِالتَّقْوَى﴾ بقوله، وأنت تزجره وتتوعده على صلاته ؛ ولهذا قال :﴿أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى﴾ أي : أما علم هذا الناهي لهذا المهتدي أن الله يراه ويسمع كلامه، وسيجازيه على فعله أتم الجزاء.",
+     "english": "Then the Exalted said: {96:9} {96:10} It was revealed about Abu Jahl, may Allah curse him. He threatened the Prophet ﷺ for praying at the House. Allah, the Exalted, first admonished him in the best way, and said: {96:11} That is: what do you think, if this man whom you forbid is on the straight path in what he does, {96:12:0-24} by what he says, while you scold him and threaten him for his prayer? This is why He said: {96:14} That is: does this man who forbids the rightly guided one not know that Allah sees him and hears his words, and will repay him in full for what he does?",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:9",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   }
+  },
+  {
+   "ayah": "96:11",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿أَرَأَيْتَ الَّذِي يَنْهَى عَبْدًا إِذَا صَلَّى﴾ نزلت في أبي جهل، لعنه الله، توعد النبي ﷺ على الصلاة عند البيت، فوعظه الله تعالى بالتي هي أحسن أولا فقال :﴿أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَى﴾ أي : فما ظنك إن كان هذا الذي تنهاه على الطريق المستقيمة في فعله، أو ﴿أَمَرَ بِالتَّقْوَى﴾ بقوله، وأنت تزجره وتتوعده على صلاته ؛ ولهذا قال :﴿أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى﴾ أي : أما علم هذا الناهي لهذا المهتدي أن الله يراه ويسمع كلامه، وسيجازيه على فعله أتم الجزاء.",
+     "english": "Then the Exalted said: {96:9} {96:10} It was revealed about Abu Jahl, may Allah curse him. He threatened the Prophet ﷺ for praying at the House. Allah, the Exalted, first admonished him in the best way, and said: {96:11} That is: what do you think, if this man whom you forbid is on the straight path in what he does, {96:12:0-24} by what he says, while you scold him and threaten him for his prayer? This is why He said: {96:14} That is: does this man who forbids the rightly guided one not know that Allah sees him and hears his words, and will repay him in full for what he does?",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:9",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   }
+  },
+  {
+   "ayah": "96:12",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿أَرَأَيْتَ الَّذِي يَنْهَى عَبْدًا إِذَا صَلَّى﴾ نزلت في أبي جهل، لعنه الله، توعد النبي ﷺ على الصلاة عند البيت، فوعظه الله تعالى بالتي هي أحسن أولا فقال :﴿أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَى﴾ أي : فما ظنك إن كان هذا الذي تنهاه على الطريق المستقيمة في فعله، أو ﴿أَمَرَ بِالتَّقْوَى﴾ بقوله، وأنت تزجره وتتوعده على صلاته ؛ ولهذا قال :﴿أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى﴾ أي : أما علم هذا الناهي لهذا المهتدي أن الله يراه ويسمع كلامه، وسيجازيه على فعله أتم الجزاء.",
+     "english": "Then the Exalted said: {96:9} {96:10} It was revealed about Abu Jahl, may Allah curse him. He threatened the Prophet ﷺ for praying at the House. Allah, the Exalted, first admonished him in the best way, and said: {96:11} That is: what do you think, if this man whom you forbid is on the straight path in what he does, {96:12:0-24} by what he says, while you scold him and threaten him for his prayer? This is why He said: {96:14} That is: does this man who forbids the rightly guided one not know that Allah sees him and hears his words, and will repay him in full for what he does?",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:9",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   }
+  },
+  {
+   "ayah": "96:13",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿أَرَأَيْتَ الَّذِي يَنْهَى عَبْدًا إِذَا صَلَّى﴾ نزلت في أبي جهل، لعنه الله، توعد النبي ﷺ على الصلاة عند البيت، فوعظه الله تعالى بالتي هي أحسن أولا فقال :﴿أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَى﴾ أي : فما ظنك إن كان هذا الذي تنهاه على الطريق المستقيمة في فعله، أو ﴿أَمَرَ بِالتَّقْوَى﴾ بقوله، وأنت تزجره وتتوعده على صلاته ؛ ولهذا قال :﴿أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى﴾ أي : أما علم هذا الناهي لهذا المهتدي أن الله يراه ويسمع كلامه، وسيجازيه على فعله أتم الجزاء.",
+     "english": "Then the Exalted said: {96:9} {96:10} It was revealed about Abu Jahl, may Allah curse him. He threatened the Prophet ﷺ for praying at the House. Allah, the Exalted, first admonished him in the best way, and said: {96:11} That is: what do you think, if this man whom you forbid is on the straight path in what he does, {96:12:0-24} by what he says, while you scold him and threaten him for his prayer? This is why He said: {96:14} That is: does this man who forbids the rightly guided one not know that Allah sees him and hears his words, and will repay him in full for what he does?",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:9",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   },
+   "to_check": [
+    "Ibn Kathir says nothing about the words of 96:13 itself. This is his explanation of the ayahs around it."
+   ]
+  },
+  {
+   "ayah": "96:14",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿أَرَأَيْتَ الَّذِي يَنْهَى عَبْدًا إِذَا صَلَّى﴾ نزلت في أبي جهل، لعنه الله، توعد النبي ﷺ على الصلاة عند البيت، فوعظه الله تعالى بالتي هي أحسن أولا فقال :﴿أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَى﴾ أي : فما ظنك إن كان هذا الذي تنهاه على الطريق المستقيمة في فعله، أو ﴿أَمَرَ بِالتَّقْوَى﴾ بقوله، وأنت تزجره وتتوعده على صلاته ؛ ولهذا قال :﴿أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى﴾ أي : أما علم هذا الناهي لهذا المهتدي أن الله يراه ويسمع كلامه، وسيجازيه على فعله أتم الجزاء.",
+     "english": "Then the Exalted said: {96:9} {96:10} It was revealed about Abu Jahl, may Allah curse him. He threatened the Prophet ﷺ for praying at the House. Allah, the Exalted, first admonished him in the best way, and said: {96:11} That is: what do you think, if this man whom you forbid is on the straight path in what he does, {96:12:0-24} by what he says, while you scold him and threaten him for his prayer? This is why He said: {96:14} That is: does this man who forbids the rightly guided one not know that Allah sees him and hears his words, and will repay him in full for what he does?",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:9",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   }
+  },
+  {
+   "ayah": "96:15",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ تَعَالَى مُتَوَعِّدًا وَمُتَهَدِّدًا: ﴿كَلا لَئِنْ لَمْ يَنْتَهِ﴾ أَيْ: لَئِنْ لَمْ يَرْجِعْ عَمَّا هُوَ فِيهِ مِنَ الشِّقَاقِ وَالْعِنَادِ ﴿لَنَسْفَعَنْ بِالنَّاصِيَةِ﴾ أَيْ: لنَسمَنَّها سَوَادًا يَوْمَ الْقِيَامَةِ. ثُمَّ قَالَ: ﴿نَاصِيَةٍ كَاذِبَةٍ خَاطِئَةٍ﴾ يَعْنِي: نَاصِيَةَ أَبِي جَهْلٍ كَاذِبَةً فِي مَقَالِهَا خَاطِئَةً فِي فعَالها.",
+     "english": "Then the Exalted said, warning and threatening: {96:15:0-25}, that is, if he does not turn back from his opposition and stubbornness, {96:15:27-66}, that is, We will mark it with blackness on the Day of Resurrection. Then He said: {96:16} He means the forelock of Abu Jahl: lying in its words, sinning in its deeds.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   }
+  },
+  {
+   "ayah": "96:16",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ تَعَالَى مُتَوَعِّدًا وَمُتَهَدِّدًا: ﴿كَلا لَئِنْ لَمْ يَنْتَهِ﴾ أَيْ: لَئِنْ لَمْ يَرْجِعْ عَمَّا هُوَ فِيهِ مِنَ الشِّقَاقِ وَالْعِنَادِ ﴿لَنَسْفَعَنْ بِالنَّاصِيَةِ﴾ أَيْ: لنَسمَنَّها سَوَادًا يَوْمَ الْقِيَامَةِ. ثُمَّ قَالَ: ﴿نَاصِيَةٍ كَاذِبَةٍ خَاطِئَةٍ﴾ يَعْنِي: نَاصِيَةَ أَبِي جَهْلٍ كَاذِبَةً فِي مَقَالِهَا خَاطِئَةً فِي فعَالها.",
+     "english": "Then the Exalted said, warning and threatening: {96:15:0-25}, that is, if he does not turn back from his opposition and stubbornness, {96:15:27-66}, that is, We will mark it with blackness on the Day of Resurrection. Then He said: {96:16} He means the forelock of Abu Jahl: lying in its words, sinning in its deeds.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2797",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2797"
+      }
+     ],
+     "match": "The event behind Ibn Kathir's words, and the report quoted at 96:9."
+    }
+   }
+  },
+  {
+   "ayah": "96:17",
+   "passages": [
+    {
+     "arabic": "﴿فَلْيَدْعُ نَادِيَهُ﴾ أي : قومه وعشيرته، أي : ليدعهم يستنصر بهم.",
+     "english": "{96:17:0-32}: that is, his people and his clan; meaning, let him call them and seek help from them.",
+     "source_entry": "96:17",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "96:18",
+   "passages": [
+    {
+     "arabic": "﴿فَلْيَدْعُ نَادِيَهُ﴾ أَيْ: قَوْمَهُ وَعَشِيرَتَهُ، أَيْ: لِيَدَعُهُمْ يَسْتَنْصِرُ بِهِمْ، ﴿سَنَدْعُ الزَّبَانِيَةَ﴾ وَهُمْ مَلَائِكَةُ الْعَذَابِ، حَتَّى يَعْلَمَ مَنْ يغلبُ: أحزبُنا أَوْ حِزْبُهُ.",
+     "english": "{96:17} That is, his people and his clan: let him call them and seek their help. {96:18} They are the angels of punishment. So he will know who wins, Our party or his.",
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    },
+    {
+     "arabic": "قَالَ أَبُو جَهْلٍ: لَئِنْ رَأَيْتُ مُحَمَّدًا يُصَلِّي عِنْدَ الْكَعْبَةِ لَأَطَأَنَّ عَلَى عُنُقه. فبَلغَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: \"لَئِنْ فَعَلَهُ لَأَخَذَتْهُ الْمَلَائِكَةُ\".",
+     "english": "[Ibn 'Abbas said:] Abu Jahl said: \"If I see Muhammad praying at the Ka'bah, I will step on his neck.\" This reached the Prophet ﷺ, and he said: \"If he does it, the angels will take him.\"",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "96:6",
+     "volume": 8,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4958",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4958"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ayah": "96:19",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿كَلا لا تُطِعْهُ﴾ يعني : يا محمد، لا تطعه فيما ينهاك عنه من المداومة على العبادة وكثرتها، وصلِّ حيث شئت ولا تباله ؛ فإن الله حافظك وناصرك، وهو يعصمك من الناس، ﴿وَاسْجُدْ وَاقْتَرِبْ﴾",
+     "english": "His saying: {96:19:0-20} That is: O Muhammad, do not obey him when he forbids you to keep up your worship and to do much of it. Pray wherever you wish and do not mind him, for Allah is your protector and your helper, and He keeps you safe from the people. {96:19:21-60}",
+     "source_entry": "96:19",
+     "volume": 8,
+     "pages": [
+      439
+     ]
+    },
+    {
+     "arabic": "عن أبي هريرة : أن رسول الله ﷺ قال :\" أقرب ما يكون العبد من ربه وهو ساجد، فأكثروا الدعاء \" . وتقدم أيضًا : أن رسول الله ﷺ كان يسجد في :﴿إِذَا السَّمَاءُ انْشَقَّتْ﴾ و ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾",
+     "english": "From Abu Hurayrah: The Messenger of Allah ﷺ said: \"The servant is closest to his Lord while he is prostrating, so supplicate much.\" It also came before that the Messenger of Allah ﷺ used to prostrate in {84:1} and {96:1}",
+     "left_out_before": "the names of the collector and the narrators",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "96:19",
+     "volume": 8,
+     "pages": [
+      440
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "482",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 482"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "578a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 578a"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

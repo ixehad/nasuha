@@ -1,6 +1,6 @@
 # content-src
 
-Everything in this folder goes into the app through `tools/build_content.py`, unchanged. Read `CONTENT-POLICY.md` before adding anything.
+Everything in this folder goes into the app through `tools/build_content.py`, unchanged, apart from the marked AI translation in `ibn-kathir-en/`. Read `CONTENT-POLICY.md` before adding anything.
 
 | Path | Contents | Source |
 |---|---|---|
@@ -10,6 +10,7 @@ Everything in this folder goes into the app through `tools/build_content.py`, un
 | `sets/*.yaml` | Curated ayah sets, one per file | Written by hand |
 | `sample/*.yaml` | Sample sets. First line: `# SAMPLE – replace from source` | Written by hand |
 | `tafsir/*.yaml` | Tafsir Ibn Kathir and Tafsir as-Sa'di excerpts | Written by hand |
+| `ibn-kathir-en/` | Tafsir Ibn Kathir with an English translation made by AI, shown with a label. See its README. | [tafsir-ibn-kathir-english-json](https://github.com/ixehad/tafsir-ibn-kathir-english-json) |
 | `topic_order.yaml` | `{topic: [set ids]}`: the reading order within each topic | Written by hand |
 
 Sets not listed in `topic_order.yaml` follow in mushaf order.
@@ -63,4 +64,5 @@ tafsir_refs: [ { book: "Al-Mukhtasar fi Tafsir", ayah: "93:3" } ]
 - a set has no context ayahs
 - an age or period is not marked `approx: true`
 - a revelation order differs from the list in use
+- a file in `ibn-kathir-en/` does not match its checksum, or Saheeh International has changed since its places were counted
 - a sample file is missing its first-line marker, or `--release` is used while samples are present

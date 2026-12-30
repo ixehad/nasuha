@@ -1,0 +1,1346 @@
+{
+ "surah": 52,
+ "ayahs": [
+  {
+   "ayah": "52:1",
+   "passages": [
+    {
+     "arabic": "يُقْسِمُ تَعَالَى بِمَخْلُوقَاتِهِ الدَّالَةِ عَلَى قُدْرَتِهِ الْعَظِيمَةِ: أَنَّ عَذَابَهُ وَاقِعٌ بِأَعْدَائِهِ، وَأَنَّهُ لَا دَافِعَ لَهُ عَنْهُمْ. فَالطُّورُ هُوَ: الْجَبَلُ الَّذِي يَكُونُ فِيهِ أَشْجَارٌ، مِثْلَ الَّذِي كَلَّمَ اللَّهُ عَلَيْهِ مُوسَى، وَأُرْسِلَ مِنْهُ عِيسَى، وَمَا لَمْ يَكُنْ فِيهِ شَجَرٌ لَا يُسَمَّى طُورًا، إِنَّمَا يُقَالُ لَهُ: جَبَلٌ.",
+     "english": "[On {52:1}:] The Exalted swears by those of His creations that point to His mighty power, that His punishment will fall upon His enemies and that no one can drive it away from them. \"At-Tur\" [the word behind {52:1:3-12}] is a mountain on which there are trees, like the one on which Allah spoke to Musa, and from which He sent 'Isa. One that has no trees is not called \"tur\". It is only called \"jabal\" [mountain].",
+     "source_entry": "52:15",
+     "volume": 7,
+     "pages": [
+      427
+     ]
+    },
+    {
+     "arabic": "سَمِعْتُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقْرَأُ فِي الْمَغْرِبِ بِالطُّورِ",
+     "english": "[Jubayr ibn Mut'im said:] I heard the Prophet ﷺ recite at-Tur in the sunset prayer.",
+     "left_out_before": "from the opening of the surah: the names of the narrators from Imam Malik",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "52:1",
+     "volume": 7,
+     "pages": [
+      427,
+      428
+     ]
+    },
+    {
+     "arabic": "عَنْ أُمِّ سَلَمَةَ قَالَتْ: شَكَوْتُ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنِّي أَشْتَكِي، فَقَالَ: \"طُوفي مِنْ وَرَاءِ النَّاسِ وَأَنْتِ رَاكِبَةٌ\"، فَطُفْتُ، وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي إِلَى جَنْبِ الْبَيْتِ يَقْرَأُ بِالطُّورِ وَكِتَابٍ مَسْطُورٍ",
+     "english": "From Umm Salamah, who said: I told the Messenger of Allah ﷺ that I was ill. He said: \"Go around [the Ka'bah] behind the people, while you are riding.\" So I went around it, while the Messenger of Allah ﷺ was praying at the side of the House, reciting {52:1} {52:2}.",
+     "left_out_before": "the rest of the sentence, on the beauty of the Prophet's ﷺ voice or recitation, and the names of the narrators from al-Bukhari",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "52:1",
+     "volume": 7,
+     "pages": [
+      427
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "765",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 765"
+      }
+     ],
+     "match": "The same hadith, from Jubayr ibn Mut'im."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "464",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 464"
+      }
+     ],
+     "match": "The same hadith, from Umm Salamah."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"I have not heard anyone with a more beautiful voice, or recitation, than his\" (Jubayr ibn Mut'im, at the end of his report on at-Tur)",
+     "why": "not left out for weakness: al-Bukhari 765 does not have these words, and they were not looked up elsewhere",
+     "source": "Ibn Kathir, same passage"
+    }
+   ],
+   "to_check": [
+    "Here Ibn Kathir says that 'Isa was sent from such a mountain. At 95:1 he quotes some scholars who say that Allah sent 'Isa in Jerusalem. The printed page should be checked for \"وأرسل منه عيسى\"."
+   ]
+  },
+  {
+   "ayah": "52:2",
+   "passages": [
+    {
+     "arabic": "﴿وَكِتَابٍ مَّسْطُورٍ﴾ قيل : هو اللوح المحفوظ. وقيل : الكتب المنزلة المكتوبة التي تقرأ على الناس جهارا ؛ ولهذا قال :﴿فِي رَقٍّ مَنْشُورٍ",
+     "english": "{52:2}: it is said that this is the Preserved Tablet. It is also said that it means the books sent down and written, which are read to people aloud. That is why He said: {52:3}.",
+     "source_entry": "52:2",
+     "volume": 7,
+     "pages": [
+      427
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:3",
+   "passages": [
+    {
+     "arabic": "﴿وَكِتَابٍ مَّسْطُورٍ﴾ قيل : هو اللوح المحفوظ. وقيل : الكتب المنزلة المكتوبة التي تقرأ على الناس جهارا ؛ ولهذا قال :﴿فِي رَقٍّ مَنْشُورٍ",
+     "english": "{52:2}: it is said that this is the Preserved Tablet. It is also said that it means the books sent down and written, which are read to people aloud. That is why He said: {52:3}. [Ibn Kathir says nothing more about this ayah.]",
+     "source_entry": "52:2",
+     "volume": 7,
+     "pages": [
+      427
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:4",
+   "passages": [
+    {
+     "arabic": "ثبت في الصحيحين أن رسول الله ﷺ قال في حديث الإسراء - بعد مجاوزته إلى السماء السابعة - :\" ثم رفع بي إلى البيت المعمور، وإذا هو يدخله في كل يوم سبعون ألفا لا يعودون إليه آخر ما عليهم \" يعني : يتعبدون فيه ويطوفون، كما يطوف أهل الأرض بكعبتهم كذلك ذاك البيت، هو كعبة أهل السماء السابعة ؛ ولهذا وجد إبراهيم الخليل، عليه السلام، مسندا ظهره إلى البيت المعمور ؛ لأنه باني الكعبة الأرضية، والجزاء من جنس العمل، وهو بحيال الكعبة",
+     "english": "[On {52:4}:] It is established in the two Sahihs that the Messenger of Allah ﷺ said in the hadith of the Night Journey, after he had passed on to the seventh heaven: \"Then I was taken up to the Frequented House. Every day seventy thousand enter it, and they never return to it: that is the last time for them.\" He means: they worship in it and walk around it, as the people of the earth walk around their Ka'bah. In the same way, that House is the Ka'bah of the people of the seventh heaven. That is why he found Ibrahim al-Khalil, peace be upon him, leaning his back against the Frequented House. For he is the builder of the Ka'bah on earth, and the reward is of the same kind as the deed. The Frequented House is in line with the Ka'bah.",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "52:4",
+     "volume": 7,
+     "pages": [
+      427,
+      428
+     ]
+    },
+    {
+     "arabic": "أن رجلا قال لعلي : ما البيت المعمور ؟ قال : بيت في السماء يقال له :\" الضُّراح \" وهو بحيال الكعبة من فوقها، حرمته في السماء كحرمة البيت في الأرض، يصلي فيه كل يوم سبعون ألفا من الملائكة، لا يعودون فيه أبدا",
+     "english": "A man said to 'Ali: \"What is the Frequented House?\" He said: \"A house in heaven that is called ad-Durah. It is in line with the Ka'bah, above it. Its sacredness in heaven is like the sacredness of the House on earth. Every day seventy thousand angels pray in it, and they never return to it.\"",
+     "left_out_before": "what Ibn Kathir says about a house in every heaven, a hadith from Abu Hurayrah, and the names of the narrators from Ibn Jarir",
+     "source_entry": "52:4",
+     "volume": 7,
+     "pages": [
+      428
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "3207",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 3207"
+      }
+     ],
+     "match": "From Malik ibn Sa'sa'ah, with small differences in wording: \"This is the Frequented House. Every day seventy thousand angels pray in it. When they leave, they do not return to it: that is the last time for them.\""
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "162a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 162a"
+      }
+     ],
+     "match": "From Anas: the Prophet ﷺ found Ibrahim leaning his back against the Frequented House, and seventy thousand angels enter it every day and do not return to it."
+    }
+   },
+   "left_out": [
+    {
+     "what": "A river in the fourth heaven into which Jibril dips himself every day, and an angel made from each drop (Abu Hurayrah)",
+     "why": "Ibn Kathir calls it very strange and says that al-Jawzajani, al-'Uqayli and al-Hakim rejected it; al-Hakim said that it has no basis",
+     "source": "Ibn Abi Hatim, quoted by Ibn Kathir"
+    },
+    {
+     "what": "\"It is a mosque in heaven in line with the Ka'bah. If it fell, it would fall upon it\" (Qatadah: \"It was mentioned to us that the Messenger of Allah ﷺ said\")",
+     "why": "no Companion is named, and no named scholar's grade was looked up",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "That there is a house in every heaven, and that the one in the lowest heaven is called Bayt al-'Izzah",
+     "why": "Ibn Kathir gives no source for it here",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "That the House is opposite the Throne (told from Ibn 'Abbas, and the like of it from 'Ikrimah, Mujahid, ar-Rabi' ibn Anas, as-Suddi and others), and that the angels who frequent it are of the tribe of Iblis (ad-Dahhak)",
+     "why": "Ibn Kathir gives the words of the first only through a chain to Ibn 'Abbas that is not used, and then says that the others said the like, without their words. It is a detail of the unseen with no report from the Prophet ﷺ. The second is also a detail of the unseen with no chain, which Ibn Kathir only calls a claim",
+     "source": "Ibn Kathir, same passage"
+    }
+   ],
+   "to_check": [
+    "'Ali's words come through Khalid ibn 'Ar'arah; Ibn Kathir names two more chains to 'Ali. Al-Albani is reported to call Khalid little known, and to say that the words \"in line with the Ka'bah\" are established through all the chains together (Silsilah Sahihah 1/859, search summary, page not opened)."
+   ]
+  },
+  {
+   "ayah": "52:5",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَالسَّقْفِ الْمَرْفُوعِ﴾ : قال سفيان الثوري، وشعبة، وأبو الأحوص، عن سِمَاك، عن خالد بن عَرْعَرَة، عن علي :﴿وَالسَّقْفِ الْمَرْفُوعِ﴾ يعني : السماء، قال سفيان : ثم تلا ﴿وَجَعَلْنَا السَّمَاءَ سَقْفًا مَحْفُوظًا وَهُمْ عَنْ آيَاتِهَا مُعْرِضُونَ﴾ [الأنبياء: ٣٢]. وكذا قال مجاهد، وقتادة، والسدي، وابن جُرَيْج، وابن زيد، واختاره ابن جرير. وقال الربيع بن أنس : هو العرش يعني : أنه سقف لجميع المخلوقات، وله اتجاه، وهو يُراد مع غيره كما قاله الجمهور.",
+     "english": "His saying: {52:5}: Sufyan ath-Thawri, Shu'bah and Abu al-Ahwas said, from Simak, from Khalid ibn 'Ar'arah, from 'Ali: {52:5}: he means the sky. Sufyan said: Then he recited {21:32:0-83}. Mujahid, Qatadah, as-Suddi, Ibn Jurayj and Ibn Zayd said the same, and Ibn Jarir chose it. Ar-Rabi' ibn Anas said: It is the Throne. He means that it is a ceiling for all created things. [Ibn Kathir says:] There is something to be said for this view. It is meant along with something else [the sky], as most scholars said.",
+     "source_entry": "52:5",
+     "volume": 7,
+     "pages": [
+      429
+     ]
+    }
+   ],
+   "to_check": [
+    "\"وهو يراد مع غيره كما قاله الجمهور\": it is not certain what \"as most of them said\" goes with, since those named before say that the roof is the sky. A reader of Arabic should check it."
+   ]
+  },
+  {
+   "ayah": "52:6",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَالْبَحْرِ الْمَسْجُورِ﴾ : قال الربيع بن أنس : هو الماء الذي تحت العرش، الذي ينزل [ الله ] منه المطر الذي يحيى به الأجساد في قبورها يوم معادها. وقال الجمهور : هو هذا البحر. واختلف في معنى قوله :﴿المسجور﴾، فقال بعضهم : المراد أنه يوقد يوم القيامة نارا كقوله :﴿وَإِذَا الْبِحَارُ سُجِّرَتْ﴾ [التكوير: ٦] أي : أضرمت فتصير نارا تتأجج، محيطة بأهل الموقف. رواه سعيد بن المسيب، عن علي بن أبي طالب، ورُوي عن ابن عباس. وبه يقول سعيد بن جبير، ومجاهد، وعبد الله بن عبيد بن عُمير وغيرهم. وقال العلاء بن بدر : إنما سمي البحر المسجور لأنه لا يُشرب منه ماء، ولا يسقى به زرع، وكذلك البحار يوم القيامة. كذا رواه عنه ابن أبي حاتم. وعن سعيد بن جُبير :﴿وَالْبَحْرِ الْمَسْجُورِ﴾ يعني : المرسل. وقال قتادة :﴿[ وَالْبَحْرِ ] الْمَسْجُورِ﴾ المملوء. واختاره ابن جرير ووجهه بأنه ليس موقدا اليوم فهو مملوء. وقيل : المراد به الفارغ، قال الأصمعي عن أبي عمرو بن العلاء، عن ذي الرمة، عن ابن عباس في قوله :﴿وَالْبَحْرِ الْمَسْجُورِ﴾ قال : الفارغ ؛ خرجت أمة تستسقي فرجعت فقالت :\" إن الحوض مسجور \"، تعني : فارغا. رواه ابن مردويه في مسانيد الشعراء. وقيل : المراد بالمسجور : الممنوع المكفوف عن الأرض ؛ لئلا يغمرها فيغرق أهلها. قاله علي بن أبي طلحة عن ابن عباس، وبه يقول السدي وغيره",
+     "english": "His saying: {52:6:0-28}: ar-Rabi' ibn Anas said: It is the water under the Throne, from which Allah sends down the rain that gives life to the bodies in their graves on the day they are raised. Most scholars said: It is this sea [that we know]. They differed on the meaning of His saying {52:6|~المسجور} [the word behind {52:6:17-28}]. Some of them said: What is meant is that it will be kindled as fire on the Day of Resurrection, like His saying: {81:6}. That is, they will be kindled and become a blazing fire that surrounds the people at the place of standing. Sa'id ibn al-Musayyab reported this from 'Ali ibn Abi Talib, and it is reported from Ibn 'Abbas. Sa'id ibn Jubayr, Mujahid, 'Abdullah ibn 'Ubayd ibn 'Umayr and others hold it. Al-'Ala' ibn Badr said: It was called {52:6|~المسجور} only because no water is drunk from it and no crops are watered with it. The seas will be like that on the Day of Resurrection. Ibn Abi Hatim reported it from him in this way. From Sa'id ibn Jubayr: {52:6|~المسجور}: he means the one that is let loose. Qatadah said: {52:6|~المسجور}: the full one. Ibn Jarir chose this, and his reason was that it is not kindled today, so it is full. It is also said that what is meant is the empty one. Al-Asma'i said, from Abu 'Amr ibn al-'Ala', from Dhu ar-Rummah, from Ibn 'Abbas, on His saying {52:6|~والبحر} {52:6|~المسجور}: he said: the empty one. A slave girl went out to bring water, and came back and said: \"The trough is masjur,\" meaning that it was empty. Ibn Mardawayh reported it in \"Musnads of the Poets.\" It is also said that what is meant by {52:6|~المسجور} is the one that is stopped and held back from the land, so that it does not cover it and drown its people. 'Ali ibn Abi Talhah said this from Ibn 'Abbas, and as-Suddi and others hold it.",
+     "source_entry": "52:6",
+     "volume": 7,
+     "pages": [
+      429
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"There is no night in which the sea does not rise three times, asking Allah's leave to burst out over them, and Allah, Mighty and Majestic, holds it back\" ('Umar), which Ibn Kathir gives as a support for the last view",
+     "why": "one narrator is not named, as Ibn Kathir himself says",
+     "source": "Imam Ahmad and al-Isma'ili, quoted by Ibn Kathir"
+    }
+   ]
+  },
+  {
+   "ayah": "52:7",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿إِنَّ عَذَابَ رَبِّكَ لَوَاقِعٌ﴾ : هذا هو المقسم عليه، أي : الواقع بالكافرين، كما قال في الآية الأخرى :﴿مَا لَهُ مِنْ دَافِعٍ﴾",
+     "english": "His saying: {52:7:0-46}: this is what the oath is sworn for. That is, it will fall upon the disbelievers, as He said in the other ayah: {52:8:0-27}.",
+     "source_entry": "52:7",
+     "volume": 7,
+     "pages": [
+      430
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:8",
+   "passages": [
+    {
+     "arabic": "أي : ليس له دافع يدفعه عنهم إذا أراد الله بهم ذلك.",
+     "english": "[{52:8:0-27}:] that is, there is no one to drive it away from them, when Allah wills it for them.",
+     "source_entry": "52:8",
+     "volume": 7,
+     "pages": [
+      430
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "'Umar stopped to listen to a man reciting these ayahs at night, and was ill for a month (Ja'far ibn Zayd al-'Abdi)",
+     "why": "a report about 'Umar for which no named scholar's grade was looked up",
+     "source": "Ibn Abi ad-Dunya, quoted by Ibn Kathir"
+    },
+    {
+     "what": "'Umar recited this ayah and was visited as a sick man for twenty days (al-Hasan)",
+     "why": "a report about 'Umar for which no named scholar's grade was looked up",
+     "source": "Abu 'Ubayd, quoted by Ibn Kathir"
+    }
+   ]
+  },
+  {
+   "ayah": "52:9",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿يَوْمَ تَمُورُ السَّمَاءُ مَوْرًا﴾ : قال ابن عباس وقتادة : تتحرك تحريكا. وعن ابن عباس : هو تشققها، وقال مجاهد : تدور دورا. وقال الضحاك : استدارتها وتحريكها لأمر الله، وموج بعضها في بعض. وهذا اختيار ابن جرير أنه التحرك في استدارة.",
+     "english": "His saying: {52:9}: Ibn 'Abbas and Qatadah said: It will move with a strong movement. From Ibn 'Abbas also: it is its splitting apart. Mujahid said: It will turn round and round. Ad-Dahhak said: It is its turning and moving by the command of Allah, with its parts surging into one another. This is what Ibn Jarir chose: that it is moving while turning.",
+     "source_entry": "52:9",
+     "volume": 7,
+     "pages": [
+      430
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:10",
+   "passages": [
+    {
+     "arabic": "﴿وَتَسِيرُ الْجِبَالُ سَيْرًا﴾ أي : تذهب فتصير هباء منبثا، وتنسف نسفا.",
+     "english": "{52:10:0-41}: that is, they will go away and become scattered dust, and they will be blown away completely.",
+     "source_entry": "52:10",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:11",
+   "passages": [
+    {
+     "arabic": "﴿فَوَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ﴾ أي : ويل لهم ذلك اليوم من عذاب الله ونكاله بهم، وعقابه لهم.",
+     "english": "{52:11:0-34}: that is, woe to them on that Day from the punishment of Allah, from His making an example of them, and from His penalty on them.",
+     "source_entry": "52:11",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:12",
+   "passages": [
+    {
+     "arabic": "﴿الَّذِينَ هُمْ فِي خَوْضٍ يَلْعَبُونَ﴾ أي : هم في الدنيا يخوضون في الباطل، ويتخذون دينهم هزوا ولعبا.",
+     "english": "{52:12:0-47}: that is, in this world they plunge into falsehood, and take their religion as mockery and play.",
+     "source_entry": "52:12",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:13",
+   "passages": [
+    {
+     "arabic": "﴿يَوْمَ يُدَعُّونَ﴾ أي : يدفعون ويساقون، ﴿إِلَى نَارِ جَهَنَّمَ دَعًّا﴾ : وقال مجاهد، والشعبي، ومحمد بن كعب، والضحاك، والسدي، والثوري : يدفعون فيها دفعا.",
+     "english": "{52:13:0-23}: that is, they are pushed and driven {52:13:24-71}. Mujahid, ash-Sha'bi, Muhammad ibn Ka'b, ad-Dahhak, as-Suddi and ath-Thawri said: They will be pushed into it with a hard push.",
+     "source_entry": "52:13",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:14",
+   "passages": [
+    {
+     "arabic": "﴿هَذِهِ النَّارُ الَّتِي كُنْتُمْ بِهَا تُكَذِّبُونَ﴾ أي : تقول لهم الزبانية ذلك تقريعا وتوبيخا.",
+     "english": "{52:14:0-40}\": that is, the Zabaniyah [the angels of Hell] say this to them, to rebuke and shame them.",
+     "source_entry": "52:14",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:15",
+   "passages": [
+    {
+     "arabic": "﴿هَذِهِ النَّارُ الَّتِي كُنْتُمْ بِهَا تُكَذِّبُونَ﴾ أَيْ: تَقُولُ لَهُمُ الزَّبَانِيَةُ ذَلِكَ تَقْرِيعًا وَتَوْبِيخًا. ﴿أَفَسِحْرٌ هَذَا أَمْ أَنْتُمْ لَا تُبْصِرُونَ اصْلَوْهَا﴾ أَيِ: ادْخُلُوهَا دُخُولَ مَنْ تَغْمُرُهُ مِنْ جَمِيعِ جِهَاتِهِ",
+     "english": "{52:14:0-40}\": that is, the Zabaniyah [the angels of Hell] say this to them, to rebuke and shame them. {52:15} {52:16:0-23}: that is, enter it as one whom it covers from every side.",
+     "source_entry": "52:17",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:16",
+   "passages": [
+    {
+     "arabic": "﴿أَفَسِحْرٌ هَذَا أَمْ أَنْتُمْ لَا تُبْصِرُونَ اصْلَوْهَا﴾ أَيِ: ادْخُلُوهَا دُخُولَ مَنْ تَغْمُرُهُ مِنْ جَمِيعِ جِهَاتِهِ ﴿فَاصْبِرُوا أَوْ لَا تَصْبِرُوا سَوَاءٌ عَلَيْكُمْ﴾ أَيْ: سَوَاءٌ صَبَرْتُمْ عَلَى عَذَابِهَا وَنَكَالِهَا أَمْ لَمْ تَصْبِرُوا، لَا مَحِيدَ لَكُمْ عَنْهَا وَلَا خَلَاصَ لَكُمْ مِنْهَا ، ﴿إِنَّمَا تُجْزَوْنَ مَا كُنْتُمْ تَعْمَلُونَ﴾ أَيْ: وَلَا يَظْلِمُ اللَّهُ أَحَدًا، بَلْ يُجَازِي كُلًّا بِعَمَلِهِ.",
+     "english": "{52:15} {52:16:0-23}: that is, enter it as one whom it covers from every side. {52:16:25-82}: that is, whether you are patient with its punishment and torment or not, there is no way out of it for you and no rescue from it. {52:16:84-140}: that is, Allah does not wrong anyone. Rather, He repays each one for what he did.",
+     "source_entry": "52:17",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:17",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَنْ حَالِ السُّعَدَاءِ فَقَالَ: ﴿إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَنَعِيمٍ﴾، وَذَلِكَ بِضِدِّ مَا أُولَئِكَ فِيهِ مِنَ الْعَذَابِ وَالنَّكَالِ.",
+     "english": "The Exalted tells of the state of the happy ones, and says: {52:17:0-53}. This is the opposite of the punishment and torment that the others are in.",
+     "source_entry": "52:17",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:18",
+   "passages": [
+    {
+     "arabic": "﴿فَاكِهِينَ بِمَا آتَاهُمْ رَبُّهُمْ﴾ أَيْ: يَتَفَكَّهُونَ بِمَا آتَاهُمُ اللَّهُ مِنَ النَّعِيمِ، مِنْ أَصْنَافِ الْمَلَاذِّ، مِنْ مَآكِلَ وَمَشَارِبَ وَمَلَابِسَ وَمَسَاكِنَ وَمَرَاكِبَ وَغَيْرِ ذَلِكَ، ﴿وَوَقَاهُمْ رَبُّهُمْ عَذَابَ الْجَحِيمِ﴾ أَيْ: وَقَدْ نَجَّاهُمْ مِنْ عَذَابِ النَّارِ، وَتِلْكَ نِعْمَةٌ مُسْتَقِلِّةٌ بِذَاتِهَا عَلَى حِدَتِهَا مَعَ مَا أُضِيفَ إِلَيْهَا مِنْ دُخُولِ الْجَنَّةِ، الَّتِي فِيهَا مِنَ السُّرُورِ مَا لَا عَيْنٌ رَأَتْ، وَلَا أُذُنٌ سَمِعَتْ، وَلَا خطر عَلَى قَلْبِ بَشَرٍ.",
+     "english": "{52:18:0-39}: that is, they take delight in the bliss that Allah has given them, in all kinds of pleasures: food, drink, clothing, homes, mounts and other things. {52:18:41-102}: that is, He has saved them from the punishment of the Fire. That is a blessing complete in itself. To it is added their entering Paradise, in which there is joy that no eye has seen, no ear has heard, and that has not come to the heart of any human being.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "52:17",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "2824a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 2824a"
+      }
+     ],
+     "match": "From Abu Hurayrah. Ibn Kathir uses the words without saying that they are from a hadith. In it Allah says: \"I have prepared for My righteous servants what no eye has seen, no ear has heard, and what has not come to the heart of any human being.\""
+    }
+   }
+  },
+  {
+   "ayah": "52:19",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿كُلُوا وَاشْرَبُوا هَنِيئًا بِمَا كُنْتُمْ تَعْمَلُونَ﴾، كَقَوْلِهِ: ﴿كُلُوا وَاشْرَبُوا هَنِيئًا بِمَا أَسْلَفْتُمْ فِي الأيَّامِ الْخَالِيَةِ﴾ [الْحَاقَّةِ: ٢٤]. أَيْ هَذَا بِذَاكَ، تَفَضُّلًا مِنْهُ وَإِحْسَانًا.",
+     "english": "His saying: {52:19:0-76}\" is like His saying: {69:24:0-92}\" That is, this is for that, as a favor from Him and a kindness.",
+     "source_entry": "52:17",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:20",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿مُتَّكِئِينَ عَلَى سُرُرٍ مَصْفُوفَةٍ﴾ قَالَ الثَّوْرِيُّ، عَنْ حُصَيْنٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ: السُّرُرُ فِي الْحِجَالِ.",
+     "english": "His saying: {52:20:0-42}: ath-Thawri said, from Husayn, from Mujahid, from Ibn 'Abbas: The thrones are in curtained tents.",
+     "source_entry": "52:17",
+     "volume": 7,
+     "pages": [
+      431
+     ]
+    },
+    {
+     "arabic": "ومعنى ﴿مصفوفة﴾ أي : وجوه بعضهم إلى بعض، كقوله :﴿عَلَى سُرُرٍ مُتَقَابِلِينَ﴾ [الصافات: ٤٤]. ﴿وَزَوَّجْنَاهُمْ بِحُورٍ عِينٍ﴾ أي : وجعلناهم قرينات صالحات، وزوجات حسانا من الحور العين. وقال مجاهد :﴿وزوجناهم﴾ : أنكحناهم بحور عين، وقد تقدم وصفهن في غير موضع بما أغنى عن إعادته.",
+     "english": "The meaning of {52:20|~مصفوفة} [the word behind {52:20:34-42}] is that their faces are toward one another, like His saying: {37:44:0-29}. {52:20:44-109}: that is, We have given them good companions and beautiful wives from al-hur al-'in [the words behind {52:20:70-109}]. Mujahid said: {52:20|~وزوجناهم}: We have married them to al-hur al-'in. They have been described before in more than one place, so there is no need to repeat it here.",
+     "left_out_before": "two reports on how long a man will recline in Paradise",
+     "source_entry": "52:20",
+     "volume": 7,
+     "pages": [
+      432
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"A man will recline for as long as forty years without moving from it or tiring of it\" (al-Haytham ibn Malik at-Ta'i, from the Prophet ﷺ)",
+     "why": "the Companion is missing from the chain, and no named scholar's grade was looked up",
+     "source": "Ibn Abi Hatim, quoted by Ibn Kathir"
+    },
+    {
+     "what": "That a man will recline in Paradise for seventy years, and then wives whom he had not seen will speak to him (Thabit: \"It has reached us\")",
+     "why": "it gives details of the unseen and names no source",
+     "source": "Ibn Abi Hatim, quoted by Ibn Kathir"
+    }
+   ]
+  },
+  {
+   "ayah": "52:21",
+   "passages": [
+    {
+     "arabic": "يُخْبِرُ تَعَالَى عَنْ فَضْلِهِ وَكَرَمِهِ، وَامْتِنَانِهِ وَلُطْفِهِ بِخَلْقِهِ وَإِحْسَانِهِ: أَنَّ الْمُؤْمِنِينَ إِذَا اتَّبَعَتْهُمْ ذُرِّيَّاتُهُمْ فِي الْإِيمَانِ يُلحقهم بِآبَائِهِمْ فِي الْمَنْزِلَةِ وَإِنْ لَمْ يَبْلُغُوا عَمَلَهُمْ، لِتَقَرَّ أَعْيُنُ الْآبَاءِ بِالْأَبْنَاءِ عِنْدَهُمْ فِي مَنَازِلِهِمْ، فَيَجْمَعُ بَيْنَهُمْ عَلَى أَحْسَنِ الْوُجُوهِ، بِأَنْ يَرْفَعَ النَّاقِصَ الْعَمَلِ، بِكَامِلِ الْعَمَلِ، وَلَا يَنْقُصَ ذَلِكَ مِنْ عَمَلِهِ وَمَنْزِلَتِهِ، لِلتَّسَاوِي بَيْنَهُ وَبَيْنَ ذَاكَ؛ وَلِهَذَا قَالَ: ﴿أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ وَمَا أَلَتْنَاهُمْ مِنْ عَمَلِهِمْ مِنْ شَيْءٍ﴾ قَالَ الثَّوْرِيُّ، عَنْ عَمْرِو بْنِ مُرَّة، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ قَالَ: إِنَّ اللَّهَ لَيَرْفَعُ ذُرِّيَّةَ الْمُؤْمِنِ فِي دَرَجَتِهِ، وَإِنْ كَانُوا دُونَهُ فِي الْعَمَلِ، لِتَقَرَّ بِهِمْ عَيْنُهُ ثُمَّ قَرَأَ: ﴿وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُمْ بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ وَمَا أَلَتْنَاهُمْ مِنْ عَمَلِهِمْ مِنْ شَيْءٍ﴾ رَوَاهُ ابْنُ جَرِيرٍ وَابْنُ أَبِي حَاتِمٍ مِنْ حَدِيثِ سُفْيَانَ الثَّوْرِيِّ، بِهِ.",
+     "english": "[On {52:21:0-67}:] The Exalted tells of His favor and generosity, and of His grace, gentleness and kindness to His creation. When the offspring of the believers follow them in faith, He joins them to their fathers in rank, even if they did not reach their deeds, so that the fathers may be comforted by having their children with them in their homes. He brings them together in the best way: He raises the one whose deeds are fewer to the one whose deeds are complete, and takes nothing from the deeds or the rank of that one, so that the two become equal. That is why He said: {52:21:70-167}. Ath-Thawri said, from 'Amr ibn Murrah, from Sa'id ibn Jubayr, from Ibn 'Abbas, who said: Allah raises the offspring of the believer to his rank, even if they were below him in deeds, so that he may be comforted by them. Then he recited: {52:21:0-167}. Ibn Jarir and Ibn Abi Hatim reported it from the hadith of Sufyan ath-Thawri.",
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      432
+     ]
+    },
+    {
+     "arabic": "هُمْ ذُرِّيَّةُ الْمُؤْمِنِ، يَمُوتُونَ عَلَى الْإِيمَانِ: فَإِنْ كَانَتْ مَنَازِلُ آبَائِهِمْ، أَرْفَعَ مِنْ مَنَازِلِهِمْ أُلْحِقُوا بِآبَائِهِمْ، وَلَمْ يَنْقُصُوا مِنْ أَعْمَالِهِمُ الَّتِي عَمِلُوا شَيْئًا.",
+     "english": "[Ibn 'Abbas also said:] They are the offspring of the believer who die upon faith. If the homes of their fathers are higher than their homes, they are joined to their fathers, and nothing is taken away from the deeds that they did.",
+     "left_out_before": "other chains for the same report, one of them back to the Prophet ﷺ, and the names of the narrators from Ibn Abi Hatim",
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      433
+     ]
+    },
+    {
+     "arabic": "وَهَكَذَا يَقُولُ الشَّعْبِيُّ، وَسَعِيدُ بْنُ جُبَيْرٍ، وَإِبْرَاهِيمُ، وقَتَادَةُ، وَأَبُو صَالِحٍ، وَالرَّبِيعُ بْنُ أَنَسٍ، وَالضَّحَّاكُ، وَابْنُ زَيْدٍ. وَهُوَ اخْتِيَارُ ابْنِ جَرِيرٍ.",
+     "english": "[The first explanation] is also what ash-Sha'bi, Sa'id ibn Jubayr, Ibrahim, Qatadah, Abu Salih, ar-Rabi' ibn Anas, ad-Dahhak and Ibn Zayd say, and it is what Ibn Jarir chose.",
+     "left_out_before": "a hadith from Ibn 'Abbas, and another report from him through a chain that is not used, which Ibn Kathir says goes back to the first explanation",
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      433
+     ]
+    },
+    {
+     "arabic": "هَذَا فَضْلُهُ تَعَالَى عَلَى الْأَبْنَاءِ بِبَرَكَةِ عَمَلِ الْآبَاءِ، وَأَمَّا فَضْلُهُ عَلَى الْآبَاءِ بِبَرَكَةِ دُعَاءِ الأبناء",
+     "english": "This is the favor of the Exalted on the children, through the blessing of the deeds of the fathers. As for His favor on the fathers, through the blessing of the supplication of the children [the next hadith shows it]:",
+     "left_out_before": "a hadith from 'Ali on the children of Khadijah",
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      433
+     ]
+    },
+    {
+     "arabic": "عَنْ أَبِي هُرَيْرَةَ قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"إِنَّ اللَّهَ لَيَرْفَعُ الدَّرَجَةَ لِلْعَبْدِ الصَّالِحِ فِي الْجَنَّةِ فَيَقُولُ: يَا رَبِّ، أَنَّى لِي هَذِهِ؟ فَيَقُولُ: بِاسْتِغْفَارِ وَلَدِكَ لَكَ\" . إِسْنَادُهُ صَحِيحٌ، وَلَمْ يُخَرِّجُوهُ مِنْ هَذَا الْوَجْهِ، وَلَكِنْ لَهُ شَاهِدٌ فِي صَحِيحِ مُسْلِمٍ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \"إِذَا مَاتَ ابْنُ آدَمَ انْقَطَعَ عَمَلُهُ إِلَّا مِنْ ثَلَاثٍ: صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ\"",
+     "english": "From Abu Hurayrah, who said: The Messenger of Allah ﷺ said: \"Allah raises the rank of a righteous servant in Paradise, and he says: 'My Lord, how do I have this?' He says: 'By your child asking forgiveness for you.'\" Its chain is sahih. They did not report it by this way, but it has a supporting report in Sahih Muslim, from Abu Hurayrah, from the Messenger of Allah ﷺ: \"When the son of Adam dies, his deeds come to an end except for three: a charity that goes on, or knowledge that people benefit from, or a righteous child who prays for him.\"",
+     "left_out_before": "the names of the narrators from Imam Ahmad",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      434
+     ]
+    },
+    {
+     "arabic": "وَقَوْلُهُ: ﴿كُلُّ امْرِئٍ بِمَا كَسَبَ رَهِينٌ﴾ لَمَّا أَخْبَرَ عَنْ مَقَامِ الْفَضْلِ، وَهُوَ رَفْعُ دَرَجَةِ الذُّرِّيَّةِ إِلَى مَنْزِلَةِ الْآبَاءِ مِنْ غَيْرِ عَمَلٍ يَقْتَضِي ذَلِكَ، أَخْبَرَ عَنْ مَقَامِ الْعَدْلِ، وَهُوَ أَنَّهُ لَا يُؤَاخِذُ أَحَدًا بِذَنْبِ أَحَدٍ، بَلْ ﴿كُلُّ امْرِئٍ بِمَا كَسَبَ رَهِينٌ﴾ أَيْ: مُرَّتُهُنَّ بِعَمَلِهِ، لَا يُحْمَلُ عَلَيْهِ ذَنْبُ غَيْرِهِ مِنَ النَّاسِ، سَوَاءٌ كَانَ أَبَا أَوِ ابْنًا، كَمَا قَالَ: ﴿كُلُّ نَفْسٍ بِمَا كَسَبَتْ رَهِينَةٌ إِلا أَصْحَابَ الْيَمِينِ فِي جَنَّاتٍ يَتَسَاءَلُونَ عَنِ الْمُجْرِمِينَ﴾",
+     "english": "His saying: {52:21:169-214}: After He told of the place of favor, which is the raising of the offspring to the rank of the fathers without any deed that calls for it, He told of the place of justice. It is that He does not hold anyone to account for the sin of another. Rather, {52:21:169-214}: that is, he is held by his own deeds. No sin of other people is put on him, whether it is a father or a son, as He said: {74:38} {74:39:0-35} {74:40} {74:41:0-19}.",
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      434
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Hidayat ar-Ruwah",
+     "number": "2293",
+     "numbering": "al-Albani's numbering",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "al-Albani",
+       "grade": "hasan",
+       "found": "surahquran.com/Hadith-42901.html"
+      }
+     ],
+     "match": "The same hadith, from Abu Hurayrah. Ibn Kathir himself calls the chain sahih. Al-Albani also has it as hasan in Silsilah Sahihah 1598 with the opening \"A man's rank is raised in Paradise\". In Sunan Ibn Majah 3660, where the same words follow another report, al-Albani has weak, Muhammad Fouad Abd al-Baqi sahih and Zubair Ali Zai a hasan chain."
+    },
+    "h2": {
+     "book": "Sahih Muslim",
+     "number": "1631",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 1631"
+      }
+     ],
+     "match": "The same hadith, from Abu Hurayrah. This narration has \"when a person dies\" where Ibn Kathir has \"when the son of Adam dies\"."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"When a man enters Paradise he will ask about his parents, his wife and his children ... and it will be ordered that they be joined to him\" (Ibn 'Abbas; the narrator thinks that it is from the Prophet ﷺ)",
+     "why": "al-Albani is reported to call it fabricated (Da'if al-Jami' 485, search summary, page not opened)",
+     "source": "at-Tabarani, quoted by Ibn Kathir"
+    },
+    {
+     "what": "Khadijah asked the Prophet ﷺ about two children of hers who died before Islam ('Ali)",
+     "why": "al-Arna'ut is reported to call the chain weak, and Ibn al-Qayyim to find two faults in it; Ahmad Shakir is reported to call it hasan (search summaries, pages not opened)",
+     "source": "'Abdullah ibn Ahmad, in the Musnad, quoted by Ibn Kathir"
+    }
+   ],
+   "to_check": [
+    "The saying of Ibn 'Abbas on the raising of the offspring is also reported back to the Prophet ﷺ. Al-Albani is reported to call that sahih (Silsilah Sahihah 2490, search summary, page not opened). It is shown here only as Ibn 'Abbas's words."
+   ]
+  },
+  {
+   "ayah": "52:22",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَأَمْدَدْنَاهُمْ بِفَاكِهَةٍ وَلَحْمٍ مِمَّا يَشْتَهُونَ﴾ أَيْ: وَأَلْحَقْنَاهُمْ بِفَوَاكِهَ وَلُحُومٍ مِنْ أَنْوَاعٍ شَتَّى، مِمَّا يُسْتَطَابُ وَيُشْتَهَى.",
+     "english": "His saying: {52:22:0-70}: that is, We will also give them fruits and meats of many kinds, of what is found good and is desired.",
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      434
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:23",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ ﴿يَتَنَازَعُونَ فِيهَا كَأْسًا﴾ أَيْ: يَتَعَاطَوْنَ فِيهَا كَأْسًا، أَيْ: مِنَ الْخَمْرِ. قَالَهُ الضَّحَّاكُ. ﴿لَا لَغْوٌ فِيهَا وَلا تَأْثِيمٌ﴾ أَيْ: لَا يَتَكَلَّمُونَ عَنْهَا بِكَلَامٍ لَاغٍ أَيْ: هَذَيَان وَلَا إِثْمٍ أَيْ: فُحْش، كَمَا تَتَكَلَّمُ بِهِ الشَّرَبَةُ مِنْ أَهْلِ الدُّنْيَا. وَقَالَ ابْنُ عَبَّاسٍ: اللَّغْوُ: الْبَاطِلُ. وَالتَّأْثِيمُ: الْكَذِبُ. وَقَالَ مُجَاهِدٌ: لَا يَسْتَبُّونَ وَلَا يُؤَثَّمُونَ. وَقَالَ قَتَادَةُ: كَانَ ذَلِكَ فِي الدُّنْيَا مَعَ الشَّيْطَانِ. فَنَزَّهَ اللَّهُ خَمْرَ الْآخِرَةِ عَنْ قَاذُورَاتِ خَمْرِ الدُّنْيَا وَأَذَاهَا، فَنَفَى عَنْهَا -كَمَا تَقَدَّمَ-صُدَاعَ الرَّأْسِ، وَوَجَعَ الْبَطْنِ، وَإِزَالَةَ الْعَقْلِ بِالْكُلِّيَّةِ، وَأَخْبَرَ أَنَّهَا لَا تَحْمِلُهُمْ عَلَى الْكَلَامِ السَّيِّئِ الْفَارِغِ عَنِ الْفَائِدَةِ الْمُتَضَمِّنِ هَذَيَانا وفُحشا، وَأَخْبَرَ بِحُسْنِ مَنْظَرِهَا، وَطِيبِ طَعْمِهَا وَمَخْبَرِهَا فَقَالَ: ﴿بَيْضَاءَ لَذَّةٍ لِلشَّارِبِينَ لَا فِيهَا غَوْلٌ وَلا هُمْ عَنْهَا يُنزفُونَ﴾ [الصَّافَّاتِ: ٤٦، ٤٧]، وَقَالَ ﴿لَا يُصَدَّعُونَ عَنْهَا وَلا يُنزفُونَ﴾ [الْوَاقِعَةِ: ١٩]، وَقَالَ هَاهُنَا: ﴿يَتَنَازَعُونَ فِيهَا كَأْسًا لَا لَغْوٌ فِيهَا وَلا تَأْثِيمٌ﴾",
+     "english": "His saying: {52:23:0-51}: that is, they will pass a cup to one another in it, meaning of wine. Ad-Dahhak said this. {52:23:52-104}: that is, over it they will not speak idle words, meaning raving, nor sin, meaning foul talk, as the drinkers among the people of this world do. Ibn 'Abbas said: {52:23|~لغو} [the word behind {52:23:73-83}] is falsehood, and {52:23|~تأثيم} [the word behind {52:23:87-104}] is lying. Mujahid said: They will not insult one another, and they will not be made to sin. Qatadah said: That was in this world, with Satan. So Allah declared the wine of the Hereafter free of the filth and the harm of the wine of this world. He denied of it, as came before, headache, stomach pain and the complete loss of the mind. He told that it will not lead them to bad talk that is empty of any benefit and has raving and foul words in it. And He told of its fine look, and its good taste and effect, and said: {37:46:0-35}. {37:47} And He said: {56:19:0-66}. And here He said: {52:23}",
+     "source_entry": "52:21",
+     "volume": 7,
+     "pages": [
+      434
+     ]
+    }
+   ],
+   "to_check": [
+    "\"ولا يؤثمون\" may mean that no sin is counted against them. A reader of Arabic should check it."
+   ]
+  },
+  {
+   "ayah": "52:24",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَيَطُوفُ عَلَيْهِمْ غِلْمَانٌ لَهُمْ كَأَنَّهُمْ لُؤْلُؤٌ مَكْنُونٌ﴾ : إخبار عن خَدَمهم وحَشَمهم في الجنة كأنهم اللؤلؤ الرطب، المكنون في حسنهم وبهائهم ونظافتهم وحسن ملابسهم، كما قال ﴿يَطُوفُ عَلَيْهِمْ وِلْدَانٌ مُخَلَّدُونَ بِأَكْوَابٍ وَأَبَارِيقَ وَكَأْسٍ مِنْ مَعِينٍ﴾ [الواقعة: ١٧، ١٨].",
+     "english": "His saying: {52:24:0-107}: this tells of their servants and attendants in Paradise. In their beauty, their radiance, their cleanliness and their fine clothes, they are like fresh pearls that are kept safe. It is as He said: {56:17} {56:18:0-64}.",
+     "source_entry": "52:24",
+     "volume": 7,
+     "pages": [
+      435
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:25",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَأَقْبَلَ بَعْضُهُمْ عَلَى بَعْضٍ يَتَسَاءَلُونَ﴾ أي : أقبلوا يتحادثون ويتساءلون عن أعمالهم وأحوالهم في الدنيا، وهذا كما يتحادث أهل الشراب على شرابهم إذا أخذ فيهم الشراب بما كان من أمرهم.",
+     "english": "His saying: {52:25:0-59}: that is, they will turn to talking with one another, and asking about their deeds and how they were in this world. This is as people who drink together talk over their drink, when the drink takes hold of them, about what happened to them.",
+     "source_entry": "52:25",
+     "volume": 7,
+     "pages": [
+      435
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:26",
+   "passages": [
+    {
+     "arabic": "﴿قَالُوا إِنَّا كُنَّا قَبْلُ فِي أَهْلِنَا مُشْفِقِينَ﴾ أي : قد كنا في الدار الدنيا ونحن بين أهلنا خائفين من ربنا مشفقين من عذابه وعقابه.",
+     "english": "{52:26}\": that is, in the life of this world, while we were among our families, we were in fear of our Lord, and in dread of His punishment and penalty.",
+     "source_entry": "52:26",
+     "volume": 7,
+     "pages": [
+      435
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:27",
+   "passages": [
+    {
+     "arabic": "﴿فَمَنَّ اللَّهُ عَلَيْنَا وَوَقَانَا عَذَابَ السَّمُومِ﴾ أي : فتصدق علينا وأجارنا مما نخاف.",
+     "english": "{52:27:0-91}: that is, He was generous to us and kept us safe from what we feared.",
+     "source_entry": "52:27",
+     "volume": 7,
+     "pages": [
+      435
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:28",
+   "passages": [
+    {
+     "arabic": "﴿إِنَّا كُنَّا مِنْ قَبْلُ نَدْعُوهُ﴾ أي : نتضرع إليه فاستجاب [ الله ] لنا وأعطانا سؤلنا، ﴿إِنَّهُ هُوَ الْبَرُّ الرَّحِيمُ﴾",
+     "english": "{52:28:0-41}: that is, we used to beg Him humbly, so Allah answered us and gave us what we asked for. {52:28:42-95}",
+     "source_entry": "52:28",
+     "volume": 7,
+     "pages": [
+      435
+     ]
+    },
+    {
+     "arabic": "عن عائشة ؛ أنها قرأت هذه الآية :﴿فَمَنَّ اللَّهُ عَلَيْنَا وَوَقَانَا عَذَابَ السَّمُومِ إِنَّا كُنَّا مِنْ قَبْلُ نَدْعُوهُ إِنَّهُ هُوَ الْبَرُّ الرَّحِيمُ﴾ فقالت : اللهم مُنَّ علينا وقنا عذاب السموم، إنك أنت البر الرحيم. قيل للأعمش : في الصلاة ؟ قال : نعم.",
+     "english": "From 'A'ishah, that she recited this ayah: {52:27} {52:28} Then she said: \"O Allah, be generous to us and protect us from the punishment of the Scorching Fire. You are the Beneficent, the Merciful.\" Al-A'mash [one of the narrators] was asked: \"In the prayer?\" He said: \"Yes.\"",
+     "left_out_before": "a hadith from Anas, and the names of the narrators from Ibn Abi Hatim",
+     "source_entry": "52:28",
+     "volume": 7,
+     "pages": [
+      435
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"When the people of Paradise enter Paradise they will long for their brothers, and the couch of one will come until it is beside the couch of the other\" (Anas)",
+     "why": "Ibn Kathir says that one narrator is unknown and that the memory of another was criticized; al-Albani is reported to call it weak (Da'if al-Jami' 359, search summary, page not opened)",
+     "source": "al-Bazzar, quoted by Ibn Kathir"
+    }
+   ],
+   "to_check": [
+    "The grade of the report on 'A'ishah's supplication was not looked up. It is shown as her own words."
+   ]
+  },
+  {
+   "ayah": "52:29",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى آمِرًا رَسُولَهُ، صَلَوَاتُ اللَّهِ وَسَلَامُهُ عَلَيْهِ، بِأَنْ يُبَلِّغَ رِسَالَتَهُ إِلَى عِبَادِهِ، وَأَنْ يُذَكِّرَهُمْ بِمَا أَنْزَلَ اللَّهُ عَلَيْهِ. ثُمَّ نَفَى عَنْهُ مَا يَرْمِيهِ بِهِ أَهْلُ الْبُهْتَانِ وَالْفُجُورِ فَقَالَ: ﴿فَذَكِّرْ فَمَا أَنْتَ بِنِعْمَةِ رَبِّكَ بِكَاهِنٍ وَلا مَجْنُونٍ﴾ أَيْ: لَسْتَ بِحَمْدِ اللَّهِ بِكَاهِنٍ كَمَا تَقَوَّلَهُ الْجَهَلَةُ مِنْ كُفَّارِ قُرَيْشٍ. وَالْكَاهِنُ: الَّذِي يَأْتِيهِ الرِّئِيُّ مِنَ الْجَانِّ بِالْكَلِمَةِ يَتَلَقَّاهَا مِنْ خَبَرِ السَّمَاءِ، ﴿وَلا مَجْنُونٍ﴾ : وَهُوَ الَّذِي يَتَخَبَّطُهُ الشَّيْطَانُ مِنَ الْمَسِّ.",
+     "english": "The Exalted commands His Messenger, may the blessings and peace of Allah be upon him, to convey His message to His servants and to remind them of what Allah has sent down to him. Then He clears him of what the people of slander and wickedness accuse him of, and says: {52:29:0-93}. That is, by the praise of Allah you are not a soothsayer, as the ignorant among the disbelievers of Quraysh say. A soothsayer is one to whom his companion from the jinn comes with a word that he has picked up from the news of heaven. {52:29:82-93}: this is one whom Satan throws about by his touch.",
+     "source_entry": "52:32",
+     "volume": 7,
+     "pages": [
+      436
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:30",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى منكرا عليهم في قولهم في الرسول، صلوات الله وسلامه عليه :﴿أَمْ يَقُولُونَ شَاعِرٌ نَتَرَبَّصُ بِهِ رَيْبَ الْمَنُونِ﴾ أي : قوارع الدهر. والمنون : الموت : يقولون : ننظره ونصبر عليه حتى يأتيه الموت فنستريح منه ومن شأنه،",
+     "english": "Then He, the Exalted, said, rebuking them for what they said about the Messenger, may the blessings and peace of Allah be upon him: {52:30}: that is, the blows of time. \"Al-manun\" is death. They say: we will wait for him and be patient with him until death comes to him, and then we will be rid of him and his affair.",
+     "source_entry": "52:30",
+     "volume": 7,
+     "pages": [
+      436
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:31",
+   "passages": [
+    {
+     "arabic": "﴿قُلْ تَرَبَّصُوا فَإِنِّي مَعَكُمْ مِنَ الْمُتَرَبِّصِينَ﴾ أي : انتظروا فإني منتظر معكم، وستعلمون لمن تكون العاقبة والنّصرة في الدنيا والآخرة.",
+     "english": "{52:31:0-56}\": that is, wait, for I am waiting with you. You will know who will have the good end and the victory in this world and the Hereafter.",
+     "source_entry": "52:31",
+     "volume": 7,
+     "pages": [
+      436
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "That Quraysh met about the Prophet ﷺ and one of them said: \"Tie him up and wait for death to take him, as it took the poets before him\", and that 52:30 then came down (Ibn 'Abbas)",
+     "why": "no named scholar's grade was found",
+     "source": "Ibn Ishaq, quoted by Ibn Kathir"
+    }
+   ],
+   "to_check": [
+    "Al-Wadi'i's as-Sahih al-Musnad min Asbab an-Nuzul (shamela.ws/book/11547) was opened. It has no chapter on this surah, so the story in Ibn Ishaq is not among those he found sound."
+   ]
+  },
+  {
+   "ayah": "52:32",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ تَعَالَى: ﴿أَمْ تَأْمُرُهُمْ أَحْلامُهُمْ بِهَذَا﴾ أَيْ: عُقُولُهُمْ تَأْمُرُهُمْ بِهَذَا الَّذِي يَقُولُونَهُ فِيكَ مِنَ الْأَقْوَالِ الْبَاطِلَةِ الَّتِي يَعْلَمُونَ فِي أَنْفُسِهِمْ أَنَّهَا كَذِبٌ وَزُورٌ؟ ﴿أَمْ هُمْ قَوْمٌ طَاغُونَ﴾ أَيْ: وَلَكِنْ هُمْ قَوْمٌ ضُلَّالٌ مُعَانِدُونَ، فَهَذَا هُوَ الَّذِي يَحْمِلُهُمْ عَلَى مَا قَالُوهُ فِيكَ.",
+     "english": "Then the Exalted said: {52:32:0-44}: that is, do their minds command them to say these false things about you, which they know in themselves to be lies and falsehood? {52:32:46-81}: that is, rather, they are a people who are astray and stubborn. This is what leads them to what they said about you.",
+     "source_entry": "52:32",
+     "volume": 7,
+     "pages": [
+      436
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:33",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أَمْ يَقُولُونَ تَقَوَّلَهُ﴾ أَيِ: اخْتَلَقَهُ وَافْتَرَاهُ مِنْ عِنْدِ نَفْسِهِ، يَعْنُونَ الْقُرْآنَ: قَالَ اللَّهُ: ﴿بَلْ لَا يُؤْمِنُونَ﴾ أَيْ: كُفْرُهُمْ هُوَ الَّذِي يَحْمِلُهُمْ عَلَى هَذِهِ الْمَقَالَةِ.",
+     "english": "His saying: {52:33:0-36}: that is, he invented it and forged it by himself. They mean the Qur'an. Allah said: {52:33:37-64}: that is, their disbelief is what leads them to say this.",
+     "source_entry": "52:32",
+     "volume": 7,
+     "pages": [
+      436
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:34",
+   "passages": [
+    {
+     "arabic": "﴿فَلْيَأْتُوا بِحَدِيثٍ مِثْلِهِ إِنْ كَانُوا صَادِقِينَ﴾ أي : إن كانوا صادقين في قولهم :\" تَقوَّله وافتراه \" فليأتوا بمثل ما جاء به محمد [ ﷺ ] من هذا القرآن، فإنهم لو اجتمعوا هم وجميع أهل الأرض من الجن والإنس، ما جاءوا بمثله، ولا بعشر سور [ من ] مثله، ولا بسورة من مثله.",
+     "english": "{52:34:0-69}: that is, if they are truthful in saying \"he made it up and forged it\", then let them bring the like of this Qur'an that Muhammad ﷺ brought. For if they and all the people of the earth, jinn and humans, came together, they could not bring the like of it, nor ten surahs like it, nor one surah like it.",
+     "source_entry": "52:34",
+     "volume": 7,
+     "pages": [
+      436
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:35",
+   "passages": [
+    {
+     "arabic": "هَذَا الْمَقَامُ فِي إِثْبَاتِ الرُّبُوبِيَّةِ وَتَوْحِيدِ الْأُلُوهِيَّةِ، فَقَالَ تَعَالَى: ﴿أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ﴾ أَيْ: أَوُجِدُوا مِنْ غَيْرِ مُوجِدٍ؟ أَمْ هُمْ أَوْجَدُوا أَنْفُسَهُمْ؟ أَيْ: لَا هَذَا وَلَا هَذَا، بَلِ اللَّهُ هُوَ الَّذِي خَلَقَهُمْ وَأَنْشَأَهُمْ بَعْدَ أَنْ لَمْ يَكُونُوا شَيْئًا مَذْكُورًا.",
+     "english": "This passage is about proving that Allah is the Lord, and that He alone is to be worshipped. The Exalted said: {52:35} That is, did they come into being without one who brought them into being? Or did they bring themselves into being? That is, neither this nor that. Rather, Allah is the One who created them and brought them into being, after they had been nothing to be mentioned.",
+     "source_entry": "52:35",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    },
+    {
+     "arabic": "سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يقرأ في المغرب بالطور، فَلَمَّا بَلَغَ هَذِهِ الْآيَةَ: ﴿أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ. أَمْ خَلَقُوا السَّمَوَاتِ وَالأرْضَ بَل لَا يُوقِنُونَ. أَمْ عِنْدَهُمْ خَزَائِنُ رَبِّكَ أَمْ هُمُ الْمُسَيْطِرُونَ﴾ كَادَ قَلْبِي أَنْ يَطِيرَ . وَهَذَا الْحَدِيثُ مُخَرَّجٌ فِي الصَّحِيحَيْنِ مِنْ طُرُقٍ، عَنِ الزُّهْرِيِّ، بِهِ . وَجُبَيْرُ بْنُ مُطْعِمٍ كَانَ قَدْ قَدِمَ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَعْدَ وَقْعَةِ بَدْرٍ فِي فِدَاءِ الْأُسَارَى، وَكَانَ إِذْ ذَاكَ مُشْرِكًا، وَكَانَ سَمَاعُهُ هَذِهِ الْآيَةَ مِنْ هَذِهِ السُّورَةِ مِنْ جُمْلَةِ مَا حَمَلَهُ عَلَى الدُّخُولِ فِي الْإِسْلَامِ بَعْدَ ذَلِكَ.",
+     "english": "[Jubayr ibn Mut'im said:] I heard the Prophet ﷺ recite at-Tur in the sunset prayer. When he reached this ayah: {52:35} {52:36} {52:37}, my heart almost flew. This hadith is reported in the two Sahihs in several ways from az-Zuhri. Jubayr ibn Mut'im had come to the Prophet ﷺ after the battle of Badr about the ransom of the captives, and at that time he was still a polytheist. His hearing this ayah of this surah was one of the things that later led him to enter Islam.",
+     "left_out_before": "the names of the narrators from al-Bukhari",
+     "hadith": [
+      "h1",
+      "h2"
+     ],
+     "source_entry": "52:35",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "4854",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4854"
+      }
+     ],
+     "match": "The same hadith, from Jubayr ibn Mut'im."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "3050",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 3050"
+      }
+     ],
+     "match": "From Jubayr, who \"had come about the captives of Badr\". Al-Bukhari 4023 adds his words: \"That was when faith first settled in my heart.\""
+    }
+   }
+  },
+  {
+   "ayah": "52:36",
+   "passages": [
+    {
+     "arabic": "ثم قال تعالى :﴿أَمْ خَلَقُوا السَّمَوَاتِ وَالأرْضَ بَل لا يُوقِنُونَ﴾ أي : أهم خلقوا السموات والأرض ؟ وهذا إنكار عليهم في شركهم بالله، وهم يعلمون أنه الخالق وحده، لا شريك له. ولكن عدم إيقانهم هو الذي يحملهم على ذلك،",
+     "english": "Then He, the Exalted, said: {52:36}: that is, are they the ones who created the heavens and the earth? This is a rebuke to them for joining partners with Allah while they know that He alone is the Creator, with no partner. But it is their lack of certainty that leads them to that.",
+     "source_entry": "52:36",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:37",
+   "passages": [
+    {
+     "arabic": "﴿أَمْ عِنْدَهُمْ خَزَائِنُ رَبِّكَ أَمْ هُمُ الْمُسَيْطِرُونَ﴾ أَيْ: أَهُمْ يَتَصَرَّفُونَ فِي الْمُلْكِ وَبِيَدِهِمْ مَفَاتِيحُ الْخَزَائِنِ، ﴿أَمْ هُمُ الْمُسَيْطِرُونَ﴾ أَيُ: الْمُحَاسِبُونَ لِلْخَلَائِقِ، لَيْسَ الْأَمْرُ كَذَلِكَ، بَلِ اللَّهُ، عَزَّ وَجَلَّ، هُوَ الْمَالِكُ الْمُتَصَرِّفُ الْفَعَّالُ لِمَا يُرِيدُ.",
+     "english": "{52:37}: that is, do they run the kingdom, with the keys of the depositories in their hands? {52:37|~المسيطرون} [the word behind {52:37:83-108}] means those who call the creatures to account. It is not so. Rather, Allah, Mighty and Majestic, is the Owner, the One who runs all things, who does what He wills.",
+     "source_entry": "52:35",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:38",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿أَمْ لَهُمْ سُلَّمٌ يَسْتَمِعُونَ فِيهِ﴾ أَيْ: مَرْقَاةٌ إِلَى الْمَلَأِ الْأَعْلَى، ﴿فَلْيَأْتِ مُسْتَمِعُهُمْ بِسُلْطَانٍ مُبِينٍ﴾ أَيْ: فَلْيَأْتِ الَّذِي يَسْتَمِعُ لَهُمْ بِحُجَّةٍ ظَاهِرَةٍ. عَلَى صِحَّةِ مَا هُمْ فِيهِ مِنَ الْفِعَالِ وَالْمَقَالِ، أَيْ: وَلَيْسَ لَهُمْ سَبِيلٌ إِلَى ذَلِكَ، فَلَيْسُوا عَلَى شَيْءٍ، وَلَا لَهُمْ دَلِيلٌ.",
+     "english": "His saying: {52:38:0-65}: that is, a way to climb to the highest assembly [of angels]. {52:38:66-129}: that is, let the one who listens for them bring a plain proof that what they do and say is right. That is, they have no way to that. So they are standing on nothing, and they have no evidence.",
+     "source_entry": "52:35",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:39",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ مُنْكِرًا عَلَيْهِمْ فِيمَا نَسَبُوهُ إِلَيْهِ مِنَ الْبَنَاتِ، وَجَعْلِهِمُ الْمَلَائِكَةَ إِنَاثًا، وَاخْتِيَارِهِمْ لِأَنْفُسِهِمُ الذُّكُورَ عَلَى الْإِنَاثِ، بِحَيْثُ إِذَا بُشِّرَ أَحَدُهُمْ بِالْأُنْثَى ظَلَّ وَجْهُهُ مُسْوَدًّا وَهُوَ كَظِيمٌ. هَذَا وَقَدْ جَعَلُوا الْمَلَائِكَةَ بَنَاتِ اللَّهِ، وَعَبَدُوهُمْ مَعَ اللَّهِ، فَقَالَ: ﴿أَمْ لَهُ الْبَنَاتُ وَلَكُمُ الْبَنُونَ﴾ وَهَذَا تَهْدِيدٌ شَدِيدٌ وَوَعِيدٌ أَكِيدٌ",
+     "english": "Then He said, rebuking them for saying that He has daughters, for making the angels female, and for choosing males for themselves over females, so that when one of them is told of the birth of a girl his face stays dark and he is full of held-back anger. And with this they made the angels the daughters of Allah, and worshipped them along with Allah. So He said: {52:39} This is a severe threat and a firm warning.",
+     "source_entry": "52:35",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:40",
+   "passages": [
+    {
+     "arabic": "﴿أَمْ تَسْأَلُهُمْ أَجْرًا﴾ أَيْ: أُجْرَةٌ عَلَى إِبْلَاغِكَ إِيَّاهُمْ رِسَالَةَ اللَّهِ؟ أَيْ: لَسْتَ تَسْأَلُهُمْ عَلَى ذَلِكَ شَيْئًا، ﴿فَهُمْ مِنْ مَغْرَمٍ مُثْقَلُونَ﴾ أَيْ: فَهُمْ مِنْ أَدْنَى شَيْءٍ يَتَبَرَّمُونَ مِنْهُ، وَيُثْقِلُهُمْ وَيَشُقُّ عَلَيْهِمْ",
+     "english": "{52:40:0-46}: that is, a wage for conveying the message of Allah to them? That is, you do not ask them for anything for it. {52:40:48-82}: that is, the least thing annoys them, weighs on them and is hard for them.",
+     "source_entry": "52:35",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:41",
+   "passages": [
+    {
+     "arabic": "﴿أَمْ عِنْدَهُمُ الْغَيْبُ فَهُمْ يَكْتُبُونَ﴾ أَيْ: لَيْسَ الْأَمْرُ كَذَلِكَ، فَإِنَّهُ لَا يَعْلَمُ أَحَدٌ من أهل السموات وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ",
+     "english": "{52:41}: that is, it is not so. For no one among the people of the heavens and the earth knows the unseen except Allah.",
+     "source_entry": "52:35",
+     "volume": 7,
+     "pages": [
+      437
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:42",
+   "passages": [
+    {
+     "arabic": "﴿أَمْ يُرِيدُونَ كَيْدًا فَالَّذِينَ كَفَرُوا هُمُ الْمَكِيدُونَ﴾ يقول تعالى : أم يريد هؤلاء بقولهم هذا في الرسول وفي الدين غرور الناس وكيد الرسول وأصحابه، فكيدهم إنما يرجع وباله على أنفسهم، فالذين كفروا هم المكيدون،",
+     "english": "{52:42:0-82}: The Exalted says: Do these people, by what they say about the Messenger and about the religion, want to deceive people and to plot against the Messenger and his Companions? The harm of their plot only comes back on themselves. So those who disbelieve are the ones who are plotted against.",
+     "source_entry": "52:42",
+     "volume": 7,
+     "pages": [
+      437,
+      438
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:43",
+   "passages": [
+    {
+     "arabic": "﴿أَمْ لَهُمْ إِلَهٌ غَيْرُ اللَّهِ سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ﴾. وهذا إنكار شديد على المشركين في عبادتهم الأصنام والأنداد مع الله. ثم نزه نفسه الكريمة عما يقولون ويفترون ويشركون، فقال :﴿سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ﴾",
+     "english": "{52:43}: This is a severe rebuke to the polytheists for worshipping idols and rivals along with Allah. Then He declared His noble Self free of what they say, invent and associate with Him, and said: {52:43:39-95}",
+     "source_entry": "52:43",
+     "volume": 7,
+     "pages": [
+      438
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:44",
+   "passages": [
+    {
+     "arabic": "يَقُولُ تَعَالَى مُخْبِرًا عَنِ الْمُشْرِكِينَ بِالْعِنَادِ وَالْمُكَابَرَةِ لِلْمَحْسُوسِ: ﴿وَإِنْ يَرَوْا كِسْفًا مِنَ السَّمَاءِ سَاقِطًا يَقُولُوا﴾ أَيْ: عَلَيْهِمْ يُعَذَّبُونَ بِهِ، لَمَّا صَدَقُوا وَلَمَّا أَيْقَنُوا، بَلْ يَقُولُونَ: هَذَا ﴿سَحَابٌ مَرْكُومٌ﴾ أَيْ: مُتَرَاكِمٌ. وَهَذِهِ كَقَوْلِهِ تَعَالَى: ﴿وَلَوْ فَتَحْنَا عَلَيْهِمْ بَابًا مِنَ السَّمَاءِ فَظَلُّوا فِيهِ يَعْرُجُونَ. لَقَالُوا إِنَّمَا سُكِّرَتْ أَبْصَارُنَا بَلْ نَحْنُ قَوْمٌ مَسْحُورُونَ﴾",
+     "english": "The Exalted tells of the stubbornness of the polytheists, and of how they argue against what the senses show: {52:44:0-55}: that is, falling on them to punish them, they would not believe and would not be certain. Rather, they would say: This is {52:44:89-105}: that is, piled one on another. This is like the saying of the Exalted: {15:14} {15:15}",
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      438
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:45",
+   "passages": [
+    {
+     "arabic": "قَالَ اللَّهُ تَعَالَى: ﴿فَذَرْهُمْ﴾ أَيْ: دَعْهُمْ -يَا مُحَمَّدُ- ﴿حَتَّى يُلاقُوا يَوْمَهُمُ الَّذِي فِيهِ يُصْعَقُونَ﴾، وَذَلِكَ يَوْمَ الْقِيَامَةِ",
+     "english": "Allah the Exalted said: {52:45:0-13}: that is, leave them, O Muhammad, {52:45:14-79}. That is the Day of Resurrection.",
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      438
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:46",
+   "passages": [
+    {
+     "arabic": "﴿يَوْمَ لَا يُغْنِي عَنْهُمْ كَيْدُهُمْ شَيْئًا﴾ أَيْ: لَا يَنْفَعُهُمْ كَيْدُهُمْ وَمَكْرُهُمُ الَّذِي اسْتَعْمَلُوهُ فِي الدُّنْيَا، لَا يُجدي عَنْهُمْ يَوْمَ الْقِيَامَةِ شَيْئًا، ﴿وَلا هُمْ يُنْصَرُونَ﴾",
+     "english": "{52:46:0-45}: that is, their plotting and scheming, which they used in this world, will be of no benefit to them. It will do nothing for them on the Day of Resurrection, {52:46:47-71}",
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      438
+     ]
+    }
+   ]
+  },
+  {
+   "ayah": "52:47",
+   "passages": [
+    {
+     "arabic": "ثُمَّ قَالَ: ﴿وَإِنَّ لِلَّذِينَ ظَلَمُوا عَذَابًا دُونَ ذَلِكَ﴾ أَيْ: قَبْلَ ذَلِكَ فِي الدَّارِ الدُّنْيَا، كَقَوْلِهِ: ﴿وَلَنُذِيقَنَّهُمْ مِنَ الْعَذَابِ الأدْنَى دُونَ الْعَذَابِ الأكْبَرِ لَعَلَّهُمْ يَرْجِعُونَ﴾ [السَّجْدَةِ: ٢١]، وَلِهَذَا قَالَ: ﴿وَلَكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ﴾ أَيْ: نُعَذِّبُهُمْ فِي الدُّنْيَا، وَنَبْتَلِيهِمْ فِيهَا بِالْمَصَائِبِ، لَعَلَّهُمْ يَرْجِعُونَ وَيُنِيبُونَ ، فَلَا يَفْهَمُونَ مَا يُرَادُ بِهِمْ، بَلْ إِذَا جُلِّيَ عَنْهُمْ مِمَّا كَانُوا فِيهِ، عَادُوا إِلَى أَسْوَأِ مَا كَانُوا عَلَيْهِ",
+     "english": "Then He said: {52:47:0-66}: that is, before that, in the life of this world, like His saying: {32:21} That is why He said: {52:47:68-96}: that is, We punish them in this world and test them in it with misfortunes, so that they may return and turn back [to Allah], but they do not understand what is meant for them. Rather, when what they were in is lifted from them, they go back to the worst of what they used to do.",
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      438
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "\"When the hypocrite falls ill and then is made well, he is like the camel, which does not know why they tied it or why they let it go\"",
+     "why": "al-Albani, Muhammad Muhyi al-Din Abdul Hamid, al-Arna'ut and Zubair Ali Zai call the longer hadith that has it weak",
+     "source": "Abu Dawud 3089, hadith-api open dataset"
+    },
+    {
+     "what": "\"How much I disobey You and You do not punish me! Allah said: My servant, how much I keep you well and you do not know!\"",
+     "why": "Ibn Kathir calls it a saying told of Allah, and gives no source or chain",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "52:48",
+   "passages": [
+    {
+     "arabic": "وَقَوْلُهُ: ﴿وَاصْبِرْ لِحُكْمِ رَبِّكَ فَإِنَّكَ بِأَعْيُنِنَا﴾ أَيِ: اصْبِرْ عَلَى أَذَاهُمْ وَلَا تُبَالِهِمْ، فَإِنَّكَ بِمَرْأًى مِنَّا وَتَحْتَ كَلَاءَتِنَا، وَاللَّهُ يَعْصِمُكَ مِنَ النَّاسِ. وَقَوْلُهُ: ﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ﴾ قَالَ الضَّحَّاكُ: أَيْ إلى الصلاة: سبحانك اللهم وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ. وَقَدْ رُوِيَ مِثْلُهُ عَنِ الرَّبِيعُ بْنُ أَنَسٍ، وَعَبْدُ الرَّحْمَنِ بْنُ زَيْدِ بْنِ أَسْلَمَ، وَغَيْرِهِمَا. وَرَوَى مُسْلِمٌ فِي صَحِيحِهِ، عَنْ عُمَرَ أَنَّهُ كَانَ يَقُولُ هَذَا فِي ابْتِدَاءِ الصَّلَاةِ .",
+     "english": "His saying: {52:48:0-106}: that is, be patient with their harm and do not mind them, for you are where We see you and in Our care, and Allah protects you from the people. His saying: {52:48:108-165}: ad-Dahhak said: That is, for the prayer: \"Glory be to You, O Allah, and praise. Blessed is Your name, exalted is Your majesty, and there is no god but You.\" The like of it is reported from ar-Rabi' ibn Anas, 'Abd ar-Rahman ibn Zayd ibn Aslam and others. Muslim reported in his Sahih from 'Umar that he used to say this at the beginning of the prayer.",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      439
+     ]
+    },
+    {
+     "arabic": "وَقَالَ أَبُو الْجَوْزَاءِ: ﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ﴾ أَيْ: مِنْ نَوْمِكَ مِنْ فِرَاشِكَ. وَاخْتَارَهُ ابْنُ جَرِيرٍ: وَيَتَأَيَّدُ هَذَا الْقَوْلُ بِمَا رَوَاهُ الْإِمَامُ أَحْمَدُ",
+     "english": "Abu al-Jawza' said: {52:48:108-165}: that is, from your sleep, from your bed. Ibn Jarir chose this. This view is supported by what Imam Ahmad reported:",
+     "left_out_before": "a report that the Prophet ﷺ used to say this too",
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      439
+     ]
+    },
+    {
+     "arabic": "عُبَادَةُ بْنُ الصَّامِتِ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: \"مَنْ تَعَارَّ مِنَ اللَّيْلِ فَقَالَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، ثُمَّ قَالَ: رَبِّ اغْفِرْ لِي -أَوْ قَالَ: ثُمَّ دَعَا-اسْتُجِيبَ لَهُ، فَإِنْ عَزَمَ فَتَوَضَّأَ، ثُمَّ صَلَّى تُقِبِّلَتْ صِلَاتُهُ\". وَأَخْرَجَهُ الْبُخَارِيُّ فِي صَحِيحِهِ، وَأَهْلُ السُّنَنِ، مِنْ حَدِيثِ الْوَلِيدِ بْنِ مُسْلِمٍ، بِهِ . وَقَالَ ابْنُ أَبِي نَجِيح، عَنْ مُجَاهِدٍ: ﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ﴾ قَالَ: مِنْ كُلِّ مَجْلِسٍ. وَقَالَ الثَّوْرِيُّ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الْأَحْوَصِ: ﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ﴾ قَالَ: إِذَا أَرَادَ الرَّجُلُ أَنْ يَقُومَ مِنْ مَجْلِسِهِ قَالَ: سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ.",
+     "english": "['Ubadah ibn as-Samit reported] from the Messenger of Allah ﷺ, who said: \"Whoever wakes up in the night and says: 'There is no god but Allah alone, with no partner. His is the kingdom and His is the praise, and He is able to do all things. Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is the Greatest, and there is no might and no power except through Allah,' and then says: 'My Lord, forgive me,' or he said: then calls upon Him, he is answered. And if he is resolved, makes wudu and then prays, his prayer is accepted.\" Al-Bukhari reported it in his Sahih, and so did the authors of the Sunan, from the hadith of al-Walid ibn Muslim. Ibn Abi Najih said, from Mujahid: {52:48:108-165}: he said: from every gathering. Ath-Thawri said, from Abu Ishaq, from Abu al-Ahwas: {52:48:108-165}: he said: When a man wants to get up from where he is sitting, he says: \"Glory be to You, O Allah, and praise.\"",
+     "left_out_before": "the names of the narrators",
+     "hadith": [
+      "h3"
+     ],
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      439
+     ]
+    },
+    {
+     "arabic": "يَقُولُ: حِينَ تَقُومُ مِنْ كُلِّ مَجْلِسٍ، إِنْ كُنْتَ أَحْسَنْتَ ازْدَدْتَ خَيْرًا، وَإِنْ كَانَ غَيْرَ ذَلِكَ كَانَ هَذَا كَفَّارَةً لَهُ.",
+     "english": "['Ata' ibn Abi Rabah explained this ayah:] He says: when you get up from every gathering. If you did good in it, you gain more good. And if it was otherwise, this makes up for it.",
+     "left_out_before": "the names of the narrators from Ibn Abi Hatim",
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      439
+     ]
+    },
+    {
+     "arabic": "وَقَدْ وَرَدَتْ أَحَادِيثُ مُسْنَدَةٌ مِنْ طُرُقٍ -يُقَوِّي بَعْضُهَا بَعْضًا-بِذَلِكَ، فَمِنْ ذَلِكَ حَدِيثُ ابْنِ جُرَيْج، عَنْ سُهَيْل بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ: مَنْ جَلَسَ فِي مَجْلِسٍ فَكَثُرَ فِيهِ لَغَطُهُ فَقَالَ قَبْلَ أَنْ يَقُومَ مِنْ مَجْلِسِهِ: سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ، إِلَّا غُفِرَ لَهُ مَا كَانَ فِي مَجْلِسِهِ ذَلِكَ\". رَوَاهُ التِّرْمِذِيُّ -وَهَذَا لَفْظُهُ-وَالنَّسَائِيُّ فِي الْيَوْمِ وَاللَّيْلَةِ، مِنْ حَدِيثِ ابْنِ جُرَيْجٍ. وَقَالَ التِّرْمِذِيُّ: حَسَنٌ صَحِيحٌ. وَأَخْرَجَهُ الْحَاكِمُ فِي مُسْتَدْرِكِهِ وَقَالَ: إِسْنَادٌ عَلَى شَرْطِ مُسْلِمٍ، إِلَّا أَنَّ الْبُخَارِيَّ عَلَّلَهُ . قُلْتُ: عَلَّلَهُ الْإِمَامُ أَحْمَدُ، وَالْبُخَارِيُّ، وَمُسْلِمٌ، وَأَبُو حَاتِمٍ، وَأَبُو زُرَعة، وَالدَّارَقُطْنِيُّ، وَغَيْرُهُمْ. وَنَسَبُوا الْوَهْمَ فِيهِ إِلَى ابْنِ جُرَيْج. عَلَى أَنَّ أَبَا دَاوُدَ قَدْ رَوَاهُ فِي سُنَنِهِ مِنْ طَرِيقٍ غَيْرِ ابْنِ جُرَيْجٍ إِلَى أَبِي هُرَيْرَةَ، رَضِيَ اللَّهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِنَحْوِهِ وَرَوَاهُ أَبُو دَاوُدَ -وَاللَّفْظُ لَهُ-وَالنَّسَائِيُّ، وَالْحَاكِمُ فِي الْمُسْتَدْرَكِ، مِنْ طَرِيقِ الْحَجَّاجِ بْنِ دِينَارٍ، عَنْ هَاشِمٍ عَنْ أَبِي الْعَالِيَةِ، عَنْ أَبِي بَرْزَة الْأَسْلَمِيِّ قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ بِأُخْرَةٍ إِذَا أَرَادَ أَنْ يَقُومَ مِنَ الْمَجْلِسِ: \"سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ\". فَقَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ، إِنَّكَ لَتَقُولُ قَوْلًا مَا كُنْتَ تَقُولُهُ فِيمَا مَضَى؟! قَالَ: \"كَفَّارَةٌ لِمَا يَكُونُ فِي الْمَجْلِسِ\"",
+     "english": "Hadiths with full chains have come on this in several ways, and they strengthen one another. One of them is the hadith of Ibn Jurayj, from Suhayl ibn Abi Salih, from his father, from Abu Hurayrah, from the Prophet ﷺ, that he said: \"Whoever sits in a gathering in which he talks much idle talk, and says before he gets up from that gathering: 'Glory be to You, O Allah, and praise. I bear witness that there is no god but You. I ask You for forgiveness and I turn to You in repentance,' is forgiven for what happened in that gathering of his.\" At-Tirmidhi reported it, and this is his wording, and an-Nasa'i in \"The Day and the Night\", from the hadith of Ibn Jurayj. At-Tirmidhi said: hasan sahih. Al-Hakim reported it in his Mustadrak and said: a chain that meets the condition of Muslim, except that al-Bukhari found a hidden fault in it. I [Ibn Kathir] say: Imam Ahmad, al-Bukhari, Muslim, Abu Hatim, Abu Zur'ah, ad-Daraqutni and others found a hidden fault in it, and said that the mistake in it is from Ibn Jurayj. But Abu Dawud reported the like of it in his Sunan by a way other than that of Ibn Jurayj, back to Abu Hurayrah, may Allah be pleased with him, from the Prophet ﷺ. Abu Dawud, whose wording this is, an-Nasa'i, and al-Hakim in al-Mustadrak reported through al-Hajjaj ibn Dinar, from Hashim, from Abu al-'Aliyah, from Abu Barzah al-Aslami, who said: In his last days, when he wanted to get up from a gathering, the Messenger of Allah ﷺ used to say: \"Glory be to You, O Allah, and praise. I bear witness that there is no god but You. I ask You for forgiveness and I turn to You in repentance.\" A man said: \"O Messenger of Allah, you say something that you did not say in the past.\" He said: \"It makes up for what happens in the gathering.\"",
+     "left_out_before": "a report without a Companion, that Jibril taught the Prophet ﷺ these words",
+     "hadith": [
+      "h4",
+      "h5",
+      "h6"
+     ],
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      439,
+      440
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "399c",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 399c"
+      }
+     ],
+     "match": "'Umar used to say these words aloud. This narration does not say at which point of the prayer."
+    },
+    "h3": {
+     "book": "Sahih al-Bukhari",
+     "number": "1154",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1154"
+      }
+     ],
+     "match": "From 'Ubadah ibn as-Samit. Al-Bukhari has \"praise be to Allah\" before \"glory be to Allah\", and at the end: \"if he makes wudu [and prays], his prayer is accepted\"."
+    },
+    "h4": {
+     "book": "Jami' at-Tirmidhi",
+     "number": "3433",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Ahmad Muhammad Shakir",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3433"
+      },
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3433"
+      },
+      {
+       "name": "Bashar Awad Maarouf",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3433"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Jami' at-Tirmidhi 3433"
+      }
+     ],
+     "match": "The same hadith, from Abu Hurayrah, through Ibn Jurayj. Ibn Kathir says that several great scholars found a hidden fault in this chain; the graders named here accept it."
+    },
+    "h5": {
+     "book": "Sunan Abi Dawud",
+     "number": "4858",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4858"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4858"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4858"
+      }
+     ],
+     "match": "From Abu Hurayrah, by a way other than that of Ibn Jurayj. Abu Dawud gives only the chain and says \"the like of it\", after the words of 'Abdullah ibn 'Amr."
+    },
+    "h6": {
+     "book": "Sunan Abi Dawud",
+     "number": "4859",
+     "numbering": "sunnah.com",
+     "grade": "hasan",
+     "graders": [
+      {
+       "name": "Al-Albani",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4859"
+      },
+      {
+       "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+       "grade": "hasan sahih",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4859"
+      },
+      {
+       "name": "Zubair Ali Zai (Darussalam)",
+       "grade": "isnad hasan",
+       "found": "hadith-api open dataset, Sunan Abi Dawud 4859"
+      }
+     ],
+     "match": "The same hadith, from Abu Barzah al-Aslami."
+    }
+   },
+   "left_out": [
+    {
+     "what": "Jibril taught the Prophet ﷺ to say these words when he got up from a gathering (Abu 'Uthman al-Faqir)",
+     "why": "no Companion is named, as Ibn Kathir says. The hadiths shown have the same words",
+     "source": "'Abd ar-Razzaq, quoted by Ibn Kathir"
+    },
+    {
+     "what": "\"There are words that no one says three times when he gets up from a gathering without their making up for it\" ('Abdullah ibn 'Amr)",
+     "why": "not left out for weakness: the graders looked up call it sahih. Two hadiths on the same words are shown",
+     "source": "Abu Dawud 4857"
+    },
+    {
+     "what": "More reports of the same words (Rafi' ibn Khadij, 'A'ishah, Jubayr ibn Mut'im and 'Umar)",
+     "why": "not left out for weakness: Ibn Kathir only names them, and two hadiths on the same words are shown",
+     "source": "Ibn Kathir, same passage"
+    },
+    {
+     "what": "That the Prophet ﷺ himself used to say these words at the beginning of the prayer (Abu Sa'id and others)",
+     "why": "at-Tirmidhi tells that Ahmad said of Abu Sa'id's hadith \"it is not sound\", and Abu Dawud tells that it is said to have no Companion. Al-Albani, Ahmad Shakir and others accept it. The reports from 'A'ishah also have remarks by Abu Dawud and at-Tirmidhi",
+     "source": "at-Tirmidhi 242 and 243, Abu Dawud 775 and 776, hadith-api open dataset"
+    }
+   ],
+   "to_check": [
+    "The digital text has \"from Hashim\" in the chain of Abu Dawud 4859. Abu Dawud's own text has \"from Abu Hashim\". The printed page should be checked.",
+    "In Muslim 399 the words of 'Umar come through 'Abdah, with no one named between them. Whether he heard 'Umar was not looked up.",
+    "The hadith through Ibn Jurayj is kept although great scholars found a hidden fault in its chain: the passage itself says so, later graders accept it, and the hadith of Abu Barzah has the same words. A scholar should say whether to keep it."
+   ]
+  },
+  {
+   "ayah": "52:49",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿وَمِنَ اللَّيْلِ فَسَبِّحْهُ﴾ أي : اذكره واعبده بالتلاوة والصلاة في الليل، كما قال :﴿وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَكَ عَسَى أَنْ يَبْعَثَكَ رَبُّكَ مَقَامًا مَحْمُودًا﴾",
+     "english": "His saying: {52:49:0-36}: that is, remember Him and worship Him by reciting and praying in the night, as He said: {17:79}",
+     "source_entry": "52:49",
+     "volume": 7,
+     "pages": [
+      440
+     ]
+    },
+    {
+     "arabic": "أَنَّهُمَا الرَّكْعَتَانِ اللَّتَانِ قَبْلَ صَلَاةِ الْفَجْرِ، فَإِنَّهُمَا مَشْرُوعَتَانِ عِنْدَ إِدْبَارِ النُّجُومِ، أَيْ: عِنْدَ جُنُوحِهَا لِلْغَيْبُوبَةِ.",
+     "english": "[On {52:49:37-73}: Ibn Kathir says, after a hadith from Ibn 'Abbas that is not used here,] that these are the two rak'ahs before the dawn prayer. They are prescribed when the stars withdraw, that is, when they lean toward setting.",
+     "left_out_before": "the mention of a hadith from Ibn 'Abbas that is not used here",
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      441
+     ]
+    },
+    {
+     "arabic": "حُكِيَ عَنْ بَعْضِ أَصْحَابِ الْإِمَامِ أَحْمَدَ الْقَوْلُ بِوُجُوبِهِمَا، وَهُوَ ضَعِيفٌ لِحَدِيثِ: \"خَمْسُ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ\". قَالَ: هَلْ عَلَيَّ غَيْرُهَا ؟ قَالَ: \"لَا إِلَّا أَنَّ تَطَوَّعَ\" وَقَدْ ثَبَتَ فِي الصَّحِيحَيْنِ عَنْ عَائِشَةَ، رَضِيَ اللَّهُ عَنْهَا، أَنَّهَا قَالَتْ: لَمْ يَكُنْ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى شَيْءٍ مِنَ النَّوَافِلِ أَشَدَّ تَعَاهُدًا مِنْهُ عَلَى رَكْعَتَيِ الْفَجْرِ وَفِي لَفْظٍ لِمُسْلِمٍ: \"رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا\"",
+     "english": "[On the strength of that hadith, which is weak and not shown here,] it is told that some of the followers of Imam Ahmad held that these two rak'ahs are a duty. This is weak, because of the hadith: \"Five prayers in the day and the night.\" The man said: \"Do I have to do any others?\" He said: \"No, unless you do it of your own accord.\" It is established in the two Sahihs from 'A'ishah, may Allah be pleased with her, that she said: The Messenger of Allah ﷺ did not keep to any of the voluntary prayers more firmly than to the two rak'ahs of dawn. And in a wording of Muslim: \"The two rak'ahs of dawn are better than the world and what is in it.\" [This passage is not a ruling for anyone's own case; a scholar should be asked.]",
+     "left_out_before": "a hadith from Abu Hurayrah that is not used here",
+     "hadith": [
+      "h1",
+      "h2",
+      "h3"
+     ],
+     "source_entry": "52:44",
+     "volume": 7,
+     "pages": [
+      441
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "46",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 46"
+      }
+     ],
+     "match": "From Talhah ibn 'Ubaydullah, in a longer hadith on a man from Najd who asked about Islam."
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "1163",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 1163"
+      }
+     ],
+     "match": "The same hadith, from 'A'ishah."
+    },
+    "h3": {
+     "book": "Sahih Muslim",
+     "number": "725a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 725a"
+      }
+     ],
+     "match": "The same hadith, from 'A'ishah."
+    }
+   },
+   "left_out": [
+    {
+     "what": "\"The withdrawal of the stars is the two rak'ahs before dawn\" (Ibn 'Abbas, from the Prophet ﷺ), which Ibn Kathir mentions as the source of the explanation",
+     "why": "Ahmad Shakir, al-Albani and Zubair Ali Zai call it weak",
+     "source": "at-Tirmidhi 3275, hadith-api open dataset"
+    },
+    {
+     "what": "\"Do not leave them, even if horsemen drive you\" (Abu Hurayrah), on the two rak'ahs of dawn",
+     "why": "al-Albani, Muhammad Muhyi al-Din Abdul Hamid, al-Arna'ut and Zubair Ali Zai call it weak",
+     "source": "Abu Dawud 1258, hadith-api open dataset"
+    }
+   ]
+  }
+ ]
+}

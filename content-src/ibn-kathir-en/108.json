@@ -1,0 +1,158 @@
+{
+ "surah": 108,
+ "ayahs": [
+  {
+   "ayah": "108:1",
+   "passages": [
+    {
+     "arabic": "\"بَيْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَيْنَ أَظْهُرِنَا فِي الْمَسْجِدِ، إِذْ أَغْفَى إِغْفَاءَةً ثُمَّ رَفَعَ رَأْسَهُ مُبْتَسِمًا، قُلْنَا: مَا أَضْحَكَكَ يَا رَسُولَ اللَّهِ؟ قَالَ: \"أُنْزِلَتْ عَلِيَّ آنِفًا سُورَةٌ\"، فَقَرَأَ: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ فَصَلِّ لِرَبِّكَ وَانْحَرْ إِنَّ شَانِئَكَ هُوَ الأبْتَرُ﴾ ثُمَّ قَالَ: \"أَتَدْرُونَ مَا الْكَوْثَرُ؟ \" قُلْنَا: اللَّهُ وَرَسُولُهُ أَعْلَمُ. قَالَ: \"فَإِنَّهُ نَهْرٌ وَعَدنيه رَبِّي، عَزَّ وَجَلَّ، عَلَيْهِ خَيْرٌ كَثِيرٌ، هُوَ حَوْضٌ تَرِدُ عليه أمتي يوم القيامة، آنيته عدد النُّجُومِ فَيختلجُ الْعَبْدُ مِنْهُمْ، فَأَقُولُ: رَبِّ إِنَّهُ مِنْ أُمَّتِي. فَيَقُولُ: إِنَّكَ لَا تَدْرِي مَا أَحْدَثَ بَعْدَكَ\".",
+     "english": "[Anas said, in the wording of Muslim:] While the Messenger of Allah ﷺ was among us in the mosque, he dozed off for a moment, then raised his head, smiling. We said: \"What made you smile, O Messenger of Allah?\" He said: \"A surah has just been revealed to me.\" He recited: {1:1} {108:1} {108:2} {108:3} Then he said: \"Do you know what al-Kawthar is?\" We said: \"Allah and His Messenger know best.\" He said: \"It is a river that my Lord, the Mighty and Majestic, has promised me, with much good in it. It is a pool to which my ummah will come on the Day of Resurrection. Its cups are as many as the stars. A servant among them will be pulled away, and I will say: My Lord, he is of my ummah. He will say: You do not know what he introduced after you.\"",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "108:1",
+     "volume": 8,
+     "pages": [
+      498
+     ]
+    },
+    {
+     "arabic": "عَنِ ابْنِ عَبَّاسٍ أَنَّهُ قَالَ فِي الْكَوْثَرِ: هُوَ الْخَيْرُ الَّذِي أَعْطَاهُ اللَّهُ إِيَّاهُ. قَالَ أَبُو بِشْرٍ: قُلْتُ لِسَعِيدِ بْنِ جُبَيْرٍ: فَإِنَّ نَاسًا يَزْعُمون أَنَّهُ نَهْرٌ فِي الْجَنَّةِ؟ فَقَالَ سَعِيدٌ: النَّهْرُ الَّذِي فِي الْجَنَّةِ مِنَ الْخَيْرِ الَّذِي أَعْطَاهُ اللَّهُ إِيَّاهُ.",
+     "english": "[Al-Bukhari reported] from Ibn 'Abbas that he said about al-Kawthar: It is the good that Allah gave him. Abu Bishr said: I said to Sa'id ibn Jubayr: Some people say that it is a river in the Garden. Sa'id said: The river that is in the Garden is part of the good that Allah gave him.",
+     "left_out_before": "many reports that describe the river",
+     "hadith": [
+      "h2"
+     ],
+     "source_entry": "108:1",
+     "volume": 8,
+     "pages": [
+      501
+     ]
+    },
+    {
+     "arabic": "وَهَذَا التَّفْسِيرُ يَعُمُّ النَّهْرَ وَغَيْرَهُ؛ لِأَنَّ الْكَوْثَرَ مِنَ الْكَثْرَةِ، وَهُوَ الْخَيْرُ الْكَثِيرُ، وَمِنْ ذَلِكَ النَّهْرُ",
+     "english": "This explanation covers the river and other things, for \"al-Kawthar\" comes from abundance: it is much good, and the river is part of it [...]",
+     "left_out_before": "other chains for the same words",
+     "source_entry": "108:1",
+     "volume": 8,
+     "pages": [
+      501
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih Muslim",
+     "number": "400a",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam Muslim, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih Muslim 400a"
+      }
+     ]
+    },
+    "h2": {
+     "book": "Sahih al-Bukhari",
+     "number": "4966",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 4966"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ayah": "108:2",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿فَصَلِّ لِرَبِّكَ وَانْحَرْ﴾ أي : كما أعطيناك الخير الكثير في الدنيا والآخرة، ومن ذلك النهرُ -الذي تقدم صفته- فأخلص لربك صلاتك المكتوبة والنافلة ونَحْرَك، فاعبده وحده لا شريك له، وانحر على اسمه وحده لا شريك له. كما قال تعالى :﴿قُلْ إِنَّ صَلاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ لا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا أَوَّلُ الْمُسْلِمِينَ﴾ [الأنعام: ١٦٢، ١٦٣] قال ابن عباس، وعطاء، ومجاهد، وعكرمة، والحسن : يعني بذلك نحر البُدْن ونحوها.",
+     "english": "{108:2} That is, as We have given you much good in this world and the Hereafter, including the river described before, make your obligatory and voluntary prayer and your sacrifice purely for your Lord. Worship Him alone, with no partner, and sacrifice in His name alone, with no partner. As He, the Exalted, said: {6:162} {6:163} Ibn 'Abbas, 'Ata', Mujahid, 'Ikrimah and al-Hasan said: He means by it the sacrifice of camels and the like.",
+     "source_entry": "108:2",
+     "volume": 8,
+     "pages": [
+      503
+     ]
+    },
+    {
+     "arabic": "والصحيح القول الأول، أن المراد بالنحر ذبح المناسك ؛ ولهذا كان رسول الله ﷺ يصلي العيد ثم ينحر نسكه، ويقول :\" من صلى صلاتنا، ونسك نسكنا، فقد أصاب النسك. ومن نسك قبل الصلاة فلا نسك له",
+     "english": "What is right is the first view, that what is meant by the sacrifice is slaughtering the animals of the rites. This is why the Messenger of Allah ﷺ used to pray the 'Eid prayer and then slaughter his sacrifice, and say: \"Whoever prays our prayer and offers our sacrifice has done the sacrifice rightly. Whoever sacrifices before the prayer has no sacrifice [...]\"",
+     "left_out_before": "more names for the first view, the contrast with the sacrifices of the idolaters, and other views on the word \"wanhar\", which Ibn Kathir calls very strange",
+     "hadith": [
+      "h1"
+     ],
+     "source_entry": "108:2",
+     "volume": 8,
+     "pages": [
+      503
+     ]
+    }
+   ],
+   "hadith": {
+    "h1": {
+     "book": "Sahih al-Bukhari",
+     "number": "955",
+     "numbering": "sunnah.com",
+     "grade": "sahih",
+     "graders": [
+      {
+       "name": "Imam al-Bukhari, by including it in his Sahih",
+       "grade": "sahih",
+       "found": "hadith-api open dataset, Sahih al-Bukhari 955"
+      }
+     ]
+    }
+   },
+   "left_out": [
+    {
+     "what": "Jibril explained the word as raising the hands in prayer ('Ali)",
+     "why": "Ibn Kathir calls it very rejected (munkar jiddan)",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  },
+  {
+   "ayah": "108:3",
+   "passages": [
+    {
+     "arabic": "وقوله :﴿إِنَّ شَانِئَكَ هُوَ الأبْتَرُ﴾ أي : إن مبغضك - يا محمد - ومبغض ما جئت به من الهدى والحق والبرهان الساطع والنور المبين، هو الأبتر الأقل الأذل المنقطع ذكْرُه.",
+     "english": "{108:3} That is, the one who hates you, O Muhammad, and hates what you have brought of guidance, truth, shining proof and clear light: he is the one cut off, the least, the lowest, whose mention is cut off.",
+     "source_entry": "108:3",
+     "volume": 8,
+     "pages": [
+      504
+     ]
+    },
+    {
+     "arabic": "الأبتر الذي إذا مات انقطع ذكره، فتوهموا لجهلهم أنه إذا مات بنوه ينقطع ذكره، وحاشا وكلا ؛ بل قد أبقى الله ذكره على رءوس الأشهاد، وأوجب شرعه على رقاب العباد، مستمرا على دوام الآباد، إلى يوم الحشر والمعاد صلوات الله وسلامه عليه دائما إلى يوم التناد.",
+     "english": "The one cut off is the one whose mention ends when he dies. In their ignorance they [the people who mocked the Prophet ﷺ] imagined that when his sons died his mention would end. Far from it! Rather, Allah has kept his mention alive before all who witness, and made his law binding on His servants, lasting for all time, until the Day of gathering and return. May the blessings and peace of Allah be upon him always, until the Day of Calling.",
+     "left_out_before": "several reports on who was meant, and one that people called the Prophet ﷺ cut off when his sons died",
+     "source_entry": "108:3",
+     "volume": 8,
+     "pages": [
+      505
+     ]
+    }
+   ],
+   "left_out": [
+    {
+     "what": "It was revealed when Ka'b ibn al-Ashraf told Quraysh that they were better than the Prophet ﷺ (Ibn 'Abbas, al-Bazzar)",
+     "why": "Ibn Kathir calls the chain sound, but al-Wadi'i holds that the sound form is mursal, not from Ibn 'Abbas",
+     "source": "al-Wadi'i, Sahih Asbab an-Nuzul 274, as quoted on dorar.net/h/hCo4FnCZ (seen in search results; the page itself refuses automated requests)"
+    },
+    {
+     "what": "It was revealed about al-'As ibn Wa'il, 'Uqbah ibn Abi Mu'ayt, Abu Lahab or Abu Jahl",
+     "why": "sayings with no grade; Ibn Kathir says the ayah covers all who are like this",
+     "source": "Ibn Kathir, same passage"
+    }
+   ]
+  }
+ ]
+}
