@@ -179,6 +179,8 @@ struct SwitchRow: View {
 /// Back button and centred title for pushed screens.
 struct ScreenHeader: View {
     let title: LocalizedStringKey
+    /// Off when something else belongs to the top bar below the title.
+    var showsDivider = true
     let onBack: () -> Void
 
     var body: some View {
@@ -195,9 +197,12 @@ struct ScreenHeader: View {
             }
         }
         .clearOfWindowControls()
-        .padding(.horizontal, 12)
+        .padding(.horizontal, 16)
         .padding(.top, 8)
         .padding(.bottom, 6)
         .background(Palette.bg)
+        .overlay(alignment: .bottom) {
+            if showsDivider { Divider().overlay(Palette.line) }
+        }
     }
 }

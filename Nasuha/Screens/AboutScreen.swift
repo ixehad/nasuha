@@ -33,7 +33,7 @@ struct AboutScreen: View {
                 }
                 section("How the content is made") {
                     VStack(alignment: .leading, spacing: 12) {
-                        rule(1, "AI only translates one book", "Only the English of Tafsir Ibn Kathir is translated by AI, from the Arabic. It is marked every time, and no scholar has checked it yet. Everything else is copied from named, well-known books.")
+                        rule(1, "AI only translates one book", "Only the English of Tafsir Ibn Kathir is translated by AI, from the Arabic. It is marked every time. If something in it seems incorrect or unclear, please ask a mufti or alim near you. Everything else is copied from named, well-known books.")
                         rule(2, "Word for word", "Translations of the Qur'an are shown exactly as published, with their version.")
                         rule(3, "Always in context", "Every ayah links to the ayahs around it and the full surah.")
                         rule(4, "Found a mistake?", "Tap Report a mistake. We fix it in the next update, in sha Allah.")
@@ -166,7 +166,7 @@ struct AboutScreen: View {
         if (try? store?.hasKathir()) == true {
             rows.append(SourceRow(id: "kathir", what: String(localized: "Tafsir Ibn Kathir · translated by AI"),
                                   name: "Arabic: Dar Taybah edition, Quranpedia.net, version 2026-12-22 · English begun from Tafsir Ibn Kathir, English by Yvette Z (SafhaJournal), and corrected",
-                                  licence: String(localized: "English: CC BY 4.0. No scholar has checked it yet.")))
+                                  licence: String(localized: "English: CC BY 4.0. Translated by AI from the Arabic source.")))
         }
         rows.append(SourceRow(id: "asbab", what: String(localized: "Stories of revelation"),
                               name: "Sahih al-Bukhari · Sahih Muslim · Jami' at-Tirmidhi · sunnah.com",
@@ -229,13 +229,14 @@ struct LegalScreen: View {
         .background(Palette.bg)
         .safeAreaInset(edge: .top, spacing: 0) {
             VStack(spacing: 8) {
-                ScreenHeader(title: "Privacy and terms", onBack: onBack)
+                ScreenHeader(title: "Privacy and terms", showsDivider: false, onBack: onBack)
                 SegmentedBar(options: [(false, String(localized: "Privacy")), (true, String(localized: "Terms"))],
                              selection: $showsTerms)
                     .padding(.horizontal, 20)
                     .padding(.bottom, 10)
             }
             .background(Palette.bg)
+            .overlay(alignment: .bottom) { Divider().overlay(Palette.line) }
         }
     }
 }

@@ -9332,13 +9332,24 @@
         }
       }
     },
-    "Translated by AI. No scholar has checked it yet.": {
+    "If something seems incorrect or unclear, please ask a mufti or alim near you. They can explain it best.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "এআই দিয়ে অনূদিত। কোনো আলেম এখনো এটি যাচাই করেননি।"
+            "value": "কোনো কিছু ভুল বা অস্পষ্ট মনে হলে আপনার কাছের কোনো মুফতি বা আলেমকে জিজ্ঞাসা করুন। তিনিই সবচেয়ে ভালোভাবে বুঝিয়ে দিতে পারবেন।"
+          }
+        }
+      }
+    },
+    "Translated by AI from the Arabic source.": {
+      "extractionState": "manual",
+      "localizations": {
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "মূল আরবি থেকে এআই দিয়ে অনূদিত।"
           }
         }
       }
@@ -9453,13 +9464,13 @@
         }
       }
     },
-    "Only the English of Tafsir Ibn Kathir is translated by AI, from the Arabic. It is marked every time, and no scholar has checked it yet. Everything else is copied from named, well-known books.": {
+    "Only the English of Tafsir Ibn Kathir is translated by AI, from the Arabic. It is marked every time. If something in it seems incorrect or unclear, please ask a mufti or alim near you. Everything else is copied from named, well-known books.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "শুধু তাফসির ইবনে কাসিরের ইংরেজি অংশ আরবি থেকে এআই দিয়ে অনূদিত। প্রতিবার তা উল্লেখ করা থাকে, আর কোনো আলেম এখনো তা যাচাই করেননি। বাকি সব নাম উল্লেখ করা সুপরিচিত বই থেকে নেওয়া।"
+            "value": "শুধু তাফসির ইবনে কাসিরের ইংরেজি অংশ আরবি থেকে এআই দিয়ে অনূদিত। প্রতিবার তা উল্লেখ করা থাকে। এতে কোনো কিছু ভুল বা অস্পষ্ট মনে হলে আপনার কাছের কোনো মুফতি বা আলেমকে জিজ্ঞাসা করুন। বাকি সব নাম উল্লেখ করা সুপরিচিত বই থেকে নেওয়া।"
           }
         }
       }
@@ -9475,13 +9486,13 @@
         }
       }
     },
-    "English: CC BY 4.0. No scholar has checked it yet.": {
+    "English: CC BY 4.0. Translated by AI from the Arabic source.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "ইংরেজি: CC BY 4.0। কোনো আলেম এখনো এটি যাচাই করেননি।"
+            "value": "ইংরেজি: CC BY 4.0। মূল আরবি থেকে এআই দিয়ে অনূদিত।"
           }
         }
       }

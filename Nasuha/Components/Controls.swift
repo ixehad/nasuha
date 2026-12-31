@@ -208,19 +208,33 @@ struct LogoMark: View {
 struct IconButton: View {
     let systemName: String
     let label: LocalizedStringKey
+    /// The soft circle that marks the buttons of a top bar.
+    var showsCircle = true
     let action: () -> Void
 
     var body: some View {
         Button(action: action) {
-            Image(systemName: systemName)
-                .font(.body.weight(.semibold))
-                .dynamicTypeSize(...DynamicTypeSize.accessibility1)
-                .foregroundStyle(Palette.ink)
-                .frame(width: 44, height: 44)
-                .contentShape(Rectangle())
+            HeaderIcon(systemName: systemName, showsCircle: showsCircle)
         }
         .buttonStyle(.plain)
         .accessibilityLabel(label)
+    }
+}
+
+/// The look of a top bar button: a symbol in a soft circle, with a full-size touch area.
+struct HeaderIcon: View {
+    let systemName: String
+    var showsCircle = true
+
+    var body: some View {
+        Image(systemName: systemName)
+            .font(.subheadline.weight(.semibold))
+            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+            .foregroundStyle(Palette.ink)
+            .frame(width: 38, height: 38)
+            .background(showsCircle ? Palette.fill : .clear, in: Circle())
+            .frame(width: 44, height: 44)
+            .contentShape(Rectangle())
     }
 }
 

@@ -187,15 +187,13 @@ struct HomeScreen: View {
                 // Very large text: the buttons get their own line and the greeting the full width.
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(spacing: 10) {
-                        LogoMark(size: 34)
                         Spacer(minLength: 0)
                         headerButtons
                     }
                     greetingLines
                 }
             } else {
-                HStack(spacing: 10) {
-                    LogoMark(size: 34)
+                HStack(spacing: 8) {
                     greetingLines
                     Spacer(minLength: 0)
                     headerButtons
@@ -205,13 +203,13 @@ struct HomeScreen: View {
     }
 
     private var greetingLines: some View {
-        VStack(alignment: .leading, spacing: 1) {
+        VStack(alignment: .leading, spacing: 3) {
             Text(greeting)
-                .font(.headline)
+                .font(.title3.weight(.bold))
                 .foregroundStyle(Palette.ink)
-            Text(verbatim: dateLine)
-                .font(.caption)
-                .foregroundStyle(Palette.muted)
+            (Text(verbatim: hijriDate).fontWeight(.semibold).foregroundStyle(Palette.tintInk)
+                + Text(verbatim: "  ·  \(gregorianDate)").foregroundStyle(Palette.muted))
+                .font(.footnote)
         }
         .accessibilityElement(children: .combine)
     }
@@ -223,12 +221,12 @@ struct HomeScreen: View {
             Text(verbatim: initial)
                 .font(.subheadline.weight(.bold))
                 .foregroundStyle(Palette.tintInk)
-                .frame(width: 34, height: 34)
+                .frame(width: 38, height: 38)
                 .background(Palette.tint, in: Circle())
                 .overlay {
                     if initial.isEmpty {
                         Image(systemName: "person")
-                            .font(.footnote.weight(.semibold))
+                            .font(.subheadline.weight(.semibold))
                             .foregroundStyle(Palette.tintInk)
                     }
                 }
@@ -239,7 +237,7 @@ struct HomeScreen: View {
         .buttonStyle(.plain)
         .accessibilityLabel("Your profile")
         IconButton(systemName: "gearshape", label: "Settings") { open(.settings) }
-            .padding(.trailing, -8)
+            .padding(.trailing, -3)
     }
 
     private var initial: String {
@@ -251,11 +249,14 @@ struct HomeScreen: View {
         return name.isEmpty ? String(localized: "Assalamu alaikum") : String(localized: "Assalamu alaikum, \(name)")
     }
 
-    /// "Friday 6 Nov · 26 Jumada al-Ula 1448", with the Hijri date moved by the user's offset.
-    private var dateLine: String {
-        let now = Date.now
-        let gregorian = now.formatted(.dateTime.weekday(.wide).day().month(.abbreviated))
-        return "\(gregorian) · \(HijriDate.text(for: now, offset: settings.first?.hijriOffset ?? 0))"
+    /// "26 Jumada al-Ula 1448 AH", moved by the user's offset.
+    private var hijriDate: String {
+        HijriDate.text(for: .now, offset: settings.first?.hijriOffset ?? 0)
+    }
+
+    /// "Fri 6 Nov", short so both dates fit on one line.
+    private var gregorianDate: String {
+        Date.now.formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated))
     }
 
     // MARK: Topics
@@ -265,44 +266,52 @@ struct HomeScreen: View {
             Text("What does your heart need today?")
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Palette.ink)
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 8) {
-                    ForEach(topics) { topic in
-                        let isOn = topic.id == currentTopic?.id
+            ScrollViewReader { chipScroller in
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(topics) { topic in
+                            let isOn = topic.id == currentTopic?.id
+                            Button {
+                                selectedTopic = topic.id
+                            } label: {
+                                Text(topic.localizedLabel)
+                                    .font(.subheadline.weight(isOn ? .semibold : .medium))
+                                    .padding(.horizontal, 14)
+                                    .frame(minHeight: 44)
+                                    .foregroundStyle(isOn ? Palette.tintInk : Palette.ink)
+                                    .background(isOn ? Palette.tint : Palette.surface, in: Capsule())
+                                    .overlay(Capsule().stroke(isOn ? Palette.accent : Palette.line, lineWidth: isOn ? 1.5 : 1))
+                                    .contentShape(Capsule())
+                            }
+                            .buttonStyle(.plain)
+                            .accessibilityAddTraits(isOn ? .isSelected : [])
+                            .id(topic.id)
+                        }
+                        // Opens the topic list, so readers with only a few topics can add more.
                         Button {
-                            selectedTopic = topic.id
+                            open(.topics)
                         } label: {
-                            Text(topic.localizedLabel)
-                                .font(.subheadline.weight(isOn ? .semibold : .medium))
+                            Label("Add topics", systemImage: "plus")
+                                .font(.subheadline.weight(.semibold))
                                 .padding(.horizontal, 14)
                                 .frame(minHeight: 44)
-                                .foregroundStyle(isOn ? Palette.tintInk : Palette.ink)
-                                .background(isOn ? Palette.tint : Palette.surface, in: Capsule())
-                                .overlay(Capsule().stroke(isOn ? Palette.accent : Palette.line, lineWidth: isOn ? 1.5 : 1))
+                                .foregroundStyle(Palette.accent)
+                                .background(Palette.tint, in: Capsule())
+                                .overlay(Capsule().stroke(Palette.accent.opacity(0.35), style: StrokeStyle(lineWidth: 1, dash: [4, 3])))
                                 .contentShape(Capsule())
                         }
                         .buttonStyle(.plain)
-                        .accessibilityAddTraits(isOn ? .isSelected : [])
+                        .accessibilityLabel("Add or change topics")
                     }
-                    // Opens the topic list, so readers with only a few topics can add more.
-                    Button {
-                        open(.topics)
-                    } label: {
-                        Label("Add topics", systemImage: "plus")
-                            .font(.subheadline.weight(.semibold))
-                            .padding(.horizontal, 14)
-                            .frame(minHeight: 44)
-                            .foregroundStyle(Palette.accent)
-                            .background(Palette.tint, in: Capsule())
-                            .overlay(Capsule().stroke(Palette.accent.opacity(0.35), style: StrokeStyle(lineWidth: 1, dash: [4, 3])))
-                            .contentShape(Capsule())
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel("Add or change topics")
+                    .padding(.horizontal, 20)
                 }
-                .padding(.horizontal, 20)
+                .padding(.horizontal, -20)
+                // Keeps the topic of the shown ayah in view.
+                .onAppear { chipScroller.scrollTo(currentTopic?.id, anchor: .center) }
+                .onChange(of: currentTopic?.id) { _, id in
+                    withAnimation(.snappy) { chipScroller.scrollTo(id, anchor: .center) }
+                }
             }
-            .padding(.horizontal, -20)
         }
     }
 

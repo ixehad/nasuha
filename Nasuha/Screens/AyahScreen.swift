@@ -137,16 +137,12 @@ struct AyahScreen: View {
             .accessibilityAddTraits(.isHeader)
             Spacer(minLength: 4)
             ShareLink(item: RevelationText.shareText(detail)) {
-                Image(systemName: "square.and.arrow.up")
-                    .font(.body.weight(.semibold))
-                    .foregroundStyle(Palette.ink)
-                    .frame(width: 44, height: 44)
-                    .contentShape(Rectangle())
+                HeaderIcon(systemName: "square.and.arrow.up")
             }
             .accessibilityLabel("Share")
         }
         .clearOfWindowControls()
-        .padding(.horizontal, 12)
+        .padding(.horizontal, 16)
         .padding(.top, 8)
         .padding(.bottom, 6)
         .background(Palette.bg)

@@ -2,7 +2,7 @@
 
 The app's own copy of [tafsir-ibn-kathir-english-json](https://github.com/ixehad/tafsir-ibn-kathir-english-json), version 0.9.1. The build reads this copy and never loads anything from GitHub.
 
-**AI translated the English from the Arabic. No scholar has checked it yet.** The app says so beside every passage.
+**AI translated the English from the Arabic. No scholar has checked it yet.** Beside every passage the app says that AI translated it, and asks the reader to go to a mufti or alim with anything unclear.
 
 - `NNN.json`: one file for each surah. They hold places in Saheeh International, such as `{2:275:0-48}`; the build puts in the words from `quranenc/english_saheeh.json`.
 - `translation.json`: the version of Saheeh International the places were made for, with a checksum for each surah. The build stops if the text differs.

@@ -315,12 +315,16 @@ struct AyahBody: View {
                     .font(.headline)
                     .foregroundStyle(Palette.ink)
                     .accessibilityAddTraits(.isHeader)
-                Label("Translated by AI. No scholar has checked it yet.", systemImage: "exclamationmark.circle")
+                Label("Translated by AI from the Arabic source.", systemImage: "info.circle")
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(Palette.dawnInk)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 6)
                     .background(Palette.dawnTint, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                Text("If something seems incorrect or unclear, please ask a mufti or alim near you. They can explain it best.")
+                    .font(.footnote)
+                    .foregroundStyle(Palette.ink2)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             if showsKathir {
                 ForEach(Array(kathir.passages.enumerated()), id: \.offset) { _, passage in
@@ -817,7 +821,7 @@ struct AyahBody: View {
             rows.append(ReferenceRow(
                 id: "kathir", title: KathirExplanation.book,
                 lines: [String(localized: "Dar Taybah edition: \(kathir.locations.joined(separator: "; "))")],
-                note: String(localized: "Translated by AI. No scholar has checked it yet.")))
+                note: String(localized: "Translated by AI from the Arabic source.")))
         }
         var text: [String] = []
         if let credit = detail.textCredit, !credit.isEmpty { text.append(credit) }

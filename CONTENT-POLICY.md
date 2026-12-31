@@ -25,7 +25,7 @@ Every line of religious content must come from a source on the list below, uncha
 ## Tafsir Ibn Kathir in English
 AI translated the English of Tafsir Ibn Kathir from the Arabic, and no scholar has checked it yet. It is used only under these rules:
 1. AI translates and does not explain. Every passage keeps Ibn Kathir's Arabic beside it, unchanged, with its volume and page. Words added to help the reader stand in [square brackets].
-2. The app says "Translated by AI. No scholar has checked it yet." wherever a passage is shown, before the reader opens it. These passages are stored apart from the published explanations and are never mixed with them.
+2. The app says "Translated by AI from the Arabic source." wherever a passage is shown, before the reader opens it, and asks the reader to go to a mufti or alim with anything that seems incorrect or unclear. These passages are stored apart from the published explanations and are never mixed with them.
 3. An ayah inside a passage is only ever quoted from Saheeh International, word for word. AI never translates the Qur'an.
 4. A hadith is kept only when a named scholar graded it sahih or hasan. The number, the grade and the scholar are shown. Weak reports and Isra'iliyyat are left out, and every gap is marked.
 5. Passages that a scholar should read first, such as those on rulings, fighting, slavery or the attributes of Allah, are listed in `content-src/ibn-kathir-en/held-back.txt` and are not shown.

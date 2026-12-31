@@ -126,16 +126,17 @@ struct QuranScreen: View {
                 IconButton(systemName: "magnifyingglass", label: "Find a surah") { showsPicker = true }
             }
             .clearOfWindowControls()
-            .padding(.horizontal, 12)
+            .padding(.horizontal, 16)
             .padding(.top, 8)
             SegmentedBar(options: [
                 (true, String(localized: "Arabic + translation")),
                 (false, String(localized: "Arabic only")),
             ], selection: $showsTranslation)
-            .padding(.horizontal, 18)
-            .padding(.bottom, 8)
+            .padding(.horizontal, 20)
+            .padding(.bottom, 10)
         }
         .background(Palette.bg)
+        .overlay(alignment: .bottom) { Divider().overlay(Palette.line) }
     }
 
     private func subtitle(_ surah: Surah) -> String {
@@ -240,7 +241,7 @@ struct QuranScreen: View {
             }
             Spacer(minLength: 0)
             if active {
-                IconButton(systemName: "stop.fill", label: "Stop") { player.stop() }
+                IconButton(systemName: "stop.fill", label: "Stop", showsCircle: false) { player.stop() }
             }
         }
         .padding(.leading, 8)
