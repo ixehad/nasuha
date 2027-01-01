@@ -58,7 +58,9 @@ struct HomeScreen: View {
         .task { reload() }
         .task(id: scenePhase) { await checkNotifications() }
         .onChange(of: choices.map(\.topicID)) { reload() }
-        .onChange(of: records.first?.updatedAt) {
+        .onChange(of: records.first?.updatedAt) { loadCard() }
+        // Only a new day's ayah replaces the one being read. Marking an ayah read also updates the record.
+        .onChange(of: records.first?.state.currentSetID) {
             pinnedSetID = nil
             loadCard()
         }
