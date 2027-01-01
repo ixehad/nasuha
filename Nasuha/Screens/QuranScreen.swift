@@ -376,6 +376,8 @@ struct ReaderRow: View {
                                         ? String(localized: "Remove ayah \(ayah.key.ayah) from saved")
                                         : String(localized: "Save ayah \(ayah.key.ayah)"))
                 }
+                // The save button's touch area reaches past its symbol, so the row sits closer to the edge.
+                .padding(.trailing, -10)
                 ArabicText(ayah.arabic, size: 24, style: .title2)
                 ForEach(translations, id: \.self) { item in
                     Text(verbatim: item.text)
@@ -385,7 +387,7 @@ struct ReaderRow: View {
                 }
             }
             .padding(.leading, 12)
-            .padding(.trailing, 4)
+            .padding(.trailing, 14)
             .padding(.bottom, 14)
             .padding(.top, 4)
         }
