@@ -263,19 +263,17 @@ enum LegalText {
              text: "To decide which languages to offer, the app reads the time zone set on your iPhone. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your phone."),
         Item(id: 5, heading: "Recitation",
              text: "The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you."),
-        Item(id: 6, heading: "Tips",
-             text: "Tips are paid through Apple. We never see your card or Apple ID details."),
-        Item(id: 7, heading: "Report a mistake",
+        Item(id: 6, heading: "Report a mistake",
              text: "Reporting a mistake opens your own email app or our public issue page. You choose what to send."),
-        Item(id: 8, heading: "Children",
+        Item(id: 7, heading: "Children",
              text: "Nasuha is safe for all ages and collects nothing from anyone, including children."),
-        Item(id: 9, heading: "Changes",
+        Item(id: 8, heading: "Changes",
              text: "If this ever changes, we will tell you in the app before it happens."),
     ]
 
     static let terms: [Item] = [
         Item(id: 1, heading: "Free to use",
-             text: "Nasuha is free. Tips are optional and give no extra features."),
+             text: "Nasuha is free. There is nothing to buy in it."),
         Item(id: 2, heading: "Not a fatwa",
              text: "Stories and explanations are taken from the sources we name. They are for learning and reminding, not religious rulings. For a ruling, ask a qualified scholar."),
         Item(id: 3, heading: "Mistakes",
@@ -289,65 +287,4 @@ enum LegalText {
         Item(id: 7, heading: "No warranty",
              text: "The app is provided as it is. We are not responsible for missed reminders caused by your phone settings."),
     ]
-}
-
-/// Optional tips. Shown only when Apple has returned the products.
-struct SupportScreen: View {
-    @Environment(TipStore.self) private var tips
-    let onBack: () -> Void
-
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                Text("Nasuha is free and always will be. A tip helps cover the costs. It is optional and gives no extra features.")
-                    .font(.callout)
-                    .lineSpacing(3)
-                    .foregroundStyle(Palette.ink2)
-                if tips.didThank {
-                    HStack(spacing: 12) {
-                        Image(systemName: "checkmark")
-                            .font(.headline.weight(.bold))
-                            .foregroundStyle(.white)
-                            .frame(width: 40, height: 40)
-                            .background(Palette.dawn, in: Circle())
-                            .accessibilityHidden(true)
-                        Text("Thank you. May Allah reward you with good.")
-                            .font(.callout.weight(.semibold))
-                            .foregroundStyle(Palette.dawnInk)
-                    }
-                    .padding(16)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Palette.dawnTint, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-                }
-                ForEach(tips.products) { product in
-                    Button {
-                        Task { await tips.tip(product) }
-                    } label: {
-                        HStack {
-                            Text(verbatim: product.displayName)
-                            Spacer()
-                            Text(verbatim: product.displayPrice)
-                                .foregroundStyle(Palette.accent)
-                        }
-                    }
-                    .buttonStyle(OutlineButtonStyle(minHeight: 54))
-                    .disabled(tips.isPurchasing)
-                }
-                if tips.failed {
-                    Text("The tip didn't go through. You were not charged.")
-                        .font(.footnote)
-                        .foregroundStyle(Palette.muted)
-                }
-                Text("Tips are paid through Apple. We never see your card details.")
-                    .font(.footnote)
-                    .foregroundStyle(Palette.muted)
-            }
-            .padding(.horizontal, 20)
-            .padding(.top, 8)
-            .padding(.bottom, 28)
-        }
-        .background(Palette.bg)
-        .safeAreaInset(edge: .top, spacing: 0) { ScreenHeader(title: "Support Nasuha", onBack: onBack) }
-        .task { await tips.load() }
-    }
 }

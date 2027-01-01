@@ -28,9 +28,8 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 - [ ] Ask for notification permission only after "Start my daily ayah", and the app must still work if the user says no.
 
 ## Payments
-- [ ] **3.1.1:** tips must be StoreKit in-app purchases (consumables), with no links to outside payment. They unlock nothing.
-- [ ] Hide the tip row when products fail to load.
-- [ ] Tips need the Paid Apps agreement, plus banking and tax details, in App Store Connect.
+- [x] Version 1 has nothing to buy and no payment code, so 2.5.19 (no hidden or dormant features) is met.
+- [ ] **3.1.1:** if support for the developer is added later, offer it as StoreKit in-app purchases that unlock nothing. Apple Pay for donations is for approved nonprofits (3.2.1). In-app purchases need the Paid Apps agreement, plus banking and tax details.
 
 ## Background modes
 - [x] **2.5.4:** `fetch` is used by the reminder refresh task.
@@ -41,10 +40,10 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 - [ ] Register the bundle ID `app.nasuha.ios`.
 - [x] Xcode Cloud: the Default workflow archives for TestFlight internal testing and starts only by hand, to stay within the free monthly compute hours. Build 1 reached TestFlight.
 - [x] TestFlight: the internal testing group "Team" gets each new build automatically and has two testers.
-- [ ] Age rating questionnaire, including the newer questions (answers are required for new apps and updates). Expected: 4+.
+- [ ] Age rating questionnaire, including the newer questions (answers are required for new apps and updates). Result: 4+.
 - [ ] Name "Nasuha: Daily Quran Ayah" (30-character limit), subtitle "Reminders by Topic You Choose" (30), plus the Bangla localisation.
 - [ ] Screenshots from the real app: 6.9" and 6.5" iPhone, light and dark. Take them after the real content is in: screenshots must not show sample content.
-- [ ] Support URL (for example the GitHub repo's issues page). Contact email: nasuhaapp@gmail.com.
-- [ ] EU Digital Services Act: declare trader or non-trader status. Selling tips usually counts as trader, which means a public address and phone number.
+- [x] Support URL: https://ixehad.github.io/nasuha/support/ (`docs/support/index.html`). Contact email: nasuhaapp@gmail.com.
+- [ ] EU Digital Services Act: declare trader or non-trader status. A trader's address and phone number are shown publicly.
 - [ ] Review notes: explain that reminders are local, there's no login, and where the content comes from.
 - [ ] Run a trademark search for "Nasuha" before release.

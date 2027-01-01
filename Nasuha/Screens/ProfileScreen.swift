@@ -7,7 +7,6 @@ import UIKit
 struct ProfileScreen: View {
     @Environment(ContentLoader.self) private var content
     @Environment(RecitationPlayer.self) private var player
-    @Environment(TipStore.self) private var tips
     @Environment(\.modelContext) private var context
     @Environment(\.openURL) private var openURL
     @Environment(\.dynamicTypeSize) private var textSize
@@ -54,10 +53,6 @@ struct ProfileScreen: View {
                     NavRow(title: "About us") { open(.about) }
                     RowDivider()
                     NavRow(title: "Privacy and terms") { open(.legal) }
-                    if tips.isAvailable {
-                        RowDivider()
-                        NavRow(title: "Support Nasuha", value: String(localized: "Optional tip")) { open(.support) }
-                    }
                 }
                 Text("May Allah accept from you and from us.")
                     .font(.footnote)
@@ -73,7 +68,6 @@ struct ProfileScreen: View {
         .safeAreaInset(edge: .top, spacing: 0) { ScreenHeader(title: "Profile", onBack: onBack) }
         .task {
             loadTopics()
-            await tips.load()
         }
         .onChange(of: reads.count) { loadTopics() }
         .alert("Your name", isPresented: $isEditingName) {

@@ -1,6 +1,6 @@
 # Nasuha: privacy and terms
 
-Last updated 30 December 2026. This page mirrors the "Privacy and terms" screen in the app.
+Last updated 1 January 2027. This page mirrors the "Privacy and terms" screen in the app.
 
 ## Privacy
 
@@ -16,8 +16,6 @@ In short: nothing about you ever leaves your phone.
 
 **Recitation.** The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you.
 
-**Tips.** Tips are paid through Apple. We never see your card or Apple ID details.
-
 **Report a mistake.** Reporting a mistake opens your own email app or our public issue page. You choose what to send.
 
 **Children.** Nasuha is safe for all ages and collects nothing from anyone, including children.
@@ -28,7 +26,7 @@ In short: nothing about you ever leaves your phone.
 
 In short: free to use, sources always named, and not a replacement for a scholar.
 
-**Free to use.** Nasuha is free. Tips are optional and give no extra features.
+**Free to use.** Nasuha is free. There is nothing to buy in it.
 
 **Not a fatwa.** Stories and explanations are taken from the sources we name. They are for learning and reminding, not religious rulings. For a ruling, ask a qualified scholar.
 

@@ -12,7 +12,6 @@ enum AppRoute: Hashable {
     case saved
     case about
     case legal
-    case support
 
     /// The two setup steps.
     var isSetup: Bool { self == .topics || self == .time }

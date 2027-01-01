@@ -47,8 +47,6 @@ struct RootView: View {
                         AboutScreen(open: open, onBack: back)
                     case .legal:
                         LegalScreen(onBack: back)
-                    case .support:
-                        SupportScreen(onBack: back)
                     case let .reader(target):
                         QuranScreen(target: target, onBack: back) { setID in
                             self.router.ayah = AyahTarget(setID: setID)

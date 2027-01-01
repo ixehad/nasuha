@@ -4298,24 +4298,13 @@
         }
       }
     },
-    "Nasuha is free and always will be. A tip helps cover the costs. It is optional and gives no extra features.": {
+    "Nasuha is free. There is nothing to buy in it.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "নাসূহা বিনামূল্যে এবং সবসময় তা-ই থাকবে। আপনার সহায়তা খরচ মেটাতে সাহায্য করে। এটি ঐচ্ছিক এবং এতে বাড়তি কোনো সুবিধা মেলে না।"
-          }
-        }
-      }
-    },
-    "Nasuha is free. Tips are optional and give no extra features.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "নাসূহা বিনামূল্যে। সহায়তা ঐচ্ছিক এবং এতে বাড়তি কোনো সুবিধা মেলে না।"
+            "value": "নাসূহা বিনামূল্যে। এতে কেনার কিছু নেই।"
           }
         }
       }
@@ -4701,17 +4690,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সূরার তালিকা খোলে"
-          }
-        }
-      }
-    },
-    "Optional tip": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "ঐচ্ছিক সহায়তা"
           }
         }
       }
@@ -6223,17 +6201,6 @@
         }
       }
     },
-    "Support Nasuha": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "নাসূহাকে সহায়তা করুন"
-          }
-        }
-      }
-    },
     "Surah": {
       "extractionState": "manual",
       "localizations": {
@@ -6395,17 +6362,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "লেখার আকার"
-          }
-        }
-      }
-    },
-    "Thank you. May Allah reward you with good.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "ধন্যবাদ। আল্লাহ আপনাকে উত্তম প্রতিদান দিন।"
           }
         }
       }
@@ -7202,17 +7158,6 @@
         }
       }
     },
-    "The tip didn't go through. You were not charged.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "সহায়তা সম্পন্ন হয়নি। আপনার কাছ থেকে কোনো টাকা কাটা হয়নি।"
-          }
-        }
-      }
-    },
     "The traveller in need": {
       "extractionState": "manual",
       "localizations": {
@@ -7396,39 +7341,6 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "সময়"
-          }
-        }
-      }
-    },
-    "Tips": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "সহায়তা"
-          }
-        }
-      }
-    },
-    "Tips are paid through Apple. We never see your card details.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "সহায়তা Apple-এর মাধ্যমে দেওয়া হয়। আমরা কখনো আপনার কার্ডের তথ্য দেখি না।"
-          }
-        }
-      }
-    },
-    "Tips are paid through Apple. We never see your card or Apple ID details.": {
-      "extractionState": "manual",
-      "localizations": {
-        "bn": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "সহায়তা Apple-এর মাধ্যমে দেওয়া হয়। আমরা কখনো আপনার কার্ড বা Apple ID-র তথ্য দেখি না।"
           }
         }
       }

@@ -6,7 +6,6 @@ import SwiftUI
 struct SettingsScreen: View {
     @Environment(ContentLoader.self) private var content
     @Environment(RecitationPlayer.self) private var player
-    @Environment(TipStore.self) private var tips
     @Environment(SetupDraft.self) private var draft
     @Environment(\.modelContext) private var context
     @Environment(\.openURL) private var openURL
@@ -48,7 +47,6 @@ struct SettingsScreen: View {
         .task {
             _ = try? UserSettings.current(in: context)
             loadLanguages()
-            await tips.load()
         }
         .sheet(isPresented: $showsTranslations, onDismiss: saveReading) {
             ReadingLanguagesSheet()
@@ -282,10 +280,6 @@ struct SettingsScreen: View {
             NavRow(title: "About us and sources") { open(.about) }
             RowDivider()
             NavRow(title: "Privacy and terms") { open(.legal) }
-            if tips.isAvailable {
-                RowDivider()
-                NavRow(title: "Support Nasuha", value: String(localized: "Optional tip")) { open(.support) }
-            }
             RowDivider()
             NavRow(title: "Report a mistake") {
                 let version = (try? content.store?.meta().contentVersion) ?? ""
