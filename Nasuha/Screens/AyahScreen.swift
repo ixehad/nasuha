@@ -103,6 +103,7 @@ struct AyahScreen: View {
                     .padding(.horizontal, 20)
                     .padding(.top, 14)
                     .padding(.bottom, 24)
+                    .readableColumn()
                     .id("top")
                     .readsScrollPlace(into: $scrollPlace)
             }
@@ -186,6 +187,7 @@ struct AyahScreen: View {
         .padding(.horizontal, 20)
         .padding(.top, 10)
         .padding(.bottom, 8)
+        .readableColumn()
         .background(Palette.bg)
         .overlay(alignment: .top) { Divider().overlay(Palette.line) }
     }

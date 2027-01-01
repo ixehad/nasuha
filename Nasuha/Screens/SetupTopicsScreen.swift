@@ -67,6 +67,7 @@ struct SetupTopicsScreen: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 22)
             .padding(.bottom, 24)
+            .readableColumn(700)
         }
         .background(Palette.bg)
         .safeAreaInset(edge: .top, spacing: 0) {
@@ -85,7 +86,7 @@ struct SetupTopicsScreen: View {
             .padding(.horizontal, 22)
             .padding(.top, 10)
             .padding(.bottom, 8)
-            .frame(maxWidth: .infinity)
+            .readableColumn(700)
             .background(Palette.bg)
         }
         .task { loadGroups() }

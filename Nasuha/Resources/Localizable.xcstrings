@@ -2934,13 +2934,13 @@
         }
       }
     },
-    "Follows iPhone": {
+    "Follows device": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "iPhone-এর মতো"
+            "value": "ডিভাইসের মতো"
           }
         }
       }
@@ -3484,13 +3484,13 @@
         }
       }
     },
-    "In short: nothing about you ever leaves your phone.": {
+    "In short: nothing about you ever leaves your device.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "সংক্ষেপে: আপনার সম্পর্কে কিছুই কখনো ফোনের বাইরে যায় না।"
+            "value": "সংক্ষেপে: আপনার সম্পর্কে কিছুই কখনো ডিভাইসের বাইরে যায় না।"
           }
         }
       }
@@ -3528,13 +3528,13 @@
         }
       }
     },
-    "It stays on this phone. Leave it empty to remove it.": {
+    "It stays on this device. Leave it empty to remove it.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "এটি এই ফোনেই থাকে। মুছতে চাইলে ফাঁকা রাখুন।"
+            "value": "এটি এই ডিভাইসেই থাকে। মুছতে চাইলে ফাঁকা রাখুন।"
           }
         }
       }
@@ -3704,13 +3704,13 @@
         }
       }
     },
-    "Last updated 30 December 2026": {
+    "Last updated 1 January 2027": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "সর্বশেষ হালনাগাদ ৩০ ডিসেম্বর ২০২৬"
+            "value": "সর্বশেষ হালনাগাদ ১ জানুয়ারি ২০২৭"
           }
         }
       }
@@ -4276,13 +4276,13 @@
         }
       }
     },
-    "Nasuha %@ · Free · Nothing leaves your phone": {
+    "Nasuha %@ · Free · Nothing leaves your device": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "নাসূহা %@ · বিনামূল্যে · কিছুই ফোনের বাইরে যায় না"
+            "value": "নাসূহা %@ · বিনামূল্যে · কিছুই ডিভাইসের বাইরে যায় না"
           }
         }
       }
@@ -4364,13 +4364,13 @@
         }
       }
     },
-    "Next, iOS will ask to allow notifications. That is how your ayah reaches you.": {
+    "Next, you will be asked to allow notifications. That is how your ayah reaches you.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "এরপর iOS নোটিফিকেশনের অনুমতি চাইবে। এভাবেই আয়াত আপনার কাছে পৌঁছাবে।"
+            "value": "এরপর নোটিফিকেশনের অনুমতি চাওয়া হবে। এভাবেই আয়াত আপনার কাছে পৌঁছাবে।"
           }
         }
       }
@@ -4452,13 +4452,13 @@
         }
       }
     },
-    "No account. Your name and progress stay on this phone.": {
+    "No account. Your name and progress stay on this device.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "কোনো অ্যাকাউন্ট নেই। আপনার নাম ও অগ্রগতি এই ফোনেই থাকে।"
+            "value": "কোনো অ্যাকাউন্ট নেই। আপনার নাম ও অগ্রগতি এই ডিভাইসেই থাকে।"
           }
         }
       }
@@ -5530,13 +5530,13 @@
         }
       }
     },
-    "Reminders are set up on your iPhone itself. No server knows when or what you read.": {
+    "Reminders are set up on your device itself. No server knows when or what you read.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "রিমাইন্ডার আপনার iPhone-এই সেট করা হয়। আপনি কখন বা কী পড়েন তা কোনো সার্ভার জানে না।"
+            "value": "রিমাইন্ডার আপনার ডিভাইসেই সেট করা হয়। আপনি কখন বা কী পড়েন তা কোনো সার্ভার জানে না।"
           }
         }
       }
@@ -5706,13 +5706,13 @@
         }
       }
     },
-    "Same as iPhone": {
+    "Same as device": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "iPhone-এর মতো"
+            "value": "ডিভাইসের মতো"
           }
         }
       }
@@ -6971,13 +6971,13 @@
         }
       }
     },
-    "The app is provided as it is. We are not responsible for missed reminders caused by your phone settings.": {
+    "The app is provided as it is. We are not responsible for missed reminders caused by your device settings.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "অ্যাপটি যেমন আছে তেমনভাবে দেওয়া হয়েছে। আপনার ফোনের সেটিংসের কারণে রিমাইন্ডার না এলে আমরা দায়ী নই।"
+            "value": "অ্যাপটি যেমন আছে তেমনভাবে দেওয়া হয়েছে। আপনার ডিভাইসের সেটিংসের কারণে রিমাইন্ডার না এলে আমরা দায়ী নই।"
           }
         }
       }
@@ -7345,13 +7345,13 @@
         }
       }
     },
-    "To decide which languages to offer, the app reads the time zone set on your iPhone. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your phone.": {
+    "To decide which languages to offer, the app reads the time zone set on your device. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your device.": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "কোন ভাষা দেখানো হবে তা ঠিক করতে অ্যাপটি আপনার iPhone-এ সেট করা সময় অঞ্চল দেখে। বাংলা শুধু বাংলাদেশে দেখা যায়। এটি আপনার অবস্থান ব্যবহার করে না, এবং এই তথ্য কখনো ফোনের বাইরে যায় না।"
+            "value": "কোন ভাষা দেখানো হবে তা ঠিক করতে অ্যাপটি আপনার ডিভাইসে সেট করা সময় অঞ্চল দেখে। বাংলা শুধু বাংলাদেশে দেখা যায়। এটি আপনার অবস্থান ব্যবহার করে না, এবং এই তথ্য কখনো ডিভাইসের বাইরে যায় না।"
           }
         }
       }
@@ -7620,13 +7620,13 @@
         }
       }
     },
-    "What stays on your phone": {
+    "What stays on your device": {
       "extractionState": "manual",
       "localizations": {
         "bn": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "যা আপনার ফোনে থাকে"
+            "value": "যা আপনার ডিভাইসে থাকে"
           }
         }
       }

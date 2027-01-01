@@ -68,6 +68,7 @@ struct DoneScreen: View {
             .padding(.top, 56)
             .padding(.bottom, 24)
         }
+        .centredOnLargeScreens()
         .background(Palette.bg)
         .statusBarBackground()
         .safeAreaInset(edge: .bottom, spacing: 0) {
@@ -91,6 +92,7 @@ struct DoneScreen: View {
             .padding(.horizontal, 24)
             .padding(.top, 10)
             .padding(.bottom, 8)
+            .readableColumn(560)
             .background(Palette.bg)
         }
         .task { findNext() }

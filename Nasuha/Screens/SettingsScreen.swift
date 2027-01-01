@@ -31,7 +31,7 @@ struct SettingsScreen: View {
                     language(settings)
                     reading(settings)
                     about
-                    Text("Nasuha \(AppLinks.appVersion) · Free · Nothing leaves your phone")
+                    Text("Nasuha \(AppLinks.appVersion) · Free · Nothing leaves your device")
                         .font(.caption)
                         .foregroundStyle(Palette.muted)
                         .multilineTextAlignment(.center)
@@ -40,6 +40,7 @@ struct SettingsScreen: View {
                 .padding(.horizontal, 20)
                 .padding(.top, 8)
                 .padding(.bottom, 28)
+                .readableColumn()
             }
         }
         .background(Palette.bg)
@@ -189,14 +190,14 @@ struct SettingsScreen: View {
     private func reading(_ settings: UserSettings) -> some View {
         RowGroup("Reading") {
             ChoiceRow(title: "Light or dark", options: [
-                (AppearanceMode.system, String(localized: "Follows iPhone")),
+                (AppearanceMode.system, String(localized: "Follows device")),
                 (AppearanceMode.light, String(localized: "Light")),
                 (AppearanceMode.dark, String(localized: "Dark")),
             ], selection: Binding(get: { settings.appearance }, set: { settings.appearance = $0 }))
             RowDivider()
             ChoiceRow(title: "Text size", options: [
                 (TextSizeStep.small, String(localized: "Smaller")),
-                (TextSizeStep.standard, String(localized: "Same as iPhone")),
+                (TextSizeStep.standard, String(localized: "Same as device")),
                 (TextSizeStep.large, String(localized: "Large")),
                 (TextSizeStep.larger, String(localized: "Larger")),
             ], selection: Binding(get: { settings.textSize }, set: { settings.textSize = $0 }))

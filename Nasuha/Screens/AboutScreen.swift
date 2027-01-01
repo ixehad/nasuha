@@ -90,6 +90,7 @@ struct AboutScreen: View {
             .padding(.horizontal, 20)
             .padding(.top, 8)
             .padding(.bottom, 28)
+            .readableColumn()
         }
         .background(Palette.bg)
         .safeAreaInset(edge: .top, spacing: 0) { ScreenHeader(title: "About us", onBack: onBack) }
@@ -215,7 +216,7 @@ struct LegalScreen: View {
                     }
                 }
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("Last updated 30 December 2026")
+                    Text("Last updated 1 January 2027")
                     Button("The full text is also on our website.") { openURL(AppLinks.privacyPage) }
                         .foregroundStyle(Palette.accent)
                         .frame(minHeight: 44)
@@ -225,6 +226,7 @@ struct LegalScreen: View {
             }
             .padding(.horizontal, 20)
             .padding(.bottom, 28)
+            .readableColumn()
         }
         .background(Palette.bg)
         .safeAreaInset(edge: .top, spacing: 0) {
@@ -234,6 +236,7 @@ struct LegalScreen: View {
                              selection: $showsTerms)
                     .padding(.horizontal, 20)
                     .padding(.bottom, 10)
+                    .readableColumn(560)
             }
             .background(Palette.bg)
             .overlay(alignment: .bottom) { Divider().overlay(Palette.line) }
@@ -249,18 +252,18 @@ enum LegalText {
         let text: LocalizedStringKey
     }
 
-    static let privacySummary: LocalizedStringKey = "In short: nothing about you ever leaves your phone."
+    static let privacySummary: LocalizedStringKey = "In short: nothing about you ever leaves your device."
     static let termsSummary: LocalizedStringKey = "In short: free to use, sources always named, and not a replacement for a scholar."
 
     static let privacy: [Item] = [
         Item(id: 1, heading: "No account, no tracking",
              text: "You never sign up. We do not collect your name, email, location or how you use the app. There are no ads and no analytics."),
-        Item(id: 2, heading: "What stays on your phone",
+        Item(id: 2, heading: "What stays on your device",
              text: "Your name (if you add one), topics, reminder time, languages, saved ayahs and reading progress. Deleting the app deletes all of it."),
         Item(id: 3, heading: "Reminders",
-             text: "Reminders are set up on your iPhone itself. No server knows when or what you read."),
+             text: "Reminders are set up on your device itself. No server knows when or what you read."),
         Item(id: 4, heading: "Languages",
-             text: "To decide which languages to offer, the app reads the time zone set on your iPhone. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your phone."),
+             text: "To decide which languages to offer, the app reads the time zone set on your device. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your device."),
         Item(id: 5, heading: "Recitation",
              text: "The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you."),
         Item(id: 6, heading: "Report a mistake",
@@ -285,6 +288,6 @@ enum LegalText {
         Item(id: 6, heading: "The code",
              text: "The app's code is public under the PolyForm Noncommercial licence. You may read, copy and change it for non-commercial use. You may not sell it, and the Nasuha name and logo are not included."),
         Item(id: 7, heading: "No warranty",
-             text: "The app is provided as it is. We are not responsible for missed reminders caused by your phone settings."),
+             text: "The app is provided as it is. We are not responsible for missed reminders caused by your device settings."),
     ]
 }

@@ -71,6 +71,7 @@ struct QuranScreen: View {
             .scrollTargetLayout()
             .padding(.horizontal, 18)
             .padding(.bottom, 24)
+            .readableColumn(760)
         }
         .scrollPosition(id: $visibleAyah, anchor: .top)
         .background(Palette.bg)
@@ -134,6 +135,7 @@ struct QuranScreen: View {
             ], selection: $showsTranslation)
             .padding(.horizontal, 20)
             .padding(.bottom, 10)
+            .readableColumn(560)
         }
         .background(Palette.bg)
         .overlay(alignment: .bottom) { Divider().overlay(Palette.line) }
@@ -252,6 +254,7 @@ struct QuranScreen: View {
         .shadow(color: Color(red: 40 / 255, green: 28 / 255, blue: 90 / 255).opacity(0.10), radius: 12, y: 8)
         .padding(.horizontal, 18)
         .padding(.vertical, 8)
+        .readableColumn(760)
     }
 
     private func follow(_ key: AyahKey?) {
@@ -338,6 +341,17 @@ struct ReaderRow: View {
     let audioAvailable: Bool
     let onSave: () -> Void
 
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    /// One step larger on iPad.
+    private func translationFont(_ language: String) -> Font {
+        let isLarge = sizeClass == .regular
+        if language == "bn" {
+            return isLarge ? Fonts.bangla(17, relativeTo: .body) : Fonts.bangla(15, relativeTo: .subheadline)
+        }
+        return isLarge ? .body : .subheadline
+    }
+
     var body: some View {
         HStack(spacing: 0) {
             Rectangle()
@@ -381,7 +395,7 @@ struct ReaderRow: View {
                 ArabicText(ayah.arabic, size: 24, style: .title2)
                 ForEach(translations, id: \.self) { item in
                     Text(verbatim: item.text)
-                        .font(item.language == "bn" ? Fonts.bangla(15, relativeTo: .subheadline) : .subheadline)
+                        .font(translationFont(item.language))
                         .foregroundStyle(Palette.ink2)
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }

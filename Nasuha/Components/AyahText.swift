@@ -7,6 +7,11 @@ struct ArabicText: View {
     let size: CGFloat
     let style: Font.TextStyle
 
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    /// A little larger on iPad, where the page is wider and held further away.
+    private var shownSize: CGFloat { sizeClass == .regular ? size * 1.2 : size }
+
     init(_ text: String, size: CGFloat = 27, style: Font.TextStyle = .title2) {
         self.text = text
         self.size = size
@@ -15,8 +20,8 @@ struct ArabicText: View {
 
     var body: some View {
         Text(verbatim: text)
-            .font(Fonts.arabic(size, relativeTo: style))
-            .lineSpacing(size * 0.45)
+            .font(Fonts.arabic(shownSize, relativeTo: style))
+            .lineSpacing(shownSize * 0.45)
             .multilineTextAlignment(.leading)
             .frame(maxWidth: .infinity, alignment: .leading)
             .environment(\.layoutDirection, .rightToLeft)

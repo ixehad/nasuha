@@ -109,6 +109,7 @@ struct ScrollHint: View {
             }
         }
         .padding(.horizontal, 20)
+        .readableColumn()
         .animation(.snappy(duration: 0.25), value: place)
     }
 }

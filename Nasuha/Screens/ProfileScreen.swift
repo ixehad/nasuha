@@ -63,6 +63,7 @@ struct ProfileScreen: View {
             .padding(.horizontal, 20)
             .padding(.top, 8)
             .padding(.bottom, 28)
+            .readableColumn()
         }
         .background(Palette.bg)
         .safeAreaInset(edge: .top, spacing: 0) { ScreenHeader(title: "Profile", onBack: onBack) }
@@ -76,7 +77,7 @@ struct ProfileScreen: View {
             Button("Save") { saveName() }
             Button("Cancel", role: .cancel) {}
         } message: {
-            Text("It stays on this phone. Leave it empty to remove it.")
+            Text("It stays on this device. Leave it empty to remove it.")
         }
     }
 
@@ -117,7 +118,7 @@ struct ProfileScreen: View {
                 .foregroundStyle(Palette.accent)
                 .frame(minWidth: 44, minHeight: 44)
             }
-            Text("No account. Your name and progress stay on this phone.")
+            Text("No account. Your name and progress stay on this device.")
                 .font(.footnote)
                 .foregroundStyle(Palette.muted)
         }
@@ -296,6 +297,7 @@ struct SavedScreen: View {
             .padding(.horizontal, 20)
             .padding(.top, 8)
             .padding(.bottom, 28)
+            .readableColumn()
         }
         .background(Palette.bg)
         .safeAreaInset(edge: .top, spacing: 0) { ScreenHeader(title: "Saved ayahs", onBack: onBack) }

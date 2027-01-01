@@ -42,7 +42,7 @@ Check this list before every submission. Guideline numbers refer to Apple's App 
 - [x] TestFlight: the internal testing group "Team" gets each new build automatically and has two testers.
 - [ ] Age rating questionnaire, including the newer questions (answers are required for new apps and updates). Result: 4+.
 - [ ] Name "Nasuha: Daily Quran Ayah" (30-character limit), subtitle "Reminders by Topic You Choose" (30), plus the Bangla localisation.
-- [ ] Screenshots from the real app: 6.9" and 6.5" iPhone, light and dark. Take them after the real content is in: screenshots must not show sample content.
+- [ ] Screenshots from the real app: 6.9" and 6.5" iPhone and 13" iPad, light and dark. Take them after the real content is in: screenshots must not show sample content.
 - [x] Support URL: https://ixehad.github.io/nasuha/support/ (`docs/support/index.html`). Contact email: nasuhaapp@gmail.com.
 - [ ] EU Digital Services Act: declare trader or non-trader status. A trader's address and phone number are shown publicly.
 - [ ] Review notes: explain that reminders are local, there's no login, and where the content comes from.

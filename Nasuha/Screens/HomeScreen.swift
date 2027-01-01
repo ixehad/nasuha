@@ -26,6 +26,7 @@ struct HomeScreen: View {
     @State private var notificationsAllowed = true
     @State private var readerSurah: (number: Int, name: String, ayah: Int)?
     @State private var scrollPlace: ScrollPlace = .top
+    @State private var width: CGFloat = 0
     @Query private var progress: [ReadingProgress]
     @Query private var saved: [SavedAyah]
     @Environment(\.modelContext) private var context
@@ -39,77 +40,21 @@ struct HomeScreen: View {
     }
     private var readIDs: Set<String> { Set(reads.map(\.ayahSetID)) }
 
+    /// Room for the ayah and the side panel next to each other: a 13-inch iPad, or a smaller one on its side.
+    /// The largest text sizes need the full width, so they keep one column.
+    private var isWide: Bool { width >= 1000 && !textSize.isAccessibilitySize }
+
     var body: some View {
-        ScrollViewReader { scroller in
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    header
-                    if !topics.isEmpty {
-                        chips
-                    }
-                    if let card, let topic = currentTopic {
-                        AyahBody(detail: card,
-                                 badge: card.ayahSet.id == state.currentSetID
-                                     ? String(localized: "Today's ayah · \(topic.localizedLabel)") : topic.localizedLabel,
-                                 onRead: { open(.reader($0)) },
-                                 onOpenSet: { router.ayah = AyahTarget(setID: $0) },
-                                 scroller: scroller)
-                            .padding(.top, 10)
-                            .id(card.id)
-                        Divider().overlay(Palette.line)
-                            .padding(.vertical, 4)
-                    } else if topics.isEmpty {
-                        Text("Your ayahs will appear here.")
-                            .font(.subheadline)
-                            .foregroundStyle(Palette.muted)
-                            .frame(maxWidth: .infinity, minHeight: 120)
-                    }
-                    if readerSurah != nil {
-                        readTile
-                    }
-                    if !saved.isEmpty {
-                        tile(icon: "bookmark", title: "Saved", note: String(localized: "\(saved.count) ayahs you kept")) {
-                            open(.saved)
-                        }
-                    }
-                    if isSetUp {
-                        topicsAndTime
-                        if !notificationsAllowed {
-                            notificationsOff
-                        } else if let next = state.nextSlot {
-                            nextReminder(next)
-                        }
-                    } else if !topics.isEmpty {
-                        setUpPrompt
-                    }
-                    Text("Missed a day? It's okay. Your ayahs wait for you here.")
-                        .font(.footnote)
-                        .foregroundStyle(Palette.muted)
-                        .multilineTextAlignment(.center)
-                        .frame(maxWidth: .infinity)
-                        .padding(.top, 4)
-                }
-                .padding(.horizontal, 20)
-                .padding(.top, 14)
-                .padding(.bottom, 24)
-                .id("top")
-                .readsScrollPlace(into: $scrollPlace)
-            }
-            .background(Palette.bg)
-            .statusBarBackground()
-            .safeAreaInset(edge: .bottom, spacing: 0) {
-                if let card {
-                    actionBar(card) {
-                        pinnedSetID = nextSetID
-                        loadCard()
-                        withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) }
-                    }
-                    .scrollHint(scrollPlace,
-                                onMore: { withAnimation(.snappy) { scroller.scrollTo(AyahSection.menuAnchor, anchor: .top) } },
-                                onTop: { withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) } })
-                }
+        HStack(spacing: 0) {
+            page
+            if isWide {
+                Rectangle().fill(Palette.line).frame(width: 1).ignoresSafeArea()
+                sidePanel.frame(width: 340)
             }
         }
+        .background(Palette.bg)
+        .statusBarBackground()
+        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
         .task { reload() }
         .task(id: scenePhase) { await checkNotifications() }
         .onChange(of: choices.map(\.topicID)) { reload() }
@@ -126,6 +71,114 @@ struct HomeScreen: View {
         }
         .onChange(of: progress.first?.lastAyah) { loadReaderPlace() }
         .onChange(of: progress.first?.lastSurah) { loadReaderPlace() }
+    }
+
+    /// The greeting, the ayah and its bottom bar. On a narrow screen also the topics and shortcuts.
+    private var page: some View {
+        ScrollViewReader { scroller in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    header
+                    if !topics.isEmpty, !isWide {
+                        chips
+                    }
+                    if let card, let topic = currentTopic {
+                        AyahBody(detail: card,
+                                 badge: card.ayahSet.id == state.currentSetID
+                                     ? String(localized: "Today's ayah · \(topic.localizedLabel)") : topic.localizedLabel,
+                                 onRead: { open(.reader($0)) },
+                                 onOpenSet: { router.ayah = AyahTarget(setID: $0) },
+                                 scroller: scroller)
+                            .padding(.top, 10)
+                            .id(card.id)
+                        if !isWide {
+                            Divider().overlay(Palette.line)
+                                .padding(.vertical, 4)
+                        }
+                    } else if topics.isEmpty {
+                        Text("Your ayahs will appear here.")
+                            .font(.subheadline)
+                            .foregroundStyle(Palette.muted)
+                            .frame(maxWidth: .infinity, minHeight: 120)
+                    }
+                    if !isWide {
+                        shortcuts
+                    }
+                    Text("Missed a day? It's okay. Your ayahs wait for you here.")
+                        .font(.footnote)
+                        .foregroundStyle(Palette.muted)
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: .infinity)
+                        .padding(.top, 4)
+                }
+                .padding(.horizontal, 20)
+                .padding(.top, 14)
+                .padding(.bottom, 24)
+                .readableColumn()
+                .id("top")
+                .readsScrollPlace(into: $scrollPlace)
+            }
+            .background(Palette.bg)
+            // The side panel's topics stay in reach while reading, so start the new ayah from its top.
+            .onChange(of: selectedTopic) {
+                if isWide { scroller.scrollTo("top", anchor: .top) }
+            }
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if let card {
+                    actionBar(card) {
+                        pinnedSetID = nextSetID
+                        loadCard()
+                        withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) }
+                    }
+                    .scrollHint(scrollPlace,
+                                onMore: { withAnimation(.snappy) { scroller.scrollTo(AyahSection.menuAnchor, anchor: .top) } },
+                                onTop: { withAnimation(.snappy) { scroller.scrollTo("top", anchor: .top) } })
+                }
+            }
+        }
+    }
+
+    /// Beside the ayah on a wide screen: the reminder, the Qur'an, saved ayahs and topics.
+    private var sidePanel: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 12) {
+                shortcuts
+                if !topics.isEmpty {
+                    Text("What does your heart need today?")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Palette.ink)
+                        .padding(.top, 12)
+                    FlowLayout(spacing: 8) {
+                        ForEach(topics) { topicChip($0) }
+                        addTopicsChip
+                    }
+                }
+            }
+            .padding(20)
+        }
+        .background(Palette.bg)
+    }
+
+    /// The ways on from Home: the Qur'an, saved ayahs, topics and time, and the next reminder.
+    @ViewBuilder private var shortcuts: some View {
+        if readerSurah != nil {
+            readTile
+        }
+        if !saved.isEmpty {
+            tile(icon: "bookmark", title: "Saved", note: String(localized: "\(saved.count) ayahs you kept")) {
+                open(.saved)
+            }
+        }
+        if isSetUp {
+            topicsAndTime
+            if !notificationsAllowed {
+                notificationsOff
+            } else if let next = state.nextSlot {
+                nextReminder(next)
+            }
+        } else if !topics.isEmpty {
+            setUpPrompt
+        }
     }
 
     // MARK: Bottom bar
@@ -175,6 +228,7 @@ struct HomeScreen: View {
         .padding(.horizontal, 20)
         .padding(.top, 10)
         .padding(.bottom, 8)
+        .readableColumn()
         .background(Palette.bg)
         .overlay(alignment: .top) { Divider().overlay(Palette.line) }
     }
@@ -270,38 +324,9 @@ struct HomeScreen: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 8) {
                         ForEach(topics) { topic in
-                            let isOn = topic.id == currentTopic?.id
-                            Button {
-                                selectedTopic = topic.id
-                            } label: {
-                                Text(topic.localizedLabel)
-                                    .font(.subheadline.weight(isOn ? .semibold : .medium))
-                                    .padding(.horizontal, 14)
-                                    .frame(minHeight: 44)
-                                    .foregroundStyle(isOn ? Palette.tintInk : Palette.ink)
-                                    .background(isOn ? Palette.tint : Palette.surface, in: Capsule())
-                                    .overlay(Capsule().stroke(isOn ? Palette.accent : Palette.line, lineWidth: isOn ? 1.5 : 1))
-                                    .contentShape(Capsule())
-                            }
-                            .buttonStyle(.plain)
-                            .accessibilityAddTraits(isOn ? .isSelected : [])
-                            .id(topic.id)
+                            topicChip(topic).id(topic.id)
                         }
-                        // Opens the topic list, so readers with only a few topics can add more.
-                        Button {
-                            open(.topics)
-                        } label: {
-                            Label("Add topics", systemImage: "plus")
-                                .font(.subheadline.weight(.semibold))
-                                .padding(.horizontal, 14)
-                                .frame(minHeight: 44)
-                                .foregroundStyle(Palette.accent)
-                                .background(Palette.tint, in: Capsule())
-                                .overlay(Capsule().stroke(Palette.accent.opacity(0.35), style: StrokeStyle(lineWidth: 1, dash: [4, 3])))
-                                .contentShape(Capsule())
-                        }
-                        .buttonStyle(.plain)
-                        .accessibilityLabel("Add or change topics")
+                        addTopicsChip
                     }
                     .padding(.horizontal, 20)
                 }
@@ -313,6 +338,42 @@ struct HomeScreen: View {
                 }
             }
         }
+    }
+
+    private func topicChip(_ topic: Topic) -> some View {
+        let isOn = topic.id == currentTopic?.id
+        return Button {
+            selectedTopic = topic.id
+        } label: {
+            Text(topic.localizedLabel)
+                .font(.subheadline.weight(isOn ? .semibold : .medium))
+                .padding(.horizontal, 14)
+                .frame(minHeight: 44)
+                .foregroundStyle(isOn ? Palette.tintInk : Palette.ink)
+                .background(isOn ? Palette.tint : Palette.surface, in: Capsule())
+                .overlay(Capsule().stroke(isOn ? Palette.accent : Palette.line, lineWidth: isOn ? 1.5 : 1))
+                .contentShape(Capsule())
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(isOn ? .isSelected : [])
+    }
+
+    /// Opens the topic list, so readers with only a few topics can add more.
+    private var addTopicsChip: some View {
+        Button {
+            open(.topics)
+        } label: {
+            Label("Add topics", systemImage: "plus")
+                .font(.subheadline.weight(.semibold))
+                .padding(.horizontal, 14)
+                .frame(minHeight: 44)
+                .foregroundStyle(Palette.accent)
+                .background(Palette.tint, in: Capsule())
+                .overlay(Capsule().stroke(Palette.accent.opacity(0.35), style: StrokeStyle(lineWidth: 1, dash: [4, 3])))
+                .contentShape(Capsule())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("Add or change topics")
     }
 
     private var currentTopic: Topic? {
@@ -345,7 +406,7 @@ struct HomeScreen: View {
                 Image(systemName: icon)
                     .font(.title3)
                     .foregroundStyle(Palette.accent)
-                    .frame(width: 28)
+                    .frame(minWidth: 28)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(title)

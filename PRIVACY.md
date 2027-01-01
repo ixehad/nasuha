@@ -4,15 +4,15 @@ Last updated 1 January 2027. This page mirrors the "Privacy and terms" screen in
 
 ## Privacy
 
-In short: nothing about you ever leaves your phone.
+In short: nothing about you ever leaves your device.
 
 **No account, no tracking.** You never sign up. We do not collect your name, email, location or how you use the app. There are no ads and no analytics.
 
-**What stays on your phone.** Your name (if you add one), topics, reminder time, languages, saved ayahs and reading progress. Deleting the app deletes all of it.
+**What stays on your device.** Your name (if you add one), topics, reminder time, languages, saved ayahs and reading progress. Deleting the app deletes all of it.
 
-**Reminders.** Reminders are set up on your iPhone itself. No server knows when or what you read.
+**Reminders.** Reminders are set up on your device itself. No server knows when or what you read.
 
-**Languages.** To decide which languages to offer, the app reads the time zone set on your iPhone. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your phone.
+**Languages.** To decide which languages to offer, the app reads the time zone set on your device. Bangla shows only in Bangladesh. It does not use your location, and this never leaves your device.
 
 **Recitation.** The Qur'an text and translations are inside the app. When you play a recitation, the audio file downloads from the recitation host. That host sees a normal web request, like any website. We send nothing about you.
 
@@ -38,7 +38,7 @@ In short: free to use, sources always named, and not a replacement for a scholar
 
 **The code.** The app's code is public under the PolyForm Noncommercial licence. You may read, copy and change it for non-commercial use. You may not sell it, and the Nasuha name and logo are not included.
 
-**No warranty.** The app is provided as it is. We are not responsible for missed reminders caused by your phone settings.
+**No warranty.** The app is provided as it is. We are not responsible for missed reminders caused by your device settings.
 
 ## Questions
 

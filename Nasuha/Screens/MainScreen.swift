@@ -51,7 +51,9 @@ struct MainScreen: View {
             .padding(.horizontal, 28)
             .padding(.top, 20)
             .padding(.bottom, 24)
+            .readableColumn(660)
         }
+        .centredOnLargeScreens()
         .background(Palette.bg)
         .statusBarBackground()
         .safeAreaInset(edge: .bottom, spacing: 0) { actions }
@@ -79,6 +81,7 @@ struct MainScreen: View {
         .padding(.horizontal, 24)
         .padding(.top, 24)
         .padding(.bottom, 12)
+        .readableColumn(652)
         .background {
             UnevenRoundedRectangle(topLeadingRadius: 28, topTrailingRadius: 28, style: .continuous)
                 .fill(Palette.surface)

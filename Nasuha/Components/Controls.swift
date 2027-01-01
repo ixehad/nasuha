@@ -8,6 +8,17 @@ extension View {
         modifier(StatusBarBackground())
     }
 
+    /// Keeps text and controls to a comfortable width in the middle of a wide screen, as on iPad.
+    /// On iPhone it changes nothing.
+    func readableColumn(_ width: CGFloat = 700) -> some View {
+        frame(maxWidth: width).frame(maxWidth: .infinity)
+    }
+
+    /// Puts a short page in the middle of a large screen instead of leaving the space below it empty.
+    func centredOnLargeScreens() -> some View {
+        modifier(CentredOnLargeScreens())
+    }
+
     /// Keeps a top bar clear of the window buttons that iPadOS draws over the top corner of an
     /// app's window. Without this they cover Back and Close. On iPhone it changes nothing.
     @ViewBuilder func clearOfWindowControls() -> some View {
@@ -15,6 +26,18 @@ extension View {
             containerCornerOffset(.leading, sizeToFit: true)
         } else {
             self
+        }
+    }
+}
+
+private struct CentredOnLargeScreens: ViewModifier {
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    func body(content: Content) -> some View {
+        if #available(iOS 18, *) {
+            content.defaultScrollAnchor(sizeClass == .regular ? .center : .top, for: .alignment)
+        } else {
+            content
         }
     }
 }

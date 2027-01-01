@@ -66,6 +66,7 @@ struct SetupTimeScreen: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 22)
             .padding(.bottom, 24)
+            .readableColumn(600)
         }
         .background(Palette.bg)
         .safeAreaInset(edge: .top, spacing: 0) {
@@ -74,7 +75,7 @@ struct SetupTimeScreen: View {
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 8) {
                 if !draft.isEditing {
-                    Text("Next, iOS will ask to allow notifications. That is how your ayah reaches you.")
+                    Text("Next, you will be asked to allow notifications. That is how your ayah reaches you.")
                         .font(.footnote)
                         .foregroundStyle(Palette.muted)
                         .multilineTextAlignment(.center)
@@ -92,7 +93,7 @@ struct SetupTimeScreen: View {
             .padding(.horizontal, 22)
             .padding(.top, 10)
             .padding(.bottom, 8)
-            .frame(maxWidth: .infinity)
+            .readableColumn(600)
             .background(Palette.bg)
         }
         .sheet(isPresented: $showsReadingLanguages) {

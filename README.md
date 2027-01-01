@@ -1,8 +1,8 @@
 # Nasuha
 
-A free iOS app, with its source code published, that sends one Qur'an ayah a day on the topics you pick, with the story and time of its revelation, a translation, and the ayahs around it.
+A free app for iPhone and iPad, with its source code published, that sends one Qur'an ayah a day on the topics you pick, with the story and time of its revelation, a translation, and the ayahs around it.
 
-No accounts, no analytics, no ads. Everything stays on the phone. See [PRIVACY.md](PRIVACY.md).
+No accounts, no analytics, no ads. Everything stays on the device. See [PRIVACY.md](PRIVACY.md).
 
 ## Layout
 

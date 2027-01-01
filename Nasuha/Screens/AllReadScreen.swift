@@ -70,7 +70,9 @@ struct AllReadScreen: View {
             }
             .padding(.horizontal, 22)
             .padding(.bottom, 24)
+            .readableColumn(600)
         }
+        .centredOnLargeScreens()
         .background(Palette.bg)
         .statusBarBackground()
         .safeAreaInset(edge: .bottom, spacing: 0) {
@@ -88,7 +90,7 @@ struct AllReadScreen: View {
             .padding(.horizontal, 22)
             .padding(.top, 10)
             .padding(.bottom, 8)
-            .frame(maxWidth: .infinity)
+            .readableColumn(600)
             .background(Palette.bg)
         }
         .task { countUntried() }
