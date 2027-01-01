@@ -78,6 +78,23 @@ final class UserModelTests: XCTestCase {
         s.setHijriOffset(1); XCTAssertEqual(s.hijriOffset, 1)
     }
 
+    func testSettingsStartInTheAppLanguage() throws {
+        let dhaka = try XCTUnwrap(TimeZone(identifier: "Asia/Dhaka"))
+        let london = try XCTUnwrap(TimeZone(identifier: "Europe/London"))
+
+        let bangla = UserSettings()
+        bangla.startInLanguage("bn", timeZone: dhaka)
+        XCTAssertEqual(bangla.readingTranslations, ["bengali_zakaria"])
+        XCTAssertEqual(bangla.reminderLanguage, "bn")
+
+        for (language, zone) in [("bn", london), ("en", dhaka), ("ar", dhaka)] {
+            let other = UserSettings()
+            other.startInLanguage(language, timeZone: zone)
+            XCTAssertEqual(other.readingTranslations, ["english_saheeh"], "\(language) in \(zone.identifier)")
+            XCTAssertEqual(other.reminderLanguage, "en")
+        }
+    }
+
     func testReadRecordsAndSavesAreUnique() throws {
         let container = try NasuhaSchema.container(inMemory: true)
         let ctx = container.mainContext

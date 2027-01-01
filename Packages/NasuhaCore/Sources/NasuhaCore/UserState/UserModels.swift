@@ -84,11 +84,20 @@ public final class UserSettings {
     /// Clamps the Hijri offset to −2...+2.
     public func setHijriOffset(_ value: Int) { hijriOffset = min(2, max(-2, value)) }
 
+    /// Starts reading and reminders in the app's language when there is a translation in it
+    /// and it is shown in this country, else in English.
+    public func startInLanguage(_ language: String?, timeZone: TimeZone = .current) {
+        guard language == "bn", LanguageOffer.isOffered("bn", timeZone: timeZone) else { return }
+        readingTranslations = ["bengali_zakaria"]
+        reminderLanguage = "bn"
+    }
+
     /// Fetches the settings record, creating it the first time.
     @MainActor
     public static func current(in context: ModelContext) throws -> UserSettings {
         if let existing = try context.fetch(FetchDescriptor<UserSettings>()).first { return existing }
         let fresh = UserSettings()
+        fresh.startInLanguage(Bundle.main.preferredLocalizations.first)
         context.insert(fresh)
         try context.save()
         return fresh
