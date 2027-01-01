@@ -27,26 +27,27 @@ struct AyahBody: View {
     @State private var showsKathirArabic = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 28) {
+        VStack(alignment: .leading, spacing: 28 - AyahSection.topGap) {
             ayah
             if scroller != nil {
                 pageMenu
             }
             if hasRecitation, let reciter = player.reciter {
                 recitation(reciter)
-                    .id(AyahSection.listen.anchor)
+                    .jumpTarget(AyahSection.listen.anchor)
             }
             revelation
-                .id(AyahSection.revelation.anchor)
+                .jumpTarget(AyahSection.revelation.anchor)
             explanation
-                .id(AyahSection.explanation.anchor)
+                .jumpTarget(AyahSection.explanation.anchor)
             story
-                .id(AyahSection.story.anchor)
+                .jumpTarget(AyahSection.story.anchor)
             readInSurah
-                .id(AyahSection.surah.anchor)
+                .jumpTarget(AyahSection.surah.anchor)
             references
-                .id(AyahSection.sources.anchor)
+                .jumpTarget(AyahSection.sources.anchor)
             closing
+                .padding(.top, AyahSection.topGap)
         }
     }
 
@@ -75,9 +76,7 @@ struct AyahBody: View {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 8) {
                     ForEach(sections) { section in
-                        Button {
-                            withAnimation(.snappy) { scroller?.scrollTo(section.anchor, anchor: .top) }
-                        } label: {
+                        Button { jump(to: section) } label: {
                             Label(section.title, systemImage: section.icon)
                                 .font(.footnote.weight(.semibold))
                                 .padding(.horizontal, 12)
@@ -93,7 +92,11 @@ struct AyahBody: View {
             }
             .padding(.horizontal, -20)
         }
-        .id(AyahSection.menuAnchor)
+        .jumpTarget(AyahSection.menuAnchor)
+    }
+
+    private func jump(to section: AyahSection) {
+        withAnimation(.snappy) { scroller?.scrollTo(section.anchor, anchor: .top) }
     }
 
     // MARK: 1. The ayah and its translation
@@ -610,14 +613,14 @@ struct AyahBody: View {
     private var story: some View {
         VStack(alignment: .leading, spacing: 14) {
             sectionTitle("The story of its revelation", icon: AyahSection.story.icon)
-            if detail.storySteps.isEmpty {
+            if detail.stories.isEmpty {
                 Text("No report about the occasion of this ayah's revelation is in Nasuha's sources yet.")
                     .font(.subheadline)
                     .foregroundStyle(Palette.muted)
             } else {
                 storySteps
             }
-            if detail.storySteps.isEmpty, !detail.nearbyStories.isEmpty {
+            if detail.stories.isEmpty, !detail.nearbyStories.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
                     Text("Nearby ayahs with a story of revelation")
                         .font(.footnote.weight(.semibold))
@@ -642,17 +645,50 @@ struct AyahBody: View {
             .padding(.vertical, 5)
             .foregroundStyle(Palette.tintInk)
             .background(Palette.tint, in: Capsule())
-        // Stories are copied from their source and exist in fewer languages than the
-        // app, so say so when this one is not in the app's language.
-        let appLanguage = Bundle.main.preferredLocalizations.first ?? "en"
-        if let storyLanguage = detail.storySteps.first?.language, storyLanguage != appLanguage {
-            Text("This report is available in \(Locale(identifier: appLanguage).localizedString(forLanguageCode: storyLanguage) ?? LanguageName.autonym(storyLanguage)) only for now.")
+        // Stories are copied from their source, which has fewer languages than the translations,
+        // so say so when one the reader chose is missing.
+        if detail.storyLacksALanguage, let language = detail.stories.first?.language {
+            Text("This report is available in \(languageName(language)) only for now.")
                 .font(.footnote)
                 .foregroundStyle(Palette.muted)
         }
+        ForEach(Array(detail.stories.enumerated()), id: \.element.id) { index, story in
+            if index > 0 {
+                Divider().overlay(Palette.line)
+            }
+            steps(of: story)
+        }
+        if let refs = detail.ayahSet.story?.refs, !refs.isEmpty {
+            Text("Source: \(refs.map(\.display).joined(separator: " · "))")
+                .font(.caption)
+                .foregroundStyle(Palette.muted)
+        }
+        // The Bangla text of these reports is sunnah.com's, which does not name its translator.
+        if detail.stories.contains(where: { $0.language == "bn" }) {
+            Text("Bangla text: sunnah.com, translator not named")
+                .font(.caption)
+                .foregroundStyle(Palette.muted)
+        }
+        if let oneLine = detail.oneLine {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("In one line")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(Palette.tintInk)
+                Text(verbatim: oneLine)
+                    .font(.system(.body, design: .serif))
+                    .foregroundStyle(Palette.ink)
+            }
+            .padding(.horizontal, 18)
+            .padding(.vertical, 16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Palette.tint, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        }
+    }
+
+    private func steps(of story: StoryText) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            ForEach(Array(detail.storySteps.enumerated()), id: \.offset) { index, step in
-                let isLast = index == detail.storySteps.count - 1
+            ForEach(Array(story.steps.enumerated()), id: \.offset) { index, step in
+                let isLast = index == story.steps.count - 1
                 HStack(alignment: .top, spacing: 14) {
                     VStack(spacing: 0) {
                         Circle()
@@ -674,31 +710,6 @@ struct AyahBody: View {
                 }
                 .fixedSize(horizontal: false, vertical: true)
             }
-        }
-        if let refs = detail.ayahSet.story?.refs, !refs.isEmpty {
-            Text("Source: \(refs.map(\.display).joined(separator: " · "))")
-                .font(.caption)
-                .foregroundStyle(Palette.muted)
-        }
-        // The Bangla text of these reports is sunnah.com's, which does not name its translator.
-        if detail.storySteps.first?.language == "bn" {
-            Text("Bangla text: sunnah.com, translator not named")
-                .font(.caption)
-                .foregroundStyle(Palette.muted)
-        }
-        if let oneLine = detail.oneLine {
-            VStack(alignment: .leading, spacing: 4) {
-                Text("In one line")
-                    .font(.footnote.weight(.semibold))
-                    .foregroundStyle(Palette.tintInk)
-                Text(verbatim: oneLine)
-                    .font(.system(.body, design: .serif))
-                    .foregroundStyle(Palette.ink)
-            }
-            .padding(.horizontal, 18)
-            .padding(.vertical, 16)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Palette.tint, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
         }
     }
 

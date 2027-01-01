@@ -47,7 +47,7 @@ final class AyahDetailTests: XCTestCase {
 
     func testStoryInAReadingLanguage() throws {
         let detail = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_en"]))
-        XCTAssertEqual(detail.storySteps.map(\.text), ["FIXTURE STEP 1", "FIXTURE STEP 2"])
+        XCTAssertEqual(detail.stories.flatMap(\.steps).map(\.text), ["FIXTURE STEP 1", "FIXTURE STEP 2"])
         XCTAssertEqual(detail.oneLine, "FIXTURE ONE LINE")
         XCTAssertFalse(detail.tafsir.isEmpty)
     }
@@ -55,22 +55,30 @@ final class AyahDetailTests: XCTestCase {
     func testOneLineHiddenWhenNotInAReadingLanguage() throws {
         let detail = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"]))
         XCTAssertNil(detail.oneLine, "an English summary is not shown as if it were Bangla")
-        XCTAssertEqual(detail.storySteps.map(\.text), ["FIXTURE STEP BN"])
+        XCTAssertEqual(detail.stories.flatMap(\.steps).map(\.text), ["FIXTURE STEP BN"])
     }
 
-    func testStoryFollowsTheAppLanguage() throws {
-        let bangla = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_en"], storyLanguage: "bn"))
-        XCTAssertEqual(bangla.storySteps.map(\.text), ["FIXTURE STEP BN"])
-        let english = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"], storyLanguage: "en"))
-        XCTAssertEqual(english.storySteps.map(\.text), ["FIXTURE STEP 1", "FIXTURE STEP 2"])
-        // A language the source does not have falls back to the reading languages.
-        let arabic = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_en"], storyLanguage: "ar"))
-        XCTAssertEqual(arabic.storySteps.map(\.language), ["en", "en"])
+    func testStoryFollowsTheChosenTranslations() throws {
+        let both = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_en", "fixture_bn"]))
+        XCTAssertEqual(both.stories.map(\.language), ["bn", "en"], "one story for each chosen language, the added one first")
+        XCTAssertEqual(both.stories.first?.steps.map(\.text), ["FIXTURE STEP BN"])
+        XCTAssertFalse(both.storyLacksALanguage)
+        let bangla = try XCTUnwrap(loader.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"]))
+        XCTAssertEqual(bangla.stories.map(\.language), ["bn"])
+    }
+
+    func testStoryMissingAChosenLanguageKeepsTheOnesItHas() {
+        let english = [StoryStep(text: "FIXTURE 1", language: "en"), StoryStep(text: "FIXTURE 2", language: "en")]
+        XCTAssertEqual(AyahDetailLoader.stories(from: english, languages: ["bn", "en"]),
+                       [StoryText(language: "en", steps: english)])
+        XCTAssertEqual(AyahDetailLoader.stories(from: english, languages: ["bn"]),
+                       [StoryText(language: "en", steps: english)], "never left out, shown as the source has it")
+        XCTAssertEqual(AyahDetailLoader.stories(from: [], languages: ["bn"]), [])
     }
 
     func testSetWithoutStoryShowsNothing() throws {
         let detail = try XCTUnwrap(loader.load(setID: "fixture-1-2", preferredTranslations: ["fixture_en"]))
-        XCTAssertTrue(detail.storySteps.isEmpty)
+        XCTAssertTrue(detail.stories.isEmpty)
         XCTAssertNil(detail.oneLine)
         XCTAssertNil(detail.ayahSet.when)
     }
@@ -214,8 +222,8 @@ final class LanguageOfferTests: XCTestCase {
         XCTAssertEqual(try abroad.resolveSources(preferred: ["fixture_bn"]).map(\.language), ["en"])
 
         let detail = try XCTUnwrap(abroad.load(setID: "fixture-2-3", preferredTranslations: ["fixture_bn"],
-                                               extraTafsirLanguages: ["bn"], storyLanguage: "bn"))
-        let shown = detail.translations.map(\.source.language) + detail.storySteps.map(\.language)
+                                               extraTafsirLanguages: ["bn"]))
+        let shown = detail.translations.map(\.source.language) + detail.stories.map(\.language)
             + detail.tafsir.map(\.language) + detail.otherTafsir.map(\.language)
         XCTAssertFalse(shown.isEmpty)
         XCTAssertFalse(shown.contains("bn"))

@@ -13,6 +13,9 @@ enum AyahSection: String, CaseIterable, Identifiable {
     /// The scroll anchor of the menu itself.
     static let menuAnchor = "section.menu"
 
+    /// The space kept above a part when the page jumps to it, so its title stands clear of the top bar.
+    static let topGap: CGFloat = 14
+
     /// The short name shown on the menu.
     var title: LocalizedStringKey {
         switch self {
@@ -47,6 +50,11 @@ enum ScrollPlace: Equatable {
 }
 
 extension View {
+    /// Lets the page jump to this part, with a little space above it.
+    func jumpTarget(_ anchor: String) -> some View {
+        padding(.top, AyahSection.topGap).id(anchor)
+    }
+
     /// Keeps `place` up to date as this content scrolls inside its scroll view.
     /// Only a change of step updates the state, so scrolling does not redraw the page.
     func readsScrollPlace(into place: Binding<ScrollPlace>) -> some View {

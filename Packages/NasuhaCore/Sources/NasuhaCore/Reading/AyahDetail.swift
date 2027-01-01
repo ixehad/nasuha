@@ -26,6 +26,13 @@ public struct SourcedTranslation: Hashable, Sendable, Identifiable {
     }
 }
 
+/// The story of an ayah's revelation in one language, as its source gives it.
+public struct StoryText: Hashable, Sendable, Identifiable {
+    public var id: String { language }
+    public let language: String
+    public let steps: [StoryStep]
+}
+
 /// Everything the Ayah screen shows for one curated set. Every string is read
 /// from the content database; nothing is written or shortened here.
 public struct AyahDetail: Hashable, Sendable, Identifiable {
@@ -38,8 +45,11 @@ public struct AyahDetail: Hashable, Sendable, Identifiable {
     public let near: [ContextRow]
     /// A wider range in the same surah. Equal to `near` when there is nothing more to show.
     public let more: [ContextRow]
-    /// Story steps in one language. Empty when the set has no story.
-    public let storySteps: [StoryStep]
+    /// The story in each reading language its source has, English last, or in the source's own
+    /// language when it has none of them. Empty when the set has no story.
+    public let stories: [StoryText]
+    /// True when a reading language is missing from `stories`, because the source does not have it.
+    public let storyLacksALanguage: Bool
     /// The one-line summary, only when the source gives one in a reading language.
     public let oneLine: String?
     public let tafsir: [TafsirExcerpt]
@@ -85,11 +95,23 @@ public struct AyahDetailLoader {
         return Array(all.prefix(1))
     }
 
+    /// The story once for each reading language it has. English is on from the start, so a language
+    /// the reader added comes before it, as in the explanation. When the story has none of them, it
+    /// is in the language the source gives first.
+    static func stories(from steps: [StoryStep], languages: [String]) -> [StoryText] {
+        var found: [String] = []
+        for language in languages where !found.contains(language) && steps.contains(where: { $0.language == language }) {
+            found.append(language)
+        }
+        if found.isEmpty, let first = steps.first { found = [first.language] }
+        found = found.filter { $0 != "en" } + found.filter { $0 == "en" }
+        return found.map { language in StoryText(language: language, steps: steps.filter { $0.language == language }) }
+    }
+
     /// `extraTafsirLanguages` adds explanations in languages that have no chosen translation, such as Arabic.
-    /// `storyLanguage` is the app's language: a story is shown in it when the source has it,
-    /// otherwise in the first reading language it exists in.
-    public func load(setID: String, preferredTranslations: [String], extraTafsirLanguages: [String] = [],
-                     storyLanguage: String? = nil) throws -> AyahDetail? {
+    /// The story follows the chosen translations, like the explanation does.
+    public func load(setID: String, preferredTranslations: [String],
+                     extraTafsirLanguages: [String] = []) throws -> AyahDetail? {
         guard let set = try store.ayahSet(id: setID), let ayah = try store.ayah(set.ayah) else { return nil }
         let sources = try resolveSources(preferred: preferredTranslations)
         let sourceKeys = sources.map(\.key)
@@ -122,13 +144,12 @@ public struct AyahDetailLoader {
             sources.first { $0.key == t.sourceKey }.map { SourcedTranslation(source: $0, translation: t) }
         }
 
-        var steps: [StoryStep] = []
+        var stories: [StoryText] = []
+        var storyLacksALanguage = false
         var oneLine: String?
         if let story = set.story {
-            let available = story.steps.map(\.language).filter(isOffered)
-            let order = [storyLanguage].compactMap { $0 } + languages
-            let language = order.first(where: available.contains) ?? available.first
-            steps = story.steps.filter { $0.language == language }
+            stories = Self.stories(from: story.steps.filter { isOffered($0.language) }, languages: languages)
+            storyLacksALanguage = !languages.allSatisfy { language in stories.contains { $0.language == language } }
             if let line = story.oneLine, let lineLanguage = story.oneLineLanguage, languages.contains(lineLanguage) {
                 oneLine = line
             }
@@ -149,7 +170,7 @@ public struct AyahDetailLoader {
         return AyahDetail(
             ayahSet: set, surah: surah, arabic: ayah.arabic, translations: translations,
             near: try rows(nearKeys), more: try rows(wideKeys),
-            storySteps: steps, oneLine: oneLine,
+            stories: stories, storyLacksALanguage: storyLacksALanguage, oneLine: oneLine,
             tafsir: try store.tafsir(for: set.ayah, languages: shownLanguages),
             otherTafsir: otherTafsir,
             kathir: languages.contains(KathirExplanation.language) ? try store.kathir(for: set.ayah) : nil,

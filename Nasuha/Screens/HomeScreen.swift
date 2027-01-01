@@ -577,8 +577,7 @@ struct HomeScreen: View {
         }
         card = try? AyahDetailLoader(store: store)
             .load(setID: setID, preferredTranslations: settings.first?.readingTranslations ?? [],
-                  extraTafsirLanguages: settings.first?.extraTafsirLanguages ?? [],
-                  storyLanguage: Bundle.main.preferredLocalizations.first)
+                  extraTafsirLanguages: settings.first?.extraTafsirLanguages ?? [])
         // The next unread ayah after this one, else the first unread one before it.
         let read = readIDs.union([setID])
         nextSetID = TopicReading.next(after: setID, in: setIDs, read: read) ?? setIDs.first { !read.contains($0) }

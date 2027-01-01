@@ -73,8 +73,7 @@ struct AyahFlow: View {
         guard let store = content.store else { return }
         detail = try? AyahDetailLoader(store: store)
             .load(setID: setID, preferredTranslations: settings.first?.readingTranslations ?? [],
-                  extraTafsirLanguages: settings.first?.extraTafsirLanguages ?? [],
-                  storyLanguage: Bundle.main.preferredLocalizations.first)
+                  extraTafsirLanguages: settings.first?.extraTafsirLanguages ?? [])
     }
 }
 
